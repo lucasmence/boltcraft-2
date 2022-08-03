@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "command-aura",
+    "caption": "COMMAND-AURA-CAPTION",
+    "description": "COMMAND-AURA-DESCRIPTION",
+    "icon": "icon/passive/command-aura",
+    "buy-value": 1350,
+    "level": 3,
+    "cooldown": 0.00,
+    "auto-cast-loop": 1.00,
+    "abilities": 
+    [
+        {"value" : "aoe/command-aura"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "cast/command-aura",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

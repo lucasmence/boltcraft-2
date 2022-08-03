@@ -1,0 +1,17 @@
+{
+    "caption": "AMETHYST-BRACELET-CAPTION",
+    "description": "AMETHYST-BRACELET-DESCRIPTION",
+    "name": "amethyst-bracelet",
+    "icon": "icon/item/amethyst-bracelet",
+    "energy": 60,
+    "texture": "items/amethyst-bracelet",
+    "level": 3,
+    "buy-value": 1800,
+    "sell-value": 1800,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/amethyst-bracelet"}
+    ]
+}

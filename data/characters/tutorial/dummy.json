@@ -1,0 +1,30 @@
+{
+    "caption": "DUMMY-CAPTION",
+    "name": "dummy",
+    "intelligence": "none",
+    "icon": "",
+    "health": 10000,
+    "health-regeneration": 0.00,
+    "energy": 1000,
+    "energy-regeneration": 100.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 0,
+    "texture": "unit/dummy",
+    "level": 0,
+    "passives":
+    [
+        {"value": "units/neutral/dummy/cheat-death"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

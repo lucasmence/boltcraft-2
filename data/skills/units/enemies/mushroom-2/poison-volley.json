@@ -1,0 +1,49 @@
+{
+    "type": "cone-damage",
+    "name": "poison-volley",
+    "caption": "VOLLEY-CAPTION",
+    "description": "VOLLEY-DESCRIPTION",
+    "icon": "icon/skill/arrow",
+    "energy-cost": 0,
+    "missiles": 3,
+    "angle": 10,
+    "depth": 600,
+    "cooldown": 2.00,
+    "cast-time": 1.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "damage-once": true,
+    "sound-name": "special-effects/poison-shot",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/enemies/mushroom/damage-poisonbomb"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 1200,
+        "speed": 600,
+        "motion-trail": true,
+        "damage-reduction": 0.30,
+        "auto-rotate": true,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/poison-mushroom",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.51,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.80,
+                "scale": 0.0
+            }
+        ]
+    }
+}

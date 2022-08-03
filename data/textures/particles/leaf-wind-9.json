@@ -1,0 +1,68 @@
+{
+    "texturename" : "particles/leaf-wind-9",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 12,
+            "sprite-direction-height" : 12, 
+            "sprite-limit" : 108,
+            "sprite-range" : 12,
+            "center-position-x" : 6,
+            "center-position-y" : 6,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.15,
+            "loop" : true,
+            "name" : "stand"   
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 12,
+            "sprite-direction-width" : 12,
+            "sprite-direction-height" : 12, 
+            "sprite-limit" : 72,
+            "sprite-range" : 12,
+            "center-position-x" : 6,
+            "center-position-y" : 6,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.10,
+            "loop" : false,
+            "name" : "particle",
+            "frequency": 10.0        
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 24,
+            "sprite-direction-width" : 12,
+            "sprite-direction-height" : 12, 
+            "sprite-limit" : 60,
+            "sprite-range" : 12,
+            "center-position-x" : 6,
+            "center-position-y" : 6,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.15,
+            "loop" : false,
+            "name" : "death"
+        }
+    ]
+}

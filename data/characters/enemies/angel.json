@@ -1,0 +1,36 @@
+{
+    "caption": "ANGEL-CAPTION",
+    "name": "angel",
+    "intelligence": "angel",
+    "icon": "",
+    "health": 1800,
+    "health-regeneration": 6.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 30,
+    "armor-magical": 30,
+    "movement-speed": 280,
+    "texture": "unit/angel",
+    "abilities":
+    [
+        {"value": "units/enemies/angel/blade"},
+        {"value": "units/enemies/angel/blink"},
+        {"value": "units/enemies/angel/flash"}
+    ],
+    "passives":
+    [
+        {"value": "units/enemies/angel/protect"}
+    ],
+    "level": 8,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

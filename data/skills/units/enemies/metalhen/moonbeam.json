@@ -1,0 +1,46 @@
+{
+    "type": "beam",
+    "name": "moonbeam",
+    "caption": "MOONBEAM-ACTIVE-CAPTION",
+    "description": "MOONBEAM-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/moonbeam",
+    "buy-value": 0,
+    "level": 1,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "energy-cost": 0,
+    "range": 200,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "delay": 0.00,
+    "stop-movement": false,
+    "missile-center": true,
+    "scale": 1.0,
+    "special-effect-texture": "special-effect/moonbeam-vile",
+    "sound-name": "special-effects/void-ray",
+    "sound-name-cast": "",
+    "animation": "attack",
+    "angle" : true,
+    "damage-type": 1,
+    "sfx-landing" : "",
+    "sfx-casting" : "",
+    "sfx-cast-bound" : true,
+    "sfx-bound" : true,
+    "prop-collide": false,
+    "lock-angle": false,
+    "sfx-damage" : "cast/moonbeam-vile-cast",
+    "sfx-damage-scale": 0.50,
+    "damage-loop": 0.00,
+    "duration": 0.00,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.06}
+            ]
+        }
+    ]
+}

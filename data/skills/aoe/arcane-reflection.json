@@ -1,0 +1,29 @@
+{
+    "type": "aoe-damage",
+    "name": "arcane-reflection",
+    "caption": "ARCANE-REFLECTION-CAPTION",
+    "description": "ARCANE-REFLECTION-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "scale": 3.00,
+    "area": 100,
+    "range": 0,
+    "damage": 48,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.10,
+    "rgba-special-effect": [{"red": 0}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+    "special-effect-texture": "special-effect/flame-strike",
+    "sound-name": "special-effects/small-fireball",
+    "sound-name-delay": "",
+    "animation": "attack",
+    "stop-movement": false,
+    "buff": 
+    [
+        {"value": "debuff/slow-lesser"}
+    ]
+}

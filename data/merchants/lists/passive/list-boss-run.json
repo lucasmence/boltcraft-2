@@ -1,0 +1,33 @@
+{
+    "type": "passive",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "assimilate", "minimum": 1, "maximum": 1},
+                {"value": "dragonhide", "minimum": 1, "maximum": 1},
+                {"value": "arcane-plate", "minimum": 1, "maximum": 1},
+                {"value": "shock-nova", "minimum": 1, "maximum": 1},
+                {"value": "thornmail", "minimum": 1, "maximum": 1},
+                {"value": "cheat-death", "minimum": 1, "maximum": 1},
+                {"value": "shadow-shield", "minimum": 1, "maximum": 1},
+                {"value": "twinkle-toes", "minimum": 1, "maximum": 1},
+                {"value": "pulverize", "minimum": 1, "maximum": 1},
+                {"value": "vampiric-aura", "minimum": 1, "maximum": 1},
+                {"value": "gladiator-mark", "minimum": 1, "maximum": 1},
+                {"value": "runemaster", "minimum": 1, "maximum": 1},
+                {"value": "arcane-philter", "minimum": 1, "maximum": 1},
+                {"value": "anska-blessing", "minimum": 1, "maximum": 1},
+                {"value": "anska-curse", "minimum": 1, "maximum": 1},
+                {"value": "protect", "minimum": 1, "maximum": 1},
+                {"value": "deceit", "minimum": 1, "maximum": 1},
+                {"value": "soul-tear", "minimum": 1, "maximum": 1},
+                {"value": "electrocute", "minimum": 1, "maximum": 1},
+                {"value": "evasion", "minimum": 1, "maximum": 1},
+                {"value": "archon", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "caption": "WRAITH-CAPTION",
+    "name": "wraith",
+    "intelligence": "wraith",
+    "icon": "",
+    "health": 800,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 300,
+    "texture": "unit/wraith",
+    "abilities":
+    [
+        {"value": "units/enemies/wraith/geokinesis"},
+        {"value": "units/enemies/wraith/dash-cast"},
+        {"value": "units/enemies/wraith/summon-vexes"},
+        {"value": "units/enemies/wraith/drowsy-bubble"}
+    ],
+    "level": 4,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

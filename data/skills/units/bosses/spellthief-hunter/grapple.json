@@ -1,0 +1,47 @@
+{
+    "type": "linear",
+    "name": "grapple",
+    "caption": "GRAPPLE-CAPTION",
+    "description": "GRAPPLE-DESCRIPTION",
+    "icon": "icon/skill/grapple",
+    "level": 2,
+    "buy-value": 800,
+    "energy-cost": 5,
+    "cooldown": 8.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/grappling-hook",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "mobility/grapple"}
+    ],
+    "missile":
+    {
+        "cast-ability-end": true,
+        "damage": 0,
+        "bounce": false,
+        "bounce-reduction-percent": 0,
+        "bounce-reduction-max": 0,
+        "bounce-targets": 0,
+        "bounce-range": 0,
+        "bounce-single-target-energy-reduction": 0,
+        "return-to-caster": false,
+        "return-lifesteal-damage-dealt": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 3000,
+        "speed": 1500,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "scale": 0.60,
+        "duration-beam": 0.70,
+        "prop-collide": true,
+        "prop-collide-center": true,
+        "texture": "missile/hook",
+        "texture-chain": "missile/cable",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}]
+    }
+}

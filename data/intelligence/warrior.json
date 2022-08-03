@@ -1,0 +1,17 @@
+{
+    "min-range": 300,
+    "max-range": 0,
+    "default-range": 90,
+    "follower-range": 250,
+    "chase-time": 5,
+    "reset-time": 1,
+    "reset-chase-when-attacks": true,
+    "skill-range": 
+    [
+        {"value": 100},
+        {"value": 400},
+        {"value": 200},
+        {"value": 140},
+        {"value": 250}
+    ]
+}

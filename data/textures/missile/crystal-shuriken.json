@@ -1,0 +1,70 @@
+{
+    "texturename" : "missiles/crystal-shuriken",
+    "motion-trail-frequency": 0.10,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 25,
+            "sprite-direction-height" : 25, 
+            "sprite-limit" : 75,
+            "sprite-range" : 25,
+            "center-position-x" : 13,
+            "center-position-y" : 13,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.02,
+            "loop" : true,
+            "name" : "stand"         
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 25,
+            "sprite-direction-width" : 50,
+            "sprite-direction-height" : 50, 
+            "sprite-limit" : 300,
+            "sprite-range" : 50,
+            "center-position-x" : 25,
+            "center-position-y" : 25,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.05,
+            "loop" : false,
+            "name" : "death"
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 75,
+            "sprite-direction-width" : 50,
+            "sprite-direction-height" : 25, 
+            "sprite-limit" : 250,
+            "sprite-range" : 50,
+            "center-position-x" : 25,
+            "center-position-y" : 12,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.05,
+            "loop" : false,
+            "name" : "particle",
+            "frequency": 5.0
+        }
+    ]
+}

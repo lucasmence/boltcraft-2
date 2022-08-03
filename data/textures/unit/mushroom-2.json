@@ -1,0 +1,96 @@
+{
+    "texturename" : "units/mushroom-2",
+
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 48,
+            "sprite-direction-height" : 60, 
+            "sprite-limit" : 144,
+            "sprite-range" : 48,
+            "center-position-x" : 24,
+            "center-position-y" : 30,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.15,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 60,
+            "sprite-direction-width" : 48,
+            "sprite-direction-height" : 60, 
+            "sprite-limit" : 144,
+            "sprite-range" : 48,
+            "center-position-x" : 24,
+            "center-position-y" : 30,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.05,
+            "name" : "walk"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 120,
+            "sprite-direction-width" : 48,
+            "sprite-direction-height" : 60, 
+            "sprite-limit" : 144,
+            "sprite-range" : 48,
+            "center-position-x" : 24,
+            "center-position-y" : 30,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.06,
+            "name" : "attack"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 180,
+            "sprite-direction-width" : 48,
+            "sprite-direction-height" : 60, 
+            "sprite-limit" : 144,
+            "sprite-range" : 48,
+            "center-position-x" : 24,
+            "center-position-y" : 30,
+            "animated" : true,
+            "reverse-mode" : false,
+            "speeds" : 
+            [
+                {"value": 0.20},
+                {"value": 0.20},
+                {"value": 0.20},
+                {"value": 1.50}
+            ], 
+            "loop" : false,
+            "side-flip" : false,
+            "speed" : 0.10,
+            "name" : "death", 
+            "sound" : "units/zombie-death"
+        }
+    ]      
+}

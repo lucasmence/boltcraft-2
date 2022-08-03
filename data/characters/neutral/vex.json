@@ -1,0 +1,33 @@
+{
+    "caption": "VEX-CAPTION",
+    "name": "vex",
+    "intelligence": "vex",
+    "icon": "",
+    "health": 200,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 50,
+    "armor-magical": 0,
+    "movement-speed": 400,
+    "tenacity": 100,
+    "scale": 0.50,
+    "texture": "unit/vex",
+    "invincible": true,
+    "abilities":
+    [
+        {"value": "units/enemies/vex/dash"}
+    ],
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 50
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

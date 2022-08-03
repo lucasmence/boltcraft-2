@@ -1,0 +1,30 @@
+{
+    "caption": "SKELETON-CAPTION",
+    "name": "skeleton",
+    "intelligence": "archer-tutorial",
+    "icon": "",
+    "health": 250,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 250,
+    "texture": "unit/skeleton",
+    "abilities":
+    [
+        {"value": "linear/arrow-shot-skeleton"}
+    ],
+    "level": 2,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

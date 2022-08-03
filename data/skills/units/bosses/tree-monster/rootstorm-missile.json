@@ -1,0 +1,51 @@
+{
+    "type": "linear",
+    "name": "roots",
+    "caption": "ROOTS-CAPTION",
+    "description": "ROOTS-DESCRIPTION",
+    "icon": "icon/skill/attack",  
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sound-name": "special-effects/earth-1",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/enemies/mushroom/damage-poisonbomb"}
+    ],
+    "missile":
+    {
+        "death-effect": false,
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "scale": 1.0,
+        "range": 3000,
+        "speed": 250,
+        "single-target": false,
+        "return-to-caster-instant": false,
+        "wave": true,
+        "center": true,
+        "auto-rotate": false,
+        "flip-particles": true,
+        "spawn-point": true,
+        "caster-position-spawn": false,
+        "sound-name-damage": "special-effects/explosion-1",
+        "texture": "missile/roots",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.19,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

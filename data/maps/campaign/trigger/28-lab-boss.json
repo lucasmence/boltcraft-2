@@ -1,0 +1,148 @@
+{
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "lab-boss-2"}
+            ],
+            "conditions":
+            [
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [  
+                {"action" : "set-global-variable", "strings": [{"value": "lab-boss-2"}], "booleans": [{"value": true}]},
+                {"action" : "set-global-variable", "strings": [{"value": "26-door-3"}], "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 2.00},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "king"}, {"value" : "UNITS"}, {"value" : "KING-CAPTION"}, {"value" : "CHESS-BOSS"}, {"value" : "DEATH"}]},  
+                {"action" : "game-event-change", "integerValue": 3, "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 0.75},
+                {"action" : "camera-move-region", "integers": [{"value" : 11}], "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.50},
+                {"action" : "play-sound", "strings": [{"value" : "special-effects/earth-1"}]},
+                {"action" : "call-event"},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "spawn-item", "strings": [{"value" : "items/permanents/crimson-crown"}], "floats": [{"value": 1375}, {"value": 1600}]},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : true}]},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "music-change", "strings": [{"value" : "lab"}]},
+                {"action" : "music-pause"},
+                {"action" : "sound-play", "strings": [{"value" : "hud/stage-clear"}]}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "call-event"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-global-variable", "strings": [{"value": "lab-boss-2"}], "booleans": [{"value": true}]}        
+            ],
+            "then": 
+            [
+                {"action" : "travel-block", "booleans": [{"value" : false}]},
+                {"action" : "region-terrain-animation", "integers": [{"value" : 11}], "strings": [{"value" : "death"}]},
+                {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : true}]},
+                {"action" : "trigger-reset"}
+            ]
+        },    
+        {   
+            "events":
+            [
+                {"event": "call-event"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-global-variable", "strings": [{"value": "lab-boss-2"}], "booleans": [{"value": false}]}        
+            ],
+            "then": 
+            [
+                {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : false}]},
+                {"action" : "trigger-reset"}
+            ]
+        }, 
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "none"}]}
+            ],
+            "then": 
+            [  
+                {"action" : "travel-block", "booleans": [{"value" : true}]},
+                {"action" : "set-game-context", "strings": [{"value": "map-started"}]},
+                {"action" : "system-sleep", "floatValue": 0.25}, 
+                {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : false}]}, 
+                {"action" : "call-event"},
+                {"action" : "trigger-reset"}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 500, "unitName": "lab-boss-1"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "camera-move-unit", "unitName": "lab-boss-1", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "queen"}, {"value" : "UNITS"}, {"value" : "QUEEN-CAPTION"}, {"value" : "CHESS-BOSS"}, {"value" : "ENCOUNTER"}]},  
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "lab-boss-1", "floatValue": 3000.0},
+                {"action" : "music-change", "strings": [{"value" : "boss"}]}
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "lab-boss-1"}
+            ],
+            "conditions":
+            [
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [  
+                {"action" : "system-sleep", "floatValue": 2.00},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 1.50},
+                {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : false}]},
+                {"action" : "spawn-unit", "integers": [{"value": 1375}, {"value": 1600}], "strings": [{"value" : "characters/bosses/king"}, {"value": "enemy"}, {"value": "lab-boss-2"}], "booleans": [{"value": false}]},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "lab-boss-2", "floatValue": 3000.0},
+                {"action" : "camera-move-unit", "unitName": "lab-boss-2", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ]
+}

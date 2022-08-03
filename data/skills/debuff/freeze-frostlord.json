@@ -1,0 +1,47 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "freeze",
+    "caption": "FREEZE-CAPTION",
+    "description": "FREEZE-DESCRIPTION",
+    "icon": "icon/skill/frost-armor",
+    "caption-status": "FREEZE-CAPTION",
+    "description-status": "FREEZE-DESCRIPTION",
+    "duration": 2.0,
+    "damage": 0,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": true,
+    "target-enemy": true,
+    "target-self": true,
+    "snare": true,
+    "special-effect-texture": "status/freeze",
+    "rgba": [{"red": 50}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+    "sound-name": "",
+    "animation": "",
+    "position": "ground",
+    "blocklist":
+    [
+        {"value": "frostbite"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.0025, "limit": 2.0}
+            ]
+        }
+    ]
+}

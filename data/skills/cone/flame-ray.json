@@ -1,0 +1,66 @@
+{
+    "type": "cone-damage",
+    "name": "flame-ray",
+    "caption": "FLAME-RAY-ACTIVE-CAPTION",
+    "description": "FLAME-RAY-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/fire-breath-active",
+    "energy-cost": 0.5,
+    "missiles": 3,
+    "angle": 5.50,
+    "depth": 500,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "",
+    "animation": "",
+    "sfx-casting" : "cast/fire-spell",
+    "buff": 
+    [
+        {"value": "debuff/burn-flame-ray"}
+    ],
+    "abilities": 
+    [
+        {"value": "aoe/flame-ray"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "energy-cost", "coefficient": 0.001}
+            ]
+        }
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 300,
+        "speed": 900,
+        "scale": 1.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "cast-ability-end": true,
+        "motion-trail": false,
+        "prop-collide": true,
+        "texture": "missile/firebeam",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 80}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.0021,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.10,
+                "scale": 0.0
+            }
+        ]        
+    }
+}

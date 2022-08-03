@@ -1,0 +1,25 @@
+{
+    "type": "ability-cast",
+    "name": "terraforming",
+    "caption": "TERRAFORMING-CAPTION",
+    "description": "TERRAFORMING-DESCRIPTION",
+    "icon": "icon/passive/terraforming",
+    "buy-value": 2800,
+    "level": 4,
+    "cooldown": 10.00,
+    "abilities": 
+    [
+        {"value" : "sub/terraforming-summon"},
+        {"value" : "sub/terraforming-damage"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    }
+}

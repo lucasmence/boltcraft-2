@@ -1,0 +1,22 @@
+{
+    "type": "ability-cast",
+    "name": "haste-boss",
+    "caption": "HASTE-BOSS-CAPTION",
+    "description": "HASTE-BOSS-DESCRIPTION",
+    "icon": "icon/passive/reincarnation",
+    "level": 1,
+    "buy-value": 0,
+    "cooldown": 8.00,
+    "buff": [{"value" : "buff/haste-boss"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": true
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "trigger":
+    [
+        {   
+            "events":
+            [
+                {"event": "initialization"}
+            ], 
+            "then": 
+            [ 
+                {"action" : "system-sleep", "floatValue": 2.0}, 
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "unknown-shadow"}, {"value" : "UNITS"}, {"value" : "SHADOW-CAPTION"}, {"value" : "SHADOW"}, {"value" : "TALK-3"}]}  
+            ]
+        }
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ]
+}

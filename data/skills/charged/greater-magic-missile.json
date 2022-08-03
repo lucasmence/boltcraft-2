@@ -1,0 +1,17 @@
+{
+    "type": "charged",
+    "name": "greater-magic-missile",
+    "caption": "GREATER-MAGIC-MISSILE-CAPTION",
+    "description": "GREATER-MAGIC-MISSILE-DESCRIPTION",
+    "icon": "icon/skill/greater-magic-missile",
+    "level": 5,
+    "buy-value": 3450,
+    "energy-cost": 65,
+    "expiration": 2.00,
+    "cooldown": 1.50,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 3,
+    "ability": "linear/greater-magic-missile",
+    "animation": "attack"
+}

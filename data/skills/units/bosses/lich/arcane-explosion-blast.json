@@ -1,0 +1,42 @@
+{
+    "type": "aoe-damage",
+    "name": "arcane-explosion",
+    "caption": "ARCANE-EXPLOSION-CAPTION",
+    "description": "ARCANE-EXPLOSION-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "scale": 4.00,
+    "area": 150,
+    "range": 1000,
+    "range-minimum": 100,
+    "range-random-angle": 360,
+    "range-random": true,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "delay": 1.5,
+    "delay-circle-model-size": [{"x": 70.0}, {"y": 0.0}],
+    "rgba-delay-circle-model": [{"red": 255}, {"green": 100}, {"blue": 100}, {"alpha": 128}],
+    "special-effect-texture": "special-effect/flame-strike",
+    "sound-name": "",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "debuff/burn-flame-strike"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.78}
+            ]
+        }
+    ]
+}

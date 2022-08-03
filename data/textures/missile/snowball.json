@@ -1,0 +1,71 @@
+{
+    "texturename" : "missiles/snowball",
+
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 24,
+            "sprite-direction-height" : 24, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "center-position-x" : 12,
+            "center-position-y" : 12,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.00,
+            "loop" : false,
+            "name" : "stand"           
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 48,
+            "sprite-direction-width" : 24,
+            "sprite-direction-height" : 24, 
+            "sprite-limit" : 72,
+            "sprite-range" : 24,
+            "center-position-x" : 12,
+            "center-position-y" : 12,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.05,
+            "loop" : false,
+            "sound" : "special-effects/snowball",
+            "name" : "death"
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 24,
+            "sprite-direction-width" : 24,
+            "sprite-direction-height" : 24, 
+            "sprite-limit" : 72,
+            "sprite-range" : 24,
+            "center-position-x" : 12,
+            "center-position-y" : 12,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.10,
+            "loop" : false,
+            "name" : "particle",
+            "frequency": 30.0
+        }   
+    ]
+}

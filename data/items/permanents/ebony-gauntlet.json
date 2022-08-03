@@ -1,0 +1,18 @@
+{
+    "caption": "EBONY-GAUNTLET-CAPTION",
+    "description": "EBONY-GAUNTLET-DESCRIPTION",
+    "name": "ebony-gauntlet",
+    "icon": "icon/item/ebony-gauntlet",
+    "health": 75,
+    "energy": 50,
+    "texture": "items/ebony-gauntlet",
+    "level": 4,
+    "buy-value": 2500,
+    "sell-value": 2500,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/ebony-gauntlet"}
+    ]
+}

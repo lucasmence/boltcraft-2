@@ -1,0 +1,24 @@
+{
+    "caption": "ACE-CAPTION",
+    "name": "ace",
+    "intelligence": "none",
+    "icon": "",
+    "health": 200,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 100,
+    "armor-magical": 100,
+    "tenacity": 0,
+    "movement-speed": 300,
+    "scale": 1.00,
+    "texture": "unit/ace",
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        }
+    ]
+}

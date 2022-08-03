@@ -1,0 +1,46 @@
+{
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "33-boss"}
+            ],
+            "conditions":
+            [
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [  
+                {"action" : "set-global-variable", "strings": [{"value": "33-boss"}], "booleans": [{"value": true}]}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 5, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "items/consumibles/lesser-healing-potion"}, 
+                {"value": "items/consumibles/lesser-energy-potion"},
+                {"value": "items/power-ups/gold-coin"},
+                {"value": "items/permanents/amethyst"},
+                {"value": "items/permanents/ruby"},
+                {"value": "items/permanents/sapphire"},
+                {"value": "items/permanents/garnet"},
+                {"value": "items/permanents/malachite"},
+                {"value": "items/permanents/quicksilver"},
+                {"value": "items/permanents/emerald"},
+                {"value": "items/permanents/quartz"}
+            ]
+        }
+        
+    ]
+}

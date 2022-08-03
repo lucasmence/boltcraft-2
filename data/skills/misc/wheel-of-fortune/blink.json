@@ -1,0 +1,26 @@
+{
+    "type": "teleport",
+    "name": "blink",
+    "caption": "BLINK-CAPTION",
+    "description": "BLINK-DESCRIPTION",
+    "icon": "icon/skill/blink",
+    "level": 2,
+    "buy-value": 850,
+    "distance": 200,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "special-effect-texture": "special-effect/blink",
+    "sound-name": "special-effects/teleport",
+    "animation": "",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "distance", "coefficient": 0.20}
+            ]
+        }
+    ]
+}

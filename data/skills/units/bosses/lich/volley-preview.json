@@ -1,0 +1,50 @@
+{
+    "type": "cone-damage",
+    "name": "volley-preview",
+    "caption": "VOLLEY-CAPTION",
+    "description": "VOLLEY-DESCRIPTION",
+    "icon": "icon/skill/arcane-volley",
+    "level": 0,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "missiles": 5,
+    "angle": 8.0,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show":  false,
+    "stop-movement": false,
+    "damage-once": true,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "",
+    "damage-type": 1,
+    "missile":
+    {
+        "death-effect": true,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 2000,
+        "speed": 1200,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "texture": "cast/mark-64px",
+        "immune": true,
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.0,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.50,
+                "scale": 0.0
+            }
+        ]
+    }
+}

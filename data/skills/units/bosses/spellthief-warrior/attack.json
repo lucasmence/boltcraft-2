@@ -1,0 +1,25 @@
+{
+    "type": "multi-skill",
+    "name": "attack",
+    "caption": "ATTACK-CAPTION",
+    "description": "ATTACK-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "duration": 60.00,
+    "cooldown": 2.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "abilities": 
+    [
+        {"value": "units/bosses/spellthief-warrior/nether-blade-scythe"},
+        {"value": "units/bosses/spellthief-warrior/nether-blade-circular"},
+        {"value": "units/bosses/spellthief-warrior/nether-blade-wave"},
+        {"value": "units/bosses/spellthief-warrior/piercing-strike"},
+        {"value": "units/bosses/spellthief-warrior/piercing-strike"},
+        {"value": "units/bosses/spellthief-warrior/piercing-strike-critical"},
+        {"value": "units/bosses/spellthief-warrior/charge-spear"},
+        {"value": "units/bosses/spellthief-warrior/charge-spear"},
+        {"value": "units/bosses/spellthief-warrior/charge-spear-rain"}
+    ],
+    "animation": "attack-sword"
+}

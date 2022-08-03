@@ -1,0 +1,12 @@
+{
+    "type": "ability",
+    "name": "store-abilities",
+    "models":
+    [
+        {"value": "unit/npc-angenor"}
+    ],
+    "gold": {"minimum": 0, "maximum": 0},
+    "stock": {"minimum": 30, "maximum": 30},
+    "list": "ability/list-boss-run"
+    
+}

@@ -1,0 +1,33 @@
+{
+    "type": "linear",
+    "name": "earthbreaker",
+    "caption": "EARTHBREAKER-CAPTION",
+    "description": "EARTHBREAKER-DESCRIPTION",
+    "icon": "icon/skill/shockwave",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "",
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 4500,
+        "speed": 100,
+        "scale": 1.0,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "earthbreaker": 1,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "texture": "missile/shockwave"
+    }
+}

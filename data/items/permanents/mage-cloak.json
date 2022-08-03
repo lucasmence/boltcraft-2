@@ -1,0 +1,14 @@
+{
+    "caption": "MAGE-CLOAK-CAPTION",
+    "description": "MAGE-CLOAK-DESCRIPTION",
+    "name": "mage-cloak",
+    "icon": "icon/item/mage-cloak",
+    "energy-regeneration": 0.75,
+    "armor-magical": 3,
+    "texture": "items/mage-cloak",
+    "level": 2,
+    "buy-value": 850,
+    "sell-value": 850,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

@@ -1,0 +1,50 @@
+{
+    "type": "linear",
+    "name": "lightning-bolt",
+    "caption": "LIGHTNING-BOLT-CAPTION",
+    "description": "LIGHTNING-BOLT-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 1.50,
+    "cast-time": 0.30,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sfx-casting" : "cast/lightning-beam",
+    "sound-name": "special-effects/fire-2",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "units/enemies/thunder-dragonspawn/lightning-bolt-burst"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 1500,
+        "speed": 1000,
+		"scale": 0.3,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "cast-ability-end": true,
+        "prop-collide": true,
+        "prop-collide-center": true,
+        "motion-trail": true,
+        "texture": "missile/energy-shock",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.88,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

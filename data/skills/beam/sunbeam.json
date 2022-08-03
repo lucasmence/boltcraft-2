@@ -1,0 +1,51 @@
+{
+    "type": "beam",
+    "name": "sunbeam",
+    "caption": "SUNBEAM-ACTIVE-CAPTION",
+    "description": "SUNBEAM-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/sunbeam",
+    "buy-value": 0,
+    "level": 0,
+    "damage": 10,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "energy-cost": 2,
+    "range": 650,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "delay": 0.00,
+    "stop-movement": false,
+    "missile-center": true,
+    "environment-destroy": true,
+    "scale": 1.0,
+    "special-effect-texture": "special-effect/sunbeam",
+    "sound-name": "special-effects/fire-3",
+    "sound-name-cast": "",
+    "animation": "attack",
+    "angle" : true,
+    "damage-type": 1,
+    "sfx-landing" : "cast/sunbeam-cast",
+    "sfx-casting" : "cast/sunbeam-cast",
+    "sfx-cast-bound" : true,
+    "sfx-bound" : true,
+    "prop-collide": true,
+    "lock-angle": false,
+    "sfx-damage" : "cast/sunbeam-cast",
+    "sfx-damage-scale": 0.50,
+    "damage-loop": 0.00,
+    "duration": 0.00,
+    "buff": 
+    [
+        {"value": "debuff/mark-sunbeam"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.008}
+            ]
+        }
+    ]
+}

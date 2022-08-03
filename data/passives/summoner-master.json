@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "summoner-master",
+    "caption": "SUMMONER-MASTER-CAPTION",
+    "description": "SUMMONER-MASTER-DESCRIPTION",
+    "icon": "icon/passive/summoner-master",
+    "buy-value": 2400,
+    "level": 4,
+    "cooldown": 0.00,
+    "auto-cast-loop": 1.00,
+    "abilities": 
+    [
+        {"value" : "aoe/summoner-master"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "cast/summoner-master",
+    "sfx-behind" : false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

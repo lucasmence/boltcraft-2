@@ -1,0 +1,46 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "hollow",
+    "caption": "HOLLOW-CAPTION",
+    "description": "HOLLOW-DESCRIPTION",
+    "icon": "icon/skill/hollow",
+    "caption-status": "WEAKNESS-CAPTION",
+    "description-status": "WEAKNESS-DESCRIPTION",
+    "duration": 3.00,
+    "damage": 0,
+    "damage-instant": 0,
+    "damage-instant-percentage": false,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cast-time": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "distance": 99999,
+    "resetable": true,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "target-self": false,
+    "stackable": false,
+    "special-effect-texture": "special-effect/energy-burst",
+    "sound-name": "",
+    "animation": "",
+    "position": "body",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 50,
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.0019}
+            ]
+        }
+    ]
+}

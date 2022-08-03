@@ -1,0 +1,15 @@
+{
+    "caption": "CRYSTAL-BOOTS-CAPTION",
+    "description": "CRYSTAL-BOOTS-DESCRIPTION",
+    "name": "crystal-boots",
+    "icon": "icon/item/crystal-boots",
+    "texture": "items/crystal-boots",
+    "level": 3,
+    "buy-value": 3100,
+    "sell-value": 3100,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "movement-speed": 35,
+    "energy": 60,
+    "ability": "items/crystal-boots/bounce"
+}

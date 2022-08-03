@@ -1,0 +1,33 @@
+{
+    "caption": "BANSHEE-CAPTION",
+    "name": "banshee",
+    "intelligence": "banshee",
+    "icon": "",
+    "health": 800,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 80,
+    "tenacity": 75,
+    "motion-trail": true,
+    "texture": "unit/banshee",
+    "abilities":
+    [
+        {"value": "units/enemies/banshee/possession"},
+        {"value": "units/enemies/banshee/exorcism"}
+    ],
+    "level": 4,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

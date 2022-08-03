@@ -1,0 +1,48 @@
+{
+    "type": "linear",
+    "name": "sniper",
+    "caption": "SNIPER-ACTIVE-CAPTION",
+    "description": "SNIPER-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false, 
+    "stop-movement": false,
+    "sfx-casting" : "cast/smg",
+    "sound-name": "",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "debuff/stun-very-lesser"}
+    ],
+    "missile":
+    {
+        "damage": 500,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 700,
+        "speed": 1400,
+        "scale": 1.50,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "prop-collide": true,
+        "death-effect": true,
+        "motion-trail": true,
+        "prop-destroy": true,
+        "texture": "missile/bullet-sniper",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.30,
+                "critical-chance": 0.001,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

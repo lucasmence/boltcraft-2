@@ -1,0 +1,54 @@
+{
+    "type": "cone-damage",
+    "name": "snowstorm",
+    "caption": "SNOWSTORM-CAPTION",
+    "description": "SNOWSTORM-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "buy-value": 0,
+    "level": 1,
+    "energy-cost": 0,
+    "missiles": 80,
+    "angle": 4.5,
+    "depth": 600,
+    "cooldown": 10.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "damage-once": true,
+    "cast-point": true,
+    "sfx-casting" : "cast/ice-spell",
+    "sound-name": "special-effects/ice-1",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/bosses/frost-warrior/blindness-snowstorm"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 2,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 2000,
+        "speed": 1600,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "texture": "missile/gale-bolt",
+        "rgba": [{"red": 150}, {"green": 150}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

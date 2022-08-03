@@ -1,0 +1,31 @@
+{
+    "type": "dash",
+    "name": "rainbow-boots",
+    "caption": "RAINBOW-BOOTS-CAPTION",
+    "description": "RAINBOW-BOOTS-DESCRIPTION",
+    "icon": "icon/skill/rainbow-boots",
+    "distance": 192,
+    "speed": 1024,
+    "damage": 80,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 8.0,
+    "cast-time": 0.0,
+    "allow-collide": false,
+    "special-effect-texture": "",
+    "buff": [{"value": "items/rainbow-boots/airborne"}],
+    "sound-name": "special-effects/punch",
+    "animation": "dash",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.07}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "type": "magic-wall",
+    "name": "magic-wall",
+    "caption": "MAGICWALL-CAPTION",
+    "description": "MAGICWALL-DESCRIPTION",
+    "icon": "icon/skill/magic-missile",
+    "walls": 6,
+    "energy-cost": 0,
+    "cooldown": 2.5,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/banish",
+    "animation": "attack",
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 3,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 2000,
+        "speed": 700,
+        "scale": 1,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/magic-missile-original"
+    }
+}

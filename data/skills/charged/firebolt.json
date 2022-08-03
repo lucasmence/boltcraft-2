@@ -1,0 +1,15 @@
+{
+    "type": "charged",
+    "name": "firebolt",
+    "caption": "FIREBOLT-CAPTION",
+    "description": "FIREBOLT-DESCRIPTION",
+    "icon": "icon/skill/firebolt",
+    "energy-cost": 0,
+    "expiration": 0.50,
+    "cooldown": 1.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 3,
+    "ability": "linear/firebolt",
+    "animation": "attack"
+}

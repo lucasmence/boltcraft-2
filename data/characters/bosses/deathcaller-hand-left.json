@@ -1,0 +1,39 @@
+{
+    "caption": "DEATHCALLER-HAND-CAPTION",
+    "name": "deathcaller-hand-left",
+    "intelligence": "deathcaller-hand",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 0.00,
+    "energy": 500,
+    "energy-regeneration": 10.00,
+    "armor-physical": 100,
+    "armor-magical": 100,
+    "tenacity": 100,
+    "movement-speed": 1,
+    "scale": 1.00,
+    "ethereal": true,
+    "invincible": true,
+    "texture": "unit/deathcaller-hand-left",
+    "abilities":
+    [
+        {"value": "units/bosses/deathcaller-hand/tackle"},
+        {"value": "units/bosses/deathcaller-hand/death-beam"}    
+    ],
+    "passives":
+    [
+        {"value": "units/bosses/deathcaller-hand/ethereal"}      
+    ],
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

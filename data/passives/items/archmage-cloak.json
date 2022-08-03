@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "archmage-cloak",
+    "caption": "ARCHMAGE-CLOAK-CAPTION",
+    "description": "ARCHMAGE-CLOAK-DESCRIPTION",
+    "icon": "icon/passive/warden-aura",
+    "buy-value": 0,
+    "level": 1,
+    "cooldown": 0.00,
+    "auto-cast-loop": 1.00,
+    "abilities": 
+    [
+        {"value" : "items/archmage-cloak/energy-cost-reduction"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

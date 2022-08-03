@@ -1,0 +1,48 @@
+{
+    "type": "linear",
+    "name": "talk",
+    "caption": "TALK-CAPTION",
+    "description": "TALK-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "dialog": [{"value" : "mage"}, {"value" : "UNITS"}, {"value" : "MAGE-CAPTION"}, {"value" : "MAGE"}, {"value" : "DOMINATION"}],
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "",
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 1,
+        "speed": 1,
+		"scale": 1,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "motion-trail": true,
+        "prop-collide": true,
+        "death-effect": true,
+        "auto-rotate": false,
+        "texture": "cast/ice-spell",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

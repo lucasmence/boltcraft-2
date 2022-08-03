@@ -1,0 +1,53 @@
+{
+    "type": "cone-damage",
+    "name": "explosive-star",
+    "caption": "EXPLOSIVE-STAR-CAPTION",
+    "description": "EXPLOSIVE-STAR-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "buy-value": 0,
+    "level": 0,
+    "energy-cost": 0,
+    "missiles": 10,
+    "angle": 36,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "range": 99999,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sound-name": "shuriken",
+    "animation": "",
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 10,
+        "range": 600,
+        "speed": 300,
+        "scale": 0.50,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "bounce-wall": true,
+        "bounce-wall-reset": false,
+        "bounce-wall-limit": 0,
+        "texture": "missile/cross",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 0}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.12,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.15,
+                "scale": 0.0
+            }
+        ]
+    }
+}

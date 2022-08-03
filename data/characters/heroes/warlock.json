@@ -1,0 +1,35 @@
+{
+    "caption": "HERO-WARLOCK-CAPTION",
+    "caption-menu": "WARLOCK",
+    "name": "hero-warlock",
+    "intelligence": "hero-warlock",
+    "icon": "icon/unit/warlock",
+    "health": 330,
+    "health-per-level": 20.0,
+    "health-regeneration": 0.50,
+    "health-regeneration-per-level": 0.04,
+    "energy": 350,
+    "energy-per-level": 24.00,
+    "energy-regeneration": 1.25,
+    "energy-regeneration-per-level": 0.10,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "armor-magical-per-level": 0,
+    "movement-speed": 300,
+    "dust-frequency": 0.3,
+    "texture-dust": "particles/dust",
+    "texture": "unit/warlock",
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 0,
+            "value-per-level": 30
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

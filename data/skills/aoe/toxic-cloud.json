@@ -1,0 +1,30 @@
+{
+    "type": "aoe-damage",
+    "name": "toxic-cloud",
+    "caption": "SHOCK-NOVA-CAPTION",
+    "description": "SHOCK-NOVA-DESCRIPTION",
+    "icon": "icon/passive/shock-nova",
+    "scale": 3.00,
+    "area": 100,
+    "range": 0,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.10,
+    "stop-movement": false,
+    "use-collide-model": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "sound-name-delay": "",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "debuff/damage-toxic-cloud"},
+        {"value": "debuff/damage-toxic-cloud-percentage"}
+    ]
+}

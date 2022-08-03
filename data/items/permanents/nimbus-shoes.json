@@ -1,0 +1,17 @@
+{
+    "caption": "NIMBUS-SHOES-CAPTION",
+    "description": "NIMBUS-SHOES-DESCRIPTION",
+    "name": "nimbus-shoes",
+    "icon": "icon/item/nimbus-shoes",
+    "movement-speed": 30,
+    "texture": "items/nimbus-shoes",
+    "level": 3,
+    "buy-value": 1700,
+    "sell-value": 1700,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/nimbus-shoes"}
+    ]
+}

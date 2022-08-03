@@ -1,0 +1,19 @@
+{
+    "type": "multi-skill",
+    "name": "arcane-shot",
+    "caption": "ARCANE-SHOT-CAPTION",
+    "description": "ARCANE-SHOT-DESCRIPTION",
+    "icon": "icon/skill/arcane-shot",
+    "energy-cost": 0,
+    "duration": 4.00,
+    "cooldown": 0.50,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "abilities": [
+        {"value": "tutorial/arcane-shot-active"},
+        {"value": "tutorial/arcane-shot-active"},
+        {"value": "tutorial/arcane-barrage"}
+    ],
+    "animation": "bow-attack"
+}

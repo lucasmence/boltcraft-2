@@ -1,0 +1,19 @@
+{
+    "type": "ability-cast",
+    "name": "black-pearl",
+    "caption": "BLACK-PEARL-CAPTION",
+    "description": "BLACK-PEARL-DESCRIPTION",
+    "icon": "icon/passive/fury",
+    "cooldown": 5.00,
+    "abilities": [{"value" : "aoe/arcane-reflection"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

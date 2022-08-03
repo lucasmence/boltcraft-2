@@ -1,0 +1,50 @@
+{
+    "type": "linear-boomerang",
+    "name": "boomerang",
+    "caption": "BOOMERANG-CAPTION",
+    "description": "BOOMERANG-DESCRIPTION",
+    "icon": "icon/skill/boomerang",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false, 
+    "sfx-casting" : "cast/vile-beam-cast",
+    "sound-name": "special-effects/impact",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/enemies/metalslayer/bleeding"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-boomerang": 0,
+        "damage-type": 1,
+        "delay-boomerang": 0.75,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 500,
+        "speed": 600,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "smooth": true,
+        "motion-trail": true,
+        "sound-name-damage": "special-effects/sand",
+        "texture": "missile/boomerang-rusty",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.67,
+                "damage-boomerang": 0.72,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

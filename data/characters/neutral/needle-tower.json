@@ -1,0 +1,28 @@
+{
+    "caption": "NEEDLE-TOWER-CAPTION",
+    "name": "needle-tower",
+    "intelligence": "needle-tower",
+    "icon": "",
+    "health": 500,
+    "health-regeneration": 0.0,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 0,
+    "tenacity": 100,
+    "texture": "unit/sentry",
+    "give-rewards": false,
+    "abilities":
+    [
+        {"value": "units/neutral/needle-tower/arrow-shot"}
+    ],
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        }
+    ]
+}

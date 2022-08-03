@@ -1,0 +1,75 @@
+{
+    "trigger":
+    [   
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "boss-1"}
+            ],
+            "conditions":
+            [
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [  
+                {"action" : "set-global-variable", "strings": [{"value": "cave-boss"}], "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 0.75},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dragon"}, {"value" : "UNITS"}, {"value" : "DRAGON-CAPTION"}, {"value" : "DRAGON"}, {"value" : "DEATH"}]},  
+                {"action" : "game-event-change", "integerValue": 3, "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 0.75},
+                {"action" : "unit-kill", "strings": [{"value" : "claw-right"}]},
+                {"action" : "unit-kill", "strings": [{"value" : "claw-left"}]},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : true}]},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "music-change", "strings": [{"value" : "cave"}]},
+                {"action" : "music-pause"},
+                {"action" : "sound-play", "strings": [{"value" : "hud/stage-clear"}]}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 800, "unitName": "hero"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "boss-1"},
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : false}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "camera-move-unit", "unitName": "boss-1", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dragon"}, {"value" : "UNITS"}, {"value" : "DRAGON-CAPTION"}, {"value" : "DRAGON"}, {"value" : "ENCOUNTER"}]},  
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "boss-1", "floatValue": 3000.0},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "claw-right", "floatValue": 3000.0},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "claw-left", "floatValue": 3000.0},
+                {"action" : "music-change", "strings": [{"value" : "boss"}]}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+        {
+            "name": "boss-drop",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "items/permanents/chaos-scepter"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        
+    ]
+}

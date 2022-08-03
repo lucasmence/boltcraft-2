@@ -1,0 +1,60 @@
+{
+    "type": "cone-damage",
+    "name": "damage-wild-charge",
+    "caption": "WILD-CHARGE-CAPTION",
+    "description": "WILD-CHARGE-DESCRIPTION",
+    "icon": "icon/skill/wild-charge",
+    "buy-value": 0,
+    "level": 1,
+    "energy-cost": 0,
+    "missiles": 36,
+    "angle": 10,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "range": 0,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/gravel",
+    "camera-shake": 0.50,
+    "animation": "",
+    "buff": 
+    [
+        {"value": "debuff/stun-wild-charge"},
+        {"value": "debuff/knockback-wild-charge"},
+        {"value": "debuff/airborne-wild-charge"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 177,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 72,
+        "speed": 512,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "prop-destroy": true,
+        "texture": "particles/dust",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.216,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

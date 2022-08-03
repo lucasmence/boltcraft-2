@@ -1,0 +1,32 @@
+{
+    "type": "passive",
+    "name": "poison-arrows",
+    "caption": "POISON-ARROWS-CAPTION",
+    "description": "POISON-ARROWS-DESCRIPTION",
+    "icon": "icon/skill/poison-arrows",
+    "level": 3,
+    "buy-value": 1200,
+    "energy-cost": 100,
+    "cooldown": 16.00,
+    "cast-time": 0.05,
+    "duration": 6.00,
+    "stop-movement": true,
+    "hud-passive-after": true,
+    "sound-name": "special-effects/reverse",
+    "animation": "roar",
+    "passives":
+    [
+        {"value": "abilities/poison-arrows"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.005}
+            ]
+        }
+    ]
+        
+}

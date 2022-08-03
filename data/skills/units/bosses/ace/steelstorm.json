@@ -1,0 +1,65 @@
+{
+    "type": "steelstorm",
+    "name": "steelstorm",
+    "caption": "STEELSTORM-CAPTION",
+    "description": "STEELSTORM-DESCRIPTION",
+    "icon": "icon/skill/steelstorm",
+    "caption-second": "STEELSTORM-ACTIVATED-CAPTION",
+    "description-second": "STEELSTORM-ACTIVATED-DESCRIPTION",
+    "icon-second": "icon/skill/steelstorm-activated",
+    "buy-value": 0,
+    "level": 1,
+    "damage-first-time": 1,
+    "damage-second-time": 2,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "energy-cost-first-time": 0,
+    "energy-cost-second-time": 0,
+    "radius": 96,
+    "missile-speed-circular": 600,
+    "duration": 20.00,
+    "missiles-count": 5,
+    "cooldown-first-time": 12.0,
+    "cooldown-second-time": 5.00,
+    "cast-time-first-time": 0.0,
+    "cast-time-second-time": 0,
+    "stop-movement": false,
+    "sound-name-first-time": "shuriken",
+    "sound-name-second-time": "shuriken",
+    "animation-first-time": "attack",
+    "animation-second-time": "attack",
+    "missile":
+    {
+        "damage": 0,
+        "lifesteal": 0,
+        "damage-type": 0,
+        "critical-chance": 5,
+        "range": 1500,
+        "speed": 1000,
+        "single-target": false,
+        "wave": true,
+        "texture": "missile/cross-rusted",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "fields":
+                [
+                    {"key": "damage", "coefficient": 0.0}
+                ]
+            }
+        ]
+    },
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage-first-time", "coefficient": 0.60},
+                {"key": "damage-second-time", "coefficient": 0.90}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "type": "cone-damage",
+    "name": "crystal-volley",
+    "caption": "CRYSTAL-VOLLEY-CAPTION",
+    "description": "CRYSTAL-VOLLEY-DESCRIPTION",
+    "icon": "icon/skill/crystal-shuriken",
+    "buy-value": 1000,
+    "level": 3,
+    "energy-cost": 100,
+    "missiles": 8,
+    "angle": 6,
+    "depth": 600,
+    "cooldown": 12.00,
+    "cast-time": 0.25,
+    "stop-movement": true,
+    "damage-once": true,
+    "sfx-casting" : "cast/ice-spell",
+    "sound-name": "shuriken",
+    "animation": "attack",
+    "missile":
+    {
+        "damage": 12,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 4800,
+        "speed": 1200,
+        "scale": 1.00,
+        "single-target": false,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "wave": true,
+        "center": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": true,
+        "bounce-wall-limit": 10,
+        "texture": "missile/crystal-shuriken",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.020,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.80,
+                "scale": 0.0
+            }
+        ]
+    }
+}

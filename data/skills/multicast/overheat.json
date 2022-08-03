@@ -1,0 +1,20 @@
+{
+    "type": "multicast",
+    "name": "overheat",
+    "caption": "OVERHEAT-CAPTION",
+    "description": "OVERHEAT-DESCRIPTION",
+    "icon": "icon/skill/overheat",
+    "level": 2,
+    "buy-value": 850,
+    "energy-cost": 60,
+    "cooldown": 12.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "passive/overheat"},
+        {"value": "buff/overheat"}
+    ]        
+}

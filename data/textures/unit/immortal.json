@@ -1,0 +1,96 @@
+{
+    "texturename" : "units/immortal",
+
+    "dimension-width" : 25,
+    "dimension-height" : 25,
+    "motion-trail-frequency": 0.02,
+    "body":
+    [
+        {"name": "body", "value-x": 25, "value-y": 25}
+    ],
+
+    "animation":
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 50,
+            "sprite-direction-height" : 50, 
+            "sprite-limit" : 150,
+            "sprite-range" : 50,
+            "center-position-x" : 25,
+            "center-position-y" : 25,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : false,
+            "speed" : 0.30,
+            "name" : "stand"
+        },
+        {    
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 50,
+            "sprite-direction-width" : 50,
+            "sprite-direction-height" : 50, 
+            "sprite-limit" : 150,
+            "sprite-range" : 50,
+            "center-position-x" : 25,
+            "center-position-y" : 25,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.08,
+            "name" : "walk"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 100,
+            "sprite-direction-width" : 50,
+            "sprite-direction-height" : 50, 
+            "sprite-limit" : 150,
+            "sprite-range" : 50,
+            "center-position-x" : 25,
+            "center-position-y" : 25,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : true,
+            "speed" : 0.08,
+            "name" : "attack"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 150,
+            "sprite-direction-width" : 50,
+            "sprite-direction-height" : 50, 
+            "sprite-limit" : 350,
+            "sprite-range" : 50,
+            "center-position-x" : 25,
+            "center-position-y" : 25,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : false,
+            "speed" : 0.12,
+            "name" : "death", 
+            "sound" : "units/robot-death" 
+        }
+    ]    
+}

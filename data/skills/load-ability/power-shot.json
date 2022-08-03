@@ -1,0 +1,23 @@
+{
+    "type": "load-ability",
+    "name": "power-shot",
+    "caption": "POWER-SHOT-CAPTION",
+    "description": "POWER-SHOT-DESCRIPTION",
+    "icon": "icon/skill/power-shot",
+    "level": 4,
+    "buy-value": 2475,
+    "energy-cost": 100,
+    "cooldown": 4.00,
+    "cast-time": 0.00,
+    "load-time": 1.00,
+    "reset-attribute-time": 2.50,
+    "duration": 12.00,
+    "stop-movement": false,
+    "key-pressing": false,
+    "silence": true,
+    "animation": "bow",
+    "attribute-load": "CHARGED-POWER",
+    "sound-name": "",
+    "buff": [{"value": "debuff/slow-power-shot"}],
+    "abilities": [{"value": "linear/power-shot"}]
+}

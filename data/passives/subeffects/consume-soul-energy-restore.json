@@ -1,0 +1,24 @@
+{
+    "type": "ability-cast",
+    "name": "consume-soul-energy-restore",
+    "caption": "CONSUME-SOUL-CAPTION",
+    "description": "DAMAGE-DEALT-ENERGY-RESTORE-DESCRIPTION",
+    "icon": "icon/passive/fury",
+    "buy-value": 0,
+    "cooldown": 0.00,
+    "buff": [{"value" : "buff/energy-restore-passive"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    },
+    "trigger-value":
+    [
+        {"field": "energy-restore-instant", "value": 0.05}
+    ]
+}

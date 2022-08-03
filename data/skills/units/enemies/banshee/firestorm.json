@@ -1,0 +1,41 @@
+{
+    "type": "aoe-damage-overtime",
+    "name": "firestorm",
+    "caption": "FIRESTORM-CAPTION",
+    "description": "FIRESTORM-DESCRIPTION",
+    "caption-off": "FIRESTORM-OFF-CAPTION",
+    "description-off": "FIRESTORM-OFF-DESCRIPTION",
+    "icon": "icon/skill/firestorm",
+    "icon-off": "icon/skill/firestorm-off",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 1.75,
+    "area": 275,
+    "range": 0,
+    "damage": 0,
+    "lifesteal": 1.00,
+    "critical-chance": 0,
+    "damage-bonus-single-target": 0.0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "energy-cost-second": 0,
+    "cooldown": 3.00,
+    "cooldown-off": 4.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "interval-time-damage": 0.25,
+    "interval-time-buff": 0.50,
+    "special-effect-texture": "special-effect/firestorm-rose",
+    "sound-name": "special-effects/fire-2",
+    "animation": "stand",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.36}
+            ]
+        }
+    ]
+}

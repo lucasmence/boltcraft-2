@@ -1,0 +1,25 @@
+{
+    "type": "ability-cast",
+    "name": "soul-tear",
+    "caption": "SOUL-TEAR-CAPTION",
+    "description": "SOUL-TEAR-DESCRIPTION",
+    "icon": "icon/passive/soul-tear",
+    "level": 3,
+    "buy-value": 1800,
+    "cooldown": 0.00,
+    "abilities": [{"value" : "buff/energy-restore-soul-tear"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    },
+    "trigger-value":
+    [
+        {"field": "energy-restore-instant", "value": 0.22}
+    ]
+}

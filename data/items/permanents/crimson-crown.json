@@ -1,0 +1,17 @@
+{
+    "caption": "CRIMSON-CROWN-CAPTION",
+    "description": "CRIMSON-CROWN-DESCRIPTION",
+    "name": "crimson-crown",
+    "icon": "icon/item/crimson-crown",
+    "texture": "items/crimson-crown",
+    "level": 5,
+    "buy-value": 4000,
+    "sell-value": 4000,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "health": 350,
+    "passives":
+    [
+        {"value": "items/crimson-crown"}
+    ]
+}

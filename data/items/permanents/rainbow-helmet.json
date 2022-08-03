@@ -1,0 +1,19 @@
+{
+    "caption": "RAINBOW-HELMET-CAPTION",
+    "description": "RAINBOW-HELMET-DESCRIPTION",
+    "name": "rainbow-helmet",
+    "icon": "icon/item/rainbow-helmet",
+    "texture": "items/rainbow-helmet",
+    "level": 5,
+    "buy-value": 6500,
+    "sell-value": 6500,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "health-regeneration": 0.75,
+    "health": 200,
+    "movement-speed": 15,
+    "passives":
+    [
+        {"value": "items/rainbow-helmet"}
+    ]
+}

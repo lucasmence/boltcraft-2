@@ -1,0 +1,13 @@
+{
+    "caption": "DIRTY-BONE-CAPTION",
+    "description": "DIRTY-BONE-DESCRIPTION",
+    "name": "dirty-bone",
+    "icon": "icon/item/dirty-bone",
+    "health-regeneration": 0.25,
+    "texture": "items/dirty-bone",
+    "level": 1,
+    "buy-value": 75,
+    "sell-value": 75,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

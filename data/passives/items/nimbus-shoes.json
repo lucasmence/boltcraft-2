@@ -1,0 +1,20 @@
+{
+    "type": "ability-cast",
+    "name": "nimbus-shoes",
+    "caption": "NIMBUS-SHOES-CAPTION",
+    "description": "NIMBUS-SHOES-DESCRIPTION",
+    "icon": "icon/passive/thornmail",
+    "buy-value": 0,
+    "cooldown": 12.00,
+    "abilities": [{"value" : "items/nimbus-shoes/haste"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

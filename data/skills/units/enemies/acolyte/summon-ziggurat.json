@@ -1,0 +1,30 @@
+{
+    "type": "summon",
+    "name": "summon-ziggurat",
+    "caption": "SUMMON-ZIGGURAT-CAPTION",
+    "description": "SUMMON-ZIGGURAT-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "unit": "characters/enemies/ziggurat",
+    "level": 1,
+    "buy-value": 0,
+    "duration": 0,
+    "range": 100,
+    "energy-cost": 0,
+    "cooldown": 4.00,
+    "cast-time": 9.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "special-effect-texture": "special-effect/blink",
+    "scale": 2,
+    "sound-name": "",
+    "animation": "attack",
+    "follower": false,
+    "give-rewards": true,
+    "dies-with-summoner": false,
+    "already-summoned-range" : 1000,
+    "apply-buffs-old-summoned" : true,
+    "buff":
+    [
+        {"value": "units/enemies/acolyte/heal"}
+    ]
+}

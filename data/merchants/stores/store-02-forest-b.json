@@ -1,0 +1,14 @@
+{
+    "type": "item",
+    "name": "store-02-forest-b",
+    "buy-only": true,
+    "models":
+    [
+        {"value": "unit/npc-fernanda"}
+    ],
+    "gold": {"minimum": 0, "maximum": 0},
+    "stock": {"minimum": 3, "maximum": 3},
+    "limit-buy": 1,
+    "list": "list-02-forest-b"
+    
+}

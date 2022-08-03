@@ -1,0 +1,43 @@
+{
+    "type": "beam",
+    "name": "death-beam",
+    "caption": "DEATHBEAM-CAPTION",
+    "description": "DEATHBEAM-DESCRIPTION",
+    "icon": "icon/skill/death-beam",
+    "buy-value": 0,
+    "level": 1,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "energy-cost": 0,
+    "range": 2000,
+    "cooldown": 3.00,
+    "cast-time": 0.00,
+    "delay": 0.90,
+    "rgba-delay-model": [{"red": 0}, {"green": 255}, {"blue": 255}, {"alpha": 128}],
+    "size-delay-model": [{"width": 150}, {"height": 150}],
+    "stop-movement": true,
+    "missile-center": true,
+    "scale": 1.0,
+    "special-effect-texture": "special-effect/hyper-beam",
+    "sound-name": "",
+    "sound-name-cast": "special-effects/laser-cannon",
+    "animation": "attack",
+    "angle" : true,
+    "damage-type": 1,
+    "sfx-casting" : "",
+    "sfx-cast-bound" : false,
+    "sfx-damage" : "",
+    "sfx-damage-scale": 0.50,
+    "camera-shake-beam": 0.50,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 4.78}
+            ]
+        }
+    ]
+}

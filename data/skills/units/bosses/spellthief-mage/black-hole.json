@@ -1,0 +1,46 @@
+{
+    "type": "linear",
+    "name": "black-hole",
+    "caption": "BLACK-HOLE-CAPTION",
+    "description": "BLACK-HOLE-DESCRIPTION",
+    "icon": "icon/skill/black-hole",
+    "level": 4,
+    "buy-value": 2250,
+    "energy-cost": 0,
+    "cooldown": 26.00,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "units/bosses/spellthief-mage/black-hole-area"}
+    ],
+    "missile":
+    {
+        "ability-recast-loop": 0.05,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 800,
+        "speed": 400,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "immune": true,
+        "texture": "special-effect/black-hole",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.29,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

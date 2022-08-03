@@ -1,0 +1,47 @@
+{
+    "type": "linear",
+    "name": "reflect",
+    "caption": "REFLECT-CAPTION",
+    "description": "REFLECT-DESCRIPTION",
+    "icon": "icon/skill/reflect",
+    "level": 4,
+    "buy-value": 2500,
+    "energy-cost": 35,
+    "cooldown": 1.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sfx-casting" : "cast/ice-spell",
+    "sound-name": "special-effects/arcane-slash",
+    "animation": "attack",
+    "missile":
+    {
+        "damage": 100,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 185,
+        "speed": 1000,
+        "radius": 65,
+        "radius-max": 65,
+        "movement-type": "circle",
+        "circular-lock-unit": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "deflect": true,
+        "rgba": [{"red": 0}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "texture": "missile/gale-wave",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.12,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.0,
+                "scale": 0.0
+            }
+        ]
+    }
+}

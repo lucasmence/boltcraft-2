@@ -1,0 +1,36 @@
+{
+    "caption": "QUEEN-CAPTION",
+    "name": "queen",
+    "intelligence": "queen",
+    "icon": "",
+    "health": 12000,
+    "health-regeneration": 2.00,
+    "energy": 500,
+    "energy-regeneration": 10.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 50,
+    "movement-speed": 1,
+    "scale": 1.00,
+    "texture": "unit/chess-queen",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/bosses/queen/peonbolt-cast"},
+        {"value": "units/bosses/queen/leap"},
+        {"value": "units/bosses/queen/peon-shield"},
+        {"value": "units/bosses/queen/peon-barrage"}                    
+    ],
+    "level": 18,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "caption": "DRAGON-HEAD-CAPTION",
+    "name": "dragon-head",
+    "intelligence": "dragon-head",
+    "icon": "",
+    "health": 24000,
+    "health-regeneration": 6.00,
+    "energy": 500,
+    "energy-regeneration": 10.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 100,
+    "movement-speed": 1,
+    "scale": 1.00,
+    "ethereal": true,
+    "elite": true,
+    "texture": "unit/dragon-head",
+    "abilities":
+    [
+        {"value": "units/bosses/dragon-head/flamethrower"},
+        {"value": "units/bosses/dragon-head/gale-wind"},
+        {"value": "units/bosses/dragon-head/hyper-beam-cast"}             
+    ],
+    "level": 25,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{4474b195-1163-4460-8fdb-b1dfc0bbd965}</ProjectGuid>
+    <RootNamespace>gameengine</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>D:\Programacao\visualstudio\boost_1_74_0;$(IncludePath)</IncludePath>
+    <LibraryPath>D:\Programacao\visualstudio\boost_1_74_0\stage\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <IncludePath>D:\Programacao\visualstudio\boost_1_74_0;$(IncludePath)</IncludePath>
+    <LibraryPath>D:\Programacao\visualstudio\boost_1_74_0\stage\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>D:\Programacao\visualstudio\boost_1_74_0;$(IncludePath)</IncludePath>
+    <LibraryPath>D:\Programacao\visualstudio\boost_1_74_0\stage\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <IncludePath>D:\Programacao\visualstudio\boost_1_74_0;$(IncludePath)</IncludePath>
+    <LibraryPath>D:\Programacao\visualstudio\boost_1_74_0\stage\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;SFML_NO_DEPRECATED_WARNINGS;WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>D:\Programacao\visualstudio\SFML-2.5.1\include;D:\Programacao\visualstudio\Candle-master\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>D:\Programacao\visualstudio\SFML-2.5.1\lib;D:\Programacao\visualstudio\Candle-master\src</AdditionalLibraryDirectories>
+      <AdditionalDependencies>sfml-graphics-d.lib;sfml-window-d.lib;sfml-system-d.lib;sfml-network-d.lib;sfml-audio-d.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>SFML_STATIC;_CRT_SECURE_NO_WARNINGS;SFML_NO_DEPRECATED_WARNINGS;SFML_DYNAMIC;WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>D:\Programacao\visualstudio\SFML-2.5.1\include;D:\Programacao\visualstudio\Candle-master\include</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>D:\Programacao\visualstudio\SFML-2.5.1\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>winmm.lib;opengl32.lib;freetype.lib;sfml-graphics-s.lib;sfml-window-s.lib;sfml-audio.lib;sfml-network-s.lib;sfml-system-s.lib;sfml-main-d.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;SFML_NO_DEPRECATED_WARNINGS;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>D:\Programacao\visualstudio\SFML-2.5.1\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>D:\Programacao\visualstudio\SFML-2.5.1\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>sfml-graphics-d.lib;sfml-window-d.lib;sfml-audio-d.lib;sfml-network-d.lib;sfml-system-d.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;SFML_NO_DEPRECATED_WARNINGS;SFML_STATIC;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>D:\Programacao\visualstudio\SFML-2.5.1\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>D:\Programacao\visualstudio\SFML-2.5.1\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>winmm.lib;opengl32.lib;freetype.lib;sfml-graphics-s.lib;sfml-window-s.lib;sfml-audio-s.lib;sfml-network-s.lib;sfml-system-s.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="source\main.cpp" />
+    <ClCompile Include="source\game-core-system\ai\intelligence.cpp" />
+    <ClCompile Include="source\game-core-system\combat\damage.cpp" />
+    <ClCompile Include="source\game-core-system\combat\stats.cpp" />
+    <ClCompile Include="source\game-core-system\control\control.cpp" />
+    <ClCompile Include="source\game-core-system\control\keyboard.cpp" />
+    <ClCompile Include="source\game-core-system\external\Candle\Color.cpp" />
+    <ClCompile Include="source\game-core-system\external\Candle\Constants.cpp" />
+    <ClCompile Include="source\game-core-system\external\Candle\DirectedLight.cpp" />
+    <ClCompile Include="source\game-core-system\external\Candle\LightingArea.cpp" />
+    <ClCompile Include="source\game-core-system\external\Candle\LightSource.cpp" />
+    <ClCompile Include="source\game-core-system\external\Candle\Line.cpp" />
+    <ClCompile Include="source\game-core-system\external\Candle\Polygon.cpp" />
+    <ClCompile Include="source\game-core-system\external\Candle\RadialLight.cpp" />
+    <ClCompile Include="source\game-core-system\external\Candle\VertexArray.cpp" />
+    <ClCompile Include="source\game-core-system\external\RichText\RichText.cpp" />
+    <ClCompile Include="source\game-core-system\external\SimpleCollisionDetection\Collision.cpp" />
+    <ClCompile Include="source\game-core-system\hud\hud.cpp" />
+    <ClCompile Include="source\game-core-system\hud\sourceBar.cpp" />
+    <ClCompile Include="source\game-core-system\item\inventory.cpp" />
+    <ClCompile Include="source\game-core-system\item\item.cpp" />
+    <ClCompile Include="source\game-core-system\item\merchant.cpp" />
+    <ClCompile Include="source\game-core-system\library\achievements.cpp" />
+    <ClCompile Include="source\game-core-system\library\constant.cpp" />
+    <ClCompile Include="source\game-core-system\library\json.cpp" />
+    <ClCompile Include="source\game-core-system\library\log.cpp" />
+    <ClCompile Include="source\game-core-system\library\mapLib.cpp" />
+    <ClCompile Include="source\game-core-system\library\mathLib.cpp" />
+    <ClCompile Include="source\game-core-system\library\missileLib.cpp" />
+    <ClCompile Include="source\game-core-system\library\playerLib.cpp" />
+    <ClCompile Include="source\game-core-system\library\searchLib.cpp" />
+    <ClCompile Include="source\game-core-system\library\sfxLib.cpp" />
+    <ClCompile Include="source\game-core-system\library\textLib.cpp" />
+    <ClCompile Include="source\game-core-system\library\triggerLib.cpp" />
+    <ClCompile Include="source\game-core-system\manager.cpp" />
+    <ClCompile Include="source\game-core-system\memory\datafileLoader.cpp" />
+    <ClCompile Include="source\game-core-system\memory\listener.cpp" />
+    <ClCompile Include="source\game-core-system\memory\mapSave.cpp" />
+    <ClCompile Include="source\game-core-system\memory\save.cpp" />
+    <ClCompile Include="source\game-core-system\menu\menu.cpp" />
+    <ClCompile Include="source\game-core-system\model\model.cpp" />
+    <ClCompile Include="source\game-core-system\model\textureLoader.cpp" />
+    <ClCompile Include="source\game-core-system\model\texturepack.cpp" />
+    <ClCompile Include="source\game-core-system\movement\movement.cpp" />
+    <ClCompile Include="source\game-core-system\movement\path.cpp" />
+    <ClCompile Include="source\game-core-system\object\object.cpp" />
+    <ClCompile Include="source\game-core-system\passive\passive.cpp" />
+    <ClCompile Include="source\game-core-system\passive\passivepack.cpp" />
+    <ClCompile Include="source\game-core-system\passive\passivepath.cpp" />
+    <ClCompile Include="source\game-core-system\passive\subclass\passiveAbilityCast.cpp" />
+    <ClCompile Include="source\game-core-system\passive\subclass\passiveAttributeStack.cpp" />
+    <ClCompile Include="source\game-core-system\passive\subclass\passiveCooldownReduction.cpp" />
+    <ClCompile Include="source\game-core-system\passive\subclass\passiveRecover.cpp" />
+    <ClCompile Include="source\game-core-system\passive\subclass\passiveSmartBag.cpp" />
+    <ClCompile Include="source\game-core-system\player\message.cpp" />
+    <ClCompile Include="source\game-core-system\player\player.cpp" />
+    <ClCompile Include="source\game-core-system\player\storage.cpp" />
+    <ClCompile Include="source\game-core-system\portal\portal.cpp" />
+    <ClCompile Include="source\game-core-system\sfx\specialEffect.cpp" />
+    <ClCompile Include="source\game-core-system\skill\ability.cpp" />
+    <ClCompile Include="source\game-core-system\skill\abilityActive.cpp" />
+    <ClCompile Include="source\game-core-system\skill\buff.cpp" />
+    <ClCompile Include="source\game-core-system\skill\debug-tool\debugWand.cpp" />
+    <ClCompile Include="source\game-core-system\skill\missile.cpp" />
+    <ClCompile Include="source\game-core-system\skill\skillpack.cpp" />
+    <ClCompile Include="source\game-core-system\skill\skillpath.cpp" />
+    <ClCompile Include="source\game-core-system\skill\skillSelectUnit.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillAoeDamage.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillAoeDamageOverTime.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillAoeTarget.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillBeam.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillBidirecional.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillCharged.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillCircular.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillConeDamage.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillCycle.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillDash.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillLinear.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillLinearBoomerang.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillLoadAbility.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillMagicWall.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillMerchantTravel.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillMulticast.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillMultiSkill.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillPassive.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillRandomCast.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillRest.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillSacrifice.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillSimulcast.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillSkyfall.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillSpellSteal.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillSteelstorm.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillSummon.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillTeleport.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillTrap.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillWanderer.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillWormHole.cpp" />
+    <ClCompile Include="source\game-core-system\text\dialog.cpp" />
+    <ClCompile Include="source\game-core-system\text\dialogBox.cpp" />
+    <ClCompile Include="source\game-core-system\text\floatingText.cpp" />
+    <ClCompile Include="source\game-core-system\text\language.cpp" />
+    <ClCompile Include="source\game-core-system\text\messageBox.cpp" />
+    <ClCompile Include="source\game-core-system\trigger\action.cpp" />
+    <ClCompile Include="source\game-core-system\trigger\condition.cpp" />
+    <ClCompile Include="source\game-core-system\trigger\event.cpp" />
+    <ClCompile Include="source\game-core-system\trigger\finder.cpp" />
+    <ClCompile Include="source\game-core-system\trigger\script.cpp" />
+    <ClCompile Include="source\game-core-system\trigger\trigger.cpp" />
+    <ClCompile Include="source\game-core-system\unit\unit.cpp" />
+    <ClCompile Include="source\game-core-system\world\environment.cpp" />
+    <ClCompile Include="source\game-core-system\world\map.cpp" />
+    <ClCompile Include="source\game-core-system\world\prop.cpp" />
+    <ClCompile Include="source\game-core-system\world\terrain.cpp" />
+    <ClCompile Include="source\game-core-system\world\weather.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="source\game-core-system\ai\intelligence.hpp" />
+    <ClInclude Include="source\game-core-system\combat\damage.hpp" />
+    <ClInclude Include="source\game-core-system\combat\stats.hpp" />
+    <ClInclude Include="source\game-core-system\control\control.hpp" />
+    <ClInclude Include="source\game-core-system\control\keyboard.hpp" />
+    <ClInclude Include="source\game-core-system\external\nlohmann\json.hpp" />
+    <ClInclude Include="source\game-core-system\external\RichText\RichText.hpp" />
+    <ClInclude Include="source\game-core-system\external\SimpleCollisionDetection\Collision.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamapplist.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamapps.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamappticket.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamclient.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamcontroller.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamfriends.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamgamecoordinator.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamgameserver.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamgameserverstats.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamhtmlsurface.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamhttp.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteaminput.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteaminventory.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteammatchmaking.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteammusic.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteammusicremote.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamnetworking.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamnetworkingmessages.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamnetworkingsockets.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamnetworkingutils.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamparentalsettings.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamps3overlayrenderer.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamremoteplay.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamremotestorage.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamscreenshots.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamugc.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamuser.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamuserstats.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamutils.h" />
+    <ClInclude Include="source\game-core-system\external\steam\isteamvideo.h" />
+    <ClInclude Include="source\game-core-system\external\steam\matchmakingtypes.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steamclientpublic.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steamencryptedappticket.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steamhttpenums.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steamnetworkingfakeip.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steamnetworkingtypes.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steamps3params.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steamtypes.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steamuniverse.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steam_api.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steam_api_common.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steam_api_flat.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steam_api_internal.h" />
+    <ClInclude Include="source\game-core-system\external\steam\steam_gameserver.h" />
+    <ClInclude Include="source\game-core-system\hud\hud.hpp" />
+    <ClInclude Include="source\game-core-system\hud\sourceBar.hpp" />
+    <ClInclude Include="source\game-core-system\item\inventory.hpp" />
+    <ClInclude Include="source\game-core-system\item\item.hpp" />
+    <ClInclude Include="source\game-core-system\item\merchant.hpp" />
+    <ClInclude Include="source\game-core-system\library\achievements.hpp" />
+    <ClInclude Include="source\game-core-system\library\constant.hpp" />
+    <ClInclude Include="source\game-core-system\library\json.hpp" />
+    <ClInclude Include="source\game-core-system\library\log.hpp" />
+    <ClInclude Include="source\game-core-system\library\mapLib.hpp" />
+    <ClInclude Include="source\game-core-system\library\mathLib.hpp" />
+    <ClInclude Include="source\game-core-system\library\missileLib.hpp" />
+    <ClInclude Include="source\game-core-system\library\playerLib.hpp" />
+    <ClInclude Include="source\game-core-system\library\searchLib.hpp" />
+    <ClInclude Include="source\game-core-system\library\sfxLib.hpp" />
+    <ClInclude Include="source\game-core-system\library\textLib.hpp" />
+    <ClInclude Include="source\game-core-system\library\triggerLib.hpp" />
+    <ClInclude Include="source\game-core-system\manager.hpp" />
+    <ClInclude Include="source\game-core-system\memory\datafileLoader.hpp" />
+    <ClInclude Include="source\game-core-system\memory\listener.hpp" />
+    <ClInclude Include="source\game-core-system\memory\mapSave.hpp" />
+    <ClInclude Include="source\game-core-system\memory\save.hpp" />
+    <ClInclude Include="source\game-core-system\menu\menu.hpp" />
+    <ClInclude Include="source\game-core-system\model\model.hpp" />
+    <ClInclude Include="source\game-core-system\model\textureLoader.hpp" />
+    <ClInclude Include="source\game-core-system\model\texturepack.hpp" />
+    <ClInclude Include="source\game-core-system\movement\movement.hpp" />
+    <ClInclude Include="source\game-core-system\movement\path.hpp" />
+    <ClInclude Include="source\game-core-system\object\object.hpp" />
+    <ClInclude Include="source\game-core-system\passive\passive.hpp" />
+    <ClInclude Include="source\game-core-system\passive\passivepack.hpp" />
+    <ClInclude Include="source\game-core-system\passive\passivepath.hpp" />
+    <ClInclude Include="source\game-core-system\passive\subclass\passiveAbilityCast.hpp" />
+    <ClInclude Include="source\game-core-system\passive\subclass\passiveAttributeStack.hpp" />
+    <ClInclude Include="source\game-core-system\passive\subclass\passiveCooldownReduction.hpp" />
+    <ClInclude Include="source\game-core-system\passive\subclass\passiveRecover.hpp" />
+    <ClInclude Include="source\game-core-system\passive\subclass\passiveSmartBag.hpp" />
+    <ClInclude Include="source\game-core-system\player\message.hpp" />
+    <ClInclude Include="source\game-core-system\player\player.hpp" />
+    <ClInclude Include="source\game-core-system\player\storage.hpp" />
+    <ClInclude Include="source\game-core-system\portal\portal.hpp" />
+    <ClInclude Include="source\game-core-system\sfx\specialEffect.hpp" />
+    <ClInclude Include="source\game-core-system\skill\ability.hpp" />
+    <ClInclude Include="source\game-core-system\skill\abilityActive.hpp" />
+    <ClInclude Include="source\game-core-system\skill\buff.hpp" />
+    <ClInclude Include="source\game-core-system\skill\debug-tool\debugWand.hpp" />
+    <ClInclude Include="source\game-core-system\skill\missile.hpp" />
+    <ClInclude Include="source\game-core-system\skill\skillpack.hpp" />
+    <ClInclude Include="source\game-core-system\skill\skillpath.hpp" />
+    <ClInclude Include="source\game-core-system\skill\skillSelectUnit.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillAoeDamage.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillAoeDamageOverTime.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillAoeTarget.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillBeam.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillBidirecional.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillCharged.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillCircular.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillConeDamage.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillCycle.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillDash.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillLinear.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillLinearBoomerang.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillLoadAbility.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillMagicWall.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillMerchantTravel.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillMulticast.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillMultiSkill.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillPassive.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillRandomCast.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillRest.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillSacrifice.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillSimulcast.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillSkyfall.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillSpellSteal.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillSteelstorm.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillSummon.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillTeleport.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillTrap.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillWanderer.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillWormHole.hpp" />
+    <ClInclude Include="source\game-core-system\text\dialog.hpp" />
+    <ClInclude Include="source\game-core-system\text\dialogBox.hpp" />
+    <ClInclude Include="source\game-core-system\text\floatingText.hpp" />
+    <ClInclude Include="source\game-core-system\text\language.hpp" />
+    <ClInclude Include="source\game-core-system\text\messageBox.hpp" />
+    <ClInclude Include="source\game-core-system\trigger\action.hpp" />
+    <ClInclude Include="source\game-core-system\trigger\condition.hpp" />
+    <ClInclude Include="source\game-core-system\trigger\event.hpp" />
+    <ClInclude Include="source\game-core-system\trigger\finder.hpp" />
+    <ClInclude Include="source\game-core-system\trigger\script.hpp" />
+    <ClInclude Include="source\game-core-system\trigger\trigger.hpp" />
+    <ClInclude Include="source\game-core-system\unit\unit.hpp" />
+    <ClInclude Include="source\game-core-system\world\environment.hpp" />
+    <ClInclude Include="source\game-core-system\world\map.hpp" />
+    <ClInclude Include="source\game-core-system\world\prop.hpp" />
+    <ClInclude Include="source\game-core-system\world\terrain.hpp" />
+    <ClInclude Include="source\game-core-system\world\weather.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="gameengine.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="source\game-core-system\external\steam\steam_api.json" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,14 @@
+{
+    "caption": "MAGICSILK-BOOTS-CAPTION",
+    "description": "MAGICSILK-BOOTS-DESCRIPTION",
+    "name": "magicsilk-boots",
+    "icon": "icon/item/magicsilk-boots",
+    "movement-speed": 30,
+    "armor-magical": 3,
+    "texture": "items/magicsilk-boots",
+    "level": 2,
+    "buy-value": 850,
+    "sell-value": 850,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

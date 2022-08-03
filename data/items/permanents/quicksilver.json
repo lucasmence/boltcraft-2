@@ -1,0 +1,14 @@
+{
+    "caption": "QUICKSILVER-CAPTION",
+    "description": "QUICKSILVER-DESCRIPTION",
+    "name": "quicksilver",
+    "icon": "icon/item/quicksilver",
+    "texture": "items/quicksilver",
+    "level": 3,
+    "buy-value": 400,
+    "sell-value": 400,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "health-regeneration": 0.50,
+    "armor-physical": 4
+}

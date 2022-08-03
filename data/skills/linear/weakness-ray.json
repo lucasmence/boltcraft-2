@@ -1,0 +1,48 @@
+{
+    "type": "linear",
+    "name": "weakness-ray",
+    "caption": "WEAKNESS-RAY-CAPTION",
+    "description": "WEAKNESS-RAY-DESCRIPTION",
+    "icon": "icon/skill/weakness-ray",
+    "level": 4,
+    "buy-value": 2850,
+    "energy-cost": 120,
+    "cooldown": 18.00,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sfx-casting" : "status/weakness-ray",
+    "sound-name": "special-effects/laser",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "debuff/weakness-weakness-ray"},
+        {"value": "debuff/armor-break-weakness-ray"}
+    ],
+    "missile":
+    {
+        "type": "beam",
+        "damage": 0,
+        "bounce": false,
+        "bounce-reduction-percent": 0,
+        "bounce-reduction-max": 0,
+        "bounce-targets": 0,
+        "bounce-range": 0,
+        "bounce-single-target-energy-reduction": 0,
+        "return-to-caster": false,
+        "return-lifesteal-damage-dealt": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 400,
+        "speed": 700,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "homing": true,
+        "homing-range-check": 96.0,
+        "scale": 0.40,
+        "duration-beam": 0.15,
+        "texture": "missile/weakness-shock",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}]
+    }
+}

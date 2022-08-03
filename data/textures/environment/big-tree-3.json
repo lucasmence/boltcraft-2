@@ -1,0 +1,28 @@
+{
+    "texturename" : "environments/big-tree-3",
+
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 288,
+            "sprite-direction-height" : 288, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "center-position-x" : 144,
+            "center-position-y" : 144,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.00,
+            "loop" : true,
+            "name" : "stand"
+        }
+    ]
+    
+}

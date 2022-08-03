@@ -1,0 +1,13 @@
+{
+    "caption": "FOX-HIDE-CAPTION",
+    "description": "FOX-HIDE-DESCRIPTION",
+    "name": "fox-hide",
+    "icon": "icon/item/fox-hide",
+    "movement-speed": 10,
+    "texture": "items/fox-hide",
+    "level": 1,
+    "buy-value": 75,
+    "sell-value": 75,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

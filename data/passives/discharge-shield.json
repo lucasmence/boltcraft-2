@@ -1,0 +1,21 @@
+{
+    "type": "ability-cast",
+    "name": "discharge-shield",
+    "caption": "DISCHARGE-SHIELD-CAPTION",
+    "description": "DISCHARGE-SHIELD-DESCRIPTION",
+    "icon": "icon/passive/discharge-shield",
+    "buy-value": 1800,
+    "level": 3,
+    "cooldown": 6.00,
+    "abilities": [{"value" : "sub/discharge-shield"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": false
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "evasion",
+    "caption": "EVASION-CAPTION",
+    "description": "EVASION-DESCRIPTION",
+    "icon": "icon/passive/evasion",
+    "buy-value": 1650,
+    "level": 3,
+    "cooldown": 1.00,
+    "trigger-count": 7,
+    "buff": [{"value" : "sub/evasion-shield"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "special-effect-trigger-ready-texture": "status/shield-block",
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    },
+    "trigger-value":
+    [
+        {"field": "damage-instant", "value": 1.00}
+    ]
+}

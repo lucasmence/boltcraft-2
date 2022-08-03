@@ -1,0 +1,39 @@
+{
+    "type": "dash",
+    "name": "charge",
+    "caption": "CHARGE-ACTIVE-CAPTION",
+    "description": "CHARGE-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/charge-active",
+    "distance": 50,
+    "speed": 1500,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.15,
+    "cast-time": 0.0,
+    "allow-collide": true,
+    "special-effect-texture": "",
+    "buff": [{"value": "debuff/slow-charge"}, {"value": "debuff/knockback-charge"}],
+    "sound-name": "special-effects/punch",
+    "animation": "dash",
+    "attributes":
+    [
+        {
+            "name": "CHARGED-POWER",
+            "fields":
+            [
+                {"key": "distance", "coefficient": 2.25},
+                {"key": "damage", "coefficient": 0.30}
+            ]
+        },
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.04}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "caption": "SPIDER-CAPTION",
+    "name": "spider",
+    "intelligence": "spider",
+    "icon": "",
+    "health": 120,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 290,
+    "texture": "unit/spider",
+    "abilities":
+    [
+        {"value": "units/neutral/spider/explosion"},
+        {"value": "units/neutral/spider/bounce"}
+    ],
+    "level": 1,
+    "motion-trail": true,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 0
+        }
+    ]
+}

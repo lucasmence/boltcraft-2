@@ -1,0 +1,15 @@
+{
+    "caption": "FIRE-TOWER-CAPTION",
+    "description": "FIRE-TOWER-DESCRIPTION",
+    "name": "fire-tower",
+    "icon": "icon/item/fire-tower",
+    "ability": "items/fire-tower/fire-tower",
+    "texture": "items/box",
+    "level": 0,
+    "buy-value": 325,
+    "sell-value": 325,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "consumible": true,
+    "save-allowed": false
+}

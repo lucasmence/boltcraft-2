@@ -1,0 +1,27 @@
+{
+    "texturename" : "missiles/telekinesis",
+    "motion-trail-frequency": 0.03,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 96,
+            "sprite-direction-height" : 96, 
+            "sprite-limit" : 96,
+            "sprite-range" : 96,
+            "center-position-x" : 48,
+            "center-position-y" : 48,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.03,
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}

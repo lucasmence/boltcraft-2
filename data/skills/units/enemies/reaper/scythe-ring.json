@@ -1,0 +1,44 @@
+{
+    "type": "circular",
+    "name": "scythe-ring",
+    "caption": "NIMBUS-RING-CAPTION",
+    "description": "NIMBUS-RING-DESCRIPTION",
+    "icon": "icon/skill/nimbus-ring",
+    "buy-value": 600,
+    "level": 2,
+    "energy-cost": 0,
+    "radius": 128,
+    "duration": 3.50,
+    "missiles-count": 5,
+    "cooldown": 3.50,
+    "castTime": 0.0,
+    "stop-movement": false,
+    "soundName": "",
+    "animation": "stand",
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "speed": 500,
+        "scale": 1.00,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "motion-trail": true,
+        "texture": "missile/scythestorm",
+        "rgba": [{"red": 80}, {"green": 255}, {"blue": 185}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.40,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

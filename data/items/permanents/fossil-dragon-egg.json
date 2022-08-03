@@ -1,0 +1,17 @@
+{
+    "caption": "FOSSIL-DRAGON-EGG-CAPTION",
+    "description": "FOSSIL-DRAGON-EGG-DESCRIPTION",
+    "name": "fossil-dragon-egg",
+    "icon": "icon/item/fossil-dragon-egg",
+    "texture": "items/fossil-dragon-egg",
+    "level": 3,
+    "buy-value": 2700,
+    "sell-value": 2700,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "health": 100,
+    "health-regeneration": 1.00,
+    "armor-physical": 3,
+    "armor-magical": 3,
+    "tenacity": 3
+}

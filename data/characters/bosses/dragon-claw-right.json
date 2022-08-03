@@ -1,0 +1,35 @@
+{
+    "caption": "DRAGON-CLAW-CAPTION",
+    "name": "dragon-claw-right",
+    "intelligence": "dragon-claw",
+    "icon": "",
+    "health": 11580,
+    "health-regeneration": 4.00,
+    "energy": 500,
+    "energy-regeneration": 10.00,
+    "armor-physical": -10,
+    "armor-magical": 15,
+    "tenacity": 100,
+    "movement-speed": 0,
+    "scale": 1.00,
+    "ethereal": true,
+    "texture": "unit/dragon-claw",
+    "abilities":
+    [
+        {"value": "units/bosses/dragon-claw/scratch"},
+        {"value": "units/bosses/dragon-claw/throw-sand"},
+        {"value": "units/bosses/dragon-claw/summon-dragonspawn"}       
+    ],
+    "level": 16,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

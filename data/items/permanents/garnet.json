@@ -1,0 +1,14 @@
+{
+    "caption": "GARNET-CAPTION",
+    "description": "GARNET-DESCRIPTION",
+    "name": "garnet",
+    "icon": "icon/item/garnet",
+    "texture": "items/garnet",
+    "level": 3,
+    "buy-value": 600,
+    "sell-value": 600,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "health-regeneration": 1.0,
+    "energy-regeneration": 1.0
+}

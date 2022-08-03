@@ -1,0 +1,48 @@
+{
+    "type": "cone-damage",
+    "name": "circle-of-snowballs",
+    "caption": "CIRCLE-OF-SNOWBALLS-CAPTION",
+    "description": "CIRCLE-OF-SNOWBALLS-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "missiles": 10,
+    "angle": 36,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "missile-rotate": true,
+    "cast-time-show": true,
+    "sfx-casting" : "cast/ice-spell",
+    "sound-name": "special-effects/ice-2",
+    "animation": "attack",
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 2000,
+        "speed": 600,
+        "scale": 1,
+        "damage-reduction": 0.10,
+        "auto-rotate": true,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/snowball",
+        "motion-trail": true,
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.44,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

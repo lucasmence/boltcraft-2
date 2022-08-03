@@ -1,0 +1,57 @@
+{
+    "type": "cone-damage",
+    "name": "terraforming-damage",
+    "caption": "TERRAFORMING-DAMAGE-CAPTION",
+    "description": "TERRAFORMING-DAMAGE-DESCRIPTION",
+    "icon": "icon/skill/flame-spirit",
+    "buy-value": 0,
+    "level": 1,
+    "energy-cost": 0,
+    "missiles": 36,
+    "angle": 10,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "range": 999999,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sfx-casting" : "cast/fire-spell",
+    "sound-name": "special-effects/fireball",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "sub/terraforming-slow"},
+        {"value": "sub/terraforming-knockback"},
+        {"value": "debuff/airborne"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 62,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 128,
+        "speed": 900,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "texture": "missile/gale-bolt",
+        "rgba": [{"red": 255}, {"green": 200}, {"blue": 50}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.097,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

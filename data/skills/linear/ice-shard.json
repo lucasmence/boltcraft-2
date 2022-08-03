@@ -1,0 +1,51 @@
+{
+    "type": "linear",
+    "name": "ice-shard",
+    "caption": "ICE-SHARD-CAPTION",
+    "description": "ICE-SHARD-DESCRIPTION",
+    "icon": "icon/skill/ice-shard",
+    "level": 2,
+    "buy-value": 625,
+    "energy-cost": 35,
+    "cooldown": 1.50,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sfx-casting" : "cast/ice-spell",
+    "sound-name": "special-effects/lighting-spell",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "cone/ice-shard-blast"}
+    ],
+    "buff": 
+    [
+        {"value": "debuff/frostbite-lesser"},
+        {"value": "debuff/mark-ice-shard"}
+    ],
+    "missile":
+    {
+        "damage": 55,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "kill-energy-restore": 0,
+        "range": 375,
+        "speed": 1000,
+        "scale": 1,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/ice-shard",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.053,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "type": "ability-cast",
+    "name": "banish",
+    "caption": "PROTECT-CAPTION",
+    "description": "PROTECT-DESCRIPTION",
+    "icon": "icon/passive/protect",
+    "level": 1,
+    "buy-value": 0,
+    "cooldown": 4.00,
+    "buff": [{"value" : "units/enemies/banshee/banish"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

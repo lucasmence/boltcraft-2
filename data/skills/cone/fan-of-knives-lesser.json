@@ -1,0 +1,56 @@
+{
+    "type": "cone-damage",
+    "name": "fan-of-knives-lesser",
+    "caption": "FAN-OF-KNIVES-LESSER-CAPTION",
+    "description": "FAN-OF-KNIVES-LESSER-DESCRIPTION",
+    "icon": "icon/skill/fan-of-knives-lesser",
+    "buy-value": 1600,
+    "level": 3,
+    "energy-cost": 70,
+    "missiles": 9,
+    "angle": 10,
+    "depth": 600,
+    "cooldown": 3.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/shuriken",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "aoe/fan-of-knives-lesser-area"}
+    ],
+    "missile":
+    {
+        "damage": 52,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 250,
+        "speed": 1000,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "jump-speed": 0.0,
+        "jump-speed-scale": 0.0,
+        "cast-ability-end": true,
+        "texture": "missile/knife",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.09,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

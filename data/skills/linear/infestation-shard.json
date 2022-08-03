@@ -1,0 +1,45 @@
+{
+    "type": "linear",
+    "name": "infestation-shard",
+    "caption": "INFESTATION-CAPTION",
+    "description": "INFESTATION-DESCRIPTION",
+    "icon": "icon/skill/infestation",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "debuff/damage-infestation"},
+        {"value": "debuff/slow-infestation"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 58,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 150,
+        "speed": 800,
+        "scale": 1,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "self-angle": true,
+        "texture": "missile/slime-ball",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

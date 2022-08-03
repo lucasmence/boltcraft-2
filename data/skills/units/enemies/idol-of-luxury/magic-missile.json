@@ -1,0 +1,15 @@
+{
+    "type": "charged",
+    "name": "magic-missile",
+    "caption": "MAGIC-MISSILE-CAPTION",
+    "description": "MAGIC-MISSILE-DESCRIPTION",
+    "icon": "icon/skill/magic-missile",
+    "energy-cost": 0,
+    "expiration": 3.00,
+    "cooldown": 4.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 15,
+    "ability": "units/enemies/idol-of-luxury/magic-missile-missile",
+    "animation": "attack"
+}

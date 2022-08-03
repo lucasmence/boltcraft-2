@@ -1,0 +1,18 @@
+{
+    "type": "multi-skill",
+    "name": "hyper-beam-cast",
+    "caption": "ARCANE-SHOT-CAPTION",
+    "description": "ARCANE-SHOT-DESCRIPTION",
+    "icon": "icon/skill/arcane-shot",
+    "energy-cost": 0,
+    "duration": 99.00,
+    "cooldown": 11.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": true,
+    "abilities": [
+        {"value": "units/bosses/dragon-head/wind-vortex"},
+        {"value": "units/bosses/dragon-head/hyper-beam"}
+    ],
+    "animation": "attack"
+}

@@ -1,0 +1,50 @@
+{
+    "type": "cone-damage",
+    "name": "heat-breath",
+    "caption": "HEAT-BREATH-ACTIVE-CAPTION",
+    "description": "HEAT-BREATH-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/fire-breath-active",
+    "energy-cost": 0,
+    "missiles": 10,
+    "angle": 6.00,
+    "depth": 500,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "debuff/burn-heat-breath"}
+    ],
+    "missile":
+    {
+        "damage": 14,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 200,
+        "speed": 1000,
+        "scale": 1.00,
+        "auto-rotate": false,
+        "self-angle": false,
+        "use-particles-center": false,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "texture": "special-effect/fire-column",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.04,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]        
+    }
+}

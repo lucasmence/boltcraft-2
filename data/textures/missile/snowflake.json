@@ -1,0 +1,70 @@
+{
+    "texturename" : "missiles/snowflake",
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 20,
+            "sprite-direction-height" : 40, 
+            "sprite-limit" : 100,
+            "sprite-range" : 20,
+            "center-position-x" : 10,
+            "center-position-y" : 20,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.03,
+            "loop" : true,
+            "name" : "stand"   
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 20,
+            "sprite-direction-height" : 40, 
+            "sprite-limit" : 100,
+            "sprite-range" : 20,
+            "center-position-x" : 10,
+            "center-position-y" : 20,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.15,
+            "loop" : false,
+            "name" : "particle",
+            "frequency": 10.0
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 20,
+            "sprite-direction-height" : 40, 
+            "sprite-limit" : 100,
+            "sprite-range" : 20,
+            "center-position-x" : 10,
+            "center-position-y" : 20,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.15,
+            "loop" : false,
+            "name" : "death"
+        }
+    ]
+}

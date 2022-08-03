@@ -1,0 +1,48 @@
+{
+    "type": "linear",
+    "name": "greater-magic-missile",
+    "caption": "GREATER-MAGIC-MISSILE-CAPTION",
+    "description": "GREATER-MAGIC-MISSILE-DESCRIPTION",
+    "icon": "icon/skill/GREATER-magic-missile",
+    "energy-cost": 0,
+    "cooldown": 0.10,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/banish",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "debuff/damage-greater-magic-missile"}
+    ],
+    "missile":
+    {
+        "damage": 72,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 1800,
+        "speed": 600,
+        "scale": 1,
+        "homing-delay": 0.00,
+        "homing": true,
+        "homing-range-check": 600.0,
+        "homing-angle-speed": 0.90,
+        "auto-rotate": true,
+        "single-target": true,
+        "motion-trail": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/greater-magic-missile",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.082,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "type": "circular",
+    "name": "peon-shield",
+    "caption": "NIMBUS-RING-CAPTION",
+    "description": "NIMBUS-RING-DESCRIPTION",
+    "icon": "icon/skill/nimbus-ring",
+    "buy-value": 500,
+    "level": 1,
+    "energy-cost": 0,
+    "radius": 500,
+    "duration": 10.00,
+    "missiles-count": 10,
+    "cooldown": 10.00,
+    "cast-time": 0.0,
+    "stop-movement": false,
+    "soundName": "",
+    "animation": "stand",
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "speed": 50,
+        "scale": 1.00,
+        "single-target": true,
+        "auto-rotate": false,
+        "wave": false,
+        "center": true,
+        "motion-trail": true,
+        "texture": "missile/peon",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 0}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 1.28,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

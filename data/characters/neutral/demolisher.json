@@ -1,0 +1,22 @@
+{
+    "caption": "DEMOLISHER-CAPTION",
+    "name": "demolisher",
+    "intelligence": "none",
+    "icon": "",
+    "health": 99999,
+    "health-regeneration": 9999.0,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 100,
+    "armor-magical": 100,
+    "movement-speed": 0,
+    "tenacity": 100,
+    "texture": "unit/sentry",
+    "give-rewards": false,
+    "ethereal": true,
+    "abilities":
+    [
+        {"value": "units/neutral/demolisher/demolish"}
+    ],
+    "level": 0
+}

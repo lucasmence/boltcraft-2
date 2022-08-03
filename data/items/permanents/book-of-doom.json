@@ -1,0 +1,24 @@
+{
+    "caption": "BOOK-OF-DOOM-CAPTION",
+    "description": "BOOK-OF-DOOM-DESCRIPTION",
+    "name": "book-of-doom",
+    "icon": "icon/item/book-of-doom",
+    "energy-regeneration": 0.50,
+    "texture": "items/book-of-doom",
+    "level": 3,
+    "buy-value": 2300,
+    "sell-value": 2300,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/book-of-doom"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 80
+        }
+    ]
+}

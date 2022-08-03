@@ -1,0 +1,43 @@
+{
+    "caption": "MAGE-CAPTION",
+    "name": "mage",
+    "intelligence": "mage",
+    "icon": "",
+    "health": 26000,
+    "health-regeneration": 16.00,
+    "energy": 2000,
+    "energy-regeneration": 500.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 100,
+    "movement-speed": 260,
+    "scale": 1.00,
+    "ethereal": true,
+    "texture": "unit/mage",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/bosses/mage/blade-dance-loop"},
+        {"value": "units/bosses/mage/telekinesis"},
+        {"value": "units/bosses/mage/beam-of-domination-cast"},
+        {"value": "units/bosses/mage/summon-slaves"},
+        {"value": "units/bosses/mage/pursuit"},
+        {"value": "units/bosses/mage/scythe"}            
+    ],
+    "passives":
+    [
+
+    ],
+    "level": 28,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

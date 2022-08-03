@@ -1,0 +1,13 @@
+{
+    "caption": "GOLDEN-TALISMAN-CAPTION",
+    "description": "GOLDEN-TALISMAN-DESCRIPTION",
+    "name": "golden-talisman",
+    "icon": "icon/item/golden-talisman",
+    "energy": 50,
+    "texture": "items/golden-talisman",
+    "level": 1,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "buy-value": 600,
+    "sell-value": 600
+}

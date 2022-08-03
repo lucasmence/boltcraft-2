@@ -1,0 +1,38 @@
+{
+    "type": "aoe-damage",
+    "name": "lightning-bolt-burst",
+    "caption": "lightning-bolt-CAPTION",
+    "description": "lightning-bolt-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "scale": 4.00,
+    "area": 72,
+    "range": 9999,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.0,
+    "stop-movement": false,
+    "special-effect-texture": "special-effect/shock-blast",
+    "sound-name": "special-effects/zap",
+    "sound-name-delay": "",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "units/enemies/thunder-dragonspawn/pullback"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 2.10}
+            ]
+        }
+    ]
+}

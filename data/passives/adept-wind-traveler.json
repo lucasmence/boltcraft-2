@@ -1,0 +1,31 @@
+{
+    "type": "ability-cast",
+    "name": "wind-traveler",
+    "caption": "WIND-TRAVELER-CAPTION",
+    "description": "WIND-TRAVELER-DESCRIPTION",
+    "icon": "icon/passive/wind-traveler",
+    "buy-value": 650,
+    "cooldown": 4.00,
+    "cooldown-initial": 4.00,
+    "buff": 
+    [
+        {"value" : "buff/haste-wind-traveler"}
+    ],
+    "passives": 
+    [
+        {"value" : "subeffects/adept-wind-traveler"},
+        {"value" : "subeffects/adept-resistance"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "range-check-cycle": 0.15,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "range-check-enemy": 300
+    }
+}

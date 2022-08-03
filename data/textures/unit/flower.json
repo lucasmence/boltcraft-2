@@ -1,0 +1,102 @@
+{
+    "texturename" : "units/flower",
+
+    "animation": 
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 44,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 132,
+            "sprite-range" : 44,
+            "center-position-x" : 22,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.20,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 64,
+            "sprite-direction-width" : 44,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 132,
+            "sprite-range" : 44,
+            "center-position-x" : 22,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : true,
+            "speed" : 0.06,
+            "speeds" : 
+            [
+                {"value": 0.06},
+                {"value": 0.06},
+                {"value": 0.06},
+                {"value": 0.18}
+            ],
+            "name" : "attack"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 192,
+            "sprite-direction-width" : 44,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 132,
+            "sprite-range" : 44,
+            "center-position-x" : 22,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : true,
+            "speed" : 0.06,
+            "name" : "spit"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 128,
+            "sprite-direction-width" : 44,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 132,
+            "sprite-range" : 44,
+            "center-position-x" : 22,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : false,
+            "speed" : 0.08,
+            "speeds" : 
+            [
+                {"value": 0.08},
+                {"value": 0.08},
+                {"value": 0.08},
+                {"value": 2.00}
+            ],
+            "name" : "death", 
+            "sound" : "special-effects/bow"
+        }
+    ]  
+}

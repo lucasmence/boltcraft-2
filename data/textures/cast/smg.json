@@ -1,0 +1,26 @@
+{
+    "texturename" : "cast/smg",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 38,
+            "sprite-direction-height" : 18, 
+            "sprite-limit" : 114,
+            "sprite-range" : 38,
+            "center-position-x" : 19,
+            "center-position-y" : 9,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : true,
+            "speed" : 0.03,
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}

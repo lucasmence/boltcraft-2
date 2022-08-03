@@ -1,0 +1,15 @@
+{
+    "type": "teleport",
+    "name": "teleport",
+    "caption": "PURSUIT-TELEPORT-CAPTION",
+    "description": "PURSUIT-TELEPORT-DESCRIPTION",
+    "icon": "icon/skill/pursuit-teleport",
+    "distance": 99999,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "special-effect-texture": "special-effect/blink",
+    "sound-name": "special-effects/teleport",
+    "animation": ""
+}

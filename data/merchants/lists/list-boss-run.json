@@ -1,0 +1,63 @@
+{
+    "type": "item",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "permanents/sapphire-plated-ring", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/healing-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/lesser-healing-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/lesser-energy-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/lesser-potion-of-protection", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/energy-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/protection-potion", "minimum": 1, "maximum": 1},
+                {"value": "permanents/book-of-doom", "minimum": 1, "maximum": 1},
+                {"value": "permanents/draconomicon", "minimum": 1, "maximum": 1}, 
+                {"value": "permanents/monolith-shard", "minimum": 1, "maximum": 1}, 
+                {"value": "permanents/leather-boots", "minimum": 1, "maximum": 1}, 
+                {"value": "permanents/ruby-bracelet", "minimum": 1, "maximum": 1}, 
+                {"value": "permanents/diamond-gem", "minimum": 1, "maximum": 1},
+                {"value": "permanents/arcane-necklace", "minimum": 1, "maximum": 1},
+                {"value": "permanents/mage-cloak", "minimum": 1, "maximum": 1},
+                {"value": "permanents/pearl", "minimum": 1, "maximum": 1},
+                {"value": "permanents/orb-of-power", "minimum": 1, "maximum": 1},
+                {"value": "permanents/magicsilk-boots", "minimum": 1, "maximum": 1},
+                {"value": "permanents/moonstone", "minimum": 1, "maximum": 1},
+                {"value": "permanents/grimoire-of-souls", "minimum": 1, "maximum": 1},
+                {"value": "permanents/ebony-gauntlet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/anska-helmet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/amethyst-bracelet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/nimbus-shoes", "minimum": 1, "maximum": 1},
+                {"value": "permanents/bishop-eye", "minimum": 1, "maximum": 1},
+                {"value": "permanents/mask-water-god", "minimum": 1, "maximum": 1},
+                {"value": "permanents/orb-of-frost", "minimum": 1, "maximum": 1},
+                {"value": "permanents/orb-of-fire", "minimum": 1, "maximum": 1},
+                {"value": "permanents/orb-of-lightning", "minimum": 1, "maximum": 1},
+                {"value": "permanents/amethyst", "minimum": 1, "maximum": 1},
+                {"value": "permanents/blackwood-boots", "minimum": 1, "maximum": 1},
+                {"value": "permanents/blackwood-chestplate", "minimum": 1, "maximum": 1},
+                {"value": "permanents/blackwood-helmet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/blackwood-wand", "minimum": 1, "maximum": 1},
+                {"value": "permanents/crystal-boots", "minimum": 1, "maximum": 1},
+                {"value": "permanents/crystal-chestplate", "minimum": 1, "maximum": 1},
+                {"value": "permanents/crystal-helmet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/crystal-wand", "minimum": 1, "maximum": 1},
+                {"value": "permanents/fossil-dragon-egg", "minimum": 1, "maximum": 1},
+                {"value": "permanents/glass-sword", "minimum": 1, "maximum": 1},
+                {"value": "permanents/rainbow-helmet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/rainbow-chestplate", "minimum": 1, "maximum": 1},
+                {"value": "permanents/rainbow-boots", "minimum": 1, "maximum": 1},
+                {"value": "permanents/archmage-cloak", "minimum": 1, "maximum": 1},
+                {"value": "permanents/the-black-vial", "minimum": 1, "maximum": 1},
+                {"value": "permanents/sword-of-power", "minimum": 1, "maximum": 1},
+                {"value": "permanents/shield-generator", "minimum": 1, "maximum": 1},
+                {"value": "permanents/hammer-of-might", "minimum": 1, "maximum": 1},
+                {"value": "permanents/tome-of-time", "minimum": 1, "maximum": 1},
+                {"value": "permanents/rocketbelt", "minimum": 1, "maximum": 1},
+                {"value": "permanents/smart-bag", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

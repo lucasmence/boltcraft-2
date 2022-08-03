@@ -1,0 +1,19 @@
+{
+    "caption": "NECKLACE-OF-GLORY-CAPTION",
+    "description": "NECKLACE-OF-GLORY-DESCRIPTION",
+    "name": "necklace-of-glory",
+    "icon": "icon/item/necklace-of-glory",
+    "texture": "items/necklace-of-glory",
+    "level": 6,
+    "buy-value": 0,
+    "sell-value": 0,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 1000
+        }
+    ]
+}

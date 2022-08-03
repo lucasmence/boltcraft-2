@@ -1,0 +1,39 @@
+{
+    "type": "worm-hole",
+    "name": "astral-projection",
+    "caption": "ASTRAL-PROJECTION-CAPTION",
+    "description": "ASTRAL-PROJECTION-DESCRIPTION",
+    "icon": "icon/skill/astral-projection",
+    "level": 4,
+    "buy-value": 1525,
+    "distance": 300,
+    "energy-cost": 100,
+    "cooldown": 26.00,
+    "duration": 1.75,
+    "cast-time": 0.00,
+    "special-effect-texture": "special-effect/blink",
+    "special-effect-beam": "missile/lighting-web-projection",
+    "special-effect-owner-animation": "sleep",
+    "sound-name": "special-effects/power-up",
+    "animation": "",
+    "ability-dash" : "dash",
+    "abilities": 
+    [
+        {"value": "mobility/dash-astral-projection"}
+    ],
+    "buff": 
+    [
+        {"value": "buff/ethereal-astral-projection"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "distance", "coefficient": 0.15},
+                {"key": "duration", "coefficient": 0.0012}
+            ]
+        }
+    ]
+}

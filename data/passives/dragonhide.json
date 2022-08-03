@@ -1,0 +1,21 @@
+{
+    "type": "ability-cast",
+    "name": "dragonhide",
+    "caption": "DRAGONHIDE-CAPTION",
+    "description": "DRAGONHIDE-DESCRIPTION",
+    "icon": "icon/passive/dragonhide",
+    "buy-value": 1050,
+    "level": 3,
+    "cooldown": 0.00,
+    "buff": [{"value" : "buff/resistance-dragonhide"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "type": "load-ability",
+    "name": "arcane-shot",
+    "caption": "ARCANE-SHOT-CAPTION",
+    "description": "ARCANE-SHOT-DESCRIPTION",
+    "icon": "icon/skill/arcane-shot",
+    "energy-cost": 0,
+    "cooldown": 0.90,
+    "cast-time": 0.00,
+    "load-time": 0.50,
+    "reset-attribute-time": 0.75,
+    "duration": 10.00,
+    "stop-movement": false,
+    "key-pressing": true,
+    "silence": true,
+    "animation": "bow",
+    "attribute-load": "CHARGED-POWER",
+    "sound-name": "",
+    "buff": [{"value": "debuff/slow-arcane-shot"}],
+    "abilities": [{"value": "linear/arcane-shot"}]
+}

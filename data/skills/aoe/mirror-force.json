@@ -1,0 +1,41 @@
+{
+    "type": "circular",
+    "name": "mirror-force",
+    "caption": "MIRROR-FORCE-CAPTION",
+    "description": "MIRROR-FORCE-DESCRIPTION",
+    "icon": "icon/skill/mirror-force",
+    "buy-value": 150,
+    "energy-cost": 4,
+    "radius": 40,
+    "duration": 1.50,
+    "missiles-count": 8,
+    "cooldown": 5.00,
+    "castTime": 0.0,
+    "stop-movement": false,
+    "soundName": "",
+    "animation": "stand",
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "speed": 600,
+        "scale": 0.40,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "deflect": true,
+        "texture": "missile/mirror-sphere"
+    },
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.01}
+            ]
+        }
+    ]
+}

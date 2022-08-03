@@ -1,0 +1,18 @@
+{
+    "type": "multi-skill",
+    "name": "nether-blade",
+    "caption": "NETHER-BLADE-SCYTHE-CAPTION",
+    "description": "NETHER-BLADE-SCYTHE-DESCRIPTION",
+    "icon": "icon/skill/nether-blade",
+    "energy-cost": 0,
+    "duration": 4.00,
+    "cooldown": 1.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "abilities": [
+        {"value": "tutorial/nether-blade-scythe"},
+        {"value": "tutorial/nether-blade-circular"},
+        {"value": "tutorial/nether-blade-wave"}
+    ],
+    "animation": "attack"
+}

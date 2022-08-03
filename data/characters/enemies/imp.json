@@ -1,0 +1,31 @@
+{
+    "caption": "IMP-CAPTION",
+    "name": "imp",
+    "intelligence": "imp",
+    "icon": "",
+    "health": 800,
+    "health-regeneration": 0.00,
+    "energy": 50,
+    "energy-regeneration": 3.00,
+    "armor-physical": 0,
+    "armor-magical": 20,
+    "tenacity": 0,
+    "movement-speed": 360,
+    "scale": 1.50,
+    "texture": "unit/imp-blue",
+    "give-rewards": true,
+    "abilities":
+    [
+        {"value": "units/enemies/imp/firebolt"},
+        {"value": "units/enemies/imp/bounce"},
+        {"value": "units/enemies/imp/conduit"}
+    ],
+    "level": 3,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        }
+    ]
+}

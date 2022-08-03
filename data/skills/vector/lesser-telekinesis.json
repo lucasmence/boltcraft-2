@@ -1,0 +1,17 @@
+{
+    "type": "bidirecional",
+    "name": "lesser-telekinesis",
+    "caption": "LESSER-TELEKINESIS-CAPTION",
+    "description": "LESSER-TELEKINESIS-DESCRIPTION",
+    "icon": "icon/skill/lesser-telekinesis",
+    "level": 2,
+    "buy-value": 650,
+    "energy-cost": 40,
+    "range": 600,
+    "cooldown": 6.00,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "delay": 0.10,
+    "animation": "attack",
+    "abilities": [{"value": "linear/lesser-telekinesis"}]
+}

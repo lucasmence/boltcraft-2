@@ -1,0 +1,35 @@
+{
+    "type": "aoe-damage",
+    "name": "group-sleep",
+    "caption": "FLAMESTRIKE-CAPTION",
+    "description": "FLAMESTRIKE-DESCRIPTION",
+    "icon": "icon/skill/flame-strike",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 4.00,
+    "area": 144,
+    "range": 800,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 8.50,
+    "cooldown-reduction": 0,
+    "special-effect-texture": "",
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "delay": 0.80,
+    "continuous": true,
+    "ability-ally": true,
+    "duration": 0.20,
+    "interval-damage": 1.00,
+    "delay-circle-model-size": [{"x": 100.0}, {"y": 0.0}],
+    "rgba-delay-circle-model": [{"red": 0}, {"green": 255}, {"blue": 255}, {"alpha": 128}],
+    "sound-name": "special-effects/small-fireball",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/enemies/shadowpriest/fear"}
+    ]
+}

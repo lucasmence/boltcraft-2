@@ -1,0 +1,47 @@
+{
+    "type": "linear",
+    "name": "conduit",
+    "caption": "CONDUIT-CAPTION",
+    "description": "CONDUIT-DESCRIPTION",
+    "icon": "icon/skill/leash",
+    "level": 2,
+    "buy-value": 950,
+    "energy-cost": 0,
+    "cooldown": 2.00,
+    "cast-time": 0.0,
+    "stop-movement": false,
+    "sfx-casting" : "cast/lightning-beam",
+    "sound-name": "special-effects/banish",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/neutral/ace/leash-conduit"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 1500,
+        "speed": 1000,
+		"scale": 0.3,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "motion-trail": true,
+        "texture": "missile/energy-shock",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.0,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

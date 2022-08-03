@@ -1,0 +1,33 @@
+{
+    "caption": "ACE-CAPTION",
+    "name": "ace",
+    "intelligence": "ace-sandbox",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 5.00,
+    "energy": 200,
+    "energy-regeneration": 10.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "movement-speed": 300,
+    "scale": 1.00,
+    "texture": "unit/ace",
+    "abilities":
+    [
+        {"value": "units/neutral/ace/nether-blade"},
+        {"value": "units/neutral/ace/steelstorm"},
+        {"value": "units/neutral/ace/explosive-star"},
+        {"value": "units/neutral/ace/conduit-blast"},
+        {"value": "units/neutral/ace/bounce"},
+        {"value": "units/neutral/ace/campfire"}
+    ],
+    "level": 5,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        }
+    ]
+}

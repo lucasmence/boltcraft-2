@@ -1,0 +1,26 @@
+{
+    "texturename" : "hud/interfaces/button-ok",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 48,
+            "sprite-direction-height" : 28, 
+            "sprite-limit" : 48,
+            "sprite-range" : 48,
+            "center-position-x" : 24,
+            "center-position-y" : 14,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.40,
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}

@@ -1,0 +1,206 @@
+{
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "boss-1"},
+                {"event": "unit-kill", "unitName": "boss-2"}
+            ],
+            "conditions":
+            [
+                {"condition": "game-event-check", "integerValue": 1},
+                {"condition": "unit-check-alive", "strings": [{"value": "boss-1"}], "booleans": [{"value": false}]},
+                {"condition": "unit-check-alive", "strings": [{"value": "boss-2"}], "booleans": [{"value": false}]}
+            ],
+            "then": 
+            [  
+                {"action" : "set-global-variable", "strings": [{"value": "boss-3"}], "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 4.00},
+                {"action" : "game-event-change", "integerValue": 3, "booleans": [{"value": true}]},
+                {"action" : "camera-move-prop", "strings": [{"value" : "gate"}], "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.75},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "play-sound", "strings": [{"value" : "special-effects/door-open"}]},
+                {"action" : "call-event"},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 2.00},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "INFO-CAPTION"}, {"value" : "HUD"}, {"value" : "KEY-GET-DESCRIPTION"}]},
+                {"action" : "system-sleep", "floatValue": 0.75},
+                {"action" : "spawn-item", "strings": [{"value" : "items/permanents/ice-core"}], "floats": [{"value": 1725}, {"value": 2550}]},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "music-change", "strings": [{"value" : "freezer"}]},
+                {"action" : "music-pause"},
+                {"action" : "sound-play", "strings": [{"value" : "hud/stage-clear"}]}
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "boss-1"}
+            ],
+            "conditions":
+            [
+                {"condition": "game-event-check", "integerValue": 1},
+                {"condition": "unit-check-alive", "strings": [{"value": "boss-2"}], "booleans": [{"value": false}]}
+            ],
+            "then": 
+            [  
+                {"action" : "system-sleep", "floatValue": 2.00},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "frost-warrior"}, {"value" : "UNITS"}, {"value" : "FROST-WARRIOR-CAPTION"}, {"value" : "FROST-WARRIOR"}, {"value" : "DEATH"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "game-event-change", "integerValue": 1}
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "boss-2"}
+            ],
+            "conditions":
+            [
+                {"condition": "game-event-check", "integerValue": 1},
+                {"condition": "unit-check-alive", "strings": [{"value": "boss-1"}], "booleans": [{"value": false}]}
+            ],
+            "then": 
+            [  
+                {"action" : "system-sleep", "floatValue": 2.00},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "frost-mage"}, {"value" : "UNITS"}, {"value" : "FROST-MAGE-CAPTION"}, {"value" : "FROST-MAGE"}, {"value" : "DEATH"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "game-event-change", "integerValue": 1}
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "boss-1"}
+            ],
+            "conditions":
+            [
+                {"condition": "game-event-check", "integerValue": 1},
+                {"condition": "unit-check-alive", "strings": [{"value": "boss-2"}], "booleans": [{"value": true}]}
+            ],
+            "then": 
+            [  
+                {"action" : "system-sleep", "floatValue": 2.00},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "frost-warrior"}, {"value" : "UNITS"}, {"value" : "FROST-WARRIOR-CAPTION"}, {"value" : "FROST-WARRIOR"}, {"value" : "DEATH"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "frost-mage"}, {"value" : "UNITS"}, {"value" : "FROST-MAGE-CAPTION"}, {"value" : "FROST-MAGE"}, {"value" : "TAUNT"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "add-skill", "strings": [{"value" : "boss-2"}, {"value": "units/bosses/frost-mage/summon-snow-golem"}]}
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "boss-2"}
+            ],
+            "conditions":
+            [
+                {"condition": "game-event-check", "integerValue": 1},
+                {"condition": "unit-check-alive", "strings": [{"value": "boss-1"}], "booleans": [{"value": true}]}
+            ],
+            "then": 
+            [  
+                {"action" : "system-sleep", "floatValue": 2.00},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "frost-mage"}, {"value" : "UNITS"}, {"value" : "FROST-MAGE-CAPTION"}, {"value" : "FROST-MAGE"}, {"value" : "DEATH"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "frost-warrior"}, {"value" : "UNITS"}, {"value" : "FROST-WARRIOR-CAPTION"}, {"value" : "FROST-WARRIOR"}, {"value" : "TAUNT"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "add-skill", "strings": [{"value" : "boss-1"}, {"value": "units/bosses/frost-warrior/snowstorm"}]}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "call-event"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-global-variable", "strings": [{"value": "boss-3"}], "booleans": [{"value": true}]}        
+            ],
+            "then": 
+            [
+                {"action" : "prop-kill", "strings": [{"value" : "gate"}]},
+                {"action" : "trigger-reset"}
+            ]
+        },     
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "none"}]}
+            ],
+            "then": 
+            [  
+                {"action" : "set-game-context", "strings": [{"value": "map-started"}]},
+                {"action" : "system-sleep", "floatValue": 0.25}, 
+                {"action" : "call-event"},
+                {"action" : "trigger-reset"}
+            ]
+        },     
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [  
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "camera-move-unit", "unitName": "boss-1", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5}, 
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "frost-warrior"}, {"value" : "UNITS"}, {"value" : "FROST-WARRIOR-CAPTION"}, {"value" : "FROST-WARRIOR"}, {"value" : "ENCOUNTER"}]},
+                {"action" : "camera-move-unit", "unitName": "boss-2", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "frost-mage"}, {"value" : "UNITS"}, {"value" : "FROST-MAGE-CAPTION"}, {"value" : "FROST-MAGE"}, {"value" : "ENCOUNTER"}]},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "music-change", "strings": [{"value" : "boss"}]}  
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 700, "unitName": "boss-1"},
+                {"event": "region-between-units", "floatValue": 700, "unitName": "boss-2"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [
+                {"action" : "unit-intelligence-range-min-change", "unitName": "boss-1", "floatValue": 3000.0},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "boss-2", "floatValue": 3000.0}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ]
+}

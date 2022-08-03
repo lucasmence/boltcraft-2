@@ -1,0 +1,20 @@
+{
+    "type": "passive",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "assimilate", "minimum": 1, "maximum": 1},
+                {"value": "soul-tear", "minimum": 1, "maximum": 1},
+                {"value": "power-transfer", "minimum": 1, "maximum": 1},
+                {"value": "fountain-of-power", "minimum": 1, "maximum": 1},
+                {"value": "twinkle-toes", "minimum": 1, "maximum": 1},
+                {"value": "runemaster", "minimum": 1, "maximum": 1},
+                {"value": "pulverize", "minimum": 1, "maximum": 1},
+                {"value": "phoenix-fire", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

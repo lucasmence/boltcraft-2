@@ -1,0 +1,19 @@
+{
+    "type": "cooldown-reduction",
+    "name": "critical-acclaim",
+    "caption": "CRITICAL-ACCLAIM-CAPTION",
+    "description": "CRITICAL-ACCLAIM-DESCRIPTION",
+    "icon": "icon/passive/critical-acclaim",
+    "level": 3,
+    "buy-value": 800,
+    "cooldown": 2.00,
+    "cooldown-reduction-value": 2.00,
+    "sfx-cast": "status/timeflow",
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": true
+    }
+}

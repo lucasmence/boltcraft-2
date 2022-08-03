@@ -1,0 +1,13 @@
+{
+    "caption": "BRONZE-RING-CAPTION",
+    "description": "BRONZE-RING-DESCRIPTION",
+    "name": "bronze-ring",
+    "icon": "icon/item/bronze-ring",
+    "health": 100,
+    "texture": "items/bronze-ring",
+    "level": 1,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "buy-value": 500,
+    "sell-value": 500
+}

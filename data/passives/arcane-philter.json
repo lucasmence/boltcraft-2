@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "arcane-philter",
+    "caption": "ARCANE-PHILTER-CAPTION",
+    "description": "ARCANE-PHILTER-DESCRIPTION",
+    "icon": "icon/passive/arcane-philter",
+    "buy-value": 3500,
+    "level": 5,
+    "cooldown": 0.00,
+    "buff": [{"value" : "sub/arcane-philter"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": true,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    },
+    "trigger-value":
+    [
+        {"field": "energy-restore-instant", "value": 0.20}
+    ]
+}

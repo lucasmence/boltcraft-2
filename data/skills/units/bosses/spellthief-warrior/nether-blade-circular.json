@@ -1,0 +1,53 @@
+{
+    "type": "linear",
+    "name": "nether-blade-circular",
+    "caption": "NETHER-BLADE-CIRCULAR-CAPTION",
+    "description": "NETHER-BLADE-CIRCULAR-DESCRIPTION",
+    "icon": "icon/skill/nether-blade-circular",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "trigger-ability-on-cast": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack-sword",
+    "buff": 
+    [
+        {"value": "debuff/airborne"}
+    ],
+    "abilities": 
+    [
+        {"value": "mobility/charge-nether-blade"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0.10,
+        "critical-chance": 5,
+        "scale": 1.75,
+        "range": 360,
+        "speed": 2000,
+        "radius": 65,
+        "radius-max": 65,
+        "movement-type": "circle",
+        "circular-lock-unit": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "texture": "missile/nether-blade",
+        "sound-name-damage": "special-effects/splash",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.68,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

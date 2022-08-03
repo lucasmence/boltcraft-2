@@ -1,0 +1,53 @@
+{
+    "type": "cone-damage",
+    "name": "acid-burst",
+    "caption": "ACID-BURST-CAPTION",
+    "description": "ACID-BURST-DESCRIPTION",
+    "icon": "icon/skill/acid-burst",
+    "buy-value": 700,
+    "level": 2,
+    "energy-cost": 50,
+    "missiles": 6,
+    "angle": 2,
+    "depth": 600,
+    "cooldown": 4.50,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "damage-once": true,
+    "buff": 
+    [
+        {"value": "debuff/damage-acid"}
+    ],
+    "sound-name": "",
+    "animation": "attack",
+    "missile":
+    {
+        "damage": 31,
+        "damage-type": 2,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 1200,
+        "speed": 800,
+        "scale": 1,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": false,
+        "bounce-wall-limit": 0,
+        "texture": "missile/poison",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.03,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 2.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

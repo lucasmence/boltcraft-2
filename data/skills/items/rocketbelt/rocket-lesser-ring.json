@@ -1,0 +1,54 @@
+{
+    "type": "cone-damage",
+    "name": "rocket",
+    "caption": "HOWL-OF-TERROR-CAPTION",
+    "description": "HOWL-OF-TERROR-DESCRIPTION",
+    "icon": "icon/skill/howl-of-terror",
+    "buy-value": 1000,
+    "level": 3,
+    "energy-cost": 0,
+    "missiles": 5,
+    "angle": 36,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/rocket",
+    "animation": "attack",
+    "missile":
+    {
+        
+        "damage": 6,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 1600,
+        "speed": 800,
+        "scale": 1.00,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "homing": true,
+        "homing-range-check": 2000.0,
+        "motion-trail": false,
+        "homing-delay": 0.10,
+        "homing-angle-speed": 4.20,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "texture": "missile/missile",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.02,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

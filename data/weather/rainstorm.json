@@ -1,0 +1,16 @@
+{
+    "shape": "rectangle",
+    "direction": {"x": 0.0, "y": 1.0},
+    "start-point": {"x": 1.0, "y": 0.0},
+    "color": {"red": 150, "green": 150, "blue": 255, "alpha": 150},
+    "size": {"x": {"min": 1.0, "max": 2.0}, "y": {"min": 8.0, "max": 12.0}},
+    "frequency": 80,
+    "speed": 1400.0,
+    "variation": {"x": 0.0, "y": 10.0},
+    "sound": "weather/rain",
+    "volume": 90.0,
+    "effects": 
+    [
+        {"type": "flash", "color": {"red": 155, "green": 155, "blue": 255, "alpha": 255}, "sound": "weather/thunder", "cooldown": 10.00, "duration": 0.10}
+    ]
+}

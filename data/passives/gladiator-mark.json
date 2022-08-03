@@ -1,0 +1,33 @@
+{
+    "type": "ability-cast",
+    "name": "gladiator-mark",
+    "caption": "GLADIATOR-MARK-CAPTION",
+    "description": "GLADIATOR-MARK-DESCRIPTION",
+    "icon": "icon/passive/gladiator-mark",
+    "buy-value": 2700,
+    "level": 4,
+    "cooldown": 0.00,
+    "buff": 
+    [
+        {"value" : "buff/heal-passive"},
+        {"value" : "sub/gladiator-mark"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "range-check-enemy": 200,
+    
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    },
+    "trigger-value":
+    [
+        {"field": "damage-instant", "value": 0.05}
+    ]
+}

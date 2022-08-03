@@ -1,0 +1,22 @@
+{
+    "type": "ability-cast",
+    "name": "deceit",
+    "caption": "DECEIT-CAPTION",
+    "description": "DECEIT-DESCRIPTION",
+    "icon": "icon/passive/deceit",
+    "level": 2,
+    "buy-value": 715,
+    "cooldown": 20.00,
+    "buff": [{"value" : "buff/invisibility-deceit"}],
+    "abilities": [{"value" : "summon/deceit"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "type": "cone-damage",
+    "name": "howl-of-terror",
+    "caption": "HOWL-OF-TERROR-CAPTION",
+    "description": "HOWL-OF-TERROR-DESCRIPTION",
+    "icon": "icon/skill/howl-of-terror",
+    "buy-value": 1000,
+    "level": 3,
+    "energy-cost": 0,
+    "missiles": 6,
+    "angle": 60,
+    "depth": 600,
+    "cooldown": 10.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "damage-once": true,
+    "cast-point": true,
+    "sfx-casting" : "cast/lightning-beam",
+    "sound-name": "special-effects/banish",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/neutral/ace/leash-conduit"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 3000,
+        "speed": 600,
+		"scale": 0.75,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "motion-trail": true,
+        "homing-delay": 1.50,
+        "homing": true,
+        "homing-range-check": 5000.0,
+        "homing-angle-speed": 3.20,
+        "texture": "missile/conduit",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.0,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

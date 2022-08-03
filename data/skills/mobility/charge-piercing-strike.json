@@ -1,0 +1,22 @@
+{
+    "type": "dash",
+    "name": "charge",
+    "caption": "CHARGE-ACTIVE-CAPTION",
+    "description": "CHARGE-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/charge-active",
+    "distance": 70,
+    "speed": 700,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "allow-collide": false,
+    "auto-forward": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "motion-trail": true
+}

@@ -1,0 +1,14 @@
+{
+    "caption": "SAPPHIRE-CAPTION",
+    "description": "SAPPHIRE-DESCRIPTION",
+    "name": "sapphire",
+    "icon": "icon/item/sapphire",
+    "texture": "items/sapphire",
+    "level": 3,
+    "buy-value": 400,
+    "sell-value": 400,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "energy": 40,
+    "energy-regeneration": 0.40
+}

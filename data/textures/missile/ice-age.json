@@ -1,0 +1,50 @@
+{
+    "texturename" : "missiles/ice-age",
+    "motion-trail-frequency": 0.03,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 22,
+            "sprite-direction-height" : 10, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "center-position-x" : 11,
+            "center-position-y" : 5,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.0,
+            "loop" : true,
+            "name" : "stand"   
+        },
+
+        {
+            "sfx": "particles/snowflake-burst",
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 10,
+            "sprite-direction-width" : 22,
+            "sprite-direction-height" : 10, 
+            "sprite-limit" : 66,
+            "sprite-range" : 22,
+            "center-position-x" : 11,
+            "center-position-y" : 5,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.12,
+            "loop" : false,
+            "name" : "particle",
+            "frequency": 5.0
+        }
+    ]
+}

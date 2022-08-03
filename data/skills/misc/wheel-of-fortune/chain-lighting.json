@@ -1,0 +1,58 @@
+{
+    "type": "linear",
+    "name": "chain-lighting",
+    "caption": "CHAIN-LIGHTING-CAPTION",
+    "description": "CHAIN-LIGHTING-DESCRIPTION",
+    "icon": "icon/skill/chain-lighting",
+    "level": 3,
+    "buy-value": 950,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sfx-casting" : "cast/storm-spell",
+    "sound-name": "special-effects/shock",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "debuff/armor-break-chain-lighting"}
+    ],
+    "missile":
+    {
+        "type": "beam",
+        "damage": 120,
+        "bounce": true,
+        "bounce-reduction-percent": 15,
+        "bounce-reduction-max": 25,
+        "bounce-targets": 5,
+        "bounce-range": 400,
+        "bounce-single-target-energy-reduction": 0,
+        "return-to-caster": false,
+        "return-lifesteal-damage-dealt": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 550,
+        "speed": 1200,
+        "single-target": false,
+        "wave": false,
+        "center": true,
+        "homing": true,
+        "homing-range-check": 192.0,
+        "scale": 0.40,
+        "duration-beam": 0.50,
+        "sound-name-damage": "special-effects/zap-3",
+        "texture": "missile/lighting-web-blue",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.12,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

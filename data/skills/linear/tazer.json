@@ -1,0 +1,50 @@
+{
+    "type": "linear",
+    "name": "tazer",
+    "caption": "TAZER-CAPTION",
+    "description": "TAZER-DESCRIPTION",
+    "icon": "icon/skill/tazer",
+    "level": 1,
+    "buy-value": 600,
+    "energy-cost": 40,
+    "cooldown": 4.00,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sfx-casting" : "cast/sun-spell",
+    "sound-name": "special-effects/shock",
+    "animation": "attack",
+    "passives":
+    [
+        {"value": "abilities/tazer"}
+    ],
+    "missile":
+    {
+        "type": "beam",
+        "damage": 46,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 100,
+        "range": 350,
+        "speed": 750,
+        "single-target": false,
+        "wave": false,
+        "center": true,
+        "homing": true,
+        "homing-range-check": 192.0,
+        "scale": 0.30,
+        "duration-beam": 0.30,
+        "sound-name-damage": "special-effects/zap-3",
+        "texture": "missile/lighting-web-golden",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.086,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.20,
+                "scale": 0.0
+            }
+        ]
+    }
+}

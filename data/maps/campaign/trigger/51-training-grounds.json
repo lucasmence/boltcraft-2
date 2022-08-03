@@ -1,0 +1,344 @@
+{
+    "trigger":
+    [
+        {   
+            "events":
+            [
+                {"event": "initialization"}
+            ], 
+            "then": 
+            [ 
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-1"}, {"value" : "hide"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-2"}, {"value" : "hide"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-3"}, {"value" : "hide"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-4"}, {"value" : "hide"}]},
+                {"action" : "portal-enable", "integers": [{"value" : 50}], "booleans": [{"value" : false}]},
+                {"action" : "set-global-variable", "strings": [{"value": "00-ladder"}], "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "camera-move-unit", "unitName": "ace-1", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "BEGIN-0"}]},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "BEGIN-1"}]},
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "remove-skill-all", "strings": [{"value" : "hero"}]},
+                {"action" : "remove-passive-all", "strings": [{"value" : "hero"}]},
+                {"action" : "unit-edit-status", "strings": [{"value" : "hero"}, {"value" : "health-regeneration"}, {"value" : "energy-regeneration"}, {"value" : "energy-regeneration-per-level"}, {"value" : "health-regeneration-per-level"}, {"value" : "energy"}], "floats": [{"value": 0.0}, {"value": 0.00}, {"value": 0.00}, {"value": 0.00}, {"value": 0.00}], "booleans": [{"value": false}, {"value": false}]}
+                
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 200, "unitName": "ace-1"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "camera-move-unit", "unitName": "ace-1", "floats": [{"value" : 0.5}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "ENCOUNTER"}]},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "COMBAT-0"}]},
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "add-sfx", "strings": [{"value": "particles/dissipate-large"}], "integers": [{"value": 11}], "booleans": [{"value" : true}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 12}, {"value": 1}], "strings": [{"value" : "characters/tutorial/dummy-tutorial"}, {"value": "enemy"}, {"value": "dummy-1"}], "booleans": [{"value": false}]}, 
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "COMBAT-1"}]},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "unit-pause", "floats": [{"value" : 60.0}], "strings": [{"value" : "hero"}]},
+                {"action" : "system-sleep", "floatValue": 0.5},   
+                {"action" : "unit-move-unit", "strings": [{"value" : "ace-1"}, {"value": "dummy-1"}]},
+                {"action" : "system-sleep", "floatValue": 7.0},
+                {"action" : "unit-move-region", "strings": [{"value" : "ace-1"}], "integers": [{"value": 10}]},
+                {"action" : "system-sleep", "floatValue": 3.0},
+                {"action" : "add-sfx", "strings": [{"value": "particles/dissipate-large"}], "integers": [{"value": 11}], "booleans": [{"value" : true}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 12}, {"value": 1}], "strings": [{"value" : "characters/tutorial/dummy-tutorial"}, {"value": "enemy"}, {"value": "dummy-2"}], "booleans": [{"value": false}]}, 
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "COMBAT-2"}]},
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-combat-0"}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 0.5}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "unit-unpause", "strings": [{"value" : "hero"}]},  
+                {"action" : "call-event"},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-1"}, {"value" : "interface/tutorial/hint-1"}]},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-1B"}, {"value" : "interface/tutorial/mouse-left-click"}]},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-2"}, {"value" : "interface/tutorial/hint-2"}]}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "call-event"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "tutorial-combat-0"}]},
+                {"condition": "unit-check-type", "strings": [{"value": "warlock.json"}, {"value": "hero"}]}
+            ],
+            "then": 
+            [
+                {"action" : "add-skill", "strings": [{"value" : "hero"}, {"value": "tutorial/magic-missile"}], "integers": [{"value": 0}]},
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-combat-1"}]} 
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "call-event"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "tutorial-combat-0"}]},
+                {"condition": "unit-check-type", "strings": [{"value": "battlemage.json"}, {"value": "hero"}]}
+            ],
+            "then": 
+            [
+                {"action" : "add-skill", "strings": [{"value" : "hero"}, {"value": "tutorial/nether-blade"}], "integers": [{"value": 0}]},
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-combat-1"}]} 
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "call-event"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "tutorial-combat-0"}]},
+                {"condition": "unit-check-type", "strings": [{"value": "marksman.json"}, {"value": "hero"}]}
+            ],
+            "then": 
+            [
+                {"action" : "add-skill", "strings": [{"value" : "hero"}, {"value": "tutorial/arcane-shot"}], "integers": [{"value": 0}]},
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-combat-1"}]} 
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "dummy-2"}
+                
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-combat-2"}]},
+                {"action" : "camera-shake", "floats": [{"value" : 2.0}]},
+                {"action" : "unit-edit-status", "strings": [{"value" : "hero"}, {"value" : "health"}], "floats": [{"value": 10.0}], "booleans": [{"value": false}, {"value": false}]}, 
+                {"action" : "system-sleep", "floatValue": 3.00}, 
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "COMBAT-3"}]},       
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "COMBAT-4"}]},    
+                {"action" : "add-skill", "strings": [{"value" : "hero"}, {"value": "misc/rest"}], "integers": [{"value": 6}]},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-3"}, {"value" : "interface/tutorial/hint-3"}]}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "unit-cast-ability"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "tutorial-combat-2"}]},
+                {"condition": "unit-check-target", "strings": [{"value": "hero"}]},
+                {"condition": "unit-check-target-ability-hotkey", "integers": [{"value": 6}]}  
+            ],
+            "then": 
+            [
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-skill-0"}]},  
+                {"action" : "system-sleep", "floatValue": 5.00},      
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "SKILL-1"}]},
+                {"action" : "system-sleep", "floatValue": 2.00},
+                {"action" : "unit-move-region", "strings": [{"value" : "ace-1"}], "integers": [{"value": 13}]}     
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 200, "unitName": "ace-1"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "game-event-check", "integerValue": 1},
+                {"condition": "get-game-context", "strings": [{"value": "tutorial-skill-0"}]},
+                {"condition": "region-check-unit", "strings": [{"value": "ace-1"}], "integers": [{"value": 13}]}
+            ],
+            "then": 
+            [  
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-skill-1"}]},  
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 0.50},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "SKILL-2"}]},
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "camera-move-prop", "strings": [{"value" : "lever"}], "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.50},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "SKILL-2B"}]},
+                {"action" : "system-sleep", "floatValue": 2.00},
+                {"action" : "camera-move-prop", "strings": [{"value" : "fence-1"}], "floats": [{"value" : 1.5}]},
+                {"action" : "system-sleep", "floatValue": 2.00},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "SKILL-3"}]},
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "unit-edit-status", "strings": [{"value" : "hero"}, {"value" : "health"}, {"value" : "energy"}], "floats": [{"value": 9999.00}, {"value": 0.00}], "booleans": [{"value": false}, {"value": false}]},
+                {"action" : "disable-skill", "strings": [{"value" : "hero"}, {"value": "misc/rest"}]},
+                {"action" : "add-skill", "strings": [{"value": "tutorial/bounce"}], "booleans": [{"value": true}]},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-4"}, {"value" : "interface/tutorial/hint-4"}]},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-5"}, {"value" : "interface/tutorial/hint-5"}]},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-6"}, {"value" : "interface/tutorial/hint-6"}]},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-6B"}, {"value" : "interface/tutorial/mouse-right-click"}]}       
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 20, "unitName" : "hero"}
+            ],
+            "then": 
+            [  
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-skill-2"}]},  
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "prop-play-animation", "strings": [{"value" : "lever"}, {"value" : "open"}]},
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "camera-move-prop", "strings": [{"value" : "log-1"}], "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "play-sound", "strings": [{"value" : "special-effects/earth-1"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-1"}, {"value" : "birth"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-2"}, {"value" : "birth"}]},
+                {"action" : "wall-remove", "integers": [{"value" : 21}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-1"}, {"value" : "stand"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-2"}, {"value" : "stand"}]},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "unit-teleport-region", "strings": [{"value" : "ace-1"}], "integers": [{"value": 14}]}   
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 300, "unitName": "ace-1"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "game-event-check", "integerValue": 1},
+                {"condition": "get-game-context", "strings": [{"value": "tutorial-skill-2"}]}
+            ],
+            "then": 
+            [  
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-merchant-1"}]},  
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 0.50},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "MERCHANT-1"}]},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "MERCHANT-2"}]},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "MERCHANT-3"}]},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "MERCHANT-4"}]},
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "unit-pause", "floats": [{"value" : 4.0}], "strings": [{"value" : "hero"}]},
+                {"action" : "unit-move-region", "strings": [{"value" : "ace-1"}], "integers": [{"value": 16}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 15}, {"value": 1}], "strings": [{"value" : "characters/tutorial/ace-dummy"}, {"value": "enemy"}, {"value": "dummy-3"}], "booleans": [{"value": false}]},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "system-sleep", "floatValue": 4.00},
+                {"action" : "unit-remove", "strings": [{"value": "ace-1"}]},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-7"}, {"value" : "interface/tutorial/hint-7"}]},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-8"}, {"value" : "interface/tutorial/hint-8"}]},
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-12"}, {"value" : "interface/tutorial/hint-12"}]} 
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 17, "unitName" : "hero"}
+            ],
+            "then": 
+            [  
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-9"}, {"value" : "interface/tutorial/hint-9"}]},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-10"}, {"value" : "interface/tutorial/hint-10"}]},  
+                {"action" : "system-sleep", "floatValue": 0.05},
+                {"action" : "text-messagebox", "strings": [{"value": "interface/icon-info"}, {"value" : "MAIN-MENU"}, {"value" : "HINT-CAPTION"}, {"value" : "HUD"}, {"value" : "HINT-11"}, {"value" : "interface/tutorial/hint-11"}]}        
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "dummy-3"}
+                
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [
+                {"action" : "set-global-variable", "strings": [{"value": "tutorial"}], "booleans": [{"value": true}]},
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-final"}]},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "game-event-change", "integerValue": 3, "booleans": [{"value": true}]},
+                {"action" : "camera-move-prop", "strings": [{"value" : "log-2"}], "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "play-sound", "strings": [{"value" : "special-effects/earth-1"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-3"}, {"value" : "birth"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-4"}, {"value" : "birth"}]},
+                {"action" : "wall-remove", "integers": [{"value" : 22}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-3"}, {"value" : "stand"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "bridge-4"}, {"value" : "stand"}]},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "END"}]},
+                {"action" : "portal-enable", "integers": [{"value" : 50}], "booleans": [{"value" : true}]},
+                {"action" : "remove-skill-all", "strings": [{"value" : "hero"}]},
+                {"action" : "remove-passive-all", "strings": [{"value" : "hero"}]},
+                {"action" : "item-remove", "strings": [{"value" : "bottomless-energy-potion"}]},
+                {"action" : "merchant-remove-all"},
+                {"action" : "set-gold-all-players", "integerValue": 0},
+                {"action" : "clear-storage"},
+                {"action" : "unit-edit-status", "strings": [{"value" : "hero"}, {"value" : "energy"}], "floats": [{"value": 9999.00}], "booleans": [{"value": false}, {"value": false}]}
+                   
+            ]
+        }
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ]
+}

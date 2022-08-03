@@ -1,0 +1,31 @@
+{
+    "type": "spell-steal",
+    "name": "spell-steal",
+    "caption": "SPELL-STEAL-CAPTION",
+    "description": "SPELL-STEAL-DESCRIPTION",
+    "icon": "icon/skill/spell-steal",
+    "level": 4,
+    "buy-value": 1350,
+    "range": 600,
+    "energy-cost": 0,
+    "cooldown": 0.5,
+    "cast-time": 0.0,
+    "duration": 5.0,
+    "original-scale": 1.00,
+    "delay": 0.50,
+    "limit-cast": 2,
+    "minimum-energy": 1.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "target-projectile": true,
+    "sound-name": "special-effects/lighting-spell",
+    "animation": "attack",
+    "missile":
+    {
+        "speed": 1200,
+        "scale": 1.00,
+        "auto-rotate": false,
+        "motion-trail": true,
+        "texture": ""
+    }
+}

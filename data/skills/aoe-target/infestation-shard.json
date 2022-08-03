@@ -1,0 +1,19 @@
+{
+    "type": "aoe-target",
+    "name": "infestation-shard",
+    "caption": "INFESTATION-CAPTION",
+    "description": "INFESTATION-DESCRIPTION",
+    "icon": "icon/skill/infestation",
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "range": 9999,
+    "area": 125,
+    "target-ally": false,
+    "target-self": false,
+    "target-enemy": true,
+    "missile": "linear/infestation-shard",
+    "animation": "attack"
+    
+}

@@ -1,0 +1,38 @@
+{
+    "type": "load-ability",
+    "name": "barrage",
+    "caption": "BARRAGE-CAPTION",
+    "description": "BARRAGE-DESCRIPTION",
+    "icon": "icon/skill/barrage",
+    "level": 3,
+    "buy-value": 900,
+    "energy-cost": 50,
+    "cooldown": 2.00,
+    "cast-time": 0.00,
+    "load-time": 2.40,
+    "reset-attribute-time": 0.25,
+    "duration": 2.40,
+    "ability-cast-loop": 0.08,
+    "stop-movement": false,
+    "key-pressing": false,
+    "silence": true,
+    "stop-movement-final": false,
+    "auto-angle": true,
+    "angle-locked": true,
+    "animation": "attack",
+    "attribute-load": "",
+    "sound-name": "special-effects/flame-burst",
+    "buff": [{"value": "debuff/slow-barrage-caster"}],
+    "abilities": [{"value": "aoe/barrage"}],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.0014},
+                {"key": "load-time", "coefficient": 0.0014}
+            ]
+        }
+    ]
+}

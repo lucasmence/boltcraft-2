@@ -1,0 +1,25 @@
+{
+    "caption": "SWORD-OF-POWER-CAPTION",
+    "description": "SWORD-OF-POWER-DESCRIPTION",
+    "name": "sword-of-power",
+    "icon": "icon/item/sword-of-power",
+    "texture": "items/sword-of-power",
+    "level": 5,
+    "buy-value": 7800,
+    "sell-value": 7800,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "health": 150,
+    "energy": 100,
+    "passives":
+    [
+        {"value": "items/sword-of-power"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 200
+        }
+    ]
+}

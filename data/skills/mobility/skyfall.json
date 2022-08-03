@@ -1,0 +1,19 @@
+{
+    "type": "skyfall",
+    "name": "skyfall",
+    "caption": "SKYFALL-CAPTION",
+    "description": "SKYFALL-DESCRIPTION",
+    "icon": "icon/skill/skyfall",
+    "distance": 500,
+    "delay": 0.10,
+    "air-time": 0.50,
+    "energy-cost": 4,
+    "cooldown": 5,
+    "cast-time": 0.00,
+    "scale": 1.00,
+    "special-effect-texture-begin": "special-effect/pursuit",
+    "special-effect-texture-air-time": "special-effect/soldier-skyfall",
+    "sound-name-begin": "special-effects/sweep-kick",
+    "animation": "",
+    "abilities": [{"value": "aoe/skyfall"}]
+}

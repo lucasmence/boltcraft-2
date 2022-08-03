@@ -1,0 +1,35 @@
+{
+    "caption": "METALWRECKER-CAPTION",
+    "name": "metalwrecker",
+    "intelligence": "metalwrecker",
+    "icon": "",
+    "health": 1400,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 15,
+    "armor-magical": 15,
+    "movement-speed": 190,
+    "texture": "unit/metalwrecker",
+    "abilities":
+    [
+        {"value": "units/enemies/metalwrecker/wrecking-ball"}
+    ],
+    "passives":
+    [
+        {"value": "units/enemies/metalwrecker/berserk"},
+        {"value": "units/enemies/metalwrecker/bash"}
+    ],
+    "level": 6,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "texturename" : "cast/sniper",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 55,
+            "sprite-direction-height" : 24, 
+            "sprite-limit" : 55,
+            "sprite-range" : 55,
+            "center-position-x" : 27,
+            "center-position-y" : 12,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : true,
+            "speed" : 0.30,
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}

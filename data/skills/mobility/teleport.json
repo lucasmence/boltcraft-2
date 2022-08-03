@@ -1,0 +1,15 @@
+{
+    "type": "teleport",
+    "name": "teleport",
+    "caption": "TELEPORT-CAPTION",
+    "description": "TELEPORT-DESCRIPTION",
+    "icon": "icon/skill/charge",
+    "distance": 99999,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": ""
+}

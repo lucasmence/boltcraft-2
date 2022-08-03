@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-03-freezer",
+    "models":
+    [
+        {"value": "unit/npc-fernanda"}
+    ],
+    "gold": {"minimum": 1400, "maximum": 2800},
+    "stock": {"minimum": 5, "maximum": 10},
+    "list": "list-03-freezer"
+    
+}

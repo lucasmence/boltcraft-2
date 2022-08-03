@@ -1,0 +1,68 @@
+{
+    "texturename" : "missiles/arrow",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 45,
+            "sprite-direction-height" : 8, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "center-position-x" : 22,
+            "center-position-y" : 4,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.00,
+            "loop" : false,
+            "name" : "stand"   
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 8,
+            "sprite-direction-width" : 45,
+            "sprite-direction-height" : 8, 
+            "sprite-limit" : 135,
+            "sprite-range" : 45,
+            "center-position-x" : 22,
+            "center-position-y" : 4,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.08,
+            "loop" : false,
+            "name" : "particle",
+            "frequency": 10.0        
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 16,
+            "sprite-direction-width" : 15,
+            "sprite-direction-height" : 15, 
+            "sprite-limit" : 60,
+            "sprite-range" : 15,
+            "center-position-x" : 8,
+            "center-position-y" : 8,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.05,
+            "loop" : false,
+            "name" : "death"
+        }
+    ]
+}

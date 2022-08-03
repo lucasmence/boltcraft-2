@@ -1,0 +1,15 @@
+{
+    "type": "charged",
+    "name": "magic-missile",
+    "caption": "MAGIC-MISSILE-CAPTION",
+    "description": "MAGIC-MISSILE-DESCRIPTION",
+    "icon": "icon/skill/magic-missile",
+    "energy-cost": 0,
+    "expiration": 0.50,
+    "cooldown": 0.75,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 3,
+    "ability": "tutorial/magic-missile-active",
+    "animation": "attack"
+}

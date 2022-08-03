@@ -1,0 +1,17 @@
+{
+    "caption": "BISHOP-EYE-CAPTION",
+    "description": "BISHOP-EYE-DESCRIPTION",
+    "name": "bishop-eye",
+    "icon": "icon/item/bishop-eye",
+    "health": 100,
+    "texture": "items/bishop-eye",
+    "level": 3,
+    "buy-value": 1600,
+    "sell-value": 1600,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/bishop-eye"}
+    ]
+}

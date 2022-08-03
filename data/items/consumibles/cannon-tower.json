@@ -1,0 +1,15 @@
+{
+    "caption": "CANNON-TOWER-CAPTION",
+    "description": "CANNON-TOWER-DESCRIPTION",
+    "name": "cannon-tower",
+    "icon": "icon/item/cannon-tower",
+    "ability": "items/cannon-tower/cannon-tower",
+    "texture": "items/box",
+    "level": 0,
+    "buy-value": 450,
+    "sell-value": 450,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "consumible": true,
+    "save-allowed": false
+}

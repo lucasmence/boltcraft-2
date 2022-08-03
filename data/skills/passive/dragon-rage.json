@@ -1,0 +1,22 @@
+{
+    "type": "passive",
+    "name": "dragon-rage",
+    "caption": "DRAGON-RAGE-CAPTION",
+    "description": "DRAGON-RAGE-DESCRIPTION",
+    "icon": "icon/skill/dragon-rage",
+    "level": 3,
+    "buy-value": 800,
+    "energy-cost": 50,
+    "cooldown": 12.00,
+    "cast-time": 0.05,
+    "duration": 6.00,
+    "stop-movement": true,
+    "hud-passive-after": true,
+    "sound-name": "special-effects/fire-4",
+    "animation": "roar",
+    "passives":
+    [
+        {"value": "abilities/dragon-rage-heal"},
+        {"value": "abilities/dragon-rage-damage"}
+    ]
+}

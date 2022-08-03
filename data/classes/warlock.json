@@ -1,0 +1,47 @@
+{
+    "classes":
+    [
+        {
+            "icon": "icon/passive/shadowcaster",
+            "classname": "SHADOWCASTER",
+            "abilities":
+            [
+                {"value": "charged/magic-missile"},
+                {"value": "beam/shadow-beam"},
+                {"value": "aoe/shade"}
+            ],
+            "passives":
+            [
+                {"value": "consume-soul-shadowcaster"}
+            ]
+        },
+        {
+            "icon": "icon/passive/pyromancer",
+            "classname": "PYROMANCER",
+            "abilities":
+            [
+                {"value": "charged/firebolt"},
+                {"value": "linear/flamestream"},
+                {"value": "aoe/meteorfall"}
+            ],
+            "passives":
+            [
+                {"value": "consume-soul-pyromancer"}
+            ]
+        },
+        {
+            "icon": "icon/passive/frostlord",
+            "classname": "FROSTLORD",
+            "abilities":
+            [
+                {"value": "charged/snowball"},
+                {"value": "linear/ice-shard"},
+                {"value": "aoe/ice-spike"}
+            ],
+            "passives":
+            [
+                {"value": "consume-soul-frostlord"}
+            ]
+        }
+    ]
+}

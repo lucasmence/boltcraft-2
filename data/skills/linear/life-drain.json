@@ -1,0 +1,47 @@
+{
+    "type": "linear",
+    "name": "life-drain",
+    "caption": "LIFE-DRAIN-CAPTION",
+    "description": "LIFE-DRAIN-DESCRIPTION",
+    "icon": "icon/skill/life-drain",
+    "level": 3,
+    "buy-value": 975,
+    "energy-cost": 75,
+    "cooldown": 12.00,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sfx-casting" : "cast/poison-spell",
+    "sound-name": "special-effects/laser",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "debuff/damage-life-drain"}
+    ],
+    "missile":
+    {
+        "type": "beam",
+        "damage": 0,
+        "bounce": false,
+        "bounce-reduction-percent": 0,
+        "bounce-reduction-max": 0,
+        "bounce-targets": 0,
+        "bounce-range": 0,
+        "bounce-single-target-energy-reduction": 0,
+        "return-to-caster": false,
+        "return-lifesteal-damage-dealt": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 400,
+        "speed": 700,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "homing": true,
+        "homing-range-check": 96.0,
+        "scale": 0.40,
+        "duration-beam": 0.15,
+        "texture": "missile/lighting-web-green",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}]
+    }
+}

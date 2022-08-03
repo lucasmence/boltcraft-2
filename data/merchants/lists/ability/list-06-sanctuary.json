@@ -1,0 +1,31 @@
+{
+    "type": "ability",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "load-ability/barrier", "minimum": 1, "maximum": 1},
+                {"value": "linear/eyebeam", "minimum": 1, "maximum": 1},
+                {"value": "aoe/war-stomp", "minimum": 1, "maximum": 1},
+                {"value": "multicast/curse-of-the-swamp", "minimum": 1, "maximum": 1},
+                {"value": "aoe/starfall", "minimum": 1, "maximum": 1},
+                {"value": "buff/divine-shield", "minimum": 1, "maximum": 1},
+                {"value": "cone/earthquake", "minimum": 1, "maximum": 1},
+                {"value": "summon/summon-legion", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/thunderstorm", "minimum": 1, "maximum": 1},
+                {"value": "buff/dragon-aspect", "minimum": 1, "maximum": 1},
+                {"value": "linear/weakness-ray", "minimum": 1, "maximum": 1},
+                {"value": "cone/ice-age", "minimum": 1, "maximum": 1},
+                {"value": "cone/wildfire", "minimum": 1, "maximum": 1},
+                {"value": "mobility/wild-charge", "minimum": 1, "maximum": 1},
+                {"value": "linear/reflect", "minimum": 1, "maximum": 1},
+                {"value": "aoe/sniper", "minimum": 1, "maximum": 1},
+                {"value": "mobility/glide", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/sunbeam", "minimum": 1, "maximum": 1},
+                {"value": "charged/greater-magic-missile", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

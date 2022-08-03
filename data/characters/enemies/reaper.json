@@ -1,0 +1,36 @@
+{
+    "caption": "REAPER-CAPTION",
+    "name": "reaper",
+    "intelligence": "reaper",
+    "icon": "",
+    "health": 5000,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 50,
+    "movement-speed": 320,
+    "terrain-immune": true,
+    "ethereal": true,
+    "texture": "unit/reaper",
+    "abilities":
+    [
+        {"value": "units/enemies/reaper/scythestorm"},
+        {"value": "units/enemies/reaper/dash"},
+        {"value": "units/enemies/reaper/scythewave"},
+        {"value": "units/enemies/reaper/scythe-ring"}
+    ],
+    "level": 12,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

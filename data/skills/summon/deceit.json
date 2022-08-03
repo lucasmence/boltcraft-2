@@ -1,0 +1,48 @@
+{
+    "type": "summon",
+    "name": "deceit-decoy",
+    "caption": "DECOY-CAPTION",
+    "description": "DECOY-DESCRIPTION",
+    "icon": "icon/skill/decoy",
+    "unit": "",
+    "level": 1,
+    "buy-value": 0,
+    "duration": 2.00,
+    "range": 50,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": true,
+    "special-effect-texture": "special-effect/blink",
+    "sfx-death": "special-effect/blink",
+    "scale": 2,
+    "sound-name": "",
+    "animation": "",
+    "follower": false,
+    "give-rewards": false,
+    "decoy": true,
+    "decoy-copy-abilities": true,
+    "apply-passives": false,
+    "limit": 0,
+    "total": 1,
+    "distance-spawn": 0.0,
+    "attribute-percent": 0.00,
+    "damage-percent": 0.00,
+    "armor-reduction": 0.0,
+    "energy-cost-limit": 1.0,
+    "buff":
+    [
+        {"value": "buff/mark-decoy"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.0012}
+            ]
+        }
+    ]
+}

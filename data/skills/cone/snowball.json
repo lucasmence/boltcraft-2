@@ -1,0 +1,53 @@
+{
+    "type": "cone-damage",
+    "name": "snowball",
+    "caption": "SNOWBALL-CAPTION",
+    "description": "SNOWBALL-DESCRIPTION",
+    "icon": "icon/skill/snowball",
+    "level": 1,
+    "buy-value": 500,
+    "energy-cost": 0,
+    "missiles": 3,
+    "angle": 8.0,
+    "depth": 600,
+    "cooldown": 0.25,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "bow-attack",
+    "damage-type": 1,
+    "buff": 
+    [
+        {"value": "debuff/knockback-snowball"},
+        {"value": "buff/energy-restore-snowball"}
+    ],
+    "missile":
+    {
+        "death-effect": true,
+        "damage": 14,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 325,
+        "speed": 1200,
+        "scale": 1,
+        "damage-reduction": 0.50,
+        "auto-rotate": true,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/snowball",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.019,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

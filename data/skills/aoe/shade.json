@@ -1,0 +1,45 @@
+{
+    "type": "aoe-damage",
+    "name": "shade",
+    "caption": "SHADE-CAPTION",
+    "description": "SHADE-DESCRIPTION",
+    "icon": "icon/skill/shade",
+    "level": 2,
+    "buy-value": 700,
+    "scale": 1.00,
+    "area": 128,
+    "range": 225,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 25,
+    "cooldown": 0.75,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "mark-only": true,
+    "delay": 0.10,
+    "special-effect-texture": "",
+    "special-effect-texture-delay": "",
+    "delay-circle-model-size": [{"x": 32.0}, {"y": 0.0}],
+    "rgba-delay-circle-model": [{"red": 150}, {"green": 100}, {"blue": 150}, {"alpha": 80}],
+    "sound-name": "",
+    "sound-name-delay": "",
+    "animation": "attack",
+    "passives":
+    [
+        {"value": "abilities/shade"}
+    ],
+    "abilities": 
+    [
+        {"value": "mobility/shade"},
+        {"value": "cone/shade-damage"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "shade"},
+        {"value": "shade-damage"}
+    ]
+}

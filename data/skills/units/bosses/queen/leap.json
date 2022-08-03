@@ -1,0 +1,36 @@
+{
+    "type": "dash",
+    "name": "leap",
+    "caption": "LEAP-CAPTION",
+    "description": "LEAP-DESCRIPTION",
+    "icon": "icon/skill/bounce",
+    "level": 1,
+    "buy-value": 0,
+    "distance": 420,
+    "speed": 800,
+    "damage": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 8.00,
+    "cooldown-reduction": 0,
+    "cast-time": 1.00,
+    "cast-time-show": true,
+    "wall-collide": false,
+    "motion-trail": false,
+    "allow-collide": false,
+    "use-ability-on-cast": false,
+    "only-buffs-on-cast": true,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "special-effect-end-texture": "particles/dust",
+    "buff": 
+    [
+        {"value": "units/bosses/queen/airborne-leap"}
+    ],
+    "sound-name": "special-effects/jump",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "units/bosses/queen/leap-damage"}
+    ]
+}

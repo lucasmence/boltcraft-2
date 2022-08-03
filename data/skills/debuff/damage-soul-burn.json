@@ -1,0 +1,41 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "soul-burn",
+    "caption": "SOUL-BURN-CAPTION",
+    "description": "SOUL-BURN-DESCRIPTION",
+    "icon": "icon/skill/soul-burn",
+    "caption-status": "SOUL-BURN-CAPTION",
+    "description-status": "BURN-DESCRIPTION",
+    "duration": 3.00,
+    "damage": 6,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": true,
+    "target-enemy": true,
+    "target-self": true,
+    "special-effect-texture": "special-effect/soul-burn",
+    "sound-name": "",
+    "animation": "",
+    "position": "ground",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.01}
+            ]
+        }
+    ]
+}

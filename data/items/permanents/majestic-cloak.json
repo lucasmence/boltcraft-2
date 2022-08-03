@@ -1,0 +1,18 @@
+{
+    "caption": "MAJESTIC-CLOAK-CAPTION",
+    "description": "MAJESTIC-CLOAK-DESCRIPTION",
+    "name": "majestic-cloak",
+    "icon": "icon/item/majestic-cloak",
+    "texture": "items/majestic-cloak",
+    "level": 4,
+    "buy-value": 4800,
+    "sell-value": 4800,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "energy": 150,
+    "energy-regeneration": 0.75,
+    "passives":
+    [
+        {"value": "items/majestic-cloak"}
+    ]
+}

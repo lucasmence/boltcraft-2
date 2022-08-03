@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "rocketbelt",
+    "caption": "ROCKETBELT-CAPTION",
+    "description": "ROCKETBELT-DESCRIPTION",
+    "icon": "icon/passive/warden-aura",
+    "buy-value": 0,
+    "level": 1,
+    "cooldown": 0.00,
+    "auto-cast-loop": 4.00,
+    "abilities": 
+    [
+        {"value" : "items/rocketbelt/rocket"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

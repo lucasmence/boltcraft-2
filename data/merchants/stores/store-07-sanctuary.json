@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-07-sanctuary",
+    "models":
+    [
+        {"value": "unit/npc-fernanda"}
+    ],
+    "gold": {"minimum": 6000, "maximum": 9000},
+    "stock": {"minimum": 7, "maximum": 10},
+    "list": "list-07-sanctuary"
+    
+}

@@ -1,0 +1,23 @@
+{
+    "type": "ability-cast",
+    "name": "orb-of-fire",
+    "caption": "ORB-OF-FIRE-CAPTION",
+    "description": "ORB-OF-FIRE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "level": 1,
+    "buy-value": 0,
+    "cooldown": 1.00,
+    "abilities": [{"value" : "items/orb-of-fire/blast"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "sfx-missiles" : "",
+    "sfx" : "cast/orb-of-fire",
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    }
+}

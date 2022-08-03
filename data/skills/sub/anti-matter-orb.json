@@ -1,0 +1,47 @@
+{
+    "type": "circular",
+    "name": "anti-matter-orb",
+    "caption": "ANTI-MATTER-ORB-CAPTION",
+    "description": "ANTI-MATTER-ORB-DESCRIPTION",
+    "icon": "icon/skill/anti-matter-orb",
+    "buy-value": 0,
+    "level": 1,
+    "energy-cost": 0,
+    "radius": 48,
+    "duration": 3.00,
+    "missiles-count": 1,
+    "cooldown": 0.00,
+    "castTime": 0.0,
+    "stop-movement": false,
+    "soundName": "",
+    "animation": "stand",
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "speed": 190,
+        "scale": 1.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "absorb": true,
+        "impact-destroy": true,
+        "death-effect": true,
+        "texture": "missile/anti-matter-orb",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.00,
+                "critical-chance": 0.00,
+                "speed": 0.10,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

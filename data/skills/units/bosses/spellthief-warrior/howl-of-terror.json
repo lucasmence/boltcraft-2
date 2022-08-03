@@ -1,0 +1,53 @@
+{
+    "type": "cone-damage",
+    "name": "howl-of-terror",
+    "caption": "HOWL-OF-TERROR-CAPTION",
+    "description": "HOWL-OF-TERROR-DESCRIPTION",
+    "icon": "icon/skill/howl-of-terror",
+    "buy-value": 850,
+    "level": 3,
+    "energy-cost": 0,
+    "missiles": 40,
+    "angle": 9,
+    "depth": 600,
+    "cooldown": 8.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sfx-casting" : "cast/night-spell",
+    "sound-name": "special-effects/roar",
+    "animation": "roar",
+    "buff": 
+    [
+        {"value": "units/bosses/spellthief-warrior/fear-howl-of-terror"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 2,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 192,
+        "speed": 1800,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "texture": "missile/gale-bolt",
+        "rgba": [{"red": 225}, {"green": 0}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.98,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

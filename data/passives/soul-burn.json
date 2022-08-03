@@ -1,0 +1,22 @@
+{
+    "type": "ability-cast",
+    "name": "soul-burn",
+    "caption": "SOUL-BURN-CAPTION",
+    "description": "SOUL-BURN-DESCRIPTION",
+    "icon": "icon/skill/soul-burn",
+    "level": 3,
+    "buy-value": 900,
+    "cooldown": 0.00,
+    "buff": [{"value" : "debuff/damage-soul-burn"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true,
+        "deal-damage-session": false
+    }
+}

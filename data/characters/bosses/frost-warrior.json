@@ -1,0 +1,36 @@
+{
+    "caption": "FROST-WARRIOR-CAPTION",
+    "name": "frost-warrior",
+    "intelligence": "frost-warrior",
+    "icon": "",
+    "health": 5200,
+    "health-regeneration": 3.50,
+    "energy": 500,
+    "energy-regeneration": 10.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 50,
+    "movement-speed": 230,
+    "scale": 1.00,
+    "texture": "unit/frost-warrior",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/bosses/frost-warrior/bladestorm"},
+        {"value": "units/bosses/frost-warrior/shield-throw"},
+        {"value": "units/bosses/frost-warrior/leap"},
+        {"value": "units/bosses/frost-warrior/haste"}           
+    ],
+    "level": 14,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

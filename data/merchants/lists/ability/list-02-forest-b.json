@@ -1,0 +1,21 @@
+{
+    "type": "ability",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "aoe/shade", "minimum": 1, "maximum": 1},
+                {"value": "aoe/ice-spike", "minimum": 1, "maximum": 1},
+                {"value": "linear/flamestream", "minimum": 1, "maximum": 1},
+                {"value": "linear/shockwave", "minimum": 1, "maximum": 1},
+                {"value": "mobility/leap", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/charge", "minimum": 1, "maximum": 1},
+                {"value": "mobility/rollout", "minimum": 1, "maximum": 1},
+                {"value": "linear/vine-whip", "minimum": 1, "maximum": 1},
+                {"value": "linear/boomerang", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

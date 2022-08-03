@@ -1,0 +1,37 @@
+{
+    "type": "aoe-damage",
+    "name": "fountain-of-power",
+    "caption": "FOUNTAIN-OF-POWER-CAPTION",
+    "description": "FOUNTAIN-OF-POWER-DESCRIPTION",
+    "icon": "icon/skill/sniper",
+    "level": 0,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 150,
+    "range": 400,
+    "range-minimum": 200,
+    "range-random-angle": 180,
+    "range-random": true,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "delay": 0.05,
+    "sfx-casting" : "",
+    "special-effect-texture": "",
+    "sound-name-cast": "",
+    "animation": "",
+    "abilities": 
+    [
+        {"value": "sub/fountain-of-power-missile"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "fountain-of-power"}
+    ]
+}

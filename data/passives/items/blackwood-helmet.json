@@ -1,0 +1,21 @@
+{
+    "type": "ability-cast",
+    "name": "blackwood-helmet",
+    "caption": "OVERFLOW-CAPTION",
+    "description": "BLACKWOOD-HELMET-DESCRIPTION",
+    "icon": "icon/passive/overflow",
+    "level": 1,
+    "buy-value": 0,
+    "cooldown": 3.00,
+    "abilities": [{"value" : "items/blackwood-helmet/summon-vex"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": true,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

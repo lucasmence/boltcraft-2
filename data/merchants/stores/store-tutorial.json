@@ -1,0 +1,13 @@
+{
+    "type": "item",
+    "name": "store-tutorial",
+    "sellback": false,
+    "models":
+    [
+        {"value": "unit/npc-fernanda"}
+    ],
+    "gold": {"minimum": 1000, "maximum": 3000},
+    "stock": {"minimum": 2, "maximum": 2},
+    "list": "list-tutorial"
+    
+}

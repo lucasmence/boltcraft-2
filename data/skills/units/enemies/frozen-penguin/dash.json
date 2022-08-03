@@ -1,0 +1,35 @@
+{
+    "type": "dash",
+    "name": "dash",
+    "caption": "DASH-CAPTION",
+    "description": "DASH-DESCRIPTION",
+    "icon": "icon/skill/charge-active",
+    "distance": 300,
+    "speed": 600,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 1.05,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "allow-collide": true,
+    "motion-trail": false,
+    "single-target": true,
+    "target-point": false,
+    "special-effect-texture": "",
+    "buff": [{"value": "units/enemies/penguin/knockback-dash"}],
+    "sound-name": "special-effects/punch",
+    "animation": "dash",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 1.68}
+            ]
+        }
+    ]
+}

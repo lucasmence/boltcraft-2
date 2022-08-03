@@ -1,0 +1,33 @@
+{
+    "caption": "DRAGONSPAWN-CAPTION",
+    "name": "dragonspawn",
+    "intelligence": "dragonspawn",
+    "icon": "",
+    "health": 1850,
+    "health-regeneration": 3.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 20,
+    "movement-speed": 300,
+    "texture": "unit/dragonspawn",
+    "terrain-immune": true,
+    "abilities":
+    [
+        {"value": "units/enemies/dragonspawn/fireball"},
+        {"value": "units/enemies/dragonspawn/breath-of-fire"},
+        {"value": "units/enemies/dragonspawn/fly"}
+    ],
+    "level": 8,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

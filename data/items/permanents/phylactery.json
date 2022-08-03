@@ -1,0 +1,26 @@
+{
+    "caption": "PHYLACTERY-CAPTION",
+    "description": "PHYLACTERY-DESCRIPTION",
+    "name": "phylactery",
+    "icon": "icon/item/phylactery",
+    "energy-regeneration": 0.00,
+    "armor-magical": 0,
+    "energy": 60,
+    "texture": "items/phylactery",
+    "level": 3,
+    "buy-value": 1500,
+    "sell-value": 1500,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/phylactery"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 50
+        }
+    ]
+}

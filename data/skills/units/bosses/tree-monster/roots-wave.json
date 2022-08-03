@@ -1,0 +1,61 @@
+{
+    "type": "cone-damage",
+    "name": "roots-wave",
+    "caption": "ROOTS-WAVE-CAPTION",
+    "description": "ROOTS-WAVE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "missiles": 5,
+    "angle": 72.0,
+    "depth": 600,
+    "cooldown": 4.00,
+    "cast-time": 0.75,
+    "camera-shake": 1.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "damage-once": true,
+    "sound-name": "special-effects/earth-1",
+    "animation": "attack",
+    "damage-type": 1,
+    "ability-preview": "units/bosses/tree-monster/roots-wave-preview",
+    "buff": 
+    [
+        {"value": "units/enemies/mushroom/damage-poisonbomb"}
+    ],
+    "missile":
+    {
+        "death-effect": false,
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "scale": 1.0,
+        "range": 3000,
+        "speed": 1200,
+        "single-target": false,
+        "return-to-caster-instant": false,
+        "wave": true,
+        "center": true,
+        "auto-rotate": false,
+        "flip-particles": true,
+        "spawn-point": true,
+        "caster-position-spawn": false,
+        "motion-trail": true,
+        "sound-name-damage": "special-effects/explosion-1",
+        "texture": "missile/roots",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 1.19,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

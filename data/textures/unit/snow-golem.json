@@ -1,0 +1,96 @@
+{
+    "texturename" : "units/snow-golem",
+
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 42,
+            "sprite-direction-height" : 60, 
+            "sprite-limit" : 126,
+            "sprite-range" : 42,
+            "center-position-x" : 21,
+            "center-position-y" : 30,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.25,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 42,
+            "sprite-direction-height" : 60, 
+            "sprite-limit" : 126,
+            "sprite-range" : 42,
+            "center-position-x" : 21,
+            "center-position-y" : 30,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.10,
+            "name" : "walk"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 60,
+            "sprite-direction-width" : 42,
+            "sprite-direction-height" : 60, 
+            "sprite-limit" : 126,
+            "sprite-range" : 42,
+            "center-position-x" : 21,
+            "center-position-y" : 30,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : true,
+            "speed" : 0.06,
+            "name" : "attack"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 120,
+            "sprite-direction-width" : 42,
+            "sprite-direction-height" : 60, 
+            "sprite-limit" : 126,
+            "sprite-range" : 42,
+            "center-position-x" : 21,
+            "center-position-y" : 30,
+            "animated" : true,
+            "reverse-mode" : false,
+            "speeds" : 
+            [
+                {"value": 0.20},
+                {"value": 0.20},
+                {"value": 0.20},
+                {"value": 1.50}
+            ], 
+            "loop" : false,
+            "side-flip" : false,
+            "speed" : 0.10,
+            "name" : "death", 
+            "sound" : "units/big-monster-death"
+        }
+    ]      
+}

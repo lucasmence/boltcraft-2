@@ -1,0 +1,28 @@
+{
+    "texturename" : "environments/cave/bridge",
+
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 3000,
+            "sprite-direction-height" : 180, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "center-position-x" : 1500,
+            "center-position-y" : 90,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.00,
+            "loop" : true,
+            "name" : "stand"           
+        }
+    ]
+  
+}

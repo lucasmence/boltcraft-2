@@ -1,0 +1,47 @@
+{
+    "type": "buff",
+    "buff-type": "buff",
+    "name": "anti-magic-shell",
+    "caption": "ANTI-MAGIC-SHELL-CAPTION",
+    "description": "ANTI-MAGIC-SHELL-DESCRIPTION",
+    "icon": "icon/skill/anti-magic-shell",
+    "caption-status": "SHIELD-VALUE-CAPTION",
+    "description-status": "SHIELD-VALUE-DESCRIPTION",
+    "level": 3,
+    "buy-value": 1050,
+    "duration": 3.00,
+    "damage": 0,
+    "damage-instant": 0,
+    "damage-instant-percentage": false,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 70,
+    "cooldown": 13.00,
+    "cast-time": 0.00,
+    "shield-value": 80,
+    "armor-physical": 0,
+    "armor-magical": 75,
+    "tenacity": 100,
+    "distance": 0,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "target-self": true,
+    "remove-debuff": true,
+    "special-effect-texture": "status/anti-magic-shell",
+    "sound-name": "special-effects/sweep",
+    "animation": "stand",
+    "position": "body",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "shield-value", "coefficient": 0.15}
+            ]
+        }
+    ]
+}

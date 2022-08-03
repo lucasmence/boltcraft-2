@@ -1,0 +1,21 @@
+{
+    "type": "ability-cast",
+    "name": "crystal-chestplate",
+    "caption": "ASSIMILATE-CAPTION",
+    "description": "CRYSTAL-CHESTPLATE-DESCRIPTION",
+    "icon": "icon/passive/assimilate",
+    "buy-value": 0,
+    "level": 1,
+    "cooldown": 1.00,
+    "buff": [{"value" : "items/crystal-chestplate/shield"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "type": "passive",
+    "name": "store-sandbox",
+    "models":
+    [
+        {"value": "unit/npc-osvaldo"}
+    ],
+    "gold": {"minimum": 0, "maximum": 0},
+    "stock": {"minimum": 100, "maximum": 100},
+    "list": "passive/list"
+    
+}

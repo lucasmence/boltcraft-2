@@ -1,0 +1,12 @@
+{
+    "type": "ability",
+    "name": "store-ability",
+    "models":
+    [
+        {"value": "unit/npc-antonia"}
+    ],
+    "gold": {"minimum": 0, "maximum": 0},
+    "stock": {"minimum": 7, "maximum": 10},
+    "list": "ability/list"
+    
+}

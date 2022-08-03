@@ -1,0 +1,20 @@
+{
+    "type": "passive",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "cheat-death", "minimum": 1, "maximum": 1},
+                {"value": "vampiric-aura", "minimum": 1, "maximum": 1},
+                {"value": "chaos-strike", "minimum": 1, "maximum": 1},
+                {"value": "critical-acclaim", "minimum": 1, "maximum": 1},
+                {"value": "counter-strike", "minimum": 1, "maximum": 1},
+                {"value": "command-aura", "minimum": 1, "maximum": 1},
+                {"value": "discharge-shield", "minimum": 1, "maximum": 1},
+                {"value": "toxic-cloud", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

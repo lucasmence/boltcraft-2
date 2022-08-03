@@ -1,0 +1,36 @@
+{
+    "type": "summon",
+    "name": "summon-wall",
+    "caption": "SUMMON-WALL-CAPTION",
+    "description": "SUMMON-WALL-DESCRIPTION",
+    "icon": "icon/skill/summon-wall",
+    "unit": "",
+    "prop": "prop/brick",
+    "level": 1,
+    "buy-value": 500,
+    "duration": 7,
+    "range": 325,
+    "energy-cost": 30,
+    "cooldown": 1.50,
+    "cast-time": 0.20,
+    "sfx-casting" : "cast/light-spell",
+    "cast-time-show": true,
+    "stop-movement": true,
+    "special-effect-texture": "special-effect/blink",
+    "scale": 3.0,
+    "sound-name": "special-effects/impulse",
+    "animation": "",
+    "follower": true,
+    "give-rewards": false,
+    "limit": 5,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.01}
+            ]
+        }
+    ]
+}

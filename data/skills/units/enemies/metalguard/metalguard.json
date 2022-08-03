@@ -1,0 +1,18 @@
+{
+    "type": "multi-skill",
+    "name": "arcane-shot",
+    "caption": "ARCANE-SHOT-CAPTION",
+    "description": "ARCANE-SHOT-DESCRIPTION",
+    "icon": "icon/skill/arcane-shot",
+    "energy-cost": 0,
+    "duration": 10.00,
+    "cooldown": 1.50,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "abilities": [
+        {"value": "units/enemies/metalguard/charge"},
+        {"value": "units/enemies/metalguard/grapple"}
+    ],
+    "animation": "attack"
+}

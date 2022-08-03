@@ -1,0 +1,57 @@
+{
+    "type": "linear",
+    "name": "hook",
+    "caption": "HOOK-CAPTION",
+    "description": "HOOK-DESCRIPTION",
+    "icon": "icon/skill/hook",
+    "level": 2,
+    "buy-value": 900,
+    "energy-cost": 50,
+    "cooldown": 6.00,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sound-name": "special-effects/grappling-hook",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "debuff/stun-very-lesser"},
+        {"value": "debuff/pullback-hook"}
+    ],
+    "missile":
+    {
+        "damage": 32,
+        "bounce": false,
+        "bounce-reduction-percent": 0,
+        "bounce-reduction-max": 0,
+        "bounce-targets": 0,
+        "bounce-range": 0,
+        "bounce-single-target-energy-reduction": 0,
+        "return-to-caster": false,
+        "return-lifesteal-damage-dealt": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 700,
+        "speed": 1200,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "scale": 1.0,
+        "duration-beam": 0.10,
+        "prop-collide": true,
+        "texture": "missile/hook",
+        "texture-chain": "missile/cable",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.038,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.10,
+                "scale": 0.0
+            }
+        ]
+    }
+}

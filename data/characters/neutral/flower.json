@@ -1,0 +1,34 @@
+{
+    "caption": "FLOWER-CAPTION",
+    "name": "flower",
+    "intelligence": "flower",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 0.0,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical":  0,
+    "movement-speed": 0,
+    "tenacity": 100,
+    "texture": "unit/flower",
+    "give-rewards": false,
+    "invincible": true,
+    "abilities":
+    [
+        {"value": "units/neutral/flower/seed-shot"},
+        {"value": "units/neutral/flower/bite"}
+    ],
+    "passives":
+    [
+        {"value": "units/neutral/flower/seed-burst"}        
+    ],
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        }
+    ]
+}

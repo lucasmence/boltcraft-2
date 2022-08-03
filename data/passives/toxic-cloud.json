@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "toxic-cloud",
+    "caption": "TOXIC-CLOUD-CAPTION",
+    "description": "TOXIC-CLOUD-DESCRIPTION",
+    "icon": "icon/passive/toxic-cloud",
+    "buy-value": 2250,
+    "level": 4,
+    "cooldown": 0.00,
+    "auto-cast-loop": 1.00,
+    "abilities": 
+    [
+        {"value" : "aoe/toxic-cloud"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "cast/toxic-cloud",
+    "sfx-behind" : false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

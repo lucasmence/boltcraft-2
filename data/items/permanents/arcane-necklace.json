@@ -1,0 +1,20 @@
+{
+    "caption": "ARCANE-NECKLACE-CAPTION",
+    "description": "ARCANE-NECKLACE-DESCRIPTION",
+    "name": "arcane-necklace",
+    "icon": "icon/item/arcane-necklace",
+    "armor-magical": 3,
+    "texture": "items/arcane-necklace",
+    "level": 2,
+    "buy-value": 850,
+    "sell-value": 850,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 25
+        }
+    ]
+}

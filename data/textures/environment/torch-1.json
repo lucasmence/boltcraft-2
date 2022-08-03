@@ -1,0 +1,28 @@
+{
+    "texturename" : "environments/torch-1",
+
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 16,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 16,
+            "sprite-range" : 16,
+            "center-position-x" : 8,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.10,
+            "loop" : true,
+            "name" : "stand"
+        }
+    ]
+    
+}

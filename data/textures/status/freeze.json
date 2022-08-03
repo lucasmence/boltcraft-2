@@ -1,0 +1,49 @@
+{
+    "texturename" : "status/freeze",
+    "sfx-spawn": "particles/snowflake-burst",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "center-position-x" : 32,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.05,
+            "loop" : false,
+            "name" : "stand"   
+        },
+        {
+            "sfx": "particles/snowflake-burst",
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 64,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "center-position-x" : 32,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.03,
+            "loop" : false,
+            "name" : "death", 
+            "sound" : "special-effects/ice-3"
+        }
+    ]
+}

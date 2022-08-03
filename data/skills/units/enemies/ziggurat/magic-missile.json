@@ -1,0 +1,15 @@
+{
+    "type": "charged",
+    "name": "magic-missile",
+    "caption": "MAGIC-MISSILE-CAPTION",
+    "description": "MAGIC-MISSILE-DESCRIPTION",
+    "icon": "icon/skill/magic-missile",
+    "energy-cost": 0,
+    "expiration": 2.00,
+    "cooldown": 2.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 6,
+    "ability": "units/enemies/ziggurat/magic-missile-missile",
+    "animation": "attack"
+}

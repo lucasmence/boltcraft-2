@@ -1,0 +1,14 @@
+{
+    "caption": "LESSER-ENERGY-POTION-CAPTION",
+    "description": "LESSER-ENERGY-POTION-DESCRIPTION",
+    "name": "bottomless-energy-potion",
+    "icon": "icon/item/lesser-energy-potion",
+    "ability": "buff/energy-restore-lesser-energy-potion",
+    "texture": "items/lesser-energy-potion",
+    "level": 1,
+    "buy-value": 750,
+    "sell-value": 750,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "potion-type": "energy"
+}

@@ -1,0 +1,15 @@
+{
+    "caption": "PROTECTION-POTION-CAPTION",
+    "description": "PROTECTION-POTION-DESCRIPTION",
+    "name": "protection-potion",
+    "icon": "icon/item/protection-potion",
+    "ability": "buff/shield-protection-potion",
+    "texture": "items/protection-potion",
+    "level": 3,
+    "buy-value": 500,
+    "sell-value": 500,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "potion-type": "health",
+    "consumible": true
+}

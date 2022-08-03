@@ -1,0 +1,14 @@
+{
+    "caption": "MALACHITE-CAPTION",
+    "description": "MALACHITE-DESCRIPTION",
+    "name": "malachite",
+    "icon": "icon/item/malachite",
+    "texture": "items/malachite",
+    "level": 3,
+    "buy-value": 600,
+    "sell-value": 600,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "energy-regeneration": 0.40,
+    "armor-magical": 4
+}

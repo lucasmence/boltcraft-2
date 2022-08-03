@@ -1,0 +1,30 @@
+{
+    "caption": "MUSHROOM-CAPTION",
+    "name": "mushroom-2",
+    "intelligence": "mushroom-2",
+    "icon": "",
+    "health": 615,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 10,
+    "armor-magical": 10,
+    "movement-speed": 260,
+    "texture": "unit/mushroom-2",
+    "abilities":
+    [
+        {"value": "units/enemies/mushroom-2/poison-volley"}
+    ],
+    "level": 3,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

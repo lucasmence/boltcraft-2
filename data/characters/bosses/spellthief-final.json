@@ -1,0 +1,45 @@
+{
+    "caption": "SPELLTHIEF-CAPTION",
+    "name": "spellthief-final",
+    "intelligence": "spellthief-final",
+    "icon": "",
+    "health": 22500,
+    "health-regeneration": 14.00,
+    "energy": 2000,
+    "energy-regeneration": 500.00,
+    "armor-physical": 30,
+    "armor-magical": 30,
+    "tenacity": 33,
+    "movement-speed": 310,
+    "scale": 1.00,
+    "ethereal": true,
+    "motion-trail": true,
+    "texture": "unit/spellthief",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/bosses/spellthief-final/spell-steal"},
+        {"value": "units/bosses/spellthief-final/astral-projection"},
+        {"value": "units/bosses/spellthief-final/barrier"},
+        {"value": "units/bosses/spellthief-final/eyebeam"},
+        {"value": "units/bosses/spellthief-final/earthquake"},
+        {"value": "units/bosses/spellthief-final/wildfire"},
+        {"value": "units/bosses/spellthief-final/recon-soldier"}       
+    ],
+    "passives":
+    [
+
+    ],
+    "level": 25,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

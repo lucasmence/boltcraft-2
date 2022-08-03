@@ -1,0 +1,36 @@
+{
+    "type": "ability-cast",
+    "name": "energy-burst-damage",
+    "caption": "ENERGY-BURST-CAPTION",
+    "description": "ENERGY-BURST-DAMAGE-DESCRIPTION",
+    "icon": "icon/passive/energy-burst",
+    "buy-value": 0,
+    "level": 0,
+    "cooldown": 0.00,
+    "buffs-stack": 3,
+    "buff": 
+    [
+        {"value" : "debuff/silence-energy-burst"}, 
+        {"value" : "debuff/damage-energy-burst"},
+        {"value": "buff/seal-energy-burst"}
+    ],
+    "buffs-blacklist":
+    [
+        {"value": "seal-energy-burst"}
+    ],
+    "buffs-whitelist":
+    [
+        {"value": "mark-energy-burst"}
+    ],
+    "remove-whitelist-buff": true,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    }
+}

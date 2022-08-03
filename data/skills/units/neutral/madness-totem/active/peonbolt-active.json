@@ -1,0 +1,49 @@
+{
+    "type": "linear",
+    "name": "peonbolt",
+    "caption": "PEONBOLT-CAPTION",
+    "description": "PEONBOLT-DESCRIPTION",
+    "icon": "icon/skill/peonbolt",
+    "level": 2,
+    "buy-value": 850,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/earth-1",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "debuff/stun-peon"}
+    ],
+    "missile":
+    {
+        "damage": 11,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 600,
+        "speed": 600,
+		"scale": 1,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "auto-rotate": false,
+        "prop-collide": true,
+        "death-effect": true,
+        "texture": "missile/peon",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.040,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "texturename" : "hud/interfaces/tutorial-bottom-pointer-hand",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 155,
+            "sprite-direction-height" : 255, 
+            "sprite-limit" : 620,
+            "sprite-range" : 155,
+            "center-position-x" : 80,
+            "center-position-y" : 128,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.20,
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}

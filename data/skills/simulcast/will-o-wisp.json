@@ -1,0 +1,18 @@
+{
+    "type": "simulcast",
+    "name": "will-o-wisp",
+    "caption": "WILL-O-WISP-CAPTION",
+    "description": "WILL-O-WISP-DESCRIPTION",
+    "icon": "icon/skill/will-o-wisp",
+    "level": 2,
+    "buy-value": 900,
+    "energy-cost": 85,
+    "cooldown": 8.00,
+    "cast-time": 0.00,
+    "times": 11,
+    "range-angle": 36,
+    "stop-movement": false,
+    "animation": "attack",
+    "sound-name": "special-effects/impulse",
+    "abilities": [{"value": "linear/will-o-wisp"}]
+}

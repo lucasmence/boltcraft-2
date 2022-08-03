@@ -1,0 +1,42 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "damage-poison",
+    "caption": "LESSER-BURN-CAPTION",
+    "description": "LESSER-BURN-DESCRIPTION",
+    "icon": "icon/skill/poison",
+    "caption-status": "POISON-CAPTION",
+    "description-status": "POISON-DESCRIPTION",
+    "duration": 4,
+    "damage": 4,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 15,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "target-self": false,
+    "special-effect-texture": "particles/poison-smoke-green-loop",
+    "sound-name": "",
+    "animation": "",
+    "position": "ground",
+    "rgba": [{"red": 100}, {"green": 255}, {"blue": 100}, {"alpha": 255}],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.009}
+            ]
+        }
+    ]
+}

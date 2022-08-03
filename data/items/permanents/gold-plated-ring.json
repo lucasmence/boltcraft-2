@@ -1,0 +1,13 @@
+{
+    "caption": "GOLD-PLATED-RING-CAPTION",
+    "description": "GOLD-PLATED-RING-DESCRIPTION",
+    "name": "gold-plated-ring",
+    "icon": "icon/item/gold-plated-ring",
+    "health-regeneration": 1.00,
+    "texture": "items/gold-plated-ring",
+    "level": 1,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "buy-value": 400,
+    "sell-value": 400
+}

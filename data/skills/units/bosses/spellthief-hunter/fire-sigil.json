@@ -1,0 +1,49 @@
+{
+    "type": "trap",
+    "name": "fire-sigil",
+    "caption": "FIRE-SIGIL-CAPTION",
+    "description": "FIRE-SIGIL-DESCRIPTION",
+    "icon": "icon/skill/fire-sigil",
+    "level": 3,
+    "buy-value": 775,
+    "energy-cost": 5,
+    "delay": 1.00,
+    "duration": 3600,
+    "cooldown": 6.00,
+    "cast-time": 0.00, 
+    "stop-movement": false,
+    "special-effect-texture": "special-effect/blink",
+    "sound-name": "special-effects/fire-impact",
+    "special-effect-sound-name": "special-effects/sand",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "units/bosses/spellthief-hunter/fire-sigil-damage"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "scale": 1.0,
+        "damage": 0,
+        "critical-chance": 0,
+        "range": 200,
+        "damage-type": 1,
+        "single-target": true,
+        "wave": false,
+        "center": false,
+        "auto-rotate": false,
+        "death-effect": true,
+        "texture": "special-effect/vile-sigil",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.0,
+                "range": 0.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

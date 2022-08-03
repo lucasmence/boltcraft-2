@@ -1,0 +1,12 @@
+{
+    "type": "ability",
+    "name": "store-01-courtyard",
+    "models":
+    [
+        {"value": "unit/npc-antonia"}
+    ],
+    "gold": {"minimum": 0, "maximum": 0},
+    "stock": {"minimum": 5, "maximum": 5},
+    "list": "ability/list-01-courtyard"
+    
+}

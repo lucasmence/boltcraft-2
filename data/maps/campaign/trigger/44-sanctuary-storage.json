@@ -1,0 +1,35 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "chest-1",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "items/consumibles/healing-potion"},
+                {"value": "items/consumibles/energy-potion"},
+                {"value": "items/consumibles/protection-potion"},
+                {"value": "items/power-ups/gold-coin"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 12, 
+            "level-minimum": 5, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "items/consumibles/healing-potion"}, 
+                {"value": "items/consumibles/energy-potion"},
+                {"value": "items/consumibles/protection-potion"},
+                {"value": "items/power-ups/gold-coin"}
+            ]
+        }     
+    ]
+}

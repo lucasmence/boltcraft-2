@@ -1,0 +1,13 @@
+{
+    "caption": "QUARTZ-CAPTION",
+    "description": "QUARTZ-DESCRIPTION",
+    "name": "quartz",
+    "icon": "icon/item/quartz",
+    "texture": "items/quartz",
+    "level": 3,
+    "buy-value": 400,
+    "sell-value": 400,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "movement-speed": 20
+}

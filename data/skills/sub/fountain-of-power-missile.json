@@ -1,0 +1,38 @@
+{
+    "type": "linear",
+    "name": "fountain-of-power",
+    "caption": "POISON-BOMB-CAPTION",
+    "description": "POISON-BOMB-DESCRIPTION",
+    "icon": "icon/skill/poison-bomb",
+    "level": 2,
+    "buy-value": 850,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "sub/fountain-of-power-area"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 275,
+        "speed": 1800,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "cast-ability-end": true,
+        "point-area": true,
+        "motion-trail": false,
+        "prop-collide": true,
+        "texture": "missile/poison",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}]
+    }
+}

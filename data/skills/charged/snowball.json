@@ -1,0 +1,15 @@
+{
+    "type": "charged",
+    "name": "snowball",
+    "caption": "SNOWBALL-CAPTION",
+    "description": "SNOWBALL-DESCRIPTION",
+    "icon": "icon/skill/snowball",
+    "energy-cost": 0,
+    "expiration": 0.50,
+    "cooldown": 1.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 3,
+    "ability": "cone/snowball",
+    "animation": "attack"
+}

@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "ethereal",
+    "caption": "ETHEREAL-CAPTION",
+    "description": "ETHEREAL-DESCRIPTION",
+    "icon": "icon/passive/attack",
+    "buy-value": 0,
+    "level": 1,
+    "cooldown": 0.00,
+    "auto-cast-loop": 10.00,
+    "abilities": 
+    [
+        {"value" : "units/bosses/deathcaller-hand/ethereal"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

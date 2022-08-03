@@ -1,0 +1,21 @@
+{
+    "type": "ability-cast",
+    "name": "overflow",
+    "caption": "OVERFLOW-CAPTION",
+    "description": "OVERFLOW-DESCRIPTION",
+    "icon": "icon/passive/overflow",
+    "level": 2,
+    "buy-value": 850,
+    "cooldown": 0.50,
+    "buff": [{"value" : "buff/boost-overflow"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": false
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "type": "linear",
+    "name": "arrowshot",
+    "caption": "ARROWSHOT-CAPTION",
+    "description": "ARROWSHOT-DESCRIPTION",
+    "icon": "icon/skill/arrow",
+    "energy-cost": 0,
+    "cooldown": 3.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "arrow",
+    "animation": "bow-attack",
+    "buff": 
+    [
+        {"value": "units/enemies/zombie-invader/bleeding"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 10,
+        "range": 400,
+        "speed": 500,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/arrow",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.68,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "type": "teleport",
+    "name": "blink",
+    "caption": "DEBUFF-TELEPORT-CAPTION",
+    "description": "DEBUFF-TELEPORT-DESCRIPTION",
+    "icon": "icon/skill/blink",
+    "distance": 9999,
+    "energy-cost": 0,
+    "cooldown": 1,
+    "cast-time": 0.10,
+    "special-effect-texture": "special-effect/blink",
+    "sound-name": "special-effects/laser",
+    "animation": ""
+}

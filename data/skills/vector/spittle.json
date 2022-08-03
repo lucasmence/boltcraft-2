@@ -1,0 +1,17 @@
+{
+    "type": "bidirecional",
+    "name": "spittle",
+    "caption": "SPITTLE-CAPTION",
+    "description": "SPITTLE-DESCRIPTION",
+    "icon": "icon/skill/spittle",
+    "level": 2,
+    "buy-value": 680,
+    "energy-cost": 35,
+    "range": 9999,
+    "cooldown": 1.60,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "delay": 0.10,
+    "animation": "attack",
+    "abilities": [{"value": "linear/spittle"}]
+}

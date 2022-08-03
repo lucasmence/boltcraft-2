@@ -1,0 +1,58 @@
+{
+    "type": "linear",
+    "name": "lick",
+    "caption": "LICK-CAPTION",
+    "description": "LICK-DESCRIPTION",
+    "icon": "icon/skill/hook",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 2.30,
+    "cast-time": 0.25,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/lick",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "units/enemies/frog/pullback-lick"},
+        {"value": "units/enemies/plague-frog/armor-break"}
+    ],
+    "missile":
+    {
+        "damage": 4,
+        "bounce": false,
+        "bounce-reduction-percent": 0,
+        "bounce-reduction-max": 0,
+        "bounce-targets": 0,
+        "bounce-range": 0,
+        "bounce-single-target-energy-reduction": 0,
+        "return-to-caster": false,
+        "return-lifesteal-damage-dealt": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 200,
+        "speed": 1400,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "scale": 1.0,
+        "duration-beam": 0.10,
+        "prop-collide": true,
+        "texture": "missile/lick",
+        "texture-chain": "missile/cable-lick",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.90,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 4.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

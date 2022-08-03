@@ -1,0 +1,31 @@
+{
+    "type": "aoe-damage",
+    "name": "telekinesis-active",
+    "caption": "TELEKINESIS-ACTIVE-CAPTION",
+    "description": "TELEKINESIS-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/telekinesis-active",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 1000,
+    "range": 500,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "range-minimum": 75,
+    "range-random-angle": 360,
+    "range-random": true,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 10.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/telekinesis",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/bosses/mage/pullback-telekinesis"},
+        {"value": "units/bosses/mage/airborne-telekinesis"}     
+    ]
+}

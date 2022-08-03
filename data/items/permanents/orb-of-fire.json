@@ -1,0 +1,23 @@
+{
+    "caption": "ORB-OF-FIRE-CAPTION",
+    "description": "ORB-OF-FIRE-DESCRIPTION",
+    "name": "orb-of-fire",
+    "icon": "icon/item/orb-of-fire",
+    "texture": "items/orb-of-fire",
+    "level": 3,
+    "buy-value": 800,
+    "sell-value": 800,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 75
+        }
+    ],
+    "passives":
+    [
+        {"value": "items/orb-of-fire"}
+    ]
+}

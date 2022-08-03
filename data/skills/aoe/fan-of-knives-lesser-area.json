@@ -1,0 +1,40 @@
+{
+    "type": "aoe-damage",
+    "name": "fan-of-knives-lesser-area",
+    "caption": "HOLLOW-CAPTION",
+    "description": "HOLLOW-DESCRIPTION",
+    "icon": "icon/skill/hollow",
+    "level": 3,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 128,
+    "range": 99999,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "mark-only": true,
+    "delay": 1.25,
+    "sfx-casting" : "",
+    "special-effect-texture": "",
+    "special-effect-texture-delay": "missile/cross",
+    "delay-circle-model-size": [{"x": 0.0}, {"y": 0.0}],
+    "rgba-delay-circle-model": [{"red": 255}, {"green": 2550}, {"blue": 255}, {"alpha": 255}],
+    "sound-name": "",
+    "sound-name-delay": "",
+    "animation": "",
+    "abilities": 
+    [
+        {"value": "linear/fan-of-knives-lesser-return"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "fan-of-knives-lesser-return"}
+    ]
+}

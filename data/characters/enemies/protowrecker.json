@@ -1,0 +1,35 @@
+{
+    "caption": "PROTOWRECKER-CAPTION",
+    "name": "protowrecker",
+    "intelligence": "metalwrecker",
+    "icon": "",
+    "health": 3000,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 20,
+    "armor-magical": 20,
+    "movement-speed": 230,
+    "texture": "unit/protowrecker",
+    "abilities":
+    [
+        {"value": "units/enemies/protowrecker/wrecking-ball"}
+    ],
+    "passives":
+    [
+        {"value": "units/enemies/metalwrecker/berserk"},
+        {"value": "units/enemies/metalwrecker/bash"}
+    ],
+    "level": 10,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "caption": "GLASS-SWORD-CAPTION",
+    "description": "GLASS-SWORD-DESCRIPTION",
+    "name": "glass-sword",
+    "icon": "icon/item/glass-sword",
+    "texture": "items/glass-sword",
+    "level": 4,
+    "buy-value": 3500,
+    "sell-value": 3500,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 1000
+        }
+    ],
+    "passives":
+    [
+        {"value": "items/glass-sword"}
+    ]
+}

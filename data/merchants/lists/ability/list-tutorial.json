@@ -1,0 +1,13 @@
+{
+    "type": "ability",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "tutorial/death-beam", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

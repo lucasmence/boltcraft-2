@@ -1,0 +1,29 @@
+{
+    "caption": "PORTAL-CAPTION",
+    "name": "portal",
+    "intelligence": "portal",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 0.0,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical":  0,
+    "movement-speed": 0,
+    "tenacity": 100,
+    "texture": "unit/portal",
+    "give-rewards": false,
+    "invincible": true,
+    "abilities":
+    [
+        {"value": "units/neutral/portal/summon-zombie"}
+    ],
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 0
+        }
+    ]
+}

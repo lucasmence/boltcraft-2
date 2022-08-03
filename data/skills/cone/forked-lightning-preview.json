@@ -1,0 +1,48 @@
+{
+    "type": "cone-damage",
+    "name": "forked-lightning-preview",
+    "caption": "FORKED-LIGHTNING-CAPTION",
+    "description": "FORKED-LIGHTNING-DESCRIPTION",
+    "icon": "icon/skill/forked-lightning",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "missiles": 3,
+    "angle": 20,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "attack",
+    "missile":
+    {
+        "type": "beam",
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 300,
+        "speed": 600,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "scale": 0.40,
+        "duration-beam": 0.01,
+        "sound-name-damage": "",
+        "texture": "missile/energy-shock",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.0,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

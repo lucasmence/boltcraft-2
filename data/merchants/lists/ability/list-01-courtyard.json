@@ -1,0 +1,30 @@
+{
+    "type": "ability",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "buff/quick-heal", "minimum": 1, "maximum": 1},
+                {"value": "cone/flame-ring", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/flame-ray", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/rake", "minimum": 1, "maximum": 1},
+                {"value": "linear/chain-lighting", "minimum": 1, "maximum": 1},
+                {"value": "linear/tazer", "minimum": 1, "maximum": 1},
+                {"value": "cone/dissipate", "minimum": 1, "maximum": 1},
+                {"value": "multicast/cleave", "minimum": 1, "maximum": 1},
+                {"value": "linear/flux", "minimum": 1, "maximum": 1},
+                {"value": "aoe/campfire", "minimum": 1, "maximum": 1},
+                {"value": "misc/wheel-of-fortune", "minimum": 1, "maximum": 1},
+                {"value": "linear/magic-trick", "minimum": 1, "maximum": 1},
+                {"value": "cone/gale-wind", "minimum": 1, "maximum": 1},
+                {"value": "buff/remove-curse", "minimum": 1, "maximum": 1},
+                {"value": "linear/poisonbomb", "minimum": 1, "maximum": 1},
+                {"value": "summon/summon-zombie", "minimum": 1, "maximum": 1},
+                {"value": "aoe/rain-of-arrows", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/water-gun", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

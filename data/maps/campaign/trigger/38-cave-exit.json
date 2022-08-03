@@ -1,0 +1,24 @@
+{
+    "trigger":
+    [
+        {   
+            "events":
+            [
+                {"event": "initialization"}
+            ], 
+            "then": 
+            [ 
+                {"action" : "spawn-unit", "integers": [{"value": 575}, {"value": 330}], "strings": [{"value" : "characters/npcs/ace"}, {"value": "neutral"}, {"value": "ace"}], "booleans": [{"value": false}]},
+                {"action" : "unit-set-dialog-value", "integers": [{"value": 5}], "strings": [{"value" : "ace"}], "booleans": [{"value": false}]}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ]
+}

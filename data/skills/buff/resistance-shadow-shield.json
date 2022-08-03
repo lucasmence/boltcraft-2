@@ -1,0 +1,45 @@
+{
+    "type": "buff",
+    "buff-type": "buff",
+    "name": "shadow-shield",
+    "caption": "SHADOW-SHIELD-CAPTION",
+    "description": "SHADOW-SHIELD-DESCRIPTION",
+    "icon": "icon/passive/shadow-shield",
+    "caption-status": "SHIELD-VALUE-CAPTION",
+    "description-status": "SHIELD-VALUE-DESCRIPTION",
+    "duration": 2.50,
+    "damage": 0,
+    "damage-instant": 0,
+    "damage-instant-percentage": false,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "shield-value": 0,
+    "armor-physical": 0,
+    "armor-magical": 60,
+    "tenacity": 0,
+    "distance": 0,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "target-self": true,
+    "remove-debuff": true,
+    "special-effect-texture": "special-effect/boost",
+    "sound-name": "special-effects/fairy-sparkle",
+    "animation": "stand",
+    "position": "",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.0005}
+            ]
+        }
+    ]
+}

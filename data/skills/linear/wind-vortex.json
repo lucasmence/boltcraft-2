@@ -1,0 +1,37 @@
+{
+    "type": "linear",
+    "name": "wind-vortex",
+    "caption": "WIND-VORTEX-CAPTION",
+    "description": "WIND-VORTEX-DESCRIPTION",
+    "icon": "icon/skill/arrow",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "cast/storm-spell",
+    "sound-name": "",
+    "animation": "",
+    "buff":
+    [
+        {"value": "debuff/damage-wind-vortex"},
+        {"value": "debuff/pullback-wind-vortex"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "distance": 99999,
+        "speed": 1200,
+        "return-to-caster-instant": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "spawn-point": true,
+        "caster-position-spawn": false,
+        "auto-rotate": true,
+        "texture": "missile/white-orb" 
+    }
+}

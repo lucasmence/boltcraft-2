@@ -1,0 +1,31 @@
+{
+    "caption": "SLAVE-CAPTION",
+    "name": "slave",
+    "intelligence": "zombie",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": -1.00,
+    "energy": 100,
+    "energy-regeneration": 0.00,
+    "armor-physical": 50,
+    "armor-magical": 50,
+    "movement-speed": 225,
+    "texture": "unit/slave",
+    "abilities":
+    [
+        {"value": "units/enemies/slave/tackle"},
+        {"value": "units/enemies/slave/bounce"}
+    ],
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

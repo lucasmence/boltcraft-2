@@ -1,0 +1,14 @@
+{
+    "caption": "PIGSKIN-CAPTION",
+    "description": "PIGSKIN-DESCRIPTION",
+    "name": "pigskin",
+    "icon": "icon/item/pigskin",
+    "health": 15,
+    "tenacity": 2,
+    "texture": "items/pigskin",
+    "level": 1,
+    "buy-value": 100,
+    "sell-value": 100,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

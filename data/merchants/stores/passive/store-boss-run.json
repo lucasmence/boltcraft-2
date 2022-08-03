@@ -1,0 +1,12 @@
+{
+    "type": "passive",
+    "name": "store-passive",
+    "models":
+    [
+        {"value": "unit/npc-antonia"}
+    ],
+    "gold": {"minimum": 0, "maximum": 0},
+    "stock": {"minimum": 20, "maximum": 20},
+    "list": "passive/list-boss-run"
+    
+}

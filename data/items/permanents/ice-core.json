@@ -1,0 +1,19 @@
+{
+    "caption": "ICE-CORE-CAPTION",
+    "description": "ICE-CORE-DESCRIPTION",
+    "name": "ice-core",
+    "icon": "icon/item/ice-core",
+    "tenacity": 0,
+    "armor-physical": 10,
+    "armor-magical": 10,
+    "texture": "items/ice-core",
+    "level": 3,
+    "buy-value": 3000,
+    "sell-value": 3000,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/ice-core"}
+    ]
+}

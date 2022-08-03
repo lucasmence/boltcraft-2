@@ -1,0 +1,20 @@
+{
+    "type": "multicast",
+    "name": "fan-of-knives",
+    "caption": "FAN-OF-KNIVES-CAPTION",
+    "description": "FAN-OF-KNIVES-DESCRIPTION",
+    "icon": "icon/skill/fan-of-knives",
+    "level": 4,
+    "buy-value": 2000,
+    "energy-cost": 150,
+    "cooldown": 16.00,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "circular/fan-of-knives"},
+        {"value": "load-ability/fan-of-knives"}
+    ]        
+}

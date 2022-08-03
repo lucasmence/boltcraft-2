@@ -1,0 +1,22 @@
+{
+    "type": "cycle",
+    "name": "barrage",
+    "caption": "BARRAGE-ON-CAPTION",
+    "description": "BARRAGE-ON-DESCRIPTION",
+    "caption-off": "BARRAGE-OFF-CAPTION",
+    "description-off": "BARRAGE-OFF-DESCRIPTION",
+    "icon": "icon/skill/barrage-on",
+    "icon-off": "icon/skill/barrage-off",
+    "energy-cost": 0,
+    "energy-cost-second": 0,
+    "cooldown": 3.00,
+    "cooldown-off": 2.00,
+    "cast-time": 0.00,
+    "interval-time-max": 0.50,
+    "special-effect-texture": "special-effect/flash",
+    "scale": 2.0,
+    "sound-name": "special-effects/hammer",
+    "animation": "stand",
+    "buff": [{"value": "debuff/slow-barrage"}],
+    "abilities": [{"value": "aoe-target/barrage"}]
+}

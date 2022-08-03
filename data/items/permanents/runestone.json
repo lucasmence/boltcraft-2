@@ -1,0 +1,13 @@
+{
+    "caption": "RUNESTONE-CAPTION",
+    "description": "RUNESTONE-DESCRIPTION",
+    "name": "runestone",
+    "icon": "icon/item/runestone",
+    "health": 25,
+    "texture": "items/runestone",
+    "level": 1,
+    "buy-value": 75,
+    "sell-value": 75,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

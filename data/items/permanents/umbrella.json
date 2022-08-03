@@ -1,0 +1,13 @@
+{
+    "caption": "UMBRELLA-CAPTION",
+    "description": "UMBRELLA-DESCRIPTION",
+    "name": "umbrella",
+    "icon": "icon/item/umbrella",
+    "armor-magical": 2,
+    "texture": "items/umbrella",
+    "level": 1,
+    "buy-value": 50,
+    "sell-value": 50,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

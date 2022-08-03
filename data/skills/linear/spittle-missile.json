@@ -1,0 +1,50 @@
+{
+    "type": "linear",
+    "name": "spittle",
+    "caption": "ARCANE-ORB-CAPTION",
+    "description": "ARCANE-ORB-DESCRIPTION",
+    "icon": "icon/skill/arcane-orb",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "cast/poison-spell",
+    "sound-name": "special-effects/poison-shot",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "debuff/damage-spittle"}
+    ],
+    "missile":
+    {
+        "death-effect": true,
+        "damage": 4,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 300,
+        "speed": 1000,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "cast-ability-end": true,
+        "point-area": true,
+        "motion-trail": true,
+        "texture": "missile/poison",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.01,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

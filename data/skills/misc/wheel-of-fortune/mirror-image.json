@@ -1,0 +1,48 @@
+{
+    "type": "summon",
+    "name": "mirror-image",
+    "caption": "MIRROR-IMAGE-CAPTION",
+    "description": "MIRROR-IMAGE-DESCRIPTION",
+    "icon": "icon/skill/mirror-image",
+    "unit": "",
+    "level": 4,
+    "buy-value": 2000,
+    "duration": 5.00,
+    "range": 50,
+    "energy-cost": 0.00,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": true,
+    "special-effect-texture": "special-effect/blink",
+    "sfx-death": "special-effect/blink",
+    "scale": 2,
+    "sound-name": "",
+    "animation": "",
+    "follower": true,
+    "give-rewards": false,
+    "decoy": true,
+    "decoy-copy-abilities": true, 
+    "apply-passives": false,
+    "limit": 2,
+    "total": 2,
+    "distance-spawn": 100.0,
+    "attribute-percent": 0.00,
+    "damage-percent": 0.10,
+    "armor-reduction": 250.0,
+    "energy-cost-limit": 50.0,
+    "buff":
+    [
+        {"value": "buff/mark-decoy"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage-percent", "coefficient": 0.0001, "limit": 0.15}
+            ]
+        }
+    ]
+}

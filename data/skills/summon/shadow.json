@@ -1,0 +1,48 @@
+{
+    "type": "summon",
+    "name": "shadow",
+    "caption": "SHADOW-CAPTION",
+    "description": "SHADOW-DESCRIPTION",
+    "icon": "icon/skill/shadow",
+    "unit": "",
+    "level": 4,
+    "buy-value": 2400,
+    "duration": 5.00,
+    "range": 200,
+    "energy-cost": 150,
+    "cooldown": 20.00,
+    "cast-time": 0.00,
+    "sfx-casting" : "cast/light-spell",
+    "cast-time-show": false,
+    "stop-movement": true,
+    "special-effect-texture": "special-effect/blink",
+    "sfx-death": "special-effect/blink",
+    "scale": 2,
+    "sound-name": "special-effects/fire-impact",
+    "animation": "",
+    "follower": false,
+    "give-rewards": false,
+    "shadow": true,
+    "decoy": true,
+    "decoy-copy-abilities": true,
+    "limit": 1,
+    "attribute-percent": 1.00,
+    "damage-percent": 0.30,
+    "energy-cost-limit": 150.0,
+    "buff":
+    [
+        {"value": "buff/ethereal-shadow"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.005, "limit": 6.00},
+                {"key": "damage-percent", "coefficient": 0.0001, "limit": 0.10},
+                {"key": "energy-cost-limit", "coefficient": 0.03, "limit": 50.0}
+            ]
+        }
+    ]
+}

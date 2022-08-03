@@ -1,0 +1,23 @@
+{
+    "caption": "ORB-OF-FROST-CAPTION",
+    "description": "ORB-OF-FROST-DESCRIPTION",
+    "name": "orb-of-frost",
+    "icon": "icon/item/orb-of-frost",
+    "texture": "items/orb-of-frost",
+    "level": 3,
+    "buy-value": 800,
+    "sell-value": 800,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 50
+        }
+    ],
+    "passives":
+    [
+        {"value": "items/orb-of-frost"}
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "caption": "SOULSTONE-SHARD-CAPTION",
+    "description": "SOULSTONE-SHARD-DESCRIPTION",
+    "name": "soulstone-shard",
+    "icon": "icon/item/soulstone-shard",
+    "energy-regeneration": 0.20,
+    "texture": "items/soulstone-shard",
+    "level": 1,
+    "buy-value": 75,
+    "sell-value": 75,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

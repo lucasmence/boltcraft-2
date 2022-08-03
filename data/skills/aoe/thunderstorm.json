@@ -1,0 +1,43 @@
+{
+    "type": "aoe-damage",
+    "name": "thunderstorm-damage",
+    "caption": "THUNDERSTORM-CAPTION",
+    "description": "THUNDERSTORM-DESCRIPTION",
+    "icon": "icon/skill/thunderstorm",
+    "level": 0,
+    "buy-value": 0,
+    "scale": 2.00,
+    "area": 64,
+    "range": 175,
+    "range-minimum": 0,
+    "range-random-angle": 360,
+    "range-random": true,
+    "damage": 210,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.50,
+    "use-collide-model": false,
+    "special-effect-texture-delay": "",
+    "special-effect-texture": "special-effect/lightning-blast",
+    "sound-name": "special-effects/thunder-2",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "debuff/stun-thunderstorm"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.20}
+            ]
+        }
+    ]
+}

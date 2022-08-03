@@ -1,0 +1,46 @@
+{
+    "type": "linear",
+    "name": "iron-sword",
+    "caption": "IRON-SWORD-CAPTION",
+    "description": "IRON-SWORD-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.25,
+    "stop-movement": true,
+    "cast-time-show": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "debuff/knockback-iron-sword"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "scale": 1.00,
+        "range": 150,
+        "speed": 900,
+        "radius": 65,
+        "movement-type": "circle",
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "texture": "missile/gale-wave",
+        "rgba": [{"red": 255}, {"green": 50}, {"blue": 50}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.27,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

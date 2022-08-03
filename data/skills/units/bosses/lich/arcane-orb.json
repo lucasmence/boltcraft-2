@@ -1,0 +1,51 @@
+{
+    "type": "linear",
+    "name": "arcane-orb",
+    "caption": "ARCANE-ORB-CAPTION",
+    "description": "ARCANE-ORB-DESCRIPTION",
+    "icon": "icon/skill/arcane-orb",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 6.00,
+    "cast-time": 1.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sfx-casting" : "cast/shadow-beam-cast",
+    "sound-name": "special-effects/mini-blast",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "units/bosses/lich/arcane-orb-blast"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 1200,
+        "speed": 180,
+        "scale": 0.60,
+        "homing": true,
+        "homing-range-check": 1000.0,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "cast-ability-end": true,
+        "auto-rotate": false,
+        "texture": "missile/scythe-pink",
+        "texture-homing-target": "status/lock-target-dark",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.22,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

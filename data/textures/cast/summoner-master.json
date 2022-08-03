@@ -1,0 +1,34 @@
+{
+    "texturename" : "cast/summoner-master",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 48,
+            "sprite-direction-height" : 48, 
+            "sprite-limit" : 240,
+            "sprite-range" : 48,
+            "center-position-x" : 24,
+            "center-position-y" : 240,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speeds" : 
+            [
+                {"value": 0.10},
+                {"value": 0.10},
+                {"value": 0.10},
+                {"value": 0.10},
+                {"value": 0.10},
+                {"value": 1.00}
+            ],
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}

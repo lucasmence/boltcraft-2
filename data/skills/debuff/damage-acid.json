@@ -1,0 +1,42 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "heavy-poison",
+    "caption": "POISON-CAPTION",
+    "description": "POISON-DESCRIPTION",
+    "icon": "icon/skill/poison",
+    "caption-status": "POISON-CAPTION",
+    "description-status": "POISON-DESCRIPTION",
+    "duration": 2,
+    "damage": 6,
+    "damage-type": 2,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": true,
+    "target-enemy": true,
+    "target-self": true,
+    "special-effect-texture": "special-effect/poison",
+    "sound-name": "",
+    "animation": "",
+    "position": "ground",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.004}
+            ]
+        }
+    ]  
+}

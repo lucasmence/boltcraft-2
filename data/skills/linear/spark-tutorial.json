@@ -1,0 +1,50 @@
+{
+    "type": "linear",
+    "name": "spark",
+    "caption": "SPARK-CAPTION",
+    "description": "SPARK-DESCRIPTION",
+    "icon": "icon/skill/chain-lighting",
+    "energy-cost": 25,
+    "cooldown": 2.50,
+    "cast-time": 0.05,
+    "stop-movement": false,
+    "sfx-casting" : "cast/storm-spell",
+    "sound-name": "special-effects/shock",
+    "animation": "attack",
+    "missile":
+    {
+        "type": "beam",
+        "damage": 150,
+        "bounce": false,
+        "bounce-reduction-percent": 0,
+        "bounce-reduction-max": 0,
+        "bounce-targets": 0,
+        "bounce-range": 0,
+        "bounce-single-target-energy-reduction": 0,
+        "return-to-caster": false,
+        "return-lifesteal-damage-dealt": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 10,
+        "range": 375,
+        "speed": 750,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "scale": 0.40,
+        "duration-beam": 0.25,
+        "texture": "missile/lighting-web-purple",
+        "rgba": [{"red": 150}, {"green": 200}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.80,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

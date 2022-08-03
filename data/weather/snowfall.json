@@ -1,0 +1,10 @@
+{
+    "shape": "circle",
+    "direction": {"x": 0.0, "y": 1.0},
+    "start-point": {"x": 1.0, "y": 0.0},
+    "color": {"red": 255, "green": 255, "blue": 255, "alpha": 150},
+    "size": {"x": {"min": 1.0, "max": 3.0}, "y": {"min": 0.0, "max": 0.0}},
+    "frequency": 10,
+    "speed": 600.0,
+    "variation": {"x": 0.0, "y": 10.0}
+}

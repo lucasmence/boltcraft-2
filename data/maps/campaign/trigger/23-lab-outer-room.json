@@ -1,0 +1,47 @@
+{
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "none"}]}
+            ],
+            "then": 
+            [  
+                {"action" : "set-game-context", "strings": [{"value": "map-started"}]},
+                {"action" : "system-sleep", "floatValue": 0.25}, 
+                {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : false}]},
+                {"action" : "call-event"},
+                {"action" : "trigger-reset"}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "call-event"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-global-variable", "strings": [{"value": "26-door-3"}], "booleans": [{"value": true}]}           
+            ],
+            "then": 
+            [
+                {"action" : "prop-kill", "strings": [{"value" : "gate-1"}]},
+                {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : true}]},
+                {"action" : "trigger-reset"}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+              
+    ]
+}

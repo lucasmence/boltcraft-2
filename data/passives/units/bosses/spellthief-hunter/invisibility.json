@@ -1,0 +1,28 @@
+{
+    "type": "ability-cast",
+    "name": "seeker",
+    "caption": "SEEKER-CAPTION",
+    "description": "SEEKER-DESCRIPTION",
+    "icon": "icon/passive/seeker",
+    "abilities": 
+    [
+        {"value" : "units/bosses/spellthief-hunter/invisibility"}
+    ],
+    "buy-value": 0,
+    "sfx-cast": "status/vanish",
+    "sfx-cast-position": true,
+    "cooldown": 6.00,
+    "cooldown-initial": 4.00,
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "range-check-cycle": 0.15,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "range-check-enemy": 600
+    }
+}

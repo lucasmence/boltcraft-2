@@ -1,0 +1,30 @@
+{
+    "caption": "BUTCHER-CAPTION",
+    "name": "butcher",
+    "intelligence": "butcher",
+    "icon": "",
+    "health": 430,
+    "health-regeneration": 1.00,
+    "energy": 100,
+    "energy-regeneration": 0.00,
+    "armor-physical": 20,
+    "armor-magical": 0,
+    "movement-speed": 150,
+    "texture": "unit/butcher",
+    "abilities":
+    [
+        {"value": "units/enemies/butcher/charge"}
+    ],
+    "level": 2,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

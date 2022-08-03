@@ -1,0 +1,32 @@
+{
+    "type": "passive",
+    "name": "icy-touch",
+    "caption": "ICY-TOUCH-CAPTION",
+    "description": "ICY-TOUCH-DESCRIPTION",
+    "icon": "icon/skill/icy-touch",
+    "level": 3,
+    "buy-value": 1200,
+    "energy-cost": 100,
+    "cooldown": 14.00,
+    "cast-time": 0.05,
+    "duration": 5.00,
+    "stop-movement": true,
+    "hud-passive-after": true,
+    "sound-name": "special-effects/glass-breaking",
+    "animation": "roar",
+    "passives":
+    [
+        {"value": "abilities/icy-touch"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.005}
+            ]
+        }
+    ]
+        
+}

@@ -1,0 +1,67 @@
+{
+    "texturename" : "missiles/lighting-web-purple",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 210,
+            "sprite-direction-height" : 32, 
+            "sprite-limit" : 1050,
+            "sprite-range" : 210,
+            "center-position-x" : 105,
+            "center-position-y" : 16,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.03,
+            "loop" : true,
+            "name" : "stand"   
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 32,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 64,
+            "sprite-range" : 64,
+            "center-position-x" : 32,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.08,
+            "loop" : false,
+            "name" : "death"   
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 32,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 64,
+            "sprite-range" : 64,
+            "center-position-x" : 32,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.04,
+            "loop" : false,
+            "name" : "trail",
+            "frequency": 5.0   
+        }
+    ]
+}

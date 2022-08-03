@@ -1,0 +1,54 @@
+{
+    "type": "cone-damage",
+    "name": "hyper-voice-area",
+    "caption": "HYPER-VOICE-ACTIVE-CAPTION",
+    "description": "HYPER-VOICE-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/hyper-voice",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "missiles": 4,
+    "angle": 7,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sound-name": "special-effects/banshee-cry",
+    "animation": "stand",
+    "buff": 
+    [
+        {"value": "units/enemies/banshee/mark-banshee"},
+        {"value": "units/enemies/banshee/damage-banshee"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 2,
+        "lifesteal": 1,
+        "critical-chance": 0,
+        "range": 600,
+        "speed": 600,
+        "scale": 1.50,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "prop-collide": true,
+        "texture": "missile/hyper-voice-banshee",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.07,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.02,
+                "scale": 0.0
+            }
+        ]
+    }
+}

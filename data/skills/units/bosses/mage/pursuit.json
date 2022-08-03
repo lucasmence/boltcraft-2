@@ -1,0 +1,51 @@
+{
+    "type": "linear",
+    "name": "pursuit",
+    "caption": "PURSUIT-CAPTION",
+    "description": "PURSUIT-DESCRIPTION",
+    "icon": "icon/skill/pursuit",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 5.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "cast/night-spell",
+    "sound-name": "special-effects/dark-1",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "units/bosses/mage/pursuit-blink"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 700,
+        "speed": 800,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "owner-texture": true,
+        "motion-trail": true,
+        "auto-rotate": false,
+        "cast-ability-end": true,
+        "point-area": true,
+        "texture": "",
+        "rgba": [{"red": 100}, {"green": 0}, {"blue": 100}, {"alpha": 150}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 2.03,
+                "critical-chance": 0.00,
+                "speed": 0.0,
+                "range": 0.0,
+                "scale": 0.0
+            }
+        ]
+    }
+}

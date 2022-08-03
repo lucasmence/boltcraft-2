@@ -1,0 +1,42 @@
+{
+    "type": "buff",
+    "buff-type": "buff",
+    "name": "heal-grimoire-of-souls",
+    "caption": "HEAL-CAPTION",
+    "description": "HEAL-DESCRIPTION",
+    "caption-status": "HEAL-CAPTION",
+    "description-status": "HEAL-DESCRIPTION",
+    "icon": "icon/skill/health-regeneration",
+    "duration": 0.50,
+    "damage": 0,
+    "damage-instant": 60.00,
+    "damage-instant-percentage": false,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cast-time": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "distance": 0,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "target-self": true,
+    "special-effect-texture": "special-effect/healing",
+    "sound-name": "",
+    "animation": "body",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage-instant", "coefficient": 0.01}
+            ]
+        }
+    ]
+}

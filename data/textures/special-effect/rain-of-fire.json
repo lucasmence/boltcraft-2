@@ -1,0 +1,26 @@
+{
+    "texturename" : "abilities/rain-of-fire",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 24,
+            "sprite-direction-height" : 120, 
+            "sprite-limit" : 216,
+            "sprite-range" : 24,
+            "center-position-x" : 12,
+            "center-position-y" : 60,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.02,
+            "loop" : false,
+            "name" : "stand"   
+        }
+    ]
+}

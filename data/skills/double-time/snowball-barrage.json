@@ -1,0 +1,62 @@
+{
+    "type": "steelstorm",
+    "name": "snowball-barrage",
+    "caption": "SNOWBALL-BARRAGE-CAPTION",
+    "description": "SNOWBALL-BARRAGE-DESCRIPTION",
+    "icon": "icon/skill/snowball-barrage",
+    "caption-second": "SNOWBALL-BARRAGE-ACTIVATED-CAPTION",
+    "description-second": "SNOWBALL-BARRAGE-ACTIVATED-DESCRIPTION",
+    "icon-second": "icon/skill/snowball-barrage-activated",
+    "buy-value": 450,
+    "level": 1,
+    "damage-first-time": 23,
+    "damage-second-time": 16,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "energy-cost-first-time": 0,
+    "energy-cost-second-time": 0,
+    "radius": 55,
+    "missile-speed-circular": 600,
+    "duration": 4.00,
+    "missiles-count": 3,
+    "cooldown-first-time": 0.50,
+    "cooldown-second-time": 0.50,
+    "cast-time-first-time": 0.0,
+    "cast-time-second-time": 0,
+    "shot-interval-time" : 0.10,
+    "stop-movement": false,
+    "sound-name-first-time": "special-effects/snowball",
+    "sound-name-second-time": "special-effects/snowball",
+    "animation-first-time": "attack",
+    "animation-second-time": "stand",
+    "buff": 
+    [
+        {"value": "debuff/knockback-snowball"}
+    ],
+    "missile":
+    {
+        "death-effect": true,
+        "lifesteal": 0,
+        "damage-type": 1,
+        "scale": 1.00,
+        "critical-chance": 0,
+        "range": 700,
+        "speed": 1200,
+        "single-target": true,
+        "wave": false,
+        "auto-rotate": true,
+        "prop-collide": false,
+        "texture": "missile/snowball"
+    },
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage-first-time", "coefficient": 0.036},
+                {"key": "damage-second-time", "coefficient": 0.021}
+            ]
+        }
+    ]
+}

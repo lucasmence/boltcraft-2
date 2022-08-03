@@ -1,0 +1,50 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "damage-infestation",
+    "caption": "INFESTATION-CAPTION",
+    "description": "INFESTATION-DESCRIPTION",
+    "icon": "icon/skill/infestation",
+    "caption-status": "POISON-CAPTION",
+    "description-status": "POISON-DESCRIPTION",
+    "duration": 3.0,
+    "damage": 28,
+    "damage-instant": 0,
+    "damage-type": 1,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "delay": 2.0,
+    "stop-movement": false,
+    "target-ally": true,
+    "target-enemy": true,
+    "target-self": true,
+    "ignore-tenacity": true,
+    "sleep": false,
+    "special-effect-texture": "status/poison",
+    "special-effect-texture-delay": "status/poison-mark",
+    "sound-name": "special-effects/fire-impact",
+    "sound-name-delay": "special-effects/sand",
+    "rgba": [{"red": 100}, {"green": 255}, {"blue": 100}, {"alpha": 255}],
+    "animation": "",
+    "position": "ground",
+    "position-delay": "ground",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.058}
+            ]
+        }
+    ]
+}

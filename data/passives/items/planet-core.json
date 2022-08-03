@@ -1,0 +1,23 @@
+{
+    "type": "ability-cast",
+    "name": "planet-core",
+    "caption": "SHADOWCASTER-CAPTION",
+    "description": "PLANET-CORE-DESCRIPTION",
+    "icon": "icon/passive/shadowcaster",
+    "level": 1,
+    "buy-value": 0,
+    "cooldown": 6.00,
+    "abilities": [{"value" : "items/planet-core/summon-lava-elemental"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": true,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    },
+    "trigger-count": 12,
+    "special-effect-trigger-ready-texture": "cast/planet-core"
+}

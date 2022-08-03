@@ -1,0 +1,14 @@
+{
+    "caption": "THE-BLACK-VIAL-CAPTION",
+    "description": "THE-BLACK-VIAL-DESCRIPTION",
+    "name": "the-black-vial",
+    "icon": "icon/item/the-black-vial",
+    "texture": "items/the-black-vial",
+    "level": 5,
+    "buy-value": 6900,
+    "sell-value": 6900,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "potion-type": "both",
+    "ability": "items/the-black-vial/restoration"
+}

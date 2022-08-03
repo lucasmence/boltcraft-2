@@ -1,0 +1,42 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "chest-1",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "items/consumibles/healing-potion"},
+                {"value": "items/consumibles/energy-potion"},
+                {"value": "items/consumibles/protection-potion"},
+                {"value": "items/power-ups/gold-coin"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 5, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "items/consumibles/lesser-healing-potion"}, 
+                {"value": "items/consumibles/lesser-energy-potion"},
+                {"value": "items/power-ups/gold-coin"},
+                {"value": "items/permanents/amethyst"},
+                {"value": "items/permanents/ruby"},
+                {"value": "items/permanents/sapphire"},
+                {"value": "items/permanents/garnet"},
+                {"value": "items/permanents/malachite"},
+                {"value": "items/permanents/quicksilver"},
+                {"value": "items/permanents/emerald"},
+                {"value": "items/permanents/quartz"}
+            ]
+        }      
+    ]
+}

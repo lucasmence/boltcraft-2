@@ -1,0 +1,63 @@
+{
+    "type": "linear",
+    "name": "possession",
+    "caption": "POSSESSION-CAPTION",
+    "description": "POSSESSION-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 6.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": true,
+    "sfx-casting" : "cast/night-spell",
+    "sound-name": "special-effects/dark-1",
+    "animation": "attack",
+    "ability-preview": "units/enemies/banshee/banish-possession-initial",
+    "buff": 
+    [
+        {"value": "units/enemies/banshee/banish-possession"},
+        {"value": "units/enemies/banshee/confusion-possession"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/enemies/banshee/blink-possession-end"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0.0,
+        "critical-chance": 0,
+        "range": 1200,
+        "speed": 600,
+		"scale": 1,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "auto-rotate": false,
+        "prop-collide": false,
+        "death-effect": false,
+        "motion-trail": true,
+        "cast-ability-end": true,
+        "immune": true,
+        "homing-delay": 0.25,
+        "homing": true,
+        "homing-range-check": 2000.0,
+        "homing-angle-speed": 1.00,
+        "texture": "unit/banshee",
+        "rgba": [{"red": 255}, {"green": 150}, {"blue": 150}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.68,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

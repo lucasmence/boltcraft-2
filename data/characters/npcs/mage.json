@@ -1,0 +1,18 @@
+{
+    "name": "npc-mage",
+    "portrait": "npc-mage",
+    "intelligence": "none",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 100.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 100,
+    "armor-magical": 100,
+    "movement-speed": 100,
+    "texture": "unit/mage",
+    "npc": true,
+    "dialog": false,
+    "title": "",
+    "level": 1
+}

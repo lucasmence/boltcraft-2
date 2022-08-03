@@ -1,0 +1,44 @@
+{
+    "type": "buff",
+    "buff-type": "buff",
+    "name": "regeneration",
+    "caption": "HEAL-CAPTION",
+    "description": "HEAL-DESCRIPTION",
+    "caption-status": "HEAL-CAPTION",
+    "description-status": "HEAL-DESCRIPTION",
+    "icon": "icon/skill/health-regeneration",
+    "duration": 3,
+    "damage": 10,
+    "damage-instant": 0,
+    "damage-instant-percentage": false,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cast-time": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "distance": 0,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "target-self": true,
+    "resetable": false,
+    "special-effect-texture": "special-effect/heal-loop",
+    "rgba-sfx": [{"red": 0}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+    "sound-name": "",
+    "animation": "",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.01}
+            ]
+        }
+    ]
+}

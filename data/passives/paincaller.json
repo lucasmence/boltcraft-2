@@ -1,0 +1,22 @@
+{
+    "type": "cooldown-reduction",
+    "name": "paincaller",
+    "caption": "PAINCALLER-CAPTION",
+    "description": "PAINCALLER-DESCRIPTION",
+    "icon": "icon/skill/finger-of-death",
+    "level": 1,
+    "buy-value": 550,
+    "cooldown": 0.00,
+    "cooldown-reduction-value": 1.00,
+    "abilities-data":
+    [
+        {"value": "finger-of-death"}
+    ],
+    "events":
+    {
+        "cast-skill": true,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

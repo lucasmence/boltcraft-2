@@ -1,0 +1,46 @@
+{
+    "texturename" : "hud/interfaces/bag",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 24,
+            "sprite-direction-height" : 24, 
+            "sprite-limit" : 48,
+            "sprite-range" : 24,
+            "center-position-x" : 12,
+            "center-position-y" : 12,
+            "animated" : true,
+            "reverse-mode" : true,
+            "side-flip" : false,
+            "speed" : 0.40,
+            "loop" : true,
+            "name" : "stand"   
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 24,
+            "sprite-direction-width" : 24,
+            "sprite-direction-height" : 24, 
+            "sprite-limit" : 48,
+            "sprite-range" : 24,
+            "center-position-x" : 12,
+            "center-position-y" : 12,
+            "animated" : true,
+            "reverse-mode" : true,
+            "side-flip" : false,
+            "speed" : 0.40,
+            "loop" : true,
+            "name" : "open"   
+        }
+    ]
+}

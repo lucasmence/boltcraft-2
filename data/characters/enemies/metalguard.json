@@ -1,0 +1,35 @@
+{
+    "caption": "METALGUARD-CAPTION",
+    "name": "metalguard",
+    "intelligence": "metalguard",
+    "icon": "",
+    "health": 1080,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 15,
+    "movement-speed": 210,
+    "texture": "unit/metalpig",
+    "abilities":
+    [
+        {"value": "units/enemies/metalguard/metalguard"},
+        {"value": "units/enemies/metalguard/bounce"}
+    ],
+    "passives":
+    [
+        {"value": "units/enemies/metalguard/last-resort"}
+    ],
+    "level": 6,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

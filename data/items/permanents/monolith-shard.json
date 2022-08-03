@@ -1,0 +1,15 @@
+{
+    "caption": "MONOLITH-SHARD-CAPTION",
+    "description": "MONOLITH-SHARD-DESCRIPTION",
+    "name": "monolith-shard",
+    "icon": "icon/item/monolith",
+    "texture": "items/monolith",
+    "level": 2,
+    "buy-value": 125,
+    "sell-value": 125,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "armor-magical": 3,
+    "armor-physical": 3,
+    "health": 50
+}

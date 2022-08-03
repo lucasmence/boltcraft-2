@@ -1,0 +1,31 @@
+{
+    "type": "ability",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "linear/firebomb", "minimum": 1, "maximum": 1},
+                {"value": "linear/peonbolt", "minimum": 1, "maximum": 1},
+                {"value": "aoe/earth-totem", "minimum": 1, "maximum": 1},
+                {"value": "aoe/frost-nova", "minimum": 1, "maximum": 1},
+                {"value": "linear/hook", "minimum": 1, "maximum": 1},
+                {"value": "aoe/flame-strike", "minimum": 1, "maximum": 1},
+                {"value": "aoe/group-heal", "minimum": 1, "maximum": 1},
+                {"value": "linear/icy-wind", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/static-field", "minimum": 1, "maximum": 1},
+                {"value": "linear/smokebomb", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/barricade", "minimum": 1, "maximum": 1},
+                {"value": "linear/shackles", "minimum": 1, "maximum": 1},
+                {"value": "linear/drowsy-bubble", "minimum": 1, "maximum": 1},
+                {"value": "linear/fireball", "minimum": 1, "maximum": 1},
+                {"value": "cone/fan-of-knives-lesser", "minimum": 1, "maximum": 1},
+                {"value": "summon/mirror-image", "minimum": 1, "maximum": 1},
+                {"value": "aoe/arcane-ward", "minimum": 1, "maximum": 1},
+                {"value": "summon/summon-snow-golem", "minimum": 1, "maximum": 1},
+                {"value": "linear/arcane-orb", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

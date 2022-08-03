@@ -1,0 +1,31 @@
+{
+    "type": "ability",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "linear/charm", "minimum": 1, "maximum": 1},
+                {"value": "buff/counterspell", "minimum": 1, "maximum": 1},
+                {"value": "linear/entangling-roots", "minimum": 1, "maximum": 1},
+                {"value": "multicast/overheat", "minimum": 1, "maximum": 1},
+                {"value": "summon/flower-ward", "minimum": 1, "maximum": 1},
+                {"value": "summon/decoy", "minimum": 1, "maximum": 1}, 
+                {"value": "buff/shadow-cloak", "minimum": 1, "maximum": 1},
+                {"value": "buff/safeguard", "minimum": 1, "maximum": 1},
+                {"value": "buff/ironskin", "minimum": 1, "maximum": 1},
+                {"value": "linear/life-drain", "minimum": 1, "maximum": 1},
+                {"value": "cone/forked-lightning", "minimum": 1, "maximum": 1},
+                {"value": "multi-abilities/telekinesis", "minimum": 1, "maximum": 1},
+                {"value": "cone/howl-of-terror", "minimum": 1, "maximum": 1},
+                {"value": "linear/riptide", "minimum": 1, "maximum": 1},
+                {"value": "simulcast/will-o-wisp", "minimum": 1, "maximum": 1},
+                {"value": "mobility/blink", "minimum": 1, "maximum": 1},
+                {"value": "double-time/steelstorm", "minimum": 1, "maximum": 1},
+                {"value": "linear/conduit", "minimum": 1, "maximum": 1},
+                {"value": "linear/explosive-star", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

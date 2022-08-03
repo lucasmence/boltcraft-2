@@ -1,0 +1,45 @@
+{
+    "type": "beam",
+    "name": "death-beam",
+    "caption": "DEATHBEAM-CAPTION",
+    "description": "DEATHBEAM-DESCRIPTION",
+    "icon": "icon/skill/death-beam",
+    "buy-value": 1180,
+    "level": 4,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "energy-cost": 0,
+    "range": 800,
+    "cooldown": 2.50,
+    "cast-time": 0.00,
+    "delay": 1.00,
+    "rgba-delay-model": [{"red": 100}, {"green": 100}, {"blue": 100}, {"alpha": 80}],
+    "size-delay-model": [{"width": 50}, {"height": 50}],
+    "stop-movement": true,
+    "missile-center": true,
+    "environment-destroy": true,
+    "scale": 1.0,
+    "special-effect-texture": "special-effect/vile-beam",
+    "sound-name": "special-effects/laser",
+    "sound-name-cast": "",
+    "animation": "attack",
+    "angle" : true,
+    "damage-type": 1,
+    "sfx-casting" : "cast/vile-beam-cast",
+    "sfx-cast-bound" : false,
+    "sfx-damage" : "cast/vile-beam-cast",
+    "sfx-casting-time" : 1.10,
+    "sfx-damage-scale": 0.50,
+    "buff": [{"value": "debuff/damage-death-beam"}],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 1.01}
+            ]
+        }
+    ]
+}

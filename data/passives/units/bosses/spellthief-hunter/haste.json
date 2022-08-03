@@ -1,0 +1,23 @@
+{
+    "type": "ability-cast",
+    "name": "ranger",
+    "caption": "RANGER-CAPTION",
+    "description": "ADRENALINE-DESCRIPTION",
+    "icon": "icon/passive/ranger",
+    "buy-value": 0,
+    "cooldown": 4.00,
+    "abilities": 
+    [
+        {"value" : "units/bosses/spellthief-hunter/haste"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": true,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

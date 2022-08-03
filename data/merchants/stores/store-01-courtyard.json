@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-01-courtyard",
+    "models":
+    [
+        {"value": "unit/npc-fernanda"}
+    ],
+    "gold": {"minimum": 200, "maximum": 1000},
+    "stock": {"minimum": 5, "maximum": 10},
+    "list": "list-01-courtyard"
+    
+}

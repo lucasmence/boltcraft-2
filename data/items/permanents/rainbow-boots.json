@@ -1,0 +1,22 @@
+{
+    "caption": "RAINBOW-BOOTS-CAPTION",
+    "description": "RAINBOW-BOOTS-DESCRIPTION",
+    "name": "rainbow-boots",
+    "icon": "icon/item/rainbow-boots",
+    "texture": "items/rainbow-boots",
+    "level": 4,
+    "buy-value": 5900,
+    "sell-value": 5900,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "movement-speed": 60,
+    "tenacity": 15,
+    "ability": "items/rainbow-boots/dash",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 85
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+{
+    "type": "cone-damage",
+    "name": "volley",
+    "caption": "VOLLEY-CAPTION",
+    "description": "VOLLEY-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "missiles": 2,
+    "angle": 90.0,
+    "depth": 600,
+    "cooldown": 10.00,
+    "cast-time": 1.00,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "damage-type": 1,
+    "buff":
+    [
+        {"value": "units/bosses/deathcaller-head/silence"}
+    ],
+    "missile":
+    {
+        "death-effect": true,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0.00,
+        "critical-chance": 1,
+        "range": 2500,
+        "speed": 200,
+        "scale": 1.0,
+        "damage-reduction": 0.50,
+        "homing-delay": 1.50,
+        "homing": true,
+        "homing-range-check": 1000.0,
+        "homing-angle-speed": 1.20,
+        "auto-rotate": false,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "motion-trail": true,
+        "texture": "missile/deathcaller-eye",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 2.56,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

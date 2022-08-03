@@ -1,0 +1,50 @@
+{
+    "texturename" : "environments/lab/armor-stand-1",
+
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 52,
+            "sprite-direction-height" : 88, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "center-position-x" : 26,
+            "center-position-y" : 44,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.00,
+            "loop" : true,
+            "name" : "stand"           
+        },
+        {
+            "sfx": "particles/nature-4",
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 88,
+            "sprite-direction-width" : 52,
+            "sprite-direction-height" : 88, 
+            "sprite-limit" : 208,
+            "sprite-range" : 52,
+            "center-position-x" : 26,
+            "center-position-y" : 44,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.05,
+            "loop" : false,
+            "name" : "death", 
+            "sound" : "special-effects/sand"             
+        }
+    ]
+  
+}

@@ -1,0 +1,20 @@
+{
+    "type": "aoe-target",
+    "name": "barrage-aoe",
+    "caption": "BARRAGE-CAPTION",
+    "description": "BARRAGE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "range": 0,
+    "area": 350,
+    "target-ally": false,
+    "target-self": false,
+    "target-enemy": true,
+    "missile": "linear/barrage",
+    "animation": "attack",
+    "sound-name-active": "special-effects/laser-shot"
+    
+}

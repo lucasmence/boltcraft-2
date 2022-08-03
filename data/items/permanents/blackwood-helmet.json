@@ -1,0 +1,19 @@
+{
+    "caption": "BLACKWOOD-HELMET-CAPTION",
+    "description": "BLACKWOOD-HELMET-DESCRIPTION",
+    "name": "blackwood-helmet",
+    "icon": "icon/item/blackwood-helmet",
+    "texture": "items/blackwood-helmet",
+    "level": 4,
+    "buy-value": 3400,
+    "sell-value": 3400,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "tenacity": 2,
+    "health": 80,
+    "movement-speed": 10,
+    "passives":
+    [
+        {"value": "items/blackwood-helmet"}
+    ]
+}

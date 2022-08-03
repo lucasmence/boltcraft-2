@@ -1,0 +1,25 @@
+{
+    "type": "multi-skill",
+    "name": "attack",
+    "caption": "ATTACK-CAPTION",
+    "description": "ATTACK-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "duration": 60.00,
+    "cooldown": 2.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "abilities": 
+    [
+        {"value": "units/bosses/spellthief-mage/magic-missile"},
+        {"value": "units/bosses/spellthief-mage/magic-missile"},
+        {"value": "units/bosses/spellthief-mage/magic-missile"},
+        {"value": "units/bosses/spellthief-mage/firebolt"},
+        {"value": "units/bosses/spellthief-mage/firebolt"},
+        {"value": "units/bosses/spellthief-mage/firebolt"},
+        {"value": "units/bosses/spellthief-mage/snowball"},
+        {"value": "units/bosses/spellthief-mage/snowball"},
+        {"value": "units/bosses/spellthief-mage/snowball"}
+    ],
+    "animation": "attack-spell"
+}

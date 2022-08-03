@@ -1,0 +1,21 @@
+{
+    "type": "ability-cast",
+    "name": "fatal-strike",
+    "caption": "FATAL-STRIKE-CAPTION",
+    "description": "FATAL-STRIKE-DESCRIPTION",
+    "icon": "icon/passive/fatal-strike",
+    "level": 2,
+    "buy-value": 750,
+    "cooldown": 0.00,
+    "buff": [{"value" : "debuff/armor-break"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": true
+    }
+}

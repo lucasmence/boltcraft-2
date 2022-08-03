@@ -1,0 +1,51 @@
+{
+    "type": "aoe-damage",
+    "name": "firewall",
+    "caption": "FIREWALL-CAPTION",
+    "description": "FIREWALL-DESCRIPTION",
+    "icon": "icon/skill/firewall",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 48,
+    "range": 999999,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "animation": "",
+    "delay": 0.00,
+    "continuous": true,
+    "duration": 4.00,
+    "interval-damage": 0.50,
+    "use-collide-model": false,
+    "special-effect-texture": "special-effect/burn",
+    "special-effect-texture-delay": "",
+    "special-effect-continuous-texture": "special-effect/burn",
+    "special-effect-continuous-loop": 0.40,
+    "special-effect-continuous-random": false,
+    "special-effect-continuous-distance": 0.0,
+    "sound-name-continuous": "",
+    "sound-name": "",
+    "sound-name-delay": "",
+    "buff": 
+    [
+        {"value": "debuff/damage-firewall"},
+        {"value": "debuff/burn-firewall"}    
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.004}
+            ]
+        }
+    ]
+}

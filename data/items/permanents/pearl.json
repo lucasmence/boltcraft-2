@@ -1,0 +1,19 @@
+{
+    "caption": "PEARL-CAPTION",
+    "description": "PEARL-DESCRIPTION",
+    "name": "pearl",
+    "icon": "icon/item/pearl",
+    "texture": "items/pearl",
+    "level": 2,
+    "buy-value": 800,
+    "sell-value": 800,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 100
+        }
+    ]
+}

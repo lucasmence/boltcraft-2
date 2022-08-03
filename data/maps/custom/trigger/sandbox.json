@@ -1,0 +1,28 @@
+{
+    "trigger":
+    [
+        {   
+            "events":
+            [
+                {"event": "initialization", "floatValue": 0, "unitName": ""}
+            ], 
+            "then": 
+            [
+                {"action" : "delete-save"},
+                {"action" : "set-global-variable", "strings": [{"value": "sandbox"}], "booleans": [{"value": true}]},
+                {"action" : "check-official-custom-map"},
+                {"action" : "set-gold-all-players", "integerValue": 999999},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "game-select-subclass"}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ]
+}

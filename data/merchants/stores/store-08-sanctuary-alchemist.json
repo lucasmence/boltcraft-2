@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-08-sanctuary-alchemist",
+    "models":
+    [
+        {"value": "unit/npc-fernanda"}
+    ],
+    "gold": {"minimum": 4000, "maximum": 6000},
+    "stock": {"minimum": 3, "maximum": 3},
+    "list": "list-08-sanctuary-alchemist"
+    
+}

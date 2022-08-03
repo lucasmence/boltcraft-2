@@ -1,0 +1,18 @@
+{
+    "caption": "LIVING-LOG-CAPTION",
+    "description": "LIVING-LOG-DESCRIPTION",
+    "name": "living-log",
+    "icon": "icon/item/living-log",
+    "health": 200,
+    "armor-physical": 5,
+    "texture": "items/living-log",
+    "level": 4,
+    "buy-value": 0,
+    "sell-value": 0,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/living-log"}
+    ]
+}

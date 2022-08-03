@@ -1,0 +1,48 @@
+{
+    "type": "aoe-damage",
+    "name": "rain-of-arrows",
+    "caption": "RAIN-OF-ARROWS-CAPTION",
+    "description": "RAIN-OF-ARROWS-DESCRIPTION",
+    "icon": "icon/skill/rain-of-arrows",
+    "level": 2,
+    "buy-value": 700,
+    "scale": 1.00,
+    "area": 128,
+    "range": 350,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "damage-type": 1,
+    "energy-cost": 5,
+    "cooldown": 4.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.25,
+    "cast-time-show": true,
+    "delay": 0.05,
+    "continuous": true,
+    "duration": 2.00,
+    "interval-damage": 0.25,
+    "special-effect-texture": "",
+    "special-effect-texture-delay": "",
+    "circle-model-size": [{"x": 128.0}, {"y": 0.0}],
+    "rgba-circle-model": [{"red": 150}, {"green": 100}, {"blue": 150}, {"alpha": 60}],
+    "special-effect-continuous-texture": "special-effect/arrowfall-arcane",
+    "special-effect-continuous-loop": 0.03,
+    "special-effect-continuous-random": true,
+    "special-effect-continuous-distance": 96.0,
+    "special-effect-continuous-position": "top",
+    "sound-name-continuous": "special-effects/arrow-shot",
+    "sound-name": "special-effects/arrow-shot",
+    "sound-name-delay": "",
+    "animation": "attack-bow",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.46}
+            ]
+        }
+    ]
+}

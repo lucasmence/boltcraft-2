@@ -1,0 +1,39 @@
+{
+    "type": "aoe-damage",
+    "name": "flame-strike",
+    "caption": "FLAMESTRIKE-CAPTION",
+    "description": "FLAMESTRIKE-DESCRIPTION",
+    "icon": "icon/skill/flame-strike",
+    "level": 3,
+    "buy-value": 1200,
+    "scale": 3.00,
+    "area": 100,
+    "range": 550,
+    "damage": 156,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "damage-type": 1,
+    "energy-cost": 135,
+    "cooldown": 7.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.05,
+    "delay": 0.10,
+    "special-effect-texture": "special-effect/flame-strike",
+    "sound-name": "special-effects/small-fireball",
+    "animation": "attack",
+    "use-collide-model": false,
+    "buff": 
+    [
+        {"value": "debuff/burn-flame-strike"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.21}
+            ]
+        }
+    ]
+}

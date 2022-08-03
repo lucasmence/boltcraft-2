@@ -1,0 +1,20 @@
+{
+    "caption": "CHAOS-SCEPTER-CAPTION",
+    "description": "CHAOS-SCEPTER-DESCRIPTION",
+    "name": "chaos-scepter",
+    "icon": "icon/item/chaos-scepter",
+    "texture": "items/chaos-scepter",
+    "level": 6,
+    "buy-value": 9999,
+    "sell-value": 9999,
+    "scale-item": 1.0,
+    "scale": 1.00,
+    "ability": "items/chaos-scepter/confusion-ring",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 300
+        }
+    ]
+}

@@ -1,0 +1,49 @@
+{
+    "texturename" : "units/deathcaller-body",
+
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 512,
+            "sprite-direction-height" : 256, 
+            "sprite-limit" : 1536,
+            "sprite-range" : 512,
+            "center-position-x" : 256,
+            "center-position-y" : 128,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : false,
+            "speed" : 0.50,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 256,
+            "sprite-direction-width" : 512,
+            "sprite-direction-height" : 256, 
+            "sprite-limit" : 2560,
+            "sprite-range" : 512,
+            "center-position-x" : 256,
+            "center-position-y" : 128,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : false,
+            "speed" : 0.15,
+            "name" : "death-cinematic", 
+            "sound" : ""
+        }
+    ]      
+}

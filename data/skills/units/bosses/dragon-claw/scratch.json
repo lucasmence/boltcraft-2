@@ -1,0 +1,50 @@
+{
+    "type": "linear",
+    "name": "scratch",
+    "caption": "NETHER-BLADE-SCYTHE-CAPTION",
+    "description": "NETHER-BLADE-SCYTHE-DESCRIPTION",
+    "icon": "icon/skill/nether-blade",
+    "energy-cost": 0,
+    "cooldown": 3.00,
+    "cast-time": 0.75,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/bosses/dragon-claw/knockback"},
+        {"value": "units/bosses/dragon-claw/bleeding"}
+    ],
+    "missile":
+    {
+        "damage": 2,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "scale": 3.00,
+        "range": 230,
+        "speed": 1200,
+        "radius": 130,
+        "radius-max": 65,
+        "movement-type": "circle",
+        "circular-lock-unit": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 100}, {"alpha": 255}],
+        "texture": "missile/nether-blade",
+        "sound-name-damage": "special-effects/splash",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 2.31,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

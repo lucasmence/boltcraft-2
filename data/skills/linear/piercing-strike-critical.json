@@ -1,0 +1,56 @@
+{
+    "type": "linear",
+    "name": "piercing-strike-critical",
+    "caption": "PIERCING-STRIKE-CRITICAL-CAPTION",
+    "description": "PIERCING-STRIKE-CRITICAL-DESCRIPTION",
+    "icon": "icon/skill/piercing-strike-critical",
+    "energy-cost": 0,
+    "cooldown": 0.75,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "trigger-ability-on-cast": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "debuff/knockback-piercing-strike"},
+        {"value": "debuff/airborne-piercing-strike"},
+        {"value": "buff/energy-restore-piercing-strike"}
+    ],
+    "abilities": 
+    [
+        {"value": "mobility/charge-piercing-strike-critical"},
+        {"value": "buff/change-piercing-strike"}
+    ],
+    "missile":
+    {
+        "damage": 41,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "scale": 1.00,
+        "range": 250,
+        "speed": 1000,
+        "circular-lock-unit": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "cast-missile-movement": true,
+        "absorb": false,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "texture": "missile/psy-slash",
+        "sound-name-damage": "special-effects/splash",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.041,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

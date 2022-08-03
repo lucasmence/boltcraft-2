@@ -1,0 +1,49 @@
+{
+    "type": "linear",
+    "name": "dragon-spear",
+    "caption": "DRAGON-SPEAR-CAPTION",
+    "description": "DRAGON-SPEAR-DESCRIPTION",
+    "icon": "icon/skill/dragon-spear",
+    "energy-cost": 0,
+    "cooldown": 4.50,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sound-name": "special-effects/splash",
+    "animation": "spear",
+    "buff-activate-except-buff-name": "irondust-mark",
+    "buff-activate-except-list":
+    [
+        {"value": "lesser-pullback"}    
+    ],
+    "buff":
+    [
+        {"value": "buff/energy-restore"},
+        {"value": "debuff/damage-dragon-spear"},
+        {"value": "debuff/pullback-lesser"}
+    ],
+    "missile":
+    {
+        "damage": 3,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 130,
+        "speed": 1000,
+		"scale": 1.2,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "texture": "missile/dragon-spear",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.05,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

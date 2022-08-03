@@ -1,0 +1,24 @@
+{
+    "type": "passive",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "archon", "minimum": 1, "maximum": 1},
+                {"value": "revenant", "minimum": 1, "maximum": 1},
+                {"value": "gravity-bind", "minimum": 1, "maximum": 1},
+                {"value": "warpshot", "minimum": 1, "maximum": 1},
+                {"value": "flame-trail", "minimum": 1, "maximum": 1},
+                {"value": "terraforming", "minimum": 1, "maximum": 1},
+                {"value": "anti-matter-orb", "minimum": 1, "maximum": 1},
+                {"value": "explosive-shield", "minimum": 1, "maximum": 1},
+                {"value": "gladiator-mark", "minimum": 1, "maximum": 1},
+                {"value": "arcane-philter", "minimum": 1, "maximum": 1},
+                {"value": "anska-blessing", "minimum": 1, "maximum": 1},
+                {"value": "anska-curse", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

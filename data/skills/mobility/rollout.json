@@ -1,0 +1,32 @@
+{
+    "type": "dash",
+    "name": "rollout",
+    "caption": "ROLLOUT-CAPTION",
+    "description": "ROLLOUT-DESCRIPTION",
+    "icon": "icon/skill/rollout",
+    "level": 1,
+    "buy-value": 400,
+    "distance": 100,
+    "speed": 1200,
+    "damage": 0,
+    "damage-type": 1,
+    "energy-cost": 25,
+    "cooldown": 1.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "motion-trail": false,
+    "allow-collide": false,
+    "special-effect-texture": "",
+    "sound-name": "special-effects/jab",
+    "animation": "roll",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "distance", "coefficient": 0.02}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "type": "aoe-damage",
+    "name": "war-stomp",
+    "caption": "WAR-STOMP-CAPTION",
+    "description": "WAR-STOMP-DESCRIPTION",
+    "icon": "icon/skill/war-stomp",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 400,
+    "range": 0,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 16.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "units/enemies/wraith/fear"},
+        {"value": "units/enemies/wraith/pre-fear"}
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "type": "linear",
+    "name": "greater-telekinesis",
+    "caption": "GREATER-TELEKINESIS-CAPTION",
+    "description": "GREATER-TELEKINESIS-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "debuff/knockback-telekinesis-greater"}, 
+        {"value": "debuff/stun-very-lesser"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 600,
+        "speed": 1000,
+        "scale": 1.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "self-angle": true,
+        "texture": "missile/greater-telekinesis",
+        "motion-trail": true
+    }
+}

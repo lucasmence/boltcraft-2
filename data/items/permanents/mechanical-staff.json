@@ -1,0 +1,13 @@
+{
+    "caption": "MECHANICAL-STAFF-CAPTION",
+    "description": "MECHANICAL-STAFF-DESCRIPTION",
+    "name": "mechanical-staff",
+    "icon": "icon/item/mechanical-staff",
+    "ability": "summon/mechanical-staff",
+    "texture": "items/mechanical-staff",
+    "level": 4,
+    "buy-value": 0,
+    "sell-value": 0,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

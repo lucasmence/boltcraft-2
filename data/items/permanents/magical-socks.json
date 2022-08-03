@@ -1,0 +1,14 @@
+{
+    "caption": "MAGICAL-SOCKS-CAPTION",
+    "description": "MAGICAL-SOCKS-DESCRIPTION",
+    "name": "magical-socks",
+    "icon": "icon/item/magical-socks",
+    "movement-speed": 10,
+    "health-regeneration": 0.12,
+    "texture": "items/magical-socks",
+    "level": 1,
+    "buy-value": 75,
+    "sell-value": 75,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

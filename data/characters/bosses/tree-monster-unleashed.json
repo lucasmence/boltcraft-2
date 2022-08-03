@@ -1,0 +1,35 @@
+{
+    "caption": "TREE-MONSTER-UNLEASHED-CAPTION",
+    "name": "tree-monster-unleashed",
+    "intelligence": "tree-monster-unleashed",
+    "icon": "",
+    "health": 8830,
+    "health-regeneration": 6.00,
+    "energy": 500,
+    "energy-regeneration": 10.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 100,
+    "movement-speed": 240,
+    "scale": 1.00,
+    "ethereal": true,
+    "texture": "unit/unleashed-tree-monster",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/bosses/tree-monster-unleashed/charge"},
+        {"value": "units/bosses/tree-monster-unleashed/poison-breath"}  
+    ],
+    "level": 15,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

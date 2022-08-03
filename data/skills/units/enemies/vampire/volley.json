@@ -1,0 +1,54 @@
+{
+    "type": "cone-damage",
+    "name": "volley",
+    "caption": "VOLLEY-CAPTION",
+    "description": "VOLLEY-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "missiles": 3,
+    "angle": 16.0,
+    "depth": 600,
+    "cooldown": 2.50,
+    "cast-time": 0.80,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "damage-type": 1,
+    "missile":
+    {
+        "death-effect": true,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0.25,
+        "critical-chance": 1,
+        "range": 1500,
+        "speed": 300,
+        "scale": 1,
+        "damage-reduction": 0.50,
+        "homing-delay": 1.50,
+        "homing": true,
+        "homing-range-check": 1000.0,
+        "homing-angle-speed": 1.20,
+        "auto-rotate": true,
+        "single-target": true,
+        "motion-trail": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/blood-orb",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.96,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

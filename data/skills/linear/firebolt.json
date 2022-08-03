@@ -1,0 +1,50 @@
+{
+    "type": "linear",
+    "name": "firebolt",
+    "caption": "FIREBOLT-CAPTION",
+    "description": "FIREBOLT-DESCRIPTION",
+    "icon": "icon/skill/firebolt",
+    "level": 1,
+    "buy-value": 500,
+    "energy-cost": 0,
+    "cooldown": 0.25,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "cast/fire-spell",
+    "sound-name": "special-effects/fire-2",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "buff/energy-restore-firebolt"}
+    ],
+    "abilities": 
+    [
+        {"value": "aoe/firebolt-burst"}
+    ],
+    "missile":
+    {
+        "damage": 8,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 350,
+        "speed": 1200,
+		"scale": 1,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/fireball",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.023,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

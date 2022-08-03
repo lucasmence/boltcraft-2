@@ -1,0 +1,47 @@
+{
+    "classes":
+    [
+        {
+            "icon": "icon/passive/earth-warrior",
+            "classname": "EARTH-WARRIOR",
+            "abilities":
+            [
+                {"value": "multi-abilities/spear"},
+                {"value": "mobility/leap"},
+                {"value": "linear/shockwave"}
+            ],
+            "passives":
+            [
+                {"value": "adept-earth-warrior"}
+            ]
+        },
+        {
+            "icon": "icon/passive/kinetic-knight",
+            "classname": "KINETIC-KNIGHT",
+            "abilities":
+            [
+                {"value": "multi-abilities/piercing-strike"},
+                {"value": "multicast/blade-dance"},
+                {"value": "linear/kinetic-chain"}
+            ],
+            "passives":
+            [
+                {"value": "adept-kinetic-knight"}
+            ]
+        },
+        {
+            "icon": "icon/passive/wind-traveler",
+            "classname": "WIND-TRAVELER",
+            "abilities":
+            [
+                {"value": "multi-abilities/nether-blade"},
+                {"value": "load-ability/charge"},
+                {"value": "linear/tornado"}                
+            ],
+            "passives":
+            [
+                {"value": "adept-wind-traveler"}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "caption": "ANSKA-HELMET-CAPTION",
+    "description": "ANSKA-HELMET-DESCRIPTION",
+    "name": "anska-helmet",
+    "icon": "icon/item/anska-helmet",
+    "health": 80,
+    "texture": "items/anska-helmet",
+    "level": 3,
+    "buy-value": 2400,
+    "sell-value": 2400,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/anska-helmet"}
+    ]
+}

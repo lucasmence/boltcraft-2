@@ -1,0 +1,50 @@
+{
+    "type": "linear",
+    "name": "infestation",
+    "caption": "INFESTATION-CAPTION",
+    "description": "INFESTATION-DESCRIPTION",
+    "icon": "icon/skill/infestation",
+    "level": 3,
+    "buy-value": 1600,
+    "energy-cost": 100,
+    "cooldown": 9.00,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sfx-casting" : "cast/poison-spell",
+    "sound-name": "special-effects/banish",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "aoe-target/infestation-shard"}
+    ],
+    "buff": 
+    [
+        {"value": "debuff/damage-infestation"},
+        {"value": "debuff/slow-infestation"}
+    ],
+    "missile":
+    {
+        "damage": 58,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 400,
+        "speed": 1200,
+        "scale": 1.5,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/slime-ball",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

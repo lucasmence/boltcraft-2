@@ -1,0 +1,22 @@
+{
+    "type": "smart-bag",
+    "name": "smart-bag",
+    "caption": "SMART-BAG-CAPTION",
+    "description": "SMART-BAG-DESCRIPTION",
+    "icon": "icon/passive/attack",
+    "level": 1,
+    "buy-value": 0,
+    "cooldown": 5.00,
+    "health-minimum": 0.25,
+    "energy-minimum": 0.25,
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": true,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "type": "buff",
+    "buff-type": "buff",
+    "name": "boost-power-transfer",
+    "caption": "BOOST-CAPTION",
+    "description": "BOOST-DESCRIPTION",
+    "icon": "icon/passive/power-transfer",
+    "caption-status": "BOOST-CAPTION",
+    "description-status": "BOOST-DESCRIPTION",
+    "duration": 6.00,
+    "damage": 0,
+    "damage-instant": 0,
+    "damage-instant-percentage": false,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cast-time": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "distance": 0,
+    "resetable": true,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "target-self": true,
+    "stackable": false,
+    "stack-limit": 1,
+    "sound-name": "",
+    "special-effect-texture": "special-effect/boost",
+    "animation": "stand",
+    "attributes-scale": 1.0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 1,
+            "fields":
+            [
+                {"key": "attributes-scale", "coefficient": 0.15},
+                {"key": "duration", "coefficient": 0.001}
+            ]
+        
+        }
+    ]
+}

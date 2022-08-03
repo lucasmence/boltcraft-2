@@ -1,0 +1,55 @@
+{
+    "type": "cone-damage",
+    "name": "dissipate",
+    "caption": "DISSIPATE-CAPTION",
+    "description": "DISSIPATE-DESCRIPTION",
+    "icon": "icon/skill/splash",
+    "buy-value": 650,
+    "level": 2,
+    "energy-cost": 40,
+    "missiles": 40,
+    "angle": 9,
+    "depth": 600,
+    "cooldown": 3.00,
+    "cast-time": 0.00,
+    "range": 450,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sound-name": "special-effects/water-2",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "debuff/knockback-dissipate"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 63,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 128,
+        "speed": 900,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "prop-destroy": true,
+        "texture": "missile/water-gun",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.041,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

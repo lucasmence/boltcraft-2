@@ -1,0 +1,26 @@
+{
+    "texturename" : "abilities/group-heal",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 256,
+            "sprite-direction-height" : 256, 
+            "sprite-limit" : 1024,
+            "sprite-range" : 256,
+            "center-position-x" : 128,
+            "center-position-y" : 128,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.08,
+            "loop" : false,
+            "name" : "stand"   
+        }
+    ]
+}

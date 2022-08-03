@@ -1,0 +1,21 @@
+{
+    "type": "ability",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "beam/shadow-beam", "minimum": 1, "maximum": 1},
+                {"value": "linear/ice-shard", "minimum": 1, "maximum": 1},
+                {"value": "aoe/meteorfall", "minimum": 1, "maximum": 1},
+                {"value": "multicast/blade-dance", "minimum": 1, "maximum": 1},
+                {"value": "linear/kinetic-chain", "minimum": 1, "maximum": 1},
+                {"value": "linear/tornado", "minimum": 1, "maximum": 1},
+                {"value": "cone/volley", "minimum": 1, "maximum": 1},
+                {"value": "passive/poison-arrows", "minimum": 1, "maximum": 1},
+                {"value": "multi-abilities/pursuit", "minimum": 1, "maximum": 1}
+            ]
+        }
+    ]
+}

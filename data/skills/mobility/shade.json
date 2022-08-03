@@ -1,0 +1,15 @@
+{
+    "type": "teleport",
+    "name": "shade",
+    "caption": "SHADE-CAPTION",
+    "description": "SHADE-DESCRIPTION",
+    "icon": "icon/skill/shade",
+    "distance": 99999,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cast-time": 0.00,
+    "stop-movement": true,
+    "special-effect-texture": "special-effect/blink",
+    "sound-name": "special-effects/laser",
+    "animation": ""
+}

@@ -1,0 +1,54 @@
+{
+    "type": "cone-damage",
+    "name": "poisonbomb-blast",
+    "caption": "FLUX-BLAST-CAPTION",
+    "description": "FLUX-BLAST-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "buy-value": 0,
+    "level": 0,
+    "energy-cost": 0,
+    "missiles": 20,
+    "angle": 18,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "range": 99999,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sound-name": "special-effects/fire-impact",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "units/enemies/mushroom/damage-poisonbomb"}  
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 120,
+        "speed": 240,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "texture": "missile/poison-mushroom",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.54,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

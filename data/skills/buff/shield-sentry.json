@@ -1,0 +1,45 @@
+{
+    "type": "buff",
+    "buff-type": "buff",
+    "name": "shield-sentry",
+    "caption": "PROTECT-CAPTION",
+    "description": "PROTECT-DESCRIPTION",
+    "icon": "icon/passive/protect",
+    "caption-status": "SHIELD-VALUE-CAPTION",
+    "description-status": "SHIELD-VALUE-DESCRIPTION",
+    "duration": 1.00,
+    "damage": 0,
+    "damage-instant": 0,
+    "damage-instant-percentage": false,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cast-time": 0.00,
+    "shield-value": 35,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "distance": 0,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "target-self": true,
+    "rgba-sfx": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
+    "special-effect-texture": "special-effect/energy-shield",
+    "sound-name": "special-effects/zap-blast",
+    "animation": "stand",
+    "position": "body",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "shield-value", "coefficient": 0.018}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "type": "linear",
+    "name": "power-shot",
+    "caption": "POWER-SHOT-ACTIVE-CAPTION",
+    "description": "POWER-SHOT-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/power-shot",  
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sound-name": "arrow",
+    "animation": "bow-attack",
+    "buff":
+    [
+        {"value": "debuff/knockback-power-shot"}, 
+        {"value": "debuff/stun-power-shot"}
+    ],
+    "missile":
+    {
+        "damage": 60,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 150,
+        "speed": 1000,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "death-effect": true,
+        "texture": "missile/power-shot",
+        "attributes":
+        [
+            {
+                "name": "CHARGED-POWER",
+                "damage": 0.60,
+                "critical-chance": 0.00,
+                "speed": 0.75,
+                "range": 6.00,
+                "scale": 0.10,
+                "attributes-use": true
+            },
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.20,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0,
+                "attributes-value": 0.30
+            }
+        ]
+    }
+}

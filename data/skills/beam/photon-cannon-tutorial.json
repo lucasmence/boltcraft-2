@@ -1,0 +1,33 @@
+{
+    "type": "beam",
+    "name": "photon-cannon",
+    "caption": "PHOTON-CANNON-CAPTION",
+    "description": "PHOTON-CANNON-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "damage": 500,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "energy-cost": 0,
+    "range": 1800,
+    "cooldown": 0.0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "missile-center": false,
+    "scale": 1.0,
+    "special-effect-texture": "special-effect/photon-cannon",
+    "sound-name": "special-effects/laser",
+    "sound-name-cast": "",
+    "animation": "attack",
+    "angle" : true,
+    "damage-type": 2,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 60.00}
+            ]
+        }
+    ]
+}

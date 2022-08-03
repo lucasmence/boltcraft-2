@@ -1,0 +1,21 @@
+{
+    "type": "multicast",
+    "name": "cleave",
+    "caption": "CLEAVE-CAPTION",
+    "description": "CLEAVE-DESCRIPTION",
+    "icon": "icon/skill/cleave",
+    "level": 2,
+    "buy-value": 900,
+    "energy-cost": 125,
+    "cooldown": 3.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/blade-dance",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "double-time/cleave-melee"},
+        {"value": "double-time/cleave-short"},
+        {"value": "double-time/cleave-medium"}
+    ]        
+}

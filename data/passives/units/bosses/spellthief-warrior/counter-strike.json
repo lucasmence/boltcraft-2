@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "counter-strike",
+    "caption": "COUNTER-STRIKE-CAPTION",
+    "description": "COUNTER-STRIKE-DESCRIPTION",
+    "icon": "icon/passive/counter-strike",
+    "level": 3,
+    "buy-value": 985,
+    "range-check-enemy": 175,
+    "cooldown": 15.00,
+    "abilities": [{"value" : "debuff/damage-counter-strike"}, {"value" : "debuff/stun-very-lesser"}, {"value" : "buff/shield-counter-strike"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    },
+    "sfx-cast": "cast/thornmail",
+    "trigger-value":
+    [
+        {"field": "damage-instant", "value": 2.00}
+    ]
+}

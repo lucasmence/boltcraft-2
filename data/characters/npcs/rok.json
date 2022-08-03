@@ -1,0 +1,18 @@
+{
+    "name": "rok",
+    "portrait": "npcs/mushroom-9",
+    "intelligence": "none",
+    "icon": "",
+    "health": 100,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 100,
+    "armor-magical": 100,
+    "movement-speed": 100,
+    "texture": "unit/npcs/mushroom-9",
+    "npc": true,
+    "dialog": true,
+    "title": "Rok",
+    "level": 1
+}

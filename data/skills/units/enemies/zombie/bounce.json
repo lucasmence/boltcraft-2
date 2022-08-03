@@ -1,0 +1,22 @@
+{
+    "type": "load-ability",
+    "name": "bounce",
+    "caption": "BOUNCE-CAPTION",
+    "description": "BOUNCE-DESCRIPTION",
+    "icon": "icon/skill/charge",
+    "energy-cost": 0,
+    "cooldown": 3.00,
+    "cast-time": 0.00,
+    "load-time": 0.50,
+    "reset-attribute-time": 0.75,
+    "duration": 0.50,
+    "disable-cancelling": true,
+    "stop-movement": false,
+    "key-pressing": false,
+    "silence": true,
+    "animation": "dash",
+    "attribute-load": "",
+    "sound-name": "",
+    "buff": [{"value": "debuff/slow-charge-caster"}],
+    "abilities": [{"value": "units/enemies/zombie/bounce-active"}]
+}

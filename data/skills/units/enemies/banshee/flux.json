@@ -1,0 +1,53 @@
+{
+    "type": "linear",
+    "name": "flux",
+    "caption": "FLUX-CAPTION",
+    "description": "FLUX-DESCRIPTION",
+    "icon": "icon/skill/flux",
+    "level": 1,
+    "buy-value": 500,
+    "energy-cost": 0,
+    "cooldown": 2.00,
+    "cast-time": 1.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sfx-casting" : "cast/night-spell",
+    "sound-name": "special-effects/impulse",
+    "ability-preview": "units/enemies/banshee/flux-mark",
+    "abilities": 
+    [
+        {"value": "units/enemies/banshee/flux-blast"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 1000,
+        "speed": 250,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "cast-ability-end": true,
+        "auto-rotate": false,
+        "self-angle": false,
+        "point-area": true,
+        "jump-speed": 0.0,
+        "jump-speed-scale": 1.20,
+        "texture": "missile/flux-golden",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "type": "passive",
+    "name": "overheat-passive",
+    "caption": "OVERHEAT-CAPTION",
+    "description": "OVERHEAT-DESCRIPTION",
+    "icon": "icon/skill/overheat",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "duration": 3.00,
+    "stop-movement": true,
+    "hud-passive-after": true,
+    "sound-name": "",
+    "animation": "",
+    "passives":
+    [
+        {"value": "flame-trail"}
+    ]
+        
+}

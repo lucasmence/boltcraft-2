@@ -1,0 +1,26 @@
+{
+    "texturename" : "abilities/hyper-beam",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 250,
+            "sprite-direction-height" : 250, 
+            "sprite-limit" : 1500,
+            "sprite-range" : 250,
+            "center-position-x" : 125,
+            "center-position-y" : 125,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.04,
+            "loop" : false,
+            "name" : "stand"   
+        }
+    ]
+}

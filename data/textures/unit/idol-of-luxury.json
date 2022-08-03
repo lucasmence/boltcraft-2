@@ -1,0 +1,51 @@
+{
+    "texturename" : "units/idol-of-luxury",
+
+    "dimension-width" : 108,
+    "dimension-height" : 172,
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 108,
+            "sprite-direction-height" : 172, 
+            "sprite-limit" : 0,
+            "sprite-range" : 108,
+            "center-position-x" : 54,
+            "center-position-y" : 86,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : false,
+            "speed" : 0.00,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 172,
+            "sprite-direction-width" : 108,
+            "sprite-direction-height" : 172, 
+            "sprite-limit" : 324,
+            "sprite-range" : 108,
+            "center-position-x" : 54,
+            "center-position-y" : 86,
+            "animated" : true,
+            "reverse-mode" : false, 
+            "loop" : false,
+            "side-flip" : false,
+            "speed" : 0.40,
+            "name" : "death", 
+            "sound" : "units/robot-death"
+        }
+    ]      
+}

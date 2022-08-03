@@ -1,0 +1,75 @@
+{
+    "trigger":
+    [
+        {   
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 500, "unitName": "ace"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "camera-move-unit", "unitName": "ace", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "BOSS-BEGIN-0"}]},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "BOSS-BEGIN-1"}]},  
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "ace", "floatValue": 3000.0},
+                {"action" : "music-change", "strings": [{"value" : "boss"}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 20}, {"value": 1}], "strings": [{"value" : "characters/neutral/immortality-totem"}, {"value": "enemy"}, {"value": "totem-1"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 21}, {"value": 1}], "strings": [{"value" : "characters/neutral/immortality-totem"}, {"value": "enemy"}, {"value": "totem-2"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 22}, {"value": 1}], "strings": [{"value" : "characters/neutral/immortality-totem"}, {"value": "enemy"}, {"value": "totem-3"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 23}, {"value": 1}], "strings": [{"value" : "characters/neutral/immortality-totem"}, {"value": "enemy"}, {"value": "totem-4"}], "booleans": [{"value": false}]}
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "ace"}
+            ],
+            "conditions":
+            [
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [  
+                {"action" : "set-global-variable", "strings": [{"value": "boss-secret"}], "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 0.25},
+                {"action" : "game-event-change", "integerValue": 3, "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 1.50},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "ace"}, {"value" : "UNITS"}, {"value" : "ACE-CAPTION"}, {"value" : "ACE"}, {"value" : "BOSS-DEATH"}]},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "music-change", "strings": [{"value" : "cave"}]},
+                {"action" : "music-pause"},
+                {"action" : "sound-play", "strings": [{"value" : "hud/stage-clear"}]}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+        {
+            "name": "ace",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "items/permanents/madness-relic"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        
+    ]
+}

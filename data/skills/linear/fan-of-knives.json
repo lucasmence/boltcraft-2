@@ -1,0 +1,27 @@
+{
+    "type": "linear",
+    "name": "fan-of-knives",
+    "caption": "FAN-OF-KNIVES-CAPTION",
+    "description": "FAN-OF-KNIVES-DESCRIPTION",
+    "icon": "icon/skill/fan-of-knives",  
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "",
+    "missile":
+    {
+        "damage": 10,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 600,
+        "speed": 1000,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "scale": 1.0,
+        "texture": "missile/knife"
+    }
+}

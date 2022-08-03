@@ -1,0 +1,42 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "damage-poison-breath",
+    "caption": "DAMAGE-CAPTION",
+    "description": "DAMAGE-DESCRIPTION",
+    "icon": "icon/skill/poison",
+    "caption-status": "POISON-CAPTION",
+    "description-status": "POISON-DESCRIPTION",
+    "duration": 0.50,
+    "damage-instant": 2,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "target-self": false,
+    "resetable": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "position": "ground",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage-instant", "coefficient": 0.67}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "caption": "HAMMER-OF-MIGHT-CAPTION",
+    "description": "HAMMER-OF-MIGHT-DESCRIPTION",
+    "name": "hammer-of-might",
+    "icon": "icon/item/hammer-of-might",
+    "texture": "items/hammer-of-might",
+    "level": 5,
+    "buy-value": 6800,
+    "sell-value": 6800,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "energy": 240,
+    "armor-magical": 6,
+    "armor-physical": 6,
+    "passives":
+    [
+        {"value": "items/hammer-of-might"}
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "caption": "BROKEN-MIRROR-CAPTION",
+    "description": "BROKEN-MIRROR-DESCRIPTION",
+    "name": "broken-mirror",
+    "icon": "icon/item/broken-mirror",
+    "energy": 15,
+    "energy-regeneration": 0.10,
+    "texture": "items/broken-mirror",
+    "level": 1,
+    "buy-value": 100,
+    "sell-value": 100,
+    "scale-item": 1.0,
+    "scale": 1.0
+}

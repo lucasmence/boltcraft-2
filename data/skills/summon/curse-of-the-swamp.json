@@ -1,0 +1,41 @@
+{
+    "type": "summon",
+    "name": "summon-curse-of-the-swamp",
+    "caption": "CURSE-OF-THE-SWAMP-CAPTION",
+    "description": "CURSE-OF-THE-SWAMP-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "unit": "characters/enemies/frog",
+    "level": 1,
+    "buy-value": 0,
+    "duration": 12.00,
+    "range": 200,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "special-effect-texture": "special-effect/blink",
+    "scale": 2,
+    "sound-name": "special-effects/boop",
+    "animation": "",
+    "follower": false,
+    "give-rewards": false,
+    "limit": 0,
+    "total": 3,
+    "distance-spawn": 100.0,
+    "attribute-percent": 0.06,
+    "buff":
+    [
+        {"value": "buff/mark-summon"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "health", "coefficient": 0.33}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "DATA":
+    [
+        {"key": "FONT-TYPE", "value": "resources/fonts/consola.ttf"},
+        {"key": "FONT-TINY", "value": "14"},
+        {"key": "FONT-LITTLE", "value": "16"},
+        {"key": "FONT-NORMAL", "value": "18"},
+        {"key": "FONT-LARGE", "value": "20"},
+        {"key": "FONT-VERY-LARGE", "value": "22"},
+        {"key": "FONT-MENU-VERY-SMALL", "value": "20"},
+        {"key": "FONT-MENU-TINY", "value": "30"},
+        {"key": "FONT-MENU-NORMAL", "value": "36"},
+        {"key": "FONT-MENU-LARGE", "value": "48"},
+        {"key": "ICON-STUN", "value": "icon/skill/stun"},
+        {"key": "ICON-INVISIBILITY", "value": "icon/skill/invisibility"},
+        {"key": "ICON-INVULNERABILITY", "value": "icon/skill/invulnerability"},
+        {"key": "HUD-CURSOR-MODEL", "value": "interface/cursor"},
+        {"key": "INVENTORY-ITEMS-LIMIT", "value": "8"},
+        {"key": "PASSIVES-LIMIT", "value": "8"},
+        {"key": "ABILITIES-LIMIT", "value": "6"},
+        {"key": "STORAGE-ITEMS-LIMIT", "value": "50"}    
+    ],
+    "MENU-MAP":
+    [     
+        {"map": "maps/campaign/00-entrance", "x": 850, "y": 1000, "x-max": 0, "y-max": 400, "duration": 10.00},
+        {"map": "maps/campaign/04-courtyard-plaza", "x": -50, "y": 100, "x-max": 0, "y-max": 1300, "duration": 30.00},  
+        {"map": "maps/campaign/10-forest-deep", "x": 1470, "y": 250, "x-max": 400, "y-max": 0, "duration": 20.00},
+        {"map": "maps/campaign/13-forest-boss", "x": 1400, "y": 1400, "x-max": 0, "y-max": 800, "duration": 20.00},
+        {"map": "maps/campaign/16-freezer-cave", "x": 1000, "y": 1200, "x-max": 400, "y-max": 0, "duration": 10.00}                 
+    ],
+    "MENU-MUSIC":
+    [
+        {"value": "menu-1"}
+    ],
+    "STEAM-LANGUAGE-DEFAULT":
+    [
+        {"value": "english", "file": "English"},
+        {"value": "brazilian", "file": "Portugues"},
+        {"value": "portuguese", "file": "Portugues"}
+    ],
+    "CONFIGURATION":
+    {
+        "camera-unlock": false,
+        "reset-unit-chase": false,
+        "gold-per-level": 20.0,
+        "elite-percentage-damage-reduction": 0.75,
+        "tenacity-percentage-damage-reduction": 0.5
+    }
+        
+}

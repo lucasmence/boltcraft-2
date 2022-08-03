@@ -1,0 +1,14 @@
+{
+    "textures": 
+    [
+        {"value": "particles/leaf-wind-1"},
+        {"value": "particles/leaf-wind-2"},
+        {"value": "particles/leaf-wind-3"}
+    ],
+    "direction": {"x": 1.0, "y": 0.0},
+    "size": {"min": 0.75, "max": 1.25},
+    "frequency": 0.25,
+    "speed": 300.0,
+    "duration": 5.0,
+    "speed-variation": {"min": 0.4, "max": 1.5}
+}

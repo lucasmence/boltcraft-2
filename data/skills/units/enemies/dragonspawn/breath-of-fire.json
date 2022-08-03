@@ -1,0 +1,51 @@
+{
+    "type": "cone-damage",
+    "name": "breath-of-fire",
+    "caption": "DRACONOMICON-CAPTION",
+    "description": "DRACONOMICON-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "missiles": 12,
+    "angle": 7.5,
+    "depth": 600,
+    "cooldown": 6.0,
+    "cast-time": 1.10,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "damage-once": true,
+    "missile-rotate": true,
+    "sfx-casting" : "cast/fire-spell",
+    "buff": 
+    [
+        {"value": "units/enemies/dragonspawn/burn"}
+    ],
+    "sound-name": "special-effects/torch",
+    "animation": "attack",
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 400,
+        "speed": 800,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "texture": "missile/fireball",
+        "motion-trail": false,
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 1.78,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "caption": "FROG-CAPTION",
+    "name": "frog",
+    "intelligence": "frog",
+    "icon": "",
+    "health": 695,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 1,
+    "texture": "unit/frog",
+    "abilities":
+    [
+        {"value": "units/enemies/frog/lick"},
+        {"value": "units/enemies/frog/leap"}
+    ],
+    "level": 3,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

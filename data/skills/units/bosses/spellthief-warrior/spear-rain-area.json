@@ -1,0 +1,36 @@
+{
+    "type": "aoe-damage",
+    "name": "spear-rain-direction",
+    "caption": "SPEAR-RAIN-CAPTION",
+    "description": "SPEAR-RAIN-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "level": 0,
+    "buy-value": 0,
+    "scale": 4.00,
+    "area": 150,
+    "range": 100,
+    "range-minimum": 200,
+    "range-random-angle": 60,
+    "range-random": true,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.00,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "abilities": 
+    [
+        {"value": "units/bosses/spellthief-warrior/spear-rain-missile"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "spear-rain"}
+    ]
+}

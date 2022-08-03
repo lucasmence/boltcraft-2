@@ -1,0 +1,36 @@
+{
+    "type": "aoe-damage",
+    "name": "arcane-orb-blast",
+    "caption": "ARCANE-ORB-CAPTION",
+    "description": "ARCANE-ORB-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "scale": 3.00,
+    "area": 120,
+    "range": 9999,
+    "damage": 16,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.0,
+    "stop-movement": false,
+    "use-collide-model": false,
+    "special-effect-texture": "special-effect/arcane-orb-blast",
+    "special-effect-texture-delay": "",
+    "sound-name": "special-effects/blast-soft-1",
+    "sound-name-delay": "",
+    "animation": "attack",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.034}
+            ]
+        }
+    ]
+}

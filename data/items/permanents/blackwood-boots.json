@@ -1,0 +1,22 @@
+{
+    "caption": "BLACKWOOD-BOOTS-CAPTION",
+    "description": "BLACKWOOD-BOOTS-DESCRIPTION",
+    "name": "blackwood-boots",
+    "icon": "icon/item/blackwood-boots",
+    "texture": "items/blackwood-boots",
+    "level": 3,
+    "buy-value": 2500,
+    "sell-value": 2500,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "movement-speed": 25,
+    "health": 80,
+    "ability": "items/blackwood-boots/resistance",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 15
+        }
+    ]
+}

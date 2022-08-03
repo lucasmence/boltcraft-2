@@ -1,0 +1,53 @@
+{
+    "type": "aoe-damage",
+    "name": "meteorfall",
+    "caption": "METEORFALL-CAPTION",
+    "description": "METEORFALL-DESCRIPTION",
+    "icon": "icon/skill/meteorfall",
+    "level": 3,
+    "buy-value": 1000,
+    "scale": 1.00,
+    "area": 128,
+    "range": 350,
+    "damage": 9,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "damage-type": 1,
+    "energy-cost": 110,
+    "cooldown": 8.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.25,
+    "cast-time-show": true,
+    "delay": 0.05,
+    "continuous": true,
+    "duration": 4.00,
+    "interval-damage": 0.25,
+    "special-effect-texture": "",
+    "special-effect-texture-delay": "",
+    "circle-model-size": [{"x": 128.0}, {"y": 0.0}],
+    "rgba-circle-model": [{"red": 255}, {"green": 75}, {"blue": 75}, {"alpha": 60}],
+    "special-effect-continuous-texture": "special-effect/rain-of-fire",
+    "special-effect-continuous-loop": 0.02,
+    "special-effect-continuous-random": true,
+    "special-effect-continuous-distance": 96.0,
+    "special-effect-continuous-position": "top",
+    "special-effect-continuous-natural-death": true,
+    "sound-name-continuous": "special-effects/fire-6",
+    "sound-name": "special-effects/fire-6",
+    "sound-name-delay": "",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "debuff/burn-meteorfall"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.009}
+            ]
+        }
+    ]
+}

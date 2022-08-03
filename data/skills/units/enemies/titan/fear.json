@@ -1,0 +1,43 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "fear",
+    "caption": "FEAR-CAPTION",
+    "description": "FEAR-DESCRIPTION",
+    "icon": "icon/skill/fear",
+    "caption-status": "FEAR-CAPTION",
+    "description-status": "FEAR-DESCRIPTION",
+    "duration": 1.0,
+    "damage": 0,
+    "damage-type": 0,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": true,
+    "target-enemy": true,
+    "target-self": false,
+    "special-effect-texture": "special-effect/fear",
+    "sound-name": "",
+    "animation": "",
+    "position": "head",
+    "enchant-type": "fear",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.01}
+            ]
+        }
+    ]
+}

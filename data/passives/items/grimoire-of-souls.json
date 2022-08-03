@@ -1,0 +1,14 @@
+{
+    "type": "ability-cast",
+    "name": "grimoire-of-souls",
+    "caption": "GRIMOIRE-OF-SOULS-CAPTION",
+    "description": "GRIMOIRE-OF-SOULS-DESCRIPTION",
+    "icon": "icon/passive/adept",
+    "cooldown": 0.00,
+    "abilities": [{"value" : "items/grimoire-of-souls/heal"}],
+    "events":
+    {
+        "kill-unit": true,
+        "kill-unit-summoned": true
+    }
+}

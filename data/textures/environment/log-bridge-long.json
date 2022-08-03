@@ -1,0 +1,27 @@
+{
+    "texturename" : "environments/log-bridge-long",
+
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 350,
+            "sprite-direction-height" : 112, 
+            "sprite-limit" : 0,
+            "sprite-range" : 350,
+            "center-position-x" : 175,
+            "center-position-y" : 56,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 1.00,
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}

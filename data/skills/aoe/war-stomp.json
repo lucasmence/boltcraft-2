@@ -1,0 +1,40 @@
+{
+    "type": "aoe-damage",
+    "name": "war-stomp",
+    "caption": "WAR-STOMP-CAPTION",
+    "description": "WAR-STOMP-DESCRIPTION",
+    "icon": "icon/skill/war-stomp",
+    "level": 5,
+    "buy-value": 3000,
+    "scale": 10.00,
+    "area": 325,
+    "range": 0,
+    "damage": 200,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 1,
+    "energy-cost": 300,
+    "cooldown": 26.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.25,
+    "cast-time-show": true,
+    "special-effect-texture": "special-effect/siege-stomp",
+    "sound-name": "special-effects/magnetic",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "debuff/pullback-war-stomp"},
+        {"value": "debuff/stun-war-stomp"},
+        {"value": "debuff/airborne"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.16}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "caption": "MOONSTONE-CAPTION",
+    "description": "MOONSTONE-DESCRIPTION",
+    "name": "moonstone",
+    "icon": "icon/item/moonstone",
+    "energy": 50,
+    "texture": "items/moonstone",
+    "level": 3,
+    "buy-value": 1000,
+    "sell-value": 1000,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 30
+        }
+    ]
+}

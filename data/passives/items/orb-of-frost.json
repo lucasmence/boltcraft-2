@@ -1,0 +1,23 @@
+{
+    "type": "ability-cast",
+    "name": "icy-touch",
+    "caption": "ICY-TOUCH-CAPTION",
+    "description": "ICY-TOUCH-DESCRIPTION",
+    "icon": "icon/skill/icy-touch",
+    "level": 1,
+    "buy-value": 0,
+    "cooldown": 1.50,
+    "buff": [{"value" : "items/orb-of-frost/frostbite"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "sfx-missiles" : "",
+    "sfx" : "cast/orb-of-frost",
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    }
+}

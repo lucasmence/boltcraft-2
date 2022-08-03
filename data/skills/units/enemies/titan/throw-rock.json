@@ -1,0 +1,52 @@
+{
+    "type": "linear",
+    "name": "throw-rock",
+    "caption": "FLUX-CAPTION",
+    "description": "FLUX-DESCRIPTION",
+    "icon": "icon/skill/flux",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 5.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sfx-casting" : "cast/psychic-boulder",
+    "sound-name": "special-effects/earth-1",
+    "abilities": 
+    [
+        {"value": "units/enemies/titan/throw-rock-blast"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 1000,
+        "speed": 1000,
+		"scale": 1.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "cast-ability-end": true,
+        "auto-rotate": false,
+        "self-angle": false,
+        "point-area": true,
+        "jump-speed": 0.0,
+        "jump-speed-scale": 0.00,
+        "texture": "missile/psychic-boulder",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

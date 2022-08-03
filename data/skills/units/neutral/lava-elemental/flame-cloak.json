@@ -1,0 +1,38 @@
+{
+    "type": "aoe-damage",
+    "name": "flame-cloak",
+    "caption": "FLAME-CLOAK-CAPTION",
+    "description": "FLAME-CLOAK-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 96,
+    "range": 0,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "heal": false,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "level": 1,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "stand",
+    "buff": 
+    [
+        {"value" : "debuff/damage-flame-cloak"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.12}
+            ]
+        }
+    ]
+}

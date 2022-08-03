@@ -1,0 +1,22 @@
+{
+    "type": "ability-cast",
+    "name": "deceit",
+    "caption": "DECEIT-CAPTION",
+    "description": "DECEIT-DESCRIPTION",
+    "icon": "icon/passive/deceit",
+    "level": 1,
+    "buy-value": 0,
+    "cooldown": 6.00,
+    "buff": [{"value" : "units/enemies/metalslayer/invisibility-deceit"}],
+    "abilities": [{"value" : "units/enemies/metalslayer/deceit"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}
