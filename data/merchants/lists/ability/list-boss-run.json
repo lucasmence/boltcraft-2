@@ -36,7 +36,7 @@
                 {"value": "aoe/flame-strike", "minimum": 1, "maximum": 1},
                 {"value": "aoe/group-heal", "minimum": 1, "maximum": 1},
                 {"value": "linear/icy-wind", "minimum": 1, "maximum": 1},
-                {"value": "load-ability/static-field", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/drain", "minimum": 1, "maximum": 1},
                 {"value": "linear/smokebomb", "minimum": 1, "maximum": 1},
                 {"value": "linear/fireball", "minimum": 1, "maximum": 1},
                 {"value": "cone/fan-of-knives-lesser", "minimum": 1, "maximum": 1},
@@ -59,7 +59,7 @@
                 {"value": "buff/ice-block", "minimum": 1, "maximum": 1},
                 {"value": "buff/anti-magic-shell", "minimum": 1, "maximum": 1},
                 {"value": "aoe/thundershock", "minimum": 1, "maximum": 1},
-                {"value": "aoe/flash", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/water-gun", "minimum": 1, "maximum": 1},
                 {"value": "aoe/ice-impale", "minimum": 1, "maximum": 1},
                 {"value": "buff/refresh", "minimum": 1, "maximum": 1},
                 {"value": "load-ability/frost-armor", "minimum": 1, "maximum": 1},
@@ -93,7 +93,11 @@
                 {"value": "aoe/campfire", "minimum": 1, "maximum": 1},
                 {"value": "buff/remove-curse", "minimum": 1, "maximum": 1},
                 {"value": "buff/counterspell", "minimum": 1, "maximum": 1},
-                {"value": "aoe/rain-of-arrows", "minimum": 1, "maximum": 1}
+                {"value": "aoe/rain-of-arrows", "minimum": 1, "maximum": 1},
+                {"value": "metamorphosis/metamorphosis", "minimum": 1, "maximum": 1},
+                {"value": "linear/arcane-orb", "minimum": 1, "maximum": 1},
+                {"value": "multicast/curse-of-the-swamp", "minimum": 1, "maximum": 1},
+                {"value": "passive/borrowed-time", "minimum": 1, "maximum": 1}
             ]
         }
     ]

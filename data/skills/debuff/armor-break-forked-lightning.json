@@ -18,7 +18,7 @@
     "cast-time": 0.0,
     "stun": 0,
     "armor-physical": 0,
-    "armor-magical": 7,
+    "armor-magical": 2,
     "distance": 99999,
     "stop-movement": false,
     "target-ally": false,

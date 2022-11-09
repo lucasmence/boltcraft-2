@@ -93,6 +93,12 @@
             [
                 {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : true}]},
                 {"action" : "prop-kill", "strings": [{"value" : "gate"}]},
+                {"action" : "prop-kill", "strings": [{"value" : "gate-1"}]},
+                {"action" : "prop-kill", "strings": [{"value" : "gate-2"}]},
+                {"action" : "prop-kill", "strings": [{"value" : "gate-3"}]},
+                {"action" : "prop-kill", "strings": [{"value" : "gate-4"}]},
+                {"action" : "prop-kill", "strings": [{"value" : "gate-5"}]},
+                {"action" : "prop-kill", "strings": [{"value" : "gate-6"}]},
                 {"action" : "prop-play-animation", "strings": [{"value" : "lever-2"}, {"value" : "open"}]},
                 {"action" : "trigger-reset"}
             ]

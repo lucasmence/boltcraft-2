@@ -3,7 +3,7 @@
     "name": "snowballs",
     "caption": "GLACIAL-PATH-CAPTION",
     "description": "GLACIAL-PATH-DESCRIPTION",
-    "icon": "icon/passive/attack",
+    "icon": "icon/skill/attack",
     "buy-value": 1,
     "level": 0,
     "cooldown": 2.00,

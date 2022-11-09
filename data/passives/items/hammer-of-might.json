@@ -3,7 +3,7 @@
     "name": "hammer-of-might",
     "caption": "HAMMER-OF-MIGHT-CAPTION",
     "description": "HAMMER-OF-MIGHT-DESCRIPTION",
-    "icon": "icon/passive/attack",
+    "icon": "icon/skill/attack",
     "buy-value": 1,
     "level": 1,
     "cooldown": 0.00,

@@ -21,13 +21,13 @@
                 {"value": "linear/icy-wind", "minimum": 1, "maximum": 1},
                 {"value": "linear/black-hole", "minimum": 1, "maximum": 1},
                 {"value": "linear/shockwave", "minimum": 1, "maximum": 1},
+                {"value": "linear/impale", "minimum": 1, "maximum": 1},
                 {"value": "linear/magic-trick", "minimum": 1, "maximum": 1},
                 {"value": "misc/wheel-of-fortune", "minimum": 1, "maximum": 1},
                 {"value": "beam/shadow-beam", "minimum": 1, "maximum": 1},
                 {"value": "aoe/shade", "minimum": 1, "maximum": 1},
                 {"value": "aoe/arcane-ward", "minimum": 1, "maximum": 1},
                 {"value": "load-ability/static-field", "minimum": 1, "maximum": 1},
-                {"value": "linear/black-hole", "minimum": 1, "maximum": 1},
                 {"value": "cone/volley", "minimum": 1, "maximum": 1},
                 {"value": "mobility/rollout", "minimum": 1, "maximum": 1},
                 {"value": "aoe/rain-of-arrows", "minimum": 1, "maximum": 1},
@@ -87,6 +87,7 @@
                 {"value": "trap/earth-sigil", "minimum": 1, "maximum": 1},
                 {"value": "multi-abilities/pursuit", "minimum": 1, "maximum": 1},
                 {"value": "passive/icy-touch", "minimum": 1, "maximum": 1},
+                {"value": "passive/borrowed-time", "minimum": 1, "maximum": 1},
                 {"value": "multicast/fan-of-knives", "minimum": 1, "maximum": 1},
                 {"value": "trap/flame-spirit", "minimum": 1, "maximum": 1},
                 {"value": "linear/charm", "minimum": 1, "maximum": 1},
@@ -120,7 +121,6 @@
                 {"value": "aoe/meteorfall", "minimum": 1, "maximum": 1},
                 {"value": "multicast/cleave", "minimum": 1, "maximum": 1},
                 {"value": "passive/poison-arrows", "minimum": 1, "maximum": 1},
-                {"value": "linear/pursuit", "minimum": 1, "maximum": 1},
                 {"value": "aoe/ice-spike", "minimum": 1, "maximum": 1},
                 {"value": "mobility/leap", "minimum": 1, "maximum": 1},
                 {"value": "linear/vine-whip", "minimum": 1, "maximum": 1},
@@ -144,6 +144,7 @@
                 {"value": "cone/earthquake", "minimum": 1, "maximum": 1},
                 {"value": "summon/summon-legion", "minimum": 1, "maximum": 1},
                 {"value": "load-ability/thunderstorm", "minimum": 1, "maximum": 1},
+                {"value": "cone/thunderstorm", "minimum": 1, "maximum": 1},
                 {"value": "buff/dragon-aspect", "minimum": 1, "maximum": 1},
                 {"value": "linear/weakness-ray", "minimum": 1, "maximum": 1},
                 {"value": "cone/ice-age", "minimum": 1, "maximum": 1},
@@ -159,7 +160,10 @@
                 {"value": "simulcast/will-o-wisp", "minimum": 1, "maximum": 1},
                 {"value": "cone/fan-of-knives-lesser", "minimum": 1, "maximum": 1},
                 {"value": "vector/spittle", "minimum": 1, "maximum": 1},
-                {"value": "linear/arcane-orb", "minimum": 1, "maximum": 1}
+                {"value": "linear/arcane-orb", "minimum": 1, "maximum": 1},
+                {"value": "metamorphosis/metamorphosis", "minimum": 1, "maximum": 1},
+                {"value": "load-ability/drain", "minimum": 1, "maximum": 1},
+                {"value": "aoe/whirlwind", "minimum": 1, "maximum": 1}
             ]
         }
     ]

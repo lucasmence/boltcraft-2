@@ -17,7 +17,7 @@
     "missile":
     {
         "death-effect": true,
-        "damage": 14,
+        "damage": 24,
         "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 1,
@@ -32,7 +32,7 @@
         [
             {
                 "name": "ABILITY-POWER",
-                "damage": 0.030,
+                "damage": 0.040,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,

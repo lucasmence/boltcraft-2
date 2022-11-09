@@ -8,16 +8,12 @@
             [
                 {"value": "permanents/ebony-gauntlet", "minimum": 1, "maximum": 1},
                 {"value": "permanents/anska-helmet", "minimum": 1, "maximum": 1},
-                {"value": "permanents/pearl", "minimum": 1, "maximum": 1},
+                {"value": "permanents/golden-talisman", "minimum": 1, "maximum": 1},
                 {"value": "permanents/book-of-doom", "minimum": 1, "maximum": 1},
-                {"value": "permanents/orb-of-power", "minimum": 1, "maximum": 1},
+                {"value": "permanents/arcane-necklace", "minimum": 1, "maximum": 1},
                 {"value": "permanents/amethyst-bracelet", "minimum": 1, "maximum": 1},
                 {"value": "permanents/nimbus-shoes", "minimum": 1, "maximum": 1},
-                {"value": "permanents/mask-water-god", "minimum": 1, "maximum": 1},
-                {"value": "consumibles/lesser-healing-potion", "minimum": 1, "maximum": 5},
-                {"value": "consumibles/lesser-energy-potion", "minimum": 1, "maximum": 3},
-                {"value": "consumibles/healing-potion", "minimum": 1, "maximum": 3},
-                {"value": "consumibles/lesser-potion-of-protection", "minimum": 1, "maximum": 2}
+                {"value": "permanents/golden-bracelet", "minimum": 1, "maximum": 1}
             ]
         }
     ]

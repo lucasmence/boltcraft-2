@@ -18,14 +18,15 @@
     "cast-point": true,
     "sound-name": "",
     "animation": "",
+    "texture": "status/frost-nova",
     "buff": 
     [
-        {"value": "debuff/frostbite"}
+        {"value": "debuff/frostbite-greater"}
     ],
     "missile":
     {
         "caster-position-spawn": false,
-        "damage": 58,
+        "damage": 102,
         "damage-type": 1,
         "lifesteal": 0,
         "critical-chance": 0,
@@ -37,13 +38,14 @@
         "wave": true,
         "center": true,
         "motion-trail": true,
-        "texture": "missile/gale-bolt",
-        "rgba": [{"red": 100}, {"green": 165}, {"blue": 255}, {"alpha": 255}],
+        "texture": "particles/blast-snow",
+        "death-effect": true,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
         "attributes":
         [
             {
                 "name": "ABILITY-POWER",
-                "damage": 0.18,
+                "damage": 0.20,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,

@@ -4,11 +4,12 @@
     "name": "mask-water-god",
     "icon": "icon/item/water-god-mask",
     "texture": "items/water-god-mask",
-    "level": 3,
-    "buy-value": 1400,
-    "sell-value": 1400,
+    "level": 1,
+    "buy-value": 450,
+    "sell-value": 450,
     "scale-item": 1.0,
     "scale": 1.0,
+    "health": 50,
     "passives":
     [
         {"value": "items/mask-water-god"}
@@ -17,7 +18,7 @@
     [
         {
             "name": "ABILITY-POWER",
-            "value": 60
+            "value": 25
         }
     ]
 }

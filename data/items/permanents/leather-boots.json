@@ -4,10 +4,10 @@
     "name": "leather-boots",
     "icon": "icon/item/leather-boots",
     "texture": "items/leather-boots",
-    "movement-speed": 25,
+    "movement-speed": 35,
     "level": 1,
-    "buy-value": 450,
-    "sell-value": 450,
+    "buy-value": 300,
+    "sell-value": 300,
     "scale-item": 1.0,
     "scale": 1.0
 }

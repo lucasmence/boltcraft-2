@@ -13,12 +13,11 @@
     "movement-speed": 300,
     "scale": 1.00,
     "texture": "unit/ace",
+    "shadow-position": 0.2,
     "abilities":
     [
         {"value": "units/neutral/ace/nether-blade"},
-        {"value": "units/neutral/ace/steelstorm"},
-        {"value": "units/neutral/ace/explosive-star"},
-        {"value": "units/neutral/ace/conduit-blast"},
+        {"value": "units/neutral/ace/summon-skeletons"},
         {"value": "units/neutral/ace/bounce"},
         {"value": "units/neutral/ace/campfire"}
     ],

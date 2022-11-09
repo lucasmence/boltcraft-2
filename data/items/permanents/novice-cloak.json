@@ -2,13 +2,13 @@
     "caption": "NOVICE-CLOAK-CAPTION",
     "description": "NOVICE-CLOAK-DESCRIPTION",
     "name": "novice-cloak",
-    "icon": "icon/item/novice-cloak",
-    "armor-physical": 3,
-    "health": 30,
+    "icon": "icon/item/novice-cloak",  
     "texture": "items/novice-cloak",
+    "energy": 75,
     "level": 1,
     "scale-item": 1.0,
     "scale": 1.0,
     "buy-value": 425,
-    "sell-value": 425
+    "sell-value": 425,
+    "ability": "items/novice-cloak/invisible"
 }

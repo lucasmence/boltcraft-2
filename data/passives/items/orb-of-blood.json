@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "vampiric-aura",
+    "caption": "VAMPIRIC-AURA-CAPTION",
+    "description": "VAMPIRIC-AURA-DESCRIPTION",
+    "icon": "icon/passive/vampiric-aura",
+    "buy-value": 1900,
+    "level": 3,
+    "cooldown": 0.00,
+    "buff": [{"value" : "buff/heal-passive"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    },
+    "trigger-value":
+    [
+        {"field": "damage-instant", "value": 0.04}
+    ]
+}

@@ -3,11 +3,11 @@
     "description": "RUNESTONE-DESCRIPTION",
     "name": "runestone",
     "icon": "icon/item/runestone",
-    "health": 25,
+    "health": 50,
     "texture": "items/runestone",
     "level": 1,
-    "buy-value": 75,
-    "sell-value": 75,
+    "buy-value": 150,
+    "sell-value": 150,
     "scale-item": 1.0,
     "scale": 1.0
 }

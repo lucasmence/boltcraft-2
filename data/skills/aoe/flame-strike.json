@@ -6,10 +6,10 @@
     "icon": "icon/skill/flame-strike",
     "level": 3,
     "buy-value": 1200,
-    "scale": 3.00,
-    "area": 100,
+    "scale": 1.00,
+    "area": 96,
     "range": 550,
-    "damage": 156,
+    "damage": 0,
     "lifesteal": 0,
     "critical-chance": 5,
     "damage-type": 1,
@@ -17,23 +17,17 @@
     "cooldown": 7.00,
     "cooldown-reduction": 0,
     "cast-time": 0.05,
-    "delay": 0.10,
-    "special-effect-texture": "special-effect/flame-strike",
-    "sound-name": "special-effects/small-fireball",
+    "delay": 0.30,
+    "special-effect-texture": "",
+    "sound-name": "special-effects/fire-4",
     "animation": "attack",
     "use-collide-model": false,
-    "buff": 
+    "abilities": 
     [
-        {"value": "debuff/burn-flame-strike"}
+        {"value": "cone/flame-strike"}
     ],
-    "attributes":
+    "abilities-pos-cast": 
     [
-        {
-            "name": "ABILITY-POWER",
-            "fields":
-            [
-                {"key": "damage", "coefficient": 0.21}
-            ]
-        }
+        {"value": "flame-strike"}
     ]
 }

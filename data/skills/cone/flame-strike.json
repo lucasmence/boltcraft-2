@@ -1,0 +1,56 @@
+{
+    "type": "cone-damage",
+    "name": "flame-strike",
+    "caption": "FROST-NOVA-CAPTION",
+    "description": "FROST-NOVA-DESCRIPTION",
+    "icon": "icon/skill/frost-nova",
+    "buy-value": 0,
+    "level": 0,
+    "energy-cost": 0,
+    "missiles": 20,
+    "angle": 18,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "range": 99999,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sound-name": "",
+    "animation": "",
+    "texture": "particles/blast-flame",
+    "buff": 
+    [
+        {"value": "debuff/burn-flame-strike"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 156,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 96,
+        "speed": 800,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "death-effect": true,
+        "texture": "particles/blast-flame-simple",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.23,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

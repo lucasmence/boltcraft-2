@@ -11,7 +11,7 @@
     "damage": 0,
     "damage-instant": 0,
     "damage-instant-percentage": false,
-    "energy-restore-instant": 3,
+    "energy-restore-instant": 5,
     "energy-restore": 0,
     "energy-restore-percentage": false,
     "movement-speed": 0,
@@ -41,7 +41,7 @@
             "name": "ABILITY-POWER",
             "fields":
             [
-                {"key": "energy-restore-instant", "coefficient": 0.0012}
+                {"key": "energy-restore-instant", "coefficient": 0.002}
             ]
         }
     ]

@@ -38,10 +38,10 @@
         "wave": false,
         "center": true,
         "homing": true,
-        "homing-range-check": 96.0,
+        "homing-range-check": 128.0,
         "scale": 0.40,
         "duration-beam": 0.15,
-        "texture": "missile/lighting-web-green",
-        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}]
+        "texture": "missile/energy-shock",
+        "rgba": [{"red": 0}, {"green": 255}, {"blue": 0}, {"alpha": 255}]
     }
 }

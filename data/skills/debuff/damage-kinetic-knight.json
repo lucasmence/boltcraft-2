@@ -29,7 +29,7 @@
     "target-self": false,
     "ignore-tenacity": true,
     "damage-type": 2,
-    "delay": 3.00,
+    "delay": 0.25,
     "special-effect-texture": "special-effect/bleeding",
     "special-effect-texture-delay": "cast/drowsy",
     "sound-name": "special-effects/splash",

@@ -5,11 +5,11 @@
     "icon": "icon/item/sword-of-power",
     "texture": "items/sword-of-power",
     "level": 5,
-    "buy-value": 7800,
-    "sell-value": 7800,
+    "buy-value": 6800,
+    "sell-value": 6800,
     "scale-item": 1.0,
     "scale": 1.0,
-    "health": 150,
+    "health": 125,
     "energy": 100,
     "passives":
     [
@@ -19,7 +19,7 @@
     [
         {
             "name": "ABILITY-POWER",
-            "value": 200
+            "value": 250
         }
     ]
 }

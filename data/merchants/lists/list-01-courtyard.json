@@ -6,17 +6,12 @@
             "rarity": 1, 
             "items": 
             [
-                {"value": "permanents/bronze-ring", "minimum": 1, "maximum": 1},
-                {"value": "permanents/copper-necklace", "minimum": 1, "maximum": 1},
+                {"value": "permanents/smart-bag", "minimum": 1, "maximum": 1},
                 {"value": "permanents/novice-cloak", "minimum": 1, "maximum": 1},
                 {"value": "permanents/leather-boots", "minimum": 1, "maximum": 1},
                 {"value": "permanents/gold-plated-ring", "minimum": 1, "maximum": 1},
-                {"value": "permanents/golden-talisman", "minimum": 1, "maximum": 1},
                 {"value": "permanents/sapphire-plated-ring", "minimum": 1, "maximum": 1},
-                {"value": "consumibles/lesser-healing-potion", "minimum": 1, "maximum": 5},
-                {"value": "consumibles/lesser-energy-potion", "minimum": 1, "maximum": 3},
-                {"value": "consumibles/healing-potion", "minimum": 1, "maximum": 3},
-                {"value": "consumibles/lesser-potion-of-protection", "minimum": 1, "maximum": 2}
+                {"value": "permanents/mask-water-god", "minimum": 1, "maximum": 1}
             ]
         }
     ]

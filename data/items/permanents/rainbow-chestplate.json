@@ -5,15 +5,24 @@
     "icon": "icon/item/rainbow-chestplate",
     "texture": "items/rainbow-chestplate",
     "level": 5,
-    "buy-value": 7000,
-    "sell-value": 7000,
+    "buy-value": 6500,
+    "sell-value": 6500,
     "scale-item": 1.0,
     "scale": 1.0,
-    "health": 450,
-    "health-regeneration": 1.5,
-    "armor-physical": 5,
+    "health": 300,
+    "energy": 125,
+    "health-regeneration": 3.0,
+    "armor-physical": 8,
+    "armor-magical": 6,
     "passives":
     [
         {"value": "items/rainbow-chestplate"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 100
+        }
     ]
 }

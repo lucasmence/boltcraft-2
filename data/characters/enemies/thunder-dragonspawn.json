@@ -8,7 +8,7 @@
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
-    "armor-magical": 25,
+    "armor-magical": 12,
     "movement-speed": 330,
     "texture": "unit/thunder-dragonspawn",
     "terrain-immune": true,

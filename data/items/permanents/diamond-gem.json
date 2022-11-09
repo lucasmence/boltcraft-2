@@ -3,25 +3,24 @@
     "description": "DIAMOND-GEM-DESCRIPTION",
     "name": "diamond-gem",
     "icon": "icon/item/diamond-gem",
-    "tenacity": 4,
     "health": 100,
     "energy": 100,
-    "movement-speed": 25,
+    "movement-speed": 30,
     "health-regeneration": 1.00,
-    "energy-regeneration": 0.50,
+    "energy-regeneration": 1.00,
     "armor-physical": 4,
     "armor-magical": 4,
     "texture": "items/diamond-gem",
     "level": 4,
-    "buy-value": 4000,
-    "sell-value": 4000,
+    "buy-value": 4500,
+    "sell-value": 4500,
     "scale-item": 1.0,
     "scale": 1.0,
     "attributes":
     [
         {
             "name": "ABILITY-POWER",
-            "value": 50
+            "value": 100
         }
     ]
 }

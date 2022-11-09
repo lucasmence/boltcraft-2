@@ -5,15 +5,21 @@
     "icon": "icon/item/hammer-of-might",
     "texture": "items/hammer-of-might",
     "level": 5,
-    "buy-value": 6800,
-    "sell-value": 6800,
+    "buy-value": 6250,
+    "sell-value": 6250,
     "scale-item": 1.0,
     "scale": 1.0,
-    "energy": 240,
-    "armor-magical": 6,
-    "armor-physical": 6,
+    "health": 100,
+    "energy": 125,
     "passives":
     [
         {"value": "items/hammer-of-might"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 175
+        }
     ]
 }

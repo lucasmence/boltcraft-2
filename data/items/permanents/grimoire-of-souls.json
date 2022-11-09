@@ -3,20 +3,14 @@
     "description": "GRIMOIRE-OF-SOULS-DESCRIPTION",
     "name": "grimoire-of-souls",
     "icon": "icon/item/grimoire-of-souls",
-    "energy": 80,
+    "health": 125,
+    "health-regeneration": 1.00,
     "texture": "items/grimoire-of-souls",
-    "level": 4,
-    "buy-value": 2000,
-    "sell-value": 2000,
+    "level": 3,
+    "buy-value": 1500,
+    "sell-value": 1500,
     "scale-item": 1.0,
     "scale": 1.0,
-    "attributes":
-    [
-        {
-            "name": "ABILITY-POWER",
-            "value": 60
-        }
-    ],
     "passives":
     [
         {"value": "items/grimoire-of-souls"}

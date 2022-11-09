@@ -4,14 +4,15 @@
     "name": "crystal-chestplate",
     "icon": "icon/item/crystal-chestplate",
     "texture": "items/crystal-chestplate",
-    "level": 4,
-    "buy-value": 3800,
-    "sell-value": 3800,
+    "level": 3,
+    "buy-value": 2800,
+    "sell-value": 2800,
     "scale-item": 1.0,
     "scale": 1.0,
-    "health": 150,
-    "health-regeneration": 1.00,
+    "health": 200,
+    "health-regeneration": 1.50,
     "armor-physical": 5,
+    "armor-magical": 3,
     "passives":
     [
         {"value": "items/crystal-chestplate"}

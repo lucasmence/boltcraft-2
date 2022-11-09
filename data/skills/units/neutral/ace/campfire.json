@@ -46,7 +46,7 @@
             "name": "ABILITY-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.15}
+                {"key": "damage", "coefficient": 0.20}
             ]
         }
     ]

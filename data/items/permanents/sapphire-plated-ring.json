@@ -4,20 +4,17 @@
     "name": "sapphire-plated-ring",
     "icon": "icon/item/sapphire-plated-ring",
     "texture": "items/sapphire-plated-ring",
-    "level": 2,
+    "level": 1,
     "scale-item": 1.0,
     "scale": 1.0,
-    "buy-value": 450,
-    "sell-value": 450,
-    "passives":
-    [
-        {"value": "items/sapphire-plated-ring"}
-    ],
+    "buy-value": 500,
+    "sell-value": 500,
+    "ability": "items/sapphire-plated-ring/energy-restore",
     "attributes":
     [
         {
             "name": "ABILITY-POWER",
-            "value": 25
+            "value": 50
         }
     ]
 }

@@ -1,0 +1,48 @@
+{
+    "type": "linear",
+    "name": "demon-rage-bolt",
+    "caption": "GREATER-MAGIC-MISSILE-CAPTION",
+    "description": "GREATER-MAGIC-MISSILE-DESCRIPTION",
+    "icon": "icon/skill/GREATER-magic-missile",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "",
+    "abilities": 
+    [
+        {"value": "units/special/demon/demon-rage-burst"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 600,
+        "speed": 1200,
+        "scale": 1,
+        "homing-delay": 0.00,
+        "homing": true,
+        "homing-range-check": 2000.0,
+        "auto-rotate": true,
+        "single-target": true,
+        "motion-trail": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/demonball-lesser",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

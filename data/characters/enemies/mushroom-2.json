@@ -7,8 +7,8 @@
     "health-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,
-    "armor-physical": 10,
-    "armor-magical": 10,
+    "armor-physical": 3,
+    "armor-magical": 3,
     "movement-speed": 260,
     "texture": "unit/mushroom-2",
     "abilities":

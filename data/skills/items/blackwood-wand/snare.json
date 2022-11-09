@@ -25,9 +25,9 @@
     "target-enemy": true,
     "target-self": true,
     "snare": true,
-    "special-effect-texture": "special-effect/snare",
-    "rgba-sfx": [{"red": 255}, {"green": 0}, {"blue": 100}, {"alpha": 255}],
-    "sound-name": "special-effects/sweep-kick",
+    "special-effect-texture": "status/root",
+    "rgba-sfx": [{"red": 255}, {"green": 255}, {"blue": 100}, {"alpha": 255}],
+    "sound-name": "special-effects/sand",
     "animation": "",
     "position": "ground"
 }

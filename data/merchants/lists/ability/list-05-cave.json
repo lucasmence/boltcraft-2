@@ -8,7 +8,7 @@
             [
                 {"value": "beam/death-beam", "minimum": 1, "maximum": 1},
                 {"value": "cone/crystal-volley", "minimum": 1, "maximum": 1},
-                {"value": "beam/vex-beam", "minimum": 1, "maximum": 1},
+                {"value": "passive/borrowed-time", "minimum": 1, "maximum": 1},
                 {"value": "load-ability/hyper-voice", "minimum": 1, "maximum": 1},
                 {"value": "buff/greater-heal", "minimum": 1, "maximum": 1},
                 {"value": "multicast/phase-laser", "minimum": 1, "maximum": 1},
@@ -24,7 +24,8 @@
                 {"value": "mobility/astral-projection", "minimum": 1, "maximum": 1},
                 {"value": "linear/infestation", "minimum": 1, "maximum": 1},
                 {"value": "load-ability/outrage", "minimum": 1, "maximum": 1},
-                {"value": "summon/shadow", "minimum": 1, "maximum": 1}
+                {"value": "summon/shadow", "minimum": 1, "maximum": 1},
+                {"value": "metamorphosis/metamorphosis", "minimum": 1, "maximum": 1}
             ]
         }
     ]

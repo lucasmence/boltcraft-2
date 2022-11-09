@@ -4,16 +4,17 @@
     "name": "pearl",
     "icon": "icon/item/pearl",
     "texture": "items/pearl",
-    "level": 2,
-    "buy-value": 800,
-    "sell-value": 800,
+    "level": 3,
+    "buy-value": 2400,
+    "sell-value": 2400,
     "scale-item": 1.0,
     "scale": 1.0,
+    "ability": "items/pearl/cast",
     "attributes":
     [
         {
             "name": "ABILITY-POWER",
-            "value": 100
+            "value": 150
         }
     ]
 }

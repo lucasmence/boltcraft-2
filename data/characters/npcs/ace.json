@@ -15,6 +15,7 @@
     "dialog": true,
     "invincible": true,
     "dialog-position-y": 10.0,
+    "shadow-position": 0.2,
     "title": "Ace",
     "level": 1
 }

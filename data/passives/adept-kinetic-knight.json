@@ -15,7 +15,8 @@
         "cast-skill": false,
         "take-damage": false,
         "deal-damage": true,
-        "deal-damage-critical": true
+        "deal-damage-critical": true, 
+        "deal-damage-session": false
     },
     "passives": 
     [

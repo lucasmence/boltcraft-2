@@ -7,8 +7,8 @@
     "level": 3,
     "buy-value": 830,
     "energy-cost": 0,
-    "cooldown": 10.00,
-    "cast-time": 1.00,
+    "cooldown": 8.00,
+    "cast-time": 0.50,
     "cast-time-show": true,
     "stop-movement": true,
     "sfx-casting" : "cast/night-spell",
@@ -16,7 +16,7 @@
     "animation": "attack",
     "buff":
     [
-        {"value": "debuff/sleep-drowsy-bubble"}
+        {"value": "units/enemies/wraith/sleep-drowsy-bubble"}
     ],
     "missile":
     {
@@ -25,13 +25,13 @@
         "lifesteal": 0,
         "critical-chance": 0,
         "range": 600,
-        "speed": 600,
+        "speed": 1200,
 		"scale": 1,
         "single-target": true,
         "wave": false,
         "center": true,
         "motion-trail": true,
-        "prop-collide": true,
+        "prop-collide": false,
         "texture": "missile/drowsy-bubble",
         "attributes":
         [

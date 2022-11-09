@@ -3,13 +3,11 @@
     "description": "PHYLACTERY-DESCRIPTION",
     "name": "phylactery",
     "icon": "icon/item/phylactery",
-    "energy-regeneration": 0.00,
-    "armor-magical": 0,
-    "energy": 60,
+    "energy": 50,
     "texture": "items/phylactery",
     "level": 3,
-    "buy-value": 1500,
-    "sell-value": 1500,
+    "buy-value": 2000,
+    "sell-value": 2000,
     "scale-item": 1.0,
     "scale": 1.0,
     "passives":
@@ -20,7 +18,7 @@
     [
         {
             "name": "ABILITY-POWER",
-            "value": 50
+            "value": 75
         }
     ]
 }

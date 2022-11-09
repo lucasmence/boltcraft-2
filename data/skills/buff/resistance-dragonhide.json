@@ -18,7 +18,7 @@
     "energy-cost": 0,
     "cooldown": 0,
     "cast-time": 0.00,
-    "armor-physical": 3,
+    "armor-physical": 1,
     "armor-magical": 0,
     "tenacity": 0,
     "distance": 0,
@@ -28,7 +28,7 @@
     "target-self": true,
     "stackable": true,
     "stackable-sfx": false,
-    "stack-limit": 5,
+    "stack-limit": 6,
     "special-effect-texture": "status/dragonhide",
     "sound-name": "",
     "animation": ""

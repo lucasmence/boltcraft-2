@@ -17,7 +17,6 @@
     "abilities":
     [
         {"value": "units/bosses/tree-monster/mass-root-tentacle"},
-        {"value": "units/bosses/tree-monster/summon-mushroom"},
         {"value": "units/bosses/tree-monster/roots-wave"}
     ],
     "level": 15,

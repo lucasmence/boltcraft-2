@@ -444,6 +444,9 @@
     <ClCompile Include="source\game-core-system\library\achievements.cpp">
       <Filter>library</Filter>
     </ClCompile>
+    <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp">
+      <Filter>skill\subclass</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="source\game-core-system\manager.hpp">
@@ -895,6 +898,9 @@
     </ClInclude>
     <ClInclude Include="source\game-core-system\library\achievements.hpp">
       <Filter>library</Filter>
+    </ClInclude>
+    <ClInclude Include="source\game-core-system\skill\subclass\skillMetamorphosis.hpp">
+      <Filter>skill\subclass</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

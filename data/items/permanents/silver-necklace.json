@@ -3,11 +3,15 @@
     "description": "SILVER-NECKLACE-DESCRIPTION",
     "name": "silver-necklace",
     "icon": "icon/item/silver-necklace",
-    "energy-regeneration": 0.50,
+    "energy": 100,
     "texture": "items/silver-necklace",
-    "level": 1,
-    "buy-value": 400,
-    "sell-value": 400,
+    "level": 2,
+    "buy-value": 1200,
+    "sell-value": 1200,
     "scale-item": 1.0,
-    "scale": 1.0
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/silver-necklace"}
+    ]
 }

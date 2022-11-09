@@ -126,7 +126,7 @@
                 {"action" : "game-event-change", "integerValue": 3},
                 {"action" : "system-sleep", "floatValue": 1.50},
                 {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : false}]},
-                {"action" : "spawn-unit", "integers": [{"value": 1375}, {"value": 1600}], "strings": [{"value" : "characters/bosses/king"}, {"value": "enemy"}, {"value": "lab-boss-2"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit", "integers": [{"value": 1375}, {"value": 1600}, {"value" : 1}], "strings": [{"value" : "characters/bosses/king"}, {"value": "enemy"}, {"value": "lab-boss-2"}], "booleans": [{"value": false}]},
                 {"action" : "unit-intelligence-range-min-change", "unitName": "lab-boss-2", "floatValue": 3000.0},
                 {"action" : "camera-move-unit", "unitName": "lab-boss-2", "floats": [{"value" : 2.0}]},
                 {"action" : "system-sleep", "floatValue": 2.5},

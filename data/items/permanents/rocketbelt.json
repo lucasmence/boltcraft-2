@@ -5,12 +5,10 @@
     "icon": "icon/item/rocketbelt",
     "texture": "items/rocketbelt",
     "level": 5,
-    "buy-value": 6000,
-    "sell-value": 6000,
+    "buy-value": 5850,
+    "sell-value": 5850,
     "scale-item": 1.0,
     "scale": 1.0,
-    "tenacity": 12,
-    "movement-speed": 40,
     "ability": "items/rocketbelt/rocket-burst",
     "passives":
     [

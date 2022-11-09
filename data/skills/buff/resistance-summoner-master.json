@@ -18,8 +18,8 @@
     "energy-cost": 0,
     "cooldown": 0,
     "cast-time": 0.00,
-    "armor-physical": 25,
-    "armor-magical": 25,
+    "armor-physical": 8,
+    "armor-magical": 8,
     "tenacity": 0,
     "distance": 0,
     "stop-movement": false,
@@ -38,7 +38,8 @@
             "name": "ABILITY-POWER",
             "fields":
             [
-                {"key": "armor-physical", "coefficient": 0.015, "limit": 10.0}
+                {"key": "armor-physical", "coefficient": 0.0025},
+                {"key": "armor-magical", "coefficient": 0.0025}
             ]
         }
     ]

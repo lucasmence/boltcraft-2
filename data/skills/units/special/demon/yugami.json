@@ -1,0 +1,20 @@
+{
+    "type": "multicast",
+    "name": "yugami",
+    "caption": "YUGAMI-CAPTION",
+    "description": "YUGAMI-DESCRIPTION",
+    "icon": "icon/skill/yugami",
+    "level": 1,
+    "buy-value": 500,
+    "energy-cost": 110,
+    "cooldown": 6.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "units/special/demon/yugami-decoy"},
+        {"value": "units/special/demon/yugami-blink"}
+    ]        
+}

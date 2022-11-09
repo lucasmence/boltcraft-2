@@ -111,7 +111,7 @@
                 {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "tree-monster"}, {"value" : "UNITS"}, {"value" : "TREE-MONSTER-CAPTION"}, {"value" : "TREE-MONSTER"}, {"value" : "DEATH"}]}, 
                 {"action" : "system-sleep", "floatValue": 1.0},
                 {"action" : "portal-enable", "integers": [{"value" : 11}], "booleans": [{"value" : false}]},
-                {"action" : "spawn-unit", "integers": [{"value": 2320}, {"value": 1860}], "strings": [{"value" : "characters/bosses/tree-monster-unleashed"}, {"value": "enemy"}, {"value": "boss-2"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit", "integers": [{"value": 2320}, {"value": 1860}, {"value" : 1}], "strings": [{"value" : "characters/bosses/tree-monster-unleashed"}, {"value": "enemy"}, {"value": "boss-2"}], "booleans": [{"value": false}]},
                 {"action" : "unit-intelligence-range-min-change", "unitName": "boss-2", "floatValue": 3000.0},
                 {"action" : "camera-move-unit", "unitName": "boss-2", "floats": [{"value" : 2.0}]},
                 {"action" : "system-sleep", "floatValue": 2.5},

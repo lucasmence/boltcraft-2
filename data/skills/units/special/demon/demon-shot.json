@@ -1,0 +1,45 @@
+{
+    "type": "linear",
+    "name": "demon-shot",
+    "caption": "DEMON-SHOT-CAPTION",
+    "description": "DEMON-SHOT-DESCRIPTION",
+    "icon": "icon/skill/demon-shot",
+    "level": 3,
+    "buy-value": 1000,
+    "energy-cost": 0,
+    "cooldown": 1.00,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sfx-casting" : "cast/demon-spell",
+    "sound-name": "special-effects/fire-2",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "units/special/demon/demon-shot-blast"}
+    ],
+    "missile":
+    {
+        "damage": 28,
+        "damage-type": 2,
+        "lifesteal": 1,
+        "critical-chance": 0,
+        "range": 600,
+        "speed": 1000,
+		"scale": 1,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/demonball",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

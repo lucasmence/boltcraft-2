@@ -4,11 +4,11 @@
     "name": "quicksilver",
     "icon": "icon/item/quicksilver",
     "texture": "items/quicksilver",
-    "level": 3,
+    "level": 2,
     "buy-value": 400,
     "sell-value": 400,
     "scale-item": 1.0,
     "scale": 1.0,
-    "health-regeneration": 0.50,
-    "armor-physical": 4
+    "armor-physical": 2,
+    "movement-speed": 30
 }

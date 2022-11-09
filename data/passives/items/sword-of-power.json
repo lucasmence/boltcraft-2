@@ -3,7 +3,7 @@
     "name": "sword-of-power",
     "caption": "SWORD-OF-POWER-CAPTION",
     "description": "SWORD-OF-POWER-DESCRIPTION",
-    "icon": "icon/passive/attack",
+    "icon": "icon/skill/attack",
     "buy-value": 1,
     "level": 1,
     "cooldown": 0.00,

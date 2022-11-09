@@ -14,7 +14,7 @@
                 {"value": "buff/divine-shield", "minimum": 1, "maximum": 1},
                 {"value": "cone/earthquake", "minimum": 1, "maximum": 1},
                 {"value": "summon/summon-legion", "minimum": 1, "maximum": 1},
-                {"value": "load-ability/thunderstorm", "minimum": 1, "maximum": 1},
+                {"value": "cone/thunderstorm", "minimum": 1, "maximum": 1},
                 {"value": "buff/dragon-aspect", "minimum": 1, "maximum": 1},
                 {"value": "linear/weakness-ray", "minimum": 1, "maximum": 1},
                 {"value": "cone/ice-age", "minimum": 1, "maximum": 1},

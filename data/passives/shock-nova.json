@@ -6,7 +6,7 @@
     "icon": "icon/passive/shock-nova",
     "buy-value": 1500,
     "level": 3,
-    "cooldown": 10.00,
+    "cooldown": 8.00,
     "abilities": [{"value" : "aoe/shock-nova"}],
     "target-self": false,
     "target-ally": false,

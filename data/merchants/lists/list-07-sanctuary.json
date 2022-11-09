@@ -15,11 +15,7 @@
                 {"value": "permanents/sword-of-power", "minimum": 1, "maximum": 1},
                 {"value": "permanents/hammer-of-might", "minimum": 1, "maximum": 1},
                 {"value": "permanents/tome-of-time", "minimum": 1, "maximum": 1},
-                {"value": "permanents/archmage-cloak", "minimum": 1, "maximum": 1},
-                {"value": "permanents/smart-bag", "minimum": 1, "maximum": 1},
-                {"value": "consumibles/energy-potion", "minimum": 2, "maximum": 3},
-                {"value": "consumibles/healing-potion", "minimum": 2, "maximum": 5},
-                {"value": "consumibles/protection-potion", "minimum": 1, "maximum": 2}
+                {"value": "permanents/archmage-cloak", "minimum": 1, "maximum": 1}
             ]
         }
     ]

@@ -4,14 +4,15 @@
     "name": "crystal-helmet",
     "icon": "icon/item/crystal-helmet",
     "texture": "items/crystal-helmet",
-    "level": 4,
-    "buy-value": 3400,
-    "sell-value": 3400,
+    "level": 3,
+    "buy-value": 2600,
+    "sell-value": 2600,
     "scale-item": 1.0,
     "scale": 1.0,
-    "health": 85,
-    "energy-regeneration": 0.50,
-    "armor-physical": 3,
+    "energy": 125,
+    "energy-regeneration": 1.00,
+    "armor-physical": 4,
+    "armor-magical": 2,
     "passives":
     [
         {"value": "items/crystal-helmet"}

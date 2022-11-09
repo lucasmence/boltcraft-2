@@ -1,0 +1,22 @@
+{
+    "type": "aoe-target",
+    "name": "deploy",
+    "caption": "PEARL-CAPTION",
+    "description": "PEARL-DESCRIPTION",
+    "icon": "icon/skill/fan-of-knives",
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "stop-movement": false,
+    "range": 0,
+    "area": 500,
+    "target-ally": false,
+    "target-self": false,
+    "target-enemy": true,
+    "max-targets": 0,
+    "missile": "items/pearl/missile",
+    "animation": "attack",
+    "sound-name-active": ""
+    
+}

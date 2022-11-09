@@ -6,16 +6,14 @@
             "rarity": 1, 
             "items": 
             [
-                {"value": "permanents/fossil-dragon-egg", "minimum": 1, "maximum": 1},
+                {"value": "permanents/necklace-of-glory", "minimum": 1, "maximum": 1},
                 {"value": "permanents/crystal-boots", "minimum": 1, "maximum": 1},
-                {"value": "permanents/rainrose-seed", "minimum": 1, "maximum": 1},
+                {"value": "permanents/orb-of-blood", "minimum": 1, "maximum": 1},
                 {"value": "permanents/crystal-helmet", "minimum": 1, "maximum": 1},
                 {"value": "permanents/crystal-chestplate", "minimum": 1, "maximum": 1},
                 {"value": "permanents/crystal-wand", "minimum": 1, "maximum": 1},
-                {"value": "permanents/draconomicon", "minimum": 1, "maximum": 1},
-                {"value": "consumibles/energy-potion", "minimum": 1, "maximum": 3},
-                {"value": "consumibles/healing-potion", "minimum": 1, "maximum": 3},
-                {"value": "consumibles/protection-potion", "minimum": 1, "maximum": 2}
+                {"value": "permanents/pearl", "minimum": 1, "maximum": 1},
+                {"value": "permanents/orb-of-power", "minimum": 1, "maximum": 1}
             ]
         }
     ]

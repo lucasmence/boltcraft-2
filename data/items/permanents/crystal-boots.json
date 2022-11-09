@@ -5,11 +5,12 @@
     "icon": "icon/item/crystal-boots",
     "texture": "items/crystal-boots",
     "level": 3,
-    "buy-value": 3100,
-    "sell-value": 3100,
+    "buy-value": 2200,
+    "sell-value": 2200,
     "scale-item": 1.0,
     "scale": 1.0,
-    "movement-speed": 35,
-    "energy": 60,
+    "movement-speed": 45,
+    "armor-physical": 4,
+    "armor-magical": 2,
     "ability": "items/crystal-boots/bounce"
 }

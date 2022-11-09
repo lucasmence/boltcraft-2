@@ -1,0 +1,58 @@
+{
+    "type": "cone-damage",
+    "name": "kurayami",
+    "caption": "KURAYAMI-CAPTION",
+    "description": "KURAYAMI-DESCRIPTION",
+    "icon": "icon/skill/kurayami",
+    "buy-value": 0,
+    "level": 1,
+    "energy-cost": 140,
+    "missiles": 40,
+    "angle": 9,
+    "depth": 600,
+    "cooldown": 3.00,
+    "cast-time": 0.00,
+    "range": 0,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "sound-name": "special-effects/fire-7",
+    "animation": "attack",
+    "texture": "particles/blast-demon-thunder",
+    "buff": 
+    [
+        {"value": "debuff/airborne"},
+        {"value": "units/special/demon/knockback-kurayami"},
+        {"value": "units/special/demon/stun-kurayami"}
+    ],
+    "missile":
+    {
+        "damage": 121,
+        "damage-type": 2,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 256,
+        "speed": 1024,
+        "scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "prop-destroy": false,
+        "death-effect": true,
+        "auto-rotate": false,
+        "texture": "special-effect/fire-column-demon",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.22,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

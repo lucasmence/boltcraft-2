@@ -3,7 +3,7 @@
     "name": "draconomicon",
     "caption": "DRACONOMICON-CAPTION",
     "description": "DRACONOMICON-DESCRIPTION",
-    "icon": "icon/skill/demonfire",
+    "icon": "icon/skill/attack",
     "energy-cost": 0,
     "missiles": 15,
     "angle": 6,

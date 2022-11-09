@@ -6,16 +6,30 @@
     "icon": "icon/skill/reflect",
     "level": 4,
     "buy-value": 2500,
-    "energy-cost": 35,
-    "cooldown": 1.00,
+    "energy-cost": 55,
+    "cooldown": 0.75,
     "cast-time": 0.00,
     "stop-movement": false,
     "sfx-casting" : "cast/ice-spell",
     "sound-name": "special-effects/arcane-slash",
     "animation": "attack",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "energy-cost", "coefficient": -0.01}
+            ]
+        }
+    ],
+    "buff":
+    [
+        {"value": "debuff/knockback-reflect"}
+    ],
     "missile":
     {
-        "damage": 100,
+        "damage": 0,
         "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 0,
@@ -36,7 +50,7 @@
         [
             {
                 "name": "ABILITY-POWER",
-                "damage": 0.12,
+                "damage": 0.0,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.0,

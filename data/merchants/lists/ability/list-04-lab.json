@@ -6,7 +6,7 @@
             "rarity": 1, 
             "items": 
             [
-                {"value": "linear/firebomb", "minimum": 1, "maximum": 1},
+                {"value": "aoe/whirlwind", "minimum": 1, "maximum": 1},
                 {"value": "linear/peonbolt", "minimum": 1, "maximum": 1},
                 {"value": "aoe/earth-totem", "minimum": 1, "maximum": 1},
                 {"value": "aoe/frost-nova", "minimum": 1, "maximum": 1},
@@ -14,7 +14,7 @@
                 {"value": "aoe/flame-strike", "minimum": 1, "maximum": 1},
                 {"value": "aoe/group-heal", "minimum": 1, "maximum": 1},
                 {"value": "linear/icy-wind", "minimum": 1, "maximum": 1},
-                {"value": "load-ability/static-field", "minimum": 1, "maximum": 1},
+                {"value": "linear/impale", "minimum": 1, "maximum": 1},
                 {"value": "linear/smokebomb", "minimum": 1, "maximum": 1},
                 {"value": "load-ability/barricade", "minimum": 1, "maximum": 1},
                 {"value": "linear/shackles", "minimum": 1, "maximum": 1},

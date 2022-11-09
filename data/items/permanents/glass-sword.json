@@ -4,9 +4,9 @@
     "name": "glass-sword",
     "icon": "icon/item/glass-sword",
     "texture": "items/glass-sword",
-    "level": 4,
-    "buy-value": 3500,
-    "sell-value": 3500,
+    "level": 3,
+    "buy-value": 3000,
+    "sell-value": 3000,
     "scale-item": 1.0,
     "scale": 1.0,
     "attributes":

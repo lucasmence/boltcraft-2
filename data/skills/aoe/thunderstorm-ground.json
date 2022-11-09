@@ -1,0 +1,35 @@
+{
+    "type": "aoe-damage",
+    "name": "thunderstorm-ground",
+    "caption": "THUNDERSTORM-CAPTION",
+    "description": "THUNDERSTORM-DESCRIPTION",
+    "icon": "icon/skill/thunderstorm",
+    "level": 0,
+    "buy-value": 0,
+    "scale": 2.00,
+    "area": 192,
+    "range": 9999,
+    "range-minimum": 0,
+    "range-random-angle": 0,
+    "range-random": false,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.00,
+    "stop-movement": false,
+    "use-collide-model": false,
+    "special-effect-texture-delay": "",
+    "special-effect-texture": "special-effect/lightning-blast",
+    "sound-name": "special-effects/thunder-2",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "debuff/stun-thunderstorm"},
+        {"value": "debuff/damage-thunderstorm"}
+    ]
+}

@@ -1,0 +1,49 @@
+{
+    "texturename" : "missiles/gale-wave",
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 24, 
+            "sprite-limit" : 32,
+            "sprite-range" : 32,
+            "center-position-x" : 16,
+            "center-position-y" : 12,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.03,
+            "loop" : true,
+            "name" : "stand"   
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 24,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 24, 
+            "sprite-limit" : 128,
+            "sprite-range" : 32,
+            "center-position-x" : 16,
+            "center-position-y" : 12,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.05,
+            "loop" : false,
+            "name" : "particle",
+            "frequency": 10.0
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "type": "passive",
+    "name": "borrowed-time",
+    "caption": "BORROWED-TIME-CAPTION",
+    "description": "BORROWED-TIME-DESCRIPTION",
+    "icon": "icon/skill/borrowed-time",
+    "level": 4,
+    "buy-value": 2800,
+    "energy-cost": 125,
+    "cooldown": 16.00,
+    "cast-time": 0.00,
+    "duration": 3.50,
+    "stop-movement": false,
+    "hud-passive-after": true,
+    "sound-name": "special-effects/static",
+    "animation": "roar",
+    "passives":
+    [
+        {"value": "abilities/borrowed-time"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.0004, "limit": 1.5}
+            ]
+        }
+    ]
+        
+}

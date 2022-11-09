@@ -1,0 +1,37 @@
+{
+    "type": "aoe-damage",
+    "name": "blackwood-boots",
+    "caption": "BLACKWOOD-BOOTS-CAPTION",
+    "description": "BLACKWOOD-BOOTS-DESCRIPTION",
+    "icon": "icon/skill/war-stomp",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 10.00,
+    "area": 200,
+    "range": 0,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 25.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.05,
+    "cast-time-show": false,
+    "use-collide-model": false,
+    "special-effect-texture": "",
+    "sound-name": "special-effects/blackwood-boots",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "items/blackwood-boots/snare"}
+    ],
+    "abilities": 
+    [
+        {"value": "items/blackwood-boots/pulverize"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "pulverize"}
+    ]
+}

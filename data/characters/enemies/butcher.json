@@ -7,7 +7,7 @@
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 0.00,
-    "armor-physical": 20,
+    "armor-physical": 5,
     "armor-magical": 0,
     "movement-speed": 150,
     "texture": "unit/butcher",

@@ -20,7 +20,7 @@
     "cast-time": 0.00,
     "shield-value": 0,
     "armor-physical": 0,
-    "armor-magical": 60,
+    "armor-magical": 25,
     "tenacity": 0,
     "distance": 0,
     "stop-movement": false,

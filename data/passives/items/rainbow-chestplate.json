@@ -6,7 +6,7 @@
     "icon": "icon/passive/assimilate",
     "buy-value": 0,
     "level": 1,
-    "cooldown": 18.00,
+    "cooldown": 8.00,
     "abilities": [{"value" : "items/rainbow-chestplate/blast"}],
     "target-self": false,
     "target-ally": false,

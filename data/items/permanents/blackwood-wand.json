@@ -5,17 +5,16 @@
     "icon": "icon/item/blackwood-wand",
     "texture": "items/blackwood-wand",
     "level": 4,
-    "buy-value": 3400,
-    "sell-value": 3400,
+    "buy-value": 3600,
+    "sell-value": 3600,
     "scale-item": 1.0,
     "scale": 1.0,
-    "health-regeneration": 1.00,
-    "energy-regeneration": 0.50,
+    "energy": 75,
     "attributes":
     [
         {
             "name": "ABILITY-POWER",
-            "value": 85
+            "value": 180
         }
     ],
     "passives":

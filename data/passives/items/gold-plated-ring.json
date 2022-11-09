@@ -1,0 +1,35 @@
+{
+    "type": "ability-cast",
+    "name": "gold-plated-ring",
+    "caption": "GOLD-PLATED-RING-CAPTION",
+    "description": "GOLD-PLATED-RING-DESCRIPTION",
+    "icon": "icon/passive/energy-burst",
+    "buy-value": 0,
+    "level": 0,
+    "cooldown": 0.00,
+    "buffs-stack": 10,
+    "buff": 
+    [
+        {"value" : "items/gold-plated-ring/knockback"},
+        {"value" : "items/gold-plated-ring/seal"}
+    ],
+    "buffs-blacklist":
+    [
+        {"value": "seal-gold-plated-ring"}
+    ],
+    "buffs-whitelist":
+    [
+        {"value": "mark-gold-plated-ring"}
+    ],
+    "remove-whitelist-buff": true,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    }
+}

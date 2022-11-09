@@ -11,7 +11,7 @@
     "cast-time": 0.00,
     "load-time": 1.00,
     "reset-attribute-time": 2.50,
-    "duration": 12.00,
+    "duration": 8.00,
     "stop-movement": false,
     "key-pressing": false,
     "silence": true,

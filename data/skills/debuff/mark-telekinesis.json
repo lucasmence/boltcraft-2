@@ -25,7 +25,7 @@
     "target-enemy": true,
     "target-self": false,
     "stackable": false,
-    "ignore-tenacity": true,
+    "ignore-tenacity": false,
     "special-effect-texture": "status/telekinesis",
     "sound-name": "",
     "animation": "",

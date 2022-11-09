@@ -29,6 +29,6 @@
     "distance-spawn": 200.0,
     "attribute-percent": 0.50,
     "damage-percent": 0.50,
-    "armor-reduction": 300.0,
+    "armor-reduction": 36.0,
     "energy-cost-limit": 0.0
 }

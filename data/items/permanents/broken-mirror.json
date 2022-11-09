@@ -3,12 +3,11 @@
     "description": "BROKEN-MIRROR-DESCRIPTION",
     "name": "broken-mirror",
     "icon": "icon/item/broken-mirror",
-    "energy": 15,
-    "energy-regeneration": 0.10,
+    "energy": 50,
     "texture": "items/broken-mirror",
     "level": 1,
-    "buy-value": 100,
-    "sell-value": 100,
+    "buy-value": 150,
+    "sell-value": 150,
     "scale-item": 1.0,
     "scale": 1.0
 }

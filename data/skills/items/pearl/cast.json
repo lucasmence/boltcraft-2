@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "pearl",
+    "caption": "PEARL-CAPTION",
+    "description": "PEARL-DESCRIPTION",
+    "icon": "icon/skill/blade-dance",
+    "level": 1,
+    "buy-value": 500,
+    "energy-cost": 0,
+    "cooldown": 18.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/pearl",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "items/pearl/deploy"}
+    ]        
+}

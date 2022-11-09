@@ -7,8 +7,8 @@
     "health-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,
-    "armor-physical": 15,
-    "armor-magical": 15,
+    "armor-physical": 10,
+    "armor-magical": 10,
     "movement-speed": 190,
     "texture": "unit/metalwrecker",
     "abilities":

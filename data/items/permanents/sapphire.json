@@ -4,11 +4,11 @@
     "name": "sapphire",
     "icon": "icon/item/sapphire",
     "texture": "items/sapphire",
-    "level": 3,
-    "buy-value": 400,
-    "sell-value": 400,
+    "level": 2,
+    "buy-value": 350,
+    "sell-value": 350,
     "scale-item": 1.0,
     "scale": 1.0,
-    "energy": 40,
-    "energy-regeneration": 0.40
+    "energy": 50,
+    "armor-magical": 2
 }

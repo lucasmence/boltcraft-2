@@ -3,19 +3,19 @@
     "description": "ORB-OF-POWER-DESCRIPTION",
     "name": "orb-of-power",
     "icon": "icon/item/orb-of-power",
-    "armor-physical": -25,
-    "armor-magical": -25,
+    "armor-physical": -10,
+    "armor-magical": -10,
     "texture": "items/orb-of-power",
     "level": 3,
-    "buy-value": 1000,
-    "sell-value": 1000,
+    "buy-value": 2500,
+    "sell-value": 2500,
     "scale-item": 1.0,
     "scale": 1.0,
     "attributes":
     [
         {
             "name": "ABILITY-POWER",
-            "value": 300
+            "value": 500
         }
     ]
 }

@@ -3,7 +3,7 @@
     "name": "smart-bag",
     "caption": "SMART-BAG-CAPTION",
     "description": "SMART-BAG-DESCRIPTION",
-    "icon": "icon/passive/attack",
+    "icon": "icon/skill/attack",
     "level": 1,
     "buy-value": 0,
     "cooldown": 5.00,

@@ -1,0 +1,50 @@
+{
+    "type": "linear",
+    "name": "demon-rage",
+    "caption": "FIREBALL-CAPTION",
+    "description": "FIREBALL-DESCRIPTION",
+    "icon": "icon/skill/fireball",
+    "level": 3,
+    "buy-value": 1000,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "",
+    "abilities": 
+    [
+        {"value": "units/special/demon/demon-rage-bolt"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 300,
+        "speed": 500,
+        "scale": 1,
+        "radius": 90,
+        "radius-max": 90,
+        "movement-type": "circle",
+        "circular-lock-unit": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "cast-ability-end": true,
+        "texture": "missile/demonball-lesser",
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.0,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

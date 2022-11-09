@@ -6,7 +6,7 @@
         {"value": "unit/npc-fernanda"}
     ],
     "gold": {"minimum": 2600, "maximum": 3400},
-    "stock": {"minimum": 5, "maximum": 10},
+    "stock": {"minimum": 4, "maximum": 4},
     "list": "list-04-lab"
     
 }

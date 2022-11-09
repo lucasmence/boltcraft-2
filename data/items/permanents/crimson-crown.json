@@ -4,12 +4,12 @@
     "name": "crimson-crown",
     "icon": "icon/item/crimson-crown",
     "texture": "items/crimson-crown",
-    "level": 5,
-    "buy-value": 4000,
-    "sell-value": 4000,
+    "level": 4,
+    "buy-value": 5000,
+    "sell-value": 5000,
     "scale-item": 1.0,
     "scale": 1.0,
-    "health": 350,
+    "health": 400,
     "passives":
     [
         {"value": "items/crimson-crown"}

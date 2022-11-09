@@ -3,11 +3,12 @@
     "description": "UMBRELLA-DESCRIPTION",
     "name": "umbrella",
     "icon": "icon/item/umbrella",
-    "armor-magical": 2,
+    "armor-magical": 1,
+    "energy": 25,
     "texture": "items/umbrella",
     "level": 1,
-    "buy-value": 50,
-    "sell-value": 50,
+    "buy-value": 125,
+    "sell-value": 125,
     "scale-item": 1.0,
     "scale": 1.0
 }

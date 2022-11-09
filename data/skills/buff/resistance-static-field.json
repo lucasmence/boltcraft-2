@@ -19,7 +19,7 @@
     "cooldown": 0,
     "cast-time": 0.00,
     "armor-physical": 0,
-    "armor-magical": 50,
+    "armor-magical": 15,
     "tenacity": 0,
     "distance": 0,
     "stop-movement": false,

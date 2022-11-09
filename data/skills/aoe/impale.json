@@ -1,0 +1,31 @@
+{
+    "type": "aoe-damage",
+    "name": "impale",
+    "caption": "ROOT-TENTACLE-CAPTION",
+    "description": "ROOT-TENTACLE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 64,
+    "range": 9999,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.05,
+    "special-effect-texture": "special-effect/impale",
+    "special-effect-texture-delay": "cast/impale",
+    "sound-name": "special-effects/ice-2",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "debuff/damage-impale"},
+        {"value": "debuff/stun-impale"},
+        {"value": "debuff/airborne-single"}
+    ]
+}

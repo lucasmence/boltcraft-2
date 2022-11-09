@@ -5,19 +5,19 @@
     "icon": "icon/item/golden-bracelet",
     "texture": "items/golden-bracelet",
     "level": 3,
-    "buy-value": 2000,
-    "sell-value": 2000,
+    "buy-value": 1850,
+    "sell-value": 1850,
     "scale-item": 1.0,
     "scale": 1.0,
     "passives":
     [
-        {"value": "golden-bracelet"}
+        {"value": "items/golden-bracelet"}
     ],
     "attributes":
     [
         {
             "name": "ABILITY-POWER",
-            "value": 50
+            "value": 80
         }
     ]
 }

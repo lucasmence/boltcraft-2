@@ -19,7 +19,7 @@
     "cooldown": 0,
     "cast-time": 0.00,
     "armor-physical": 0,
-    "armor-magical": 2,
+    "armor-magical": 1,
     "tenacity": 0,
     "distance": 0,
     "stop-movement": false,
@@ -28,7 +28,7 @@
     "target-self": true,
     "stackable": true,
     "stackable-sfx": false,
-    "stack-limit": 6,
+    "stack-limit": 5,
     "special-effect-texture": "status/arcane-plate",
     "sound-name": "",
     "animation": ""

@@ -3,11 +3,17 @@
     "description": "LUCKY-STICK-DESCRIPTION",
     "name": "lucky-stick",
     "icon": "icon/item/lucky-stick",
-    "armor-physical": 2,
     "texture": "items/lucky-stick",
     "level": 1,
-    "buy-value": 60,
-    "sell-value": 60,
+    "buy-value": 100,
+    "sell-value": 100,
     "scale-item": 1.0,
-    "scale": 1.0
+    "scale": 1.0,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 30
+        }
+    ]
 }

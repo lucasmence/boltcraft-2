@@ -95,7 +95,9 @@
                 {"value": "permanents/smart-bag", "minimum": 9, "maximum": 9},
                 {"value": "permanents/madness-relic", "minimum": 9, "maximum": 9},
                 {"value": "consumibles/madness-totem", "minimum": 9, "maximum": 9},
-                {"value": "permanents/dreadful-totem", "minimum": 9, "maximum": 9}
+                {"value": "permanents/dreadful-totem", "minimum": 9, "maximum": 9},
+                {"value": "permanents/orb-of-blood", "minimum": 9, "maximum": 9},
+                {"value": "permanents/necklace-of-glory", "minimum": 9, "maximum": 9}
             ]
         }
     ]

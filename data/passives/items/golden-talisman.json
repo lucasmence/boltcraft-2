@@ -1,0 +1,29 @@
+{
+    "type": "ability-cast",
+    "name": "golden-talisman",
+    "caption": "GOLDEN-TALISMAN-CAPTION",
+    "description": "GOLDEN-TALISMAN-DESCRIPTION",
+    "icon": "icon/passive/assimilate",
+    "buy-value": 2300,
+    "level": 4,
+    "cooldown": 0.00,
+    "buff": 
+    [
+        {"value" : "items/golden-talisman/heal"},
+        {"value" : "items/golden-talisman/damage"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    },
+    "trigger-value":
+    [
+        {"field": "damage-instant", "value": 0.30}
+    ]
+}

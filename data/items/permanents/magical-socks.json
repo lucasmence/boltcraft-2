@@ -4,11 +4,11 @@
     "name": "magical-socks",
     "icon": "icon/item/magical-socks",
     "movement-speed": 10,
-    "health-regeneration": 0.12,
+    "armor-magical": 1.0,
     "texture": "items/magical-socks",
     "level": 1,
-    "buy-value": 75,
-    "sell-value": 75,
+    "buy-value": 150,
+    "sell-value": 150,
     "scale-item": 1.0,
     "scale": 1.0
 }

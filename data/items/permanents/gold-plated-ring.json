@@ -3,11 +3,19 @@
     "description": "GOLD-PLATED-RING-DESCRIPTION",
     "name": "gold-plated-ring",
     "icon": "icon/item/gold-plated-ring",
-    "health-regeneration": 1.00,
     "texture": "items/gold-plated-ring",
     "level": 1,
     "scale-item": 1.0,
     "scale": 1.0,
-    "buy-value": 400,
-    "sell-value": 400
+    "buy-value": 450,
+    "sell-value": 450,
+    "health": 25,
+    "energy": 25,
+    "armor-physical": 2,
+    "armor-magical": 2,
+    "passives":
+    [
+        {"value": "items/gold-plated-ring-mark"},
+        {"value": "items/gold-plated-ring"}
+    ]
 }

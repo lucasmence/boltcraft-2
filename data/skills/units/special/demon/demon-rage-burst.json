@@ -1,0 +1,36 @@
+{
+    "type": "aoe-damage",
+    "name": "demon-rage-burst",
+    "caption": "FIREBALL-CAPTION",
+    "description": "FIREBALL-DESCRIPTION",
+    "icon": "icon/skill/flame-strike",
+    "scale": 1.6,
+    "area": 128,
+    "range": 9999,
+    "damage": 24,
+    "lifesteal": 1.0,
+    "critical-chance": 0,
+    "damage-type": 2,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.0,
+    "use-collide-model": false,
+    "stop-movement": false,
+    "special-effect-texture": "particles/demon-flame",
+    "special-effect-texture-delay": "",
+    "sound-name": "special-effects/fire-7",
+    "sound-name-delay": "",
+    "animation": "attack",
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.06}
+            ]
+        }
+    ]
+}

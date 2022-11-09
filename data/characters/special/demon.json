@@ -1,0 +1,47 @@
+{
+    "caption": "DEMON-CAPTION",
+    "name": "demon",
+    "intelligence": "demon",
+    "icon": "icon/unit/demon",
+    "health": 500,
+    "health-per-level": 35.0,
+    "health-regeneration": 2.00,
+    "health-regeneration-per-level": 0.15,
+    "energy": 300,
+    "energy-per-level": 10.0,
+    "energy-regeneration": 1.00,
+    "energy-regeneration-per-level": 0.3,
+    "armor-physical": 0,
+    "armor-physical-per-level": 0.4,
+    "armor-magical": 0,
+    "armor-magical-per-level": 0.4,
+    "tenacity": 50,
+    "movement-speed": 350,
+    "dust-frequency": 0.3,
+    "texture-dust": "particles/dust",
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 0,
+            "value-per-level": 30
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ],
+    "texture": "unit/demon",
+    "give-rewards": false,
+    "abilities":
+    [
+        {"value": "units/special/demon/demon-shot", "permanent": true},
+        {"value": "units/special/demon/yugami", "permanent": true},
+        {"value": "units/special/demon/kurayami", "permanent": true}
+    ],
+    "passives":
+    [
+        {"value": "units/special/demon/demon-rage", "permanent": true}
+    ]
+}

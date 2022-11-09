@@ -4,17 +4,17 @@
     "name": "crystal-wand",
     "icon": "icon/item/crystal-wand",
     "texture": "items/crystal-wand",
-    "level": 4,
-    "buy-value": 3200,
-    "sell-value": 3200,
+    "level": 3,
+    "buy-value": 2500,
+    "sell-value": 2500,
     "scale-item": 1.0,
     "scale": 1.0,
-    "energy-regeneration": 0.50,
+    "energy": 50,
     "attributes":
     [
         {
             "name": "ABILITY-POWER",
-            "value": 75
+            "value": 150
         }
     ],
     "passives":

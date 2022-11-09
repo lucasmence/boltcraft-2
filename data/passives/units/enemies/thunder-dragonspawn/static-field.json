@@ -3,7 +3,7 @@
     "name": "static-field",
     "caption": "static-field-CAPTION",
     "description": "static-field-DESCRIPTION",
-    "icon": "icon/passive/attack",
+    "icon": "icon/skill/attack",
     "buy-value": 1,
     "level": 0,
     "cooldown": 60.00,

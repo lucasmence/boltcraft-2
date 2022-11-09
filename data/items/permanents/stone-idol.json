@@ -3,12 +3,12 @@
     "description": "STONE-IDOL-DESCRIPTION",
     "name": "stone-idol",
     "icon": "icon/item/stone-idol",
-    "health": 15,
-    "energy": 10,
+    "health": 25,
+    "energy": 25,
     "texture": "items/stone-idol",
     "level": 1,
-    "buy-value": 100,
-    "sell-value": 100,
+    "buy-value": 150,
+    "sell-value": 150,
     "scale-item": 1.0,
     "scale": 1.0
 }

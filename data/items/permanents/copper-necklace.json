@@ -3,12 +3,15 @@
     "description": "COPPER-NECKLACE-DESCRIPTION",
     "name": "copper-necklace",
     "icon": "icon/item/copper-necklace",
-    "armor-magical": 3,
-    "health": 50,
+    "health": 100,
     "texture": "items/copper-necklace",
-    "level": 1,
+    "level": 2,
     "scale-item": 1.0,
     "scale": 1.0,
-    "buy-value": 475,
-    "sell-value": 475
+    "buy-value": 700,
+    "sell-value": 700,
+    "passives":
+    [
+        {"value": "items/copper-necklace"}
+    ]
 }

@@ -23,7 +23,7 @@
     "delay": 1.25,
     "sfx-casting" : "",
     "special-effect-texture": "",
-    "special-effect-texture-delay": "missile/cross",
+    "special-effect-texture-delay": "missile/cross-knife",
     "delay-circle-model-size": [{"x": 0.0}, {"y": 0.0}],
     "rgba-delay-circle-model": [{"red": 255}, {"green": 2550}, {"blue": 255}, {"alpha": 255}],
     "sound-name": "",

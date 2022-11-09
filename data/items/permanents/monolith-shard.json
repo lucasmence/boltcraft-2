@@ -4,12 +4,12 @@
     "name": "monolith-shard",
     "icon": "icon/item/monolith",
     "texture": "items/monolith",
-    "level": 2,
-    "buy-value": 125,
-    "sell-value": 125,
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 500,
     "scale-item": 1.0,
     "scale": 1.0,
-    "armor-magical": 3,
-    "armor-physical": 3,
-    "health": 50
+    "armor-magical": 2,
+    "armor-physical": 2,
+    "health": 100
 }

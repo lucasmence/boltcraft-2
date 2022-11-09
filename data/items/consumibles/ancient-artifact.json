@@ -6,8 +6,8 @@
     "ability": "items/ancient-artifact/ancient-artifact",
     "texture": "items/ancient-artifact",
     "level": 6,
-    "buy-value": 20000,
-    "sell-value": 20000,
+    "buy-value": 10000,
+    "sell-value": 10000,
     "scale-item": 1.0,
     "scale": 1.0,
     "consumible": true

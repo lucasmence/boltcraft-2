@@ -9,8 +9,10 @@
     "sell-value": 3700,
     "scale-item": 1.0,
     "scale": 1.0,
-    "health": 275,
-    "tenacity": 5,
+    "health": 250,
+    "health-regeneration": 2,
+    "armor-physical": 6,
+    "armor-magical": 4,
     "passives":
     [
         {"value": "items/blackwood-chestplate"}

@@ -1,4 +1,4 @@
-set smpath=%USERPROFILE%\Desktop\Boltcraft 2
+set smpath=%USERPROFILE%\Desktop\Boltcraft-2
 set sevenZipPath=%PROGRAMFILES%\7-Zip\7z.exe
 
 if not exist %smpath% mkdir %smpath%
@@ -8,7 +8,7 @@ if not exist %smpath%\log mkdir %smpath%\log
 if not exist %smpath%\saves mkdir %smpath%\saves
 if not exist %smpath%\crashlogs mkdir %smpath%\crashlogs
 
-copy Release\gameengine.exe %smpath%\Boltcraft2.exe
+copy Release\boltcraft-classic.exe %smpath%\Boltcraft-2.exe
 robocopy dlls %smpath% /E
 robocopy data %smpath%\data /E
 robocopy resources\fonts %smpath%\resources\fonts /E

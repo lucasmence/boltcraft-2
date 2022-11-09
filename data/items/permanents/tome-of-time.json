@@ -5,18 +5,18 @@
     "icon": "icon/item/tome-of-time",
     "texture": "items/tome-of-time",
     "level": 5,
-    "buy-value": 7500,
-    "sell-value": 7500,
+    "buy-value": 6800,
+    "sell-value": 6800,
     "scale-item": 1.0,
     "scale": 1.0,
-    "energy-regeneration": 1.00,
-    "health-regeneration": 1.00,
+    "energy": 150,
+    "energy-regeneration": 2.00,
     "ability": "items/tome-of-time/reset",
     "attributes":
     [
         {
             "name": "ABILITY-POWER",
-            "value": 175
+            "value": 225
         }
     ]
 }

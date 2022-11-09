@@ -3,7 +3,7 @@
     "buff-type": "buff",
     "name": "energy-restore",
     "caption": "ENERGY-POTION-CAPTION",
-    "description": "ENERGY-POTION-DESCRIPTION",
+    "description": "LESSER-ENERGY-POTION-DESCRIPTION",
     "caption-status": "ENERGY-RESTORE-CAPTION",
     "description-status": "ENERGY-RESTORE-DESCRIPTION",
     "icon": "icon/skill/energy-restore",

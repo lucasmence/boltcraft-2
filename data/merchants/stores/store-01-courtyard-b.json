@@ -6,7 +6,7 @@
         {"value": "unit/npc-fernanda"}
     ],
     "gold": {"minimum": 600, "maximum": 1400},
-    "stock": {"minimum": 2, "maximum": 5},
-    "list": "list-01-courtyard-b"
+    "stock": {"minimum": 1, "maximum": 1},
+    "list": "list-00-general"
     
 }

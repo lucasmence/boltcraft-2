@@ -3,7 +3,7 @@
     "name": "ethereal",
     "caption": "ETHEREAL-CAPTION",
     "description": "ETHEREAL-DESCRIPTION",
-    "icon": "icon/passive/attack",
+    "icon": "icon/skill/attack",
     "buy-value": 0,
     "level": 1,
     "cooldown": 0.00,

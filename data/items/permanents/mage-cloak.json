@@ -3,12 +3,22 @@
     "description": "MAGE-CLOAK-DESCRIPTION",
     "name": "mage-cloak",
     "icon": "icon/item/mage-cloak",
-    "energy-regeneration": 0.75,
-    "armor-magical": 3,
+    "armor-magical": 2,
     "texture": "items/mage-cloak",
-    "level": 2,
-    "buy-value": 850,
-    "sell-value": 850,
+    "level": 3,
+    "buy-value": 1500,
+    "sell-value": 1500,
     "scale-item": 1.0,
-    "scale": 1.0
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/mage-cloak"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "value": 75
+        }
+    ]
 }

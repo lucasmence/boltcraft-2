@@ -1,9 +1,9 @@
 {
     "type": "load-ability",
-    "name": "thunderstorm",
+    "name": "thunderstorm-old",
     "caption": "THUNDERSTORM-CAPTION",
-    "description": "THUNDERSTORM-DESCRIPTION",
-    "icon": "icon/skill/thunderstorm",
+    "description": "THUNDERSTORM-OLD-DESCRIPTION",
+    "icon": "icon/skill/thunderstorm-old",
     "level": 5,
     "buy-value": 3950,
     "energy-cost": 400,

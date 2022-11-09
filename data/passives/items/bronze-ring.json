@@ -1,0 +1,22 @@
+{
+    "type": "ability-cast",
+    "name": "bronze-ring",
+    "caption": "BRONZE-RING-CAPTION",
+    "description": "BRONZE-RING-DESCRIPTION",
+    "icon": "icon/passive/bash",
+    "level": 2,
+    "buy-value": 800,
+    "cooldown": 8.00,
+    "abilities": [{"value" : "items/bronze-ring/armor-break"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    },
+    "trigger-count": 3
+}

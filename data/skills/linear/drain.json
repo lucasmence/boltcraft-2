@@ -1,0 +1,49 @@
+{
+    "type": "linear",
+    "name": "drain",
+    "caption": "DRAIN-CAPTION",
+    "description": "DRAIN-DESCRIPTION",
+    "icon": "icon/skill/arrow",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "debuff/slow-drain"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 1.00,
+        "critical-chance": 0,
+        "distance": 99999,
+        "speed": 1600,
+        "return-to-caster-instant": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "spawn-point": true,
+        "caster-position-spawn": false,
+        "auto-rotate": true,
+        "motion-trail": false,
+        "texture": "missile/water-gun",
+        "rgba": [{"red": 255}, {"green": 0}, {"blue": 0}, {"alpha": 100}],
+        "attributes":
+        [
+            {
+                "name": "ABILITY-POWER",
+                "damage": 0.0035,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

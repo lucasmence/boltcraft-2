@@ -22,7 +22,7 @@
     "missile":
     {
         
-        "damage": 6,
+        "damage": 12,
         "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 5,

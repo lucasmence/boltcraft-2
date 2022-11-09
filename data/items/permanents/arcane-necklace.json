@@ -3,18 +3,16 @@
     "description": "ARCANE-NECKLACE-DESCRIPTION",
     "name": "arcane-necklace",
     "icon": "icon/item/arcane-necklace",
-    "armor-magical": 3,
     "texture": "items/arcane-necklace",
-    "level": 2,
-    "buy-value": 850,
-    "sell-value": 850,
+    "level": 3,
+    "buy-value": 1500,
+    "sell-value": 1500,
     "scale-item": 1.0,
     "scale": 1.0,
-    "attributes":
+    "energy": 100,
+    "energy-regeneration": 1.0,
+    "passives":
     [
-        {
-            "name": "ABILITY-POWER",
-            "value": 25
-        }
+        {"value": "items/arcane-necklace"}
     ]
 }

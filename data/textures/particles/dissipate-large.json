@@ -1,5 +1,6 @@
 {
     "texturename" : "particles/dissipate-large",
+    "motion-trail-frequency": 0.04,
     "animation" :
     [
         {

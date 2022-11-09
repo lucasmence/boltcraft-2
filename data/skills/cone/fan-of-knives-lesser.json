@@ -6,11 +6,11 @@
     "icon": "icon/skill/fan-of-knives-lesser",
     "buy-value": 1600,
     "level": 3,
-    "energy-cost": 70,
+    "energy-cost": 90,
     "missiles": 9,
     "angle": 10,
     "depth": 600,
-    "cooldown": 3.00,
+    "cooldown": 3.50,
     "cast-time": 0.00,
     "stop-movement": false,
     "damage-once": true,
@@ -24,7 +24,7 @@
     ],
     "missile":
     {
-        "damage": 52,
+        "damage": 72,
         "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 0,
@@ -45,7 +45,7 @@
         [
             {
                 "name": "ABILITY-POWER",
-                "damage": 0.09,
+                "damage": 0.12,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,

@@ -4,13 +4,13 @@
     "name": "smart-bag",
     "icon": "icon/item/smart-bag",
     "texture": "items/smart-bag",
-    "level": 5,
-    "buy-value": 5000,
-    "sell-value": 5000,
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 500,
     "scale-item": 1.0,
     "scale": 1.0,
-    "energy": 100,
     "health": 100,
+    "ability": "items/smart-bag/refresh",
     "passives":
     [
         {"value": "items/smart-bag"}

@@ -3,11 +3,16 @@
     "description": "GOLDEN-TALISMAN-DESCRIPTION",
     "name": "golden-talisman",
     "icon": "icon/item/golden-talisman",
-    "energy": 50,
+    "health": 125,
+    "health-regeneration": 1.0,
     "texture": "items/golden-talisman",
-    "level": 1,
+    "level": 3,
     "scale-item": 1.0,
     "scale": 1.0,
-    "buy-value": 600,
-    "sell-value": 600
+    "buy-value": 1800,
+    "sell-value": 1800,
+    "passives":
+    [
+        {"value": "items/golden-talisman"}
+    ]
 }

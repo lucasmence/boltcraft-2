@@ -5,22 +5,12 @@
     "icon": "icon/item/archmage-cloak",
     "texture": "items/archmage-cloak",
     "level": 5,
-    "buy-value": 8000,
-    "sell-value": 8000,
+    "buy-value": 7000,
+    "sell-value": 7000,
     "scale-item": 1.0,
     "scale": 1.0,
-    "energy": 250,
-    "energy-regeneration": 2.00,
-    "armor-magical": 10,
     "passives":
     [
         {"value": "items/archmage-cloak"}
-    ],
-    "attributes":
-    [
-        {
-            "name": "ABILITY-POWER",
-            "value": 200
-        }
     ]
 }

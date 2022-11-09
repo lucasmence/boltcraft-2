@@ -9,7 +9,6 @@
     "skill-range": 
     [
         {"value": 3000},
-        {"value": 3000, "health-lesser-than": 75},
-        {"value": 3000, "health-lesser-than": 50}
+        {"value": 3000, "health-lesser-than": 70}
     ]
 }

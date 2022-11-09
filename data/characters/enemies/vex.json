@@ -14,6 +14,7 @@
     "scale": 0.50,
     "terrain-immune": true,
     "ethereal": true,
+    "shadow": false,
     "texture": "unit/vex-evil",
     "abilities":
     [

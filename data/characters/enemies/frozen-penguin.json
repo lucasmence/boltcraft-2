@@ -7,7 +7,7 @@
     "health-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,
-    "armor-physical": 90,
+    "armor-physical": 200,
     "armor-magical": 0,
     "movement-speed": 210,
     "texture": "unit/frozen-penguin",

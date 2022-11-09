@@ -3,12 +3,13 @@
     "description": "MAGICSILK-BOOTS-DESCRIPTION",
     "name": "magicsilk-boots",
     "icon": "icon/item/magicsilk-boots",
-    "movement-speed": 30,
-    "armor-magical": 3,
+    "movement-speed": 40,
+    "armor-magical": 1,
     "texture": "items/magicsilk-boots",
     "level": 2,
-    "buy-value": 850,
-    "sell-value": 850,
+    "buy-value": 1300,
+    "sell-value": 1300,
     "scale-item": 1.0,
-    "scale": 1.0
+    "scale": 1.0,
+    "ability": "items/magicsilk-boots/cast-mark"
 }

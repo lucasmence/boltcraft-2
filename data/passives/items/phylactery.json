@@ -3,7 +3,7 @@
     "name": "phylactery",
     "caption": "PHYLACTERY-CAPTION",
     "description": "DAMAGE-DEALT-ENERGY-RESTORE-DESCRIPTION",
-    "icon": "icon/passive/attack",
+    "icon": "icon/skill/attack",
     "buy-value": 0,
     "cooldown": 0.00,
     "buff": [{"value" : "buff/energy-restore-passive"}],

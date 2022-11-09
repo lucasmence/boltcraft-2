@@ -6,16 +6,16 @@
     "ability": "cone/draconomicon",
     "energy": 100,
     "texture": "items/draconomicon",
-    "level": 3,
-    "buy-value": 3600,
-    "sell-value": 3600,
+    "level": 4,
+    "buy-value": 3850,
+    "sell-value": 3850,
     "scale-item": 1.0,
     "scale": 1.0,
     "attributes":
     [
         {
             "name": "ABILITY-POWER",
-            "value": 100
+            "value": 200
         }
     ]
 }

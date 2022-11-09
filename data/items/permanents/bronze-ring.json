@@ -5,9 +5,14 @@
     "icon": "icon/item/bronze-ring",
     "health": 100,
     "texture": "items/bronze-ring",
-    "level": 1,
+    "level": 2,
     "scale-item": 1.0,
     "scale": 1.0,
-    "buy-value": 500,
-    "sell-value": 500
+    "buy-value": 700,
+    "sell-value": 700,
+    "armor-physical": 15.0,
+    "passives":
+    [
+        {"value": "items/bronze-ring"}
+    ]
 }

@@ -5,19 +5,18 @@
     "icon": "icon/item/madness-relic",
     "texture": "items/madness-relic",
     "level": 4,
-    "buy-value": 4500,
-    "sell-value": 4500,
+    "buy-value": 5000,
+    "sell-value": 5000,
     "scale-item": 1.0,
     "scale": 1.0,
-    "health": 125,
-    "energy": 80,
-    "health-regeneration": 0.75,
+    "energy": 100,
+    "energy-regeneration": 1.00,
     "ability": "items/madness-totem/madness-totem",
     "attributes":
     [
         {
             "name": "ABILITY-POWER",
-            "value": 140
+            "value": 150
         }
     ]
 }

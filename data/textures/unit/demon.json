@@ -1,0 +1,96 @@
+{
+    "texturename" : "units/demon",
+
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "center-position-x" : 32,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.15,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 64,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "center-position-x" : 32,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.04,
+            "name" : "walk"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 128,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "center-position-x" : 32,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : true,
+            "speed" : 0.04,
+            "name" : "attack"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 192,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "center-position-x" : 32,
+            "center-position-y" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : false,
+            "speeds" : 
+            [
+                {"value": 0.20},
+                {"value": 0.20},
+                {"value": 0.20},
+                {"value": 0.20},
+                {"value": 2.00}
+            ],
+            "name" : "death", 
+            "sound" : "units/demon-laugh"
+        }
+    ]      
+}
