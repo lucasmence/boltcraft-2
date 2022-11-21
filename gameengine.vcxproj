@@ -24,7 +24,7 @@
     <ProjectGuid>{4474b195-1163-4460-8fdb-b1dfc0bbd965}</ProjectGuid>
     <RootNamespace>gameengine</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
-    <ProjectName>boltcraft-classic</ProjectName>
+    <ProjectName>boltcraft-2</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
