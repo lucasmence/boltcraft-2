@@ -63,3 +63,7 @@ scripts/savefile.bat
 scripts/windowmode.bat
 templates/trigger.json
 steam_appid.txt
+
+# Visual Studio
+v17
+FileContentIndex

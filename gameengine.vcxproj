@@ -163,6 +163,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="source\game-core-system\connection\connector.cpp" />
+    <ClCompile Include="source\game-core-system\connection\stream.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp" />
     <ClCompile Include="source\main.cpp" />
     <ClCompile Include="source\game-core-system\ai\intelligence.cpp" />
@@ -284,6 +286,8 @@
     <ClInclude Include="source\game-core-system\ai\intelligence.hpp" />
     <ClInclude Include="source\game-core-system\combat\damage.hpp" />
     <ClInclude Include="source\game-core-system\combat\stats.hpp" />
+    <ClInclude Include="source\game-core-system\connection\connector.hpp" />
+    <ClInclude Include="source\game-core-system\connection\stream.hpp" />
     <ClInclude Include="source\game-core-system\control\control.hpp" />
     <ClInclude Include="source\game-core-system\control\keyboard.hpp" />
     <ClInclude Include="source\game-core-system\external\nlohmann\json.hpp" />
