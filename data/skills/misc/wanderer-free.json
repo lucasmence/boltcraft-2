@@ -1,0 +1,16 @@
+{
+    "type": "wanderer",
+    "name": "wanderer",
+    "caption": "WANDERER-CAPTION",
+    "description": "WANDERER-DESCRIPTION",
+    "icon": "icon/skill/shield",
+    "chance": 60,
+    "distance-max": 400,
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0,
+    "stop-movement": false,
+    "leashed": false,
+    "scale": 0,
+    "animation": ""
+}

@@ -5,11 +5,12 @@
     "description": "WANDERER-DESCRIPTION",
     "icon": "icon/skill/shield",
     "chance": 60,
-    "distance-max": 100,
+    "distance-max": 500,
     "energy-cost": 0,
-    "cooldown": 1,
+    "cooldown": 0.50,
     "cast-time": 0,
     "stop-movement": false,
+    "leashed": true,
     "scale": 0,
     "animation": ""
 }
