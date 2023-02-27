@@ -26,6 +26,8 @@ int main()
     settings.author = "Mence, 2023";
     settings.steam = false;
     settings.multiplayer = true;
+    settings.fog = true;
+    settings.useRest = false;
 
     if (settings.steam)
     {
