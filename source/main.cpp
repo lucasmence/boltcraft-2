@@ -43,7 +43,10 @@ int main()
 		}
     }
 
-    sf::RenderWindow *window = new sf::RenderWindow(sf::VideoMode(1280, 720), settings.caption, sf::Style::Default);
+    sf::ContextSettings contextSettings;
+    contextSettings.antialiasingLevel = 10;
+
+    sf::RenderWindow *window = new sf::RenderWindow(sf::VideoMode(1280, 720), settings.caption, sf::Style::Default, contextSettings);
 
     Manager *manager = new Manager(settings);
     manager->window = window;
