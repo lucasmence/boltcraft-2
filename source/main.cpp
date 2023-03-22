@@ -28,6 +28,7 @@ int main()
     settings.multiplayer = true;
     settings.fog = true;
     settings.useRest = false;
+    settings.food = true;
 
     if (settings.steam)
     {
