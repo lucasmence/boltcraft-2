@@ -100,9 +100,6 @@
     <Filter Include="external\steam">
       <UniqueIdentifier>{09ed6801-3a2c-4bd8-ab88-e969f6948564}</UniqueIdentifier>
     </Filter>
-    <Filter Include="connection">
-      <UniqueIdentifier>{ab2b09ed-89b7-4a1d-8455-7f6cc149a618}</UniqueIdentifier>
-    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="source\main.cpp">
@@ -450,11 +447,8 @@
     <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\connection\connector.cpp">
-      <Filter>connection</Filter>
-    </ClCompile>
-    <ClCompile Include="source\game-core-system\connection\stream.cpp">
-      <Filter>connection</Filter>
+    <ClCompile Include="source\game-core-system\sfx\sight.cpp">
+      <Filter>sfx</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -911,11 +905,8 @@
     <ClInclude Include="source\game-core-system\skill\subclass\skillMetamorphosis.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\connection\connector.hpp">
-      <Filter>connection</Filter>
-    </ClInclude>
-    <ClInclude Include="source\game-core-system\connection\stream.hpp">
-      <Filter>connection</Filter>
+    <ClInclude Include="source\game-core-system\sfx\sight.hpp">
+      <Filter>sfx</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
