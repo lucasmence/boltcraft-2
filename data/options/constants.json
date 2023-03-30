@@ -20,7 +20,9 @@
         {"key": "ABILITIES-LIMIT", "value": "6"},
         {"key": "STORAGE-ITEMS-LIMIT", "value": "50"},
         {"key": "SUBCLASS-LINE-LIMIT", "value": "3"},
-        {"key": "SUBCLASS-LINE-DISTANCE", "value": "96"}    
+        {"key": "SUBCLASS-LINE-DISTANCE", "value": "96"},
+        {"key": "SKILLTREE-LINE-LIMIT", "value": "3"},
+        {"key": "SKILLTREE-LINE-DISTANCE", "value": "192"}    
     ],
     "MENU-MAP":
     [     
@@ -45,6 +47,7 @@
         "camera-unlock": false,
         "reset-unit-chase": false,
         "gold-per-level": 20.0,
+        "storage-ability-passive": false,
         "food": true,
         "food-consumption-per-second": 0.4,
         "starvation-damage-per-second": 0.05,
