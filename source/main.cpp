@@ -29,6 +29,7 @@ int main()
     settings.fog = true;
     settings.useRest = false;
     settings.food = true;
+    settings.deathParticle = true;
 
     if (settings.steam)
     {
