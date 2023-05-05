@@ -450,6 +450,15 @@
     <ClCompile Include="source\game-core-system\sfx\sight.cpp">
       <Filter>sfx</Filter>
     </ClCompile>
+    <ClCompile Include="source\game-core-system\skill\subclass\skillWeapon.cpp">
+      <Filter>skill\subclass</Filter>
+    </ClCompile>
+    <ClCompile Include="source\game-core-system\skill\subclass\skillAdaptiveCast.cpp">
+      <Filter>skill\subclass</Filter>
+    </ClCompile>
+    <ClCompile Include="source\game-core-system\skill\subclass\skillStackableCast.cpp">
+      <Filter>skill\subclass</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="source\game-core-system\manager.hpp">
@@ -907,6 +916,15 @@
     </ClInclude>
     <ClInclude Include="source\game-core-system\sfx\sight.hpp">
       <Filter>sfx</Filter>
+    </ClInclude>
+    <ClInclude Include="source\game-core-system\skill\subclass\skillWeapon.hpp">
+      <Filter>skill\subclass</Filter>
+    </ClInclude>
+    <ClInclude Include="source\game-core-system\skill\subclass\skillAdaptiveCast.hpp">
+      <Filter>skill\subclass</Filter>
+    </ClInclude>
+    <ClInclude Include="source\game-core-system\skill\subclass\skillStackableCast.hpp">
+      <Filter>skill\subclass</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

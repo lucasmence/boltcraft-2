@@ -164,7 +164,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="source\game-core-system\sfx\sight.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillAdaptiveCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillStackableCast.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillWeapon.cpp" />
     <ClCompile Include="source\main.cpp" />
     <ClCompile Include="source\game-core-system\ai\intelligence.cpp" />
     <ClCompile Include="source\game-core-system\combat\damage.cpp" />
@@ -385,6 +388,7 @@
     <ClInclude Include="source\game-core-system\skill\skillpack.hpp" />
     <ClInclude Include="source\game-core-system\skill\skillpath.hpp" />
     <ClInclude Include="source\game-core-system\skill\skillSelectUnit.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillAdaptiveCast.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAoeDamage.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAoeDamageOverTime.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAoeTarget.hpp" />
@@ -410,11 +414,13 @@
     <ClInclude Include="source\game-core-system\skill\subclass\skillSimulcast.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillSkyfall.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillSpellSteal.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillStackableCast.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillSteelstorm.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillSummon.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillTeleport.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillTrap.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillWanderer.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillWeapon.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillWormHole.hpp" />
     <ClInclude Include="source\game-core-system\text\dialog.hpp" />
     <ClInclude Include="source\game-core-system\text\dialogBox.hpp" />
