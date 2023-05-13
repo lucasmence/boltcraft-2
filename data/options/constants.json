@@ -53,6 +53,11 @@
         "starvation-damage-per-second": 0.05,
         "elite-percentage-damage-reduction": 0.75,
         "tenacity-percentage-damage-reduction": 0.5
-    }
+    },
+    "GAME-MODE":
+    [
+        {"mode-name": "NORMAL", "keyword": ""},
+        {"mode-name": "CHALLENGE", "keyword": "challenge"}
+    ]
         
 }
