@@ -35,6 +35,102 @@
     "MENU-MUSIC":
     [
         {"value": "menu-1"}
+    ],  
+    "MENU-BUILD-ITEMS":
+    [
+        {"frame": "main-menu", "category": "MAIN-MENU", "fieldname": "NEW-GAME", "x" : 640.0, "y": 325.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
+        {"frame": "main-menu", "category": "MAIN-MENU", "fieldname": "LOAD-GAME", "x" : 640.0, "y": 425.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "main-menu", "category": "MAIN-MENU", "fieldname": "OPTIONS", "x" : 640.0, "y": 525.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "main-menu", "category": "MAIN-MENU", "fieldname": "CREDITS", "x" : 640.0, "y": 625.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "main-menu", "category": "MAIN-MENU", "fieldname": "QUIT", "x" : 640.0, "y": 725.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+
+        {"frame": "options", "category": "MAIN-MENU", "fieldname": "OPTIONS-LANGUAGE", "x" : 640.0, "y": 300.0, "font-size": 36, "name": "language-caption", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
+        {"frame": "options", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS", "x" : 640.0, "y": 375.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "options", "category": "MAIN-MENU", "fieldname": "OPTIONS-VIDEO", "x" : 640.0, "y": 450.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "options", "category": "MAIN-MENU", "fieldname": "OPTIONS-SOUND", "x" : 640.0, "y": 525.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "options", "category": "MAIN-MENU", "fieldname": "BACK", "x" : 640.0, "y": 650.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-WEAPON", "x" : 550.0, "y": 400.0, "font-size": 30, "name": "weapon-caption", "hover-event": false, "size": 16, "reset": true},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ALPHA", "x" : 900.0, "y": 400.0, "font-size": 20, "name": "alpha-caption", "hover-event": false, "size": 16},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-BETA", "x" : 900.0, "y": 425.0, "font-size": 20, "name": "beta-caption", "hover-event": false, "size": 16},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-GAMMA", "x" : 900.0, "y": 450.0, "font-size": 20, "name": "gamma-caption", "hover-event": false, "size": 16},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-DELTA", "x" : 900.0, "y": 475.0, "font-size": 20, "name": "delta-caption", "hover-event": false, "size": 16},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-OMEGA", "x" : 900.0, "y": 500.0, "font-size": 20, "name": "omega-caption", "hover-event": false, "size": 16},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-REST", "x" : 250.0, "y": 675.0, "font-size": 20, "name": "rest-caption", "hover-event": false, "size": 16},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-INTERACT", "x" : 550.0, "y": 675.0, "font-size": 20, "name": "interact-caption", "hover-event": false, "size": 16},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-STORAGE", "x" : 925.0, "y": 675.0, "font-size": 20, "name": "storage-caption", "hover-event": false, "size": 16},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "SAVE", "x" : 925.0, "y": 740.0, "font-size": 20, "name": "save-caption-controls", "hover-event": false, "size": 0},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "BACK", "x" : 300.0, "y": 740.0, "font-size": 20, "name": "back-caption-controls", "hover-event": false, "size": 0},
+        {"frame": "controls-mouse", "category": "MAIN-MENU", "fieldname": "DEFAULT", "x" : 640.0, "y": 740.0, "font-size": 20, "name": "default-caption-controls", "hover-event": false, "size": 0, "visible": true, "center": true},
+
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEM", "x" : 200.0, "y": 375.0, "font-size": 20, "name": "item-0-caption", "hover-event": false, "size": 8, "reset": true},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEM", "x" : 300.0, "y": 375.0, "font-size": 20, "name": "item-1-caption", "hover-event": false, "size": 8},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEM", "x" : 400.0, "y": 375.0, "font-size": 20, "name": "item-2-caption", "hover-event": false, "size": 8},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEM", "x" : 500.0, "y": 375.0, "font-size": 20, "name": "item-3-caption", "hover-event": false, "size": 8},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEM", "x" : 600.0, "y": 375.0, "font-size": 20, "name": "item-4-caption", "hover-event": false, "size": 8},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEM", "x" : 700.0, "y": 375.0, "font-size": 20, "name": "item-5-caption", "hover-event": false, "size": 8},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEM", "x" : 800.0, "y": 375.0, "font-size": 20, "name": "item-6-caption", "hover-event": false, "size": 8},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEM", "x" : 900.0, "y": 375.0, "font-size": 20, "name": "item-7-caption", "hover-event": false, "size": 8},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEM", "x" : 1000.0, "y": 375.0, "font-size": 20, "name": "item-8-caption", "hover-event": false, "size": 8},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEM", "x" : 1100.0, "y": 375.0, "font-size": 20, "name": "item-9-caption", "hover-event": false, "size": 8},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-AUTO-SORT-ITEM", "x" : 300.0, "y": 625.0, "font-size": 30, "name": "auto-sort-item-caption", "hover-event": false, "size": 0},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "SAVE", "x" : 900.0, "y": 740.0, "font-size": 30, "name": "save-caption-items", "hover-event": false, "size": 0},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "BACK", "x" : 300.0, "y": 740.0, "font-size": 30, "name": "back-caption-items", "hover-event": false, "size": 0},
+        {"frame": "controls-item", "category": "MAIN-MENU", "fieldname": "DEFAULT", "x" : 640.0, "y": 740.0, "font-size": 30, "name": "default-caption-items", "hover-event": false, "size": 0},
+
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "[...]", "x" : 302.0, "y": 340.0, "font-size": 20, "name": "up-caption-joystick", "hover-event": false, "size": 0, "reset": true},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "[...]", "x" : 235.0, "y": 415.0, "font-size": 20, "name": "left-caption-joystick", "hover-event": false, "size": 0},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "[...]", "x" : 0.0, "y": 325.0, "font-size": 20, "name": "right-caption-joystick", "hover-event": false, "size": 0},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "[...]", "x" : 302.0, "y": 485.0, "font-size": 20, "name": "down-caption-joystick", "hover-event": false, "size": 0},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-WEAPON", "x" : 550.0, "y": 400.0, "font-size": 20, "name": "weapon-caption-joystick", "hover-event": false, "size": 16},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ALPHA", "x" : 900.0, "y": 400.0, "font-size": 20, "name": "alpha-caption-joystick", "hover-event": false, "size": 16},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-BETA", "x" : 900.0, "y": 425.0, "font-size": 20, "name": "beta-caption-joystick", "hover-event": false, "size": 16},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-GAMMA", "x" : 900.0, "y": 450.0, "font-size": 20, "name": "gamma-caption-joystick", "hover-event": false, "size": 16},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-DELTA", "x" : 900.0, "y": 475.0, "font-size": 20, "name": "delta-caption-joystick", "hover-event": false, "size": 16},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-OMEGA", "x" : 900.0, "y": 500.0, "font-size": 20, "name": "omega-caption-joystick", "hover-event": false, "size": 16},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-REST", "x" : 250.0, "y": 675.0, "font-size": 20, "name": "rest-caption-joystick", "hover-event": false, "size": 16},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-INTERACT", "x" : 550.0, "y": 675.0, "font-size": 20, "name": "interact-caption-joystick", "hover-event": false, "size": 16},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-STORAGE", "x" : 925.0, "y": 675.0, "font-size": 20, "name": "storage-caption-joystick", "hover-event": false, "size": 16},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "SAVE", "x" : 925.0, "y": 740.0, "font-size": 20, "name": "save-caption-controls-joystick", "hover-event": false, "size": 0},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "BACK", "x" : 300.0, "y": 740.0, "font-size": 20, "name": "back-caption-controls-joystick", "hover-event": false, "size": 0},
+        {"frame": "controls-keyboard", "category": "MAIN-MENU", "fieldname": "DEFAULT", "x" : 640.0, "y": 740.0, "font-size": 20, "name": "default-caption-controls-joystick", "hover-event": false, "size": 0, "visible": true, "center": true},
+
+        {"frame": "controls-movement", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-MOVEMENT-TYPE", "x" : 640.0, "y": 300.0, "font-size": 36, "name": "control-mode-caption", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
+        {"frame": "controls-movement", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-CONFIG", "x" : 640.0, "y": 375.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "controls-movement", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-ITEMS", "x" : 640.0, "y": 450.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "controls-movement", "category": "MAIN-MENU", "fieldname": "SAVE", "x" : 500.0, "y": 650.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "controls-movement", "category": "MAIN-MENU", "fieldname": "BACK", "x" : 500.0, "y": 650.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+
+        {"frame": "start-settings", "category": "MAIN-MENU", "fieldname": "GAME-SETTINGS-CAPTION", "x" : 640.0, "y": 300.0, "font-size": 36, "name": "game-settings-caption", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
+        {"frame": "start-settings", "category": "MAIN-MENU", "fieldname": "HARDCORE-CAPTION", "x" : 440.0, "y": 500.0, "font-size": 30, "name": "hardcore-caption", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "start-settings", "category": "MAIN-MENU", "fieldname": "START", "x" : 500.0, "y": 650.0, "font-size": 30, "name": "save-caption-game-settings", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "start-settings", "category": "MAIN-MENU", "fieldname": "BACK", "x" : 500.0, "y": 650.0, "font-size": 30, "name": "back-caption-game-settings", "hover-event": false, "size": 0, "visible": true, "center": true},
+
+        {"frame": "game-over-hardcore", "category": "PAUSE-MENU", "fieldname": "MAIN-MENU", "x" : 640.0, "y": 500.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
+        {"frame": "game-over-hardcore", "category": "MAIN-MENU", "fieldname": "QUIT", "x" : 640.0, "y": 600.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+
+        {"frame": "controls-video", "category": "MAIN-MENU", "fieldname": "OPTIONS-VIDEO-FULLSCREEN", "x" : 300.0, "y": 450.0, "font-size": 30, "name": "fullscreen-caption", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
+        {"frame": "controls-video", "category": "MAIN-MENU", "fieldname": "SAVE", "x" : 300.0, "y": 600.0, "font-size": 30, "name": "save-caption-video", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "controls-video", "category": "MAIN-MENU", "fieldname": "BACK", "x" : 300.0, "y": 600.0, "font-size": 30, "name": "back-caption-video", "hover-event": false, "size": 0, "visible": true, "center": true},
+
+        {"frame": "pause", "category": "PAUSE-MENU", "fieldname": "BACK", "x" : 640.0, "y": 300.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
+        {"frame": "pause", "category": "PAUSE-MENU", "fieldname": "MAIN-MENU", "x" : 640.0, "y": 400.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "pause", "category": "MAIN-MENU", "fieldname": "QUIT", "x" : 640.0, "y": 500.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+
+        {"frame": "game-over", "category": "PAUSE-MENU", "fieldname": "TRY-AGAIN", "x" : 640.0, "y": 400.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
+        {"frame": "game-over", "category": "PAUSE-MENU", "fieldname": "MAIN-MENU", "x" : 640.0, "y": 500.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "game-over", "category": "MAIN-MENU", "fieldname": "QUIT", "x" : 640.0, "y": 600.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+
+        {"frame": "start-game-mode", "category": "MAIN-MENU", "fieldname": "GAME-MODE-CAMPAIGN", "x" : 300.0, "y": 400.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "reset": true},
+        {"frame": "start-game-mode", "category": "MAIN-MENU", "fieldname": "GAME-MODE-CUSTOM", "x" : 300.0, "y": 450.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true},
+        {"frame": "start-game-mode", "category": "MAIN-MENU", "fieldname": "BACK", "x" : 300.0, "y": 600.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true},
+
+        {"frame": "controls-sound", "category": "MAIN-MENU", "fieldname": "[+]", "x" : 525.0, "y": 400.0, "font-size": 30, "name": "music-volume-plus", "hover-event": false, "size": 0, "visible": true, "reset": true},
+        {"frame": "controls-sound", "category": "MAIN-MENU", "fieldname": "[-]", "x" : 525.0, "y": 400.0, "font-size": 30, "name": "music-volume-minus", "hover-event": false, "size": 0, "visible": true},
+        {"frame": "controls-sound", "category": "MAIN-MENU", "fieldname": "[+]", "x" : 525.0, "y": 550.0, "font-size": 30, "name": "general-volume-plus", "hover-event": false, "size": 0, "visible": true},
+        {"frame": "controls-sound", "category": "MAIN-MENU", "fieldname": "[-]", "x" : 525.0, "y": 550.0, "font-size": 30, "name": "general-volume-minus", "hover-event": false, "size": 0, "visible": true},
+        {"frame": "controls-sound", "category": "MAIN-MENU", "fieldname": "SAVE", "x" : 550.0, "y": 700.0, "font-size": 30, "name": "save-caption-sound", "hover-event": false, "size": 0, "visible": true},
+        {"frame": "controls-sound", "category": "MAIN-MENU", "fieldname": "BACK", "x" : 550.0, "y": 700.0, "font-size": 30, "name": "back-caption-sound", "hover-event": false, "size": 0, "visible": true}
     ],
     "STEAM-LANGUAGE-DEFAULT":
     [
