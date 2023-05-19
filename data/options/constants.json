@@ -36,6 +36,20 @@
     [
         {"value": "menu-1"}
     ],  
+    "MENU-BUILD-CONFIG": 
+    [
+        {"screen-edge-x": 150.0, "screen-edge-y": 0.0},
+        {"author-x": 640.0, "author-y": 950.0, "red": 255, "green": 0, "blue": 255, "alpha": 255}
+    ],
+    "MENU-BUILD-LABELS": 
+    [
+        {"frame": "", "category": "MAIN-MENU", "fieldname": "TITLE", "x" : 640.0, "y": 50.0, "font-size": 68, "name": "title-caption", "size": 0, "screen-type": "menu","center": true, "red": 255, "green": 0, "blue": 255, "alpha": 255},
+        {"frame": "game-over-hardcore", "category": "GAME-OVER", "fieldname": "TITLE", "x" : 640.0, "y": 300.0, "font-size": 48, "name": "game-over-hardcore-title-caption", "size": 0, "screen-type": "menu","center": true, "red": 120, "green": 0, "blue": 0, "alpha": 255},
+        {"frame": "game-over", "category": "GAME-OVER", "fieldname": "TITLE", "x" : 640.0, "y": 300.0, "font-size": 48, "name": "game-over-title-caption", "size": 0, "screen-type": "menu","center": true, "red": 255, "green": 50, "blue": 0, "alpha": 255},
+        {"frame": "start-select-hero", "category": "MAIN-MENU", "fieldname": "", "x" : 0.0, "y": 150.0, "font-size": 20, "name": "hero-description", "size": 0, "screen-type": "menu","center": true, "red": 255, "green": 150, "blue": 50, "alpha": 255},
+        {"frame": "start-select-hero", "category": "MAIN-MENU", "fieldname": "SELECT-HERO", "x" : 450.0, "y": 300.0, "font-size": 30, "name": "hero-selection", "size": 0, "screen-type": "menu","center": true, "red": 150, "green": 255, "blue": 50, "alpha": 255},
+        {"frame": "intro", "category": "MAIN-MENU", "fieldname": "PRESS-KEY-INTRO", "x" : 640.0, "y": 500.0, "font-size": 36, "name": "press-key-intro", "size": 0, "screen-type": "menu","center": true, "red": 150, "green": 255, "blue": 255, "alpha": 255}
+    ],
     "MENU-BUILD-ITEMS":
     [
         {"frame": "main-menu", "category": "MAIN-MENU", "fieldname": "NEW-GAME", "x" : 640.0, "y": 325.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
