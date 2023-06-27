@@ -80,6 +80,7 @@
         "skill": {"x": 80.0, "y": 85.0, "visible": true, "scale": 0.4},
         "passive": {"x": 80.0, "y": 135.0, "visible": true, "scale": 0.3},
         "item": {"x": 80.0, "y": 185.0, "visible": true, "scale": 0.4},
+        "timer": {"x": 0.0, "y": 120.0, "visible": true},
 
         "dimension": {"x": 325.0, "y": 180.0},
         "tooltip": {"visible": true}
