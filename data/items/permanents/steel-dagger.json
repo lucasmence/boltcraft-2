@@ -1,0 +1,15 @@
+{
+    "caption": "STEEL-DAGGER-CAPTION",
+    "description": "STEEL-DAGGER-DESCRIPTION",
+    "name": "steel-dagger",
+    "icon": "icon/item/amethyst",
+    "texture": "items/amethyst",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 500,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "ability-weapon": "multi-abilities/steel-dagger",
+    "weapon-sfx-angle": true,
+    "weapon-sfx": "weapons/steel-dagger"
+}
