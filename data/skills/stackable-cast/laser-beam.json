@@ -1,0 +1,31 @@
+{
+    "type": "stackable-cast",
+    "name": "laser-beam",
+    "caption": "LASER-BEAM-CAPTION",
+    "description": "LASER-BEAM-DESCRIPTION",
+    "icon": "icon/skill/blade-dance",
+    "level": 1,
+    "buy-value": 500,
+    "energy-cost": 5,
+    "cooldown": 0.75,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "buff-name": "mark-laser-beam",
+    "animation": "attack",
+    "stacks":
+    [
+        {"value": 0},    
+        {"value": 2},
+        {"value": 4},
+        {"value": 6},
+        {"value": 8}   
+    ],
+    "abilities":
+    [
+        {"value": "beam/laser-beam-1"},
+        {"value": "beam/laser-beam-2"},
+        {"value": "beam/laser-beam-3"},
+        {"value": "beam/laser-beam-4"},
+        {"value": "beam/laser-beam-5"}
+    ]        
+}
