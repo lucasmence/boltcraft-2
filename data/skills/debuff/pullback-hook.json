@@ -30,7 +30,8 @@
     "target-self": true,
     "ghost": true,
     "special-effect-texture": "",
-    "special-effect-texture-lightning": "missile/cable",
+    "special-effect-texture-lightning": "missile/chain",
+    "texture-beam-repeat": true,
     "scale-beam-sfx": 1.00,
     "sound-name": "",
     "animation": ""
