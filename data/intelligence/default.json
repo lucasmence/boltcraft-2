@@ -1,8 +1,8 @@
 {
-    "min-range": 300,
+    "min-range": 150,
     "max-range": 0,
     "default-range": 50,
-    "follower-range": 250,
+    "follower-range": 150,
     "chase-time": 10,
     "reset-time": 3,
     "reset-chase-when-attacks": true,

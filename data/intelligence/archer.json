@@ -1,12 +1,12 @@
 {
     "min-range": 250,
-    "max-range": 0,
+    "max-range": 800,
     "default-range": 400,
     "follower-range": 250,
-    "chase-time": 10,
-    "reset-time": 4,
+    "chase-time": 16.00,
+    "reset-time": 0.00,
     "reset-chase-when-attacks": true,
-    "kite-range": 300,
+    "kite-range": 350,
     "kite-distance": 150,
     "kite-cooldown-max": 0.05,
     "skill-range": 
