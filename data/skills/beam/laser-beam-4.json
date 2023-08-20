@@ -1,0 +1,44 @@
+{
+    "type": "beam",
+    "name": "laser-beam-4",
+    "caption": "LASERBEAM-CAPTION",
+    "description": "LASERBEAM-DESCRIPTION",
+    "icon": "icon/skill/death-beam",
+    "buy-value": 2400,
+    "level": 4,
+    "damage": 70,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "energy-cost": 0,
+    "range": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "delay": 0.10,
+    "rgba-delay-model": [{"red": 100}, {"green": 100}, {"blue": 100}, {"alpha": 80}],
+    "size-delay-model": [{"width": 75}, {"height": 75}],
+    "stop-movement": true,
+    "missile-center": true,
+    "environment-destroy": true,
+    "scale": 1.5,
+    "special-effect-texture": "special-effect/death-beam",
+    "sound-name": "special-effects/laser",
+    "sound-name-cast": "",
+    "animation": "attack",
+    "angle" : true,
+    "damage-type": 1,
+    "sfx-casting" : "cast/death-beam-cast",
+    "sfx-cast-bound" : false,
+    "sfx-damage" : "cast/death-beam-cast",
+    "sfx-damage-scale": 0.50,
+    "buff": [{"value": "buff/mark-laser-beam"}],
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.12}
+            ]
+        }
+    ]
+}
