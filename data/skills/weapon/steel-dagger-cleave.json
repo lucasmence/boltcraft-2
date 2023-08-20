@@ -1,0 +1,40 @@
+{
+    "type": "weapon",
+    "name": "steel-dagger",
+    "caption": "STEEL-DAGGER-CAPTION",
+    "description": "STEEL-DAGGER-DESCRIPTION",
+    "icon": "icon/skill/arrow",
+    "energy-cost": 0,
+    "cooldown": 0.80,
+    "cast-time": 0.05,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "duration": 0.40,
+    "buff": 
+    [
+        {"value": "debuff/combo-steel-dagger"},
+        {"value": "debuff/disarm"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "damage": 15,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 10,
+        "range": 0,
+        "speed": 0,
+        "circular-lock-unit": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "auto-rotate": true,
+        "self-angle": false,
+        "texture": ""
+    }
+}

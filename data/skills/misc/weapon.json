@@ -1,0 +1,8 @@
+{
+    "type": "weapon",
+    "name": "weapon",
+    "caption": "PUNCH-CAPTION",
+    "description": "PUNCH-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "abilities": [ {"value": "mobility/punch"} ]
+}

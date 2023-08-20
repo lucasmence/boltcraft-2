@@ -18,6 +18,7 @@
     "auto-return": true,
     "motion-trail": false,
     "special-effect-texture": "",
+    "weapon": true,
     "buff": [{"value": "units/enemies/zombie/knockback-tackle"}],
     "sound-name": "special-effects/impact-4",
     "animation": "attack",
