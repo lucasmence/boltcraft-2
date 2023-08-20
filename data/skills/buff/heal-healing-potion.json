@@ -20,6 +20,7 @@
     "cast-time": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
+    "food-efficiency": 2.0,
     "tenacity": 0,
     "distance": 0,
     "stop-movement": false,
