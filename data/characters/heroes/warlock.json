@@ -20,6 +20,13 @@
     "texture-dust": "particles/dust",
     "texture": "unit/warlock",
     "level": 1,
+    "skill-tree": "warlock",
+    "passive-tree": "warlock",
+    "weapon": "mobility/punch",
+    "abilities":
+    [
+        {"value": "multi-abilities/steel-dagger"}
+    ],
     "attributes":
     [
         {

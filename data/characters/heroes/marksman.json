@@ -19,6 +19,10 @@
     "dust-frequency": 0.3,
     "texture-dust": "particles/dust",
     "texture": "unit/marksman",
+    "abilities":
+    [
+        {"value": "misc/weapon"}
+    ],
     "attributes":
     [
         {

@@ -20,6 +20,10 @@
     "dust-frequency": 0.3,
     "texture-dust": "particles/dust",
     "texture": "unit/battlemage",
+    "abilities":
+    [
+        {"value": "misc/weapon"}
+    ],
     "level": 1,
     "attributes":
     [
