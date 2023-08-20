@@ -6,7 +6,7 @@
     "icon": "icon/skill/void-ray",
     "buy-value": 0,
     "level": 0,
-    "damage": 16,
+    "damage": 2,
     "lifesteal": 0,
     "critical-chance": 1,
     "energy-cost": 0,
@@ -29,6 +29,7 @@
     "sfx-cast-bound" : true,
     "sfx-bound" : true,
     "prop-collide": true,
+    "unit-collide": true,
     "lock-angle": false,
     "sfx-damage" : "cast/void-ray-cast",
     "sfx-damage-scale": 0.50,
@@ -44,7 +45,7 @@
             "name": "ABILITY-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.018}
+                {"key": "damage", "coefficient": 0.001}
             ]
         }
     ]
