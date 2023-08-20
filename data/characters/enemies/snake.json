@@ -1,0 +1,48 @@
+{
+    "caption": "SNAKE-CAPTION",
+    "name": "snake",
+    "intelligence": "snake",
+    "icon": "",
+    "health": 500,
+    "health-regeneration": 0.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 600,
+    "movement-type": "",
+    "movement-circular-radius": 120.0,
+    "movement-circular-speed": 1.00,
+    "tenacity": 100,
+    "wanderer": "wanderer-free-random",
+    "texture": "unit/snake-head",
+    "terrain-immune": true,
+    "ethereal": true,
+    "segments": 
+    {
+        "length": 32,
+        "unit": "characters/enemies/snake-segment",
+        "damage-reduction": 0.05,
+        "distance": 3.0
+    },     
+    "abilities":
+    [
+        {"value": "load-ability/void-ray"}     
+    ],
+    "passives":
+    [
+        {"value": "flame-cloak"}
+    ],
+    "level": 8,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

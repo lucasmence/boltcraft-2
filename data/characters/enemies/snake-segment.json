@@ -1,0 +1,36 @@
+{
+    "caption": "SNAKE-CAPTION",
+    "name": "snake-segment",
+    "intelligence": "none",
+    "icon": "",
+    "health": 500,
+    "health-regeneration": 0.00,
+    "energy": 100,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 100,
+    "wanderer": "",
+    "tenacity": 100,
+    "texture": "unit/snake-segment",
+    "passives":
+    [
+        {"value": "flame-cloak"}
+    ],
+    "abilities":
+    [
+        
+    ],
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "ABILITY-POWER",
+            "base": 0
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
