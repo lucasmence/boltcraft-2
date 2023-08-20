@@ -1,0 +1,36 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ],
+    "procedural": true,
+    "procedural-list": "custom/procedural",
+    "procedural-exit-door": "environment/ladder-down",
+    "procedural-room-size": 10,
+    "unit-spawn-range": 500,
+    "unit-spawn-limit": 10,
+    "unit-spawn":
+    [
+        
+    ],
+    "merchant-spawn-chance": 0.25,
+    "merchant-spawn":
+    [
+
+    ],
+    "exit": "",
+    "special-exits-chance": 0.25,
+    "special-exits":
+    [
+
+    ]
+
+}

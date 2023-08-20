@@ -1,0 +1,39 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ],
+    "procedural": true,
+    "procedural-list": "custom/procedural",
+    "procedural-exit-door": "environment/ladder-down",
+    "procedural-room-size": 6,
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 5,
+    "unit-spawn":
+    [
+        {"value": "enemies/zombie"},
+        {"value": "enemies/skeleton"}     
+    ],
+    "merchant-spawn-chance": 0.25,
+    "merchant-spawn":
+    [
+        {"value": "store-01-courtyard"},
+        {"value": "store-01-courtyard-b"}   
+    ],
+    "exit": "custom/procedural-2",
+    "special-exits-chance": 0.25,
+    "special-exits":
+    [
+        {"value": "custom/extra-1"},
+        {"value": "custom/extra-2"}   
+    ]
+
+}
