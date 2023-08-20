@@ -23,6 +23,8 @@
     ],
     "missile":
     {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
         "damage": 32,
         "damage-type": 0,
         "lifesteal": 0,
