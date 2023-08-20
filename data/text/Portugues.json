@@ -10,6 +10,7 @@
     "QUIT" : "Sair",
     "BACK" : "Voltar",
     "SAVE" : "Salvar",
+    "OK" : "Ok",
     "DEFAULT" : "Default",
     "START" : "Iniciar",
     "LEVEL" : "Nv.",
@@ -67,6 +68,11 @@
     "WARNING-PLAYER-NAME-EMPTY": "O nome do personagem não pode ficar vazio!",
     "WARNING-LANGUAGE-PAUSE": "Recarregue ou altere o estagio atual para aplicar as configurações de linguagem!",
     "INFO-KEYBOARD-PRESS-WAIT": "Pressione uma tecla..."            
+  },
+  "GAME-MODE":
+  {
+    "NORMAL": "Normal",
+    "CHALLENGE": "Desafio"
   },
   "CREDITS":
   {

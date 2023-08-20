@@ -10,6 +10,7 @@
     "QUIT" : "Quit",
     "BACK" : "Back",
     "SAVE" : "Save",
+    "OK" : "Ok",
     "DEFAULT" : "Default",
     "START" : "Start",
     "LEVEL" : "Lv.",
@@ -67,6 +68,11 @@
     "WARNING-PLAYER-NAME-EMPTY": "Character's name cannot be empty!",
     "WARNING-LANGUAGE-PAUSE": "Reload or change the current stage to apply the language configuration!",
     "INFO-KEYBOARD-PRESS-WAIT": "Press a key..."       
+  },
+  "GAME-MODE":
+  {
+    "NORMAL": "Normal",
+    "CHALLENGE": "Challenge"
   },
   "CREDITS":
   {
