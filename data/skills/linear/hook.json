@@ -40,7 +40,8 @@
         "duration-beam": 0.10,
         "prop-collide": true,
         "texture": "missile/hook",
-        "texture-chain": "missile/cable",
+        "texture-chain": "missile/chain",
+        "texture-chain-repeat": true,
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
         "attributes":
         [
