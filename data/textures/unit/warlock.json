@@ -4,6 +4,7 @@
     "dimension-width" : 48,
     "dimension-height" : 48,
     "motion-trail-frequency": 0.02,
+    "death-shattering-expiration": 2.00,
     "animation" :
     [
         {
@@ -147,7 +148,7 @@
                 {"value": 0.20},
                 {"value": 0.20},
                 {"value": 0.20},
-                {"value": 3.00}
+                {"value": 4.00}
             ], 
             "loop" : false,
             "side-flip" : false,
