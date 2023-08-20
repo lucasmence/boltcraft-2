@@ -6,25 +6,21 @@
     "icon": "icon/skill/ice-shard",
     "level": 2,
     "buy-value": 625,
-    "energy-cost": 35,
-    "cooldown": 1.50,
+    "energy-cost": 0,
+    "cooldown": 0.25,
     "cast-time": 0.05,
+    "specialization": "ice",
     "stop-movement": true,
     "sfx-casting" : "cast/ice-spell",
     "sound-name": "special-effects/lighting-spell",
     "animation": "attack",
-    "abilities": 
-    [
-        {"value": "cone/ice-shard-blast"}
-    ],
     "buff": 
     [
-        {"value": "debuff/frostbite-lesser"},
-        {"value": "debuff/mark-ice-shard"}
+        {"value": "debuff/frostbite-stack"}
     ],
     "missile":
     {
-        "damage": 55,
+        "damage": 6,
         "damage-type": 1,
         "lifesteal": 0,
         "critical-chance": 5,
@@ -40,7 +36,7 @@
         [
             {
                 "name": "ABILITY-POWER",
-                "damage": 0.053,
+                "damage": 0.0,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
