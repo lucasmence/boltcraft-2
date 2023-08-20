@@ -10,12 +10,20 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 225,
+    "wanderer": "wanderer-free",
     "texture": "unit/zombie",
     "abilities":
     [
-        {"value": "units/enemies/zombie/tackle"},
-        {"value": "units/enemies/zombie/bounce"}
+        {"value": "units/enemies/zombie/tackle"}
     ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/zombie/tackle"},
+            {"value": "units/enemies/zombie/bounce"}
+        ]
+    },
     "level": 1,
     "attributes":
     [
