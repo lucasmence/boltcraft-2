@@ -1,7 +1,7 @@
 {
     "caption": "SKELETON-CAPTION",
     "name": "skeleton",
-    "intelligence": "archer",
+    "intelligence": "archer-basic",
     "icon": "",
     "health": 215,
     "health-regeneration": 0.00,
@@ -10,11 +10,16 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 250,
+    "wanderer": "wanderer",
     "texture": "unit/skeleton",
     "abilities":
     [
         {"value": "units/enemies/skeleton/arrow-shot"}
     ],
+    "mode-challenge":
+    {
+        "intelligence": "archer"
+    },
     "level": 1,
     "attributes":
     [
