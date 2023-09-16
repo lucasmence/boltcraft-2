@@ -1,5 +1,6 @@
 {
     "texturename" : "terrain/dirt",
+    "texture-original-chance": 50,
 
     "animation" :
     [
