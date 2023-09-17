@@ -15,6 +15,7 @@
     "procedural-list": "custom/procedural",
     "procedural-exit-door": "environment/ladder-down",
     "procedural-room-size": 6,
+    "prop-wall": "prop/brick",
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 5,
     "unit-spawn":
