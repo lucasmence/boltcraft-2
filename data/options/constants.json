@@ -15,6 +15,8 @@
         {"key": "ICON-INVISIBILITY", "value": "icon/skill/invisibility"},
         {"key": "ICON-INVULNERABILITY", "value": "icon/skill/invulnerability"},
         {"key": "HUD-CURSOR-MODEL", "value": "interface/cursor"},
+        {"key": "HUD-ALERT-TARGET-SFX", "value": "special/alert"},
+        {"key": "HUD-ALERT-TARGET-SOUND", "value": "special-effects/alert"},
         {"key": "INVENTORY-ITEMS-LIMIT", "value": "8"},
         {"key": "PASSIVES-LIMIT", "value": "8"},
         {"key": "ABILITIES-LIMIT", "value": "6"},
