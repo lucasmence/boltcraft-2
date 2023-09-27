@@ -4,10 +4,10 @@
 **Project Stages**
 
 Archieved
-- [ ] Multiplayer
-- [ ] Procedural Generation
-- [ ] Fog of War
-- [ ] Game Content
+- ~~[ ] Multiplayer~~
+- [X] Procedural Generation
+- [X] Fog of War
+- [ ] Game Content -> Current Development
 - [ ] Alpha
 - [ ] Beta
 - [ ] Final release
