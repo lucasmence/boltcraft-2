@@ -25,7 +25,7 @@ int main()
     settings.version = "1.00";
     settings.author = "Mence, 2023";
     settings.steam = false;
-    settings.multiplayer = true;
+    settings.multiplayer = false;
     settings.fog = true;
     settings.useRest = false;
     settings.food = true;
