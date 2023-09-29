@@ -85,7 +85,7 @@
         "timer": {"x": 0.0, "y": 120.0, "visible": true},
 
         "dimension": {"x": 325.0, "y": 180.0},
-        "tooltip": {"visible": true}
+        "tooltip": {"visible": true, "unit": false}
     },
     "MENU-BUILD-LABELS": 
     [
