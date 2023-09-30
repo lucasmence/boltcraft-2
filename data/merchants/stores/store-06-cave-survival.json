@@ -3,7 +3,7 @@
     "name": "store-06-cave-survival",
     "models":
     [
-        {"value": "unit/npc-fernanda"}
+        {"value": "unit/merchant"}
     ],
     "gold": {"minimum": 4000, "maximum": 7000},
     "stock": {"minimum": 4, "maximum": 4},

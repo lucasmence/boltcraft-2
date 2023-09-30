@@ -3,7 +3,7 @@
     "name": "store-05-cave",
     "models":
     [
-        {"value": "unit/npc-fernanda"}
+        {"value": "unit/merchant"}
     ],
     "gold": {"minimum": 3100, "maximum": 4200},
     "stock": {"minimum": 4, "maximum": 4},

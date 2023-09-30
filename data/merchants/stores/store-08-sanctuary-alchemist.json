@@ -3,7 +3,7 @@
     "name": "store-08-sanctuary-alchemist",
     "models":
     [
-        {"value": "unit/npc-fernanda"}
+        {"value": "unit/merchant"}
     ],
     "gold": {"minimum": 4000, "maximum": 6000},
     "stock": {"minimum": 1, "maximum": 1},

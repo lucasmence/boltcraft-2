@@ -3,7 +3,7 @@
     "name": "store-04-lab",
     "models":
     [
-        {"value": "unit/npc-fernanda"}
+        {"value": "unit/merchant"}
     ],
     "gold": {"minimum": 2600, "maximum": 3400},
     "stock": {"minimum": 4, "maximum": 4},

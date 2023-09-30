@@ -3,7 +3,7 @@
     "name": "store-boss-run",
     "models":
     [
-        {"value": "unit/npc-fernanda"}
+        {"value": "unit/merchant"}
     ],
     "gold": {"minimum": 4000, "maximum": 6000},
     "stock": {"minimum": 3, "maximum": 3},

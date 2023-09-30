@@ -3,7 +3,7 @@
     "name": "store-00-general",
     "models":
     [
-        {"value": "unit/npc-fernanda"}
+        {"value": "unit/merchant"}
     ],
     "gold": {"minimum": 200, "maximum": 1000},
     "stock": {"minimum": 4, "maximum": 4},

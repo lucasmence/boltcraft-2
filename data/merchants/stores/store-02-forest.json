@@ -3,7 +3,7 @@
     "name": "store-02-forest",
     "models":
     [
-        {"value": "unit/npc-fernanda"}
+        {"value": "unit/merchant"}
     ],
     "gold": {"minimum": 1000, "maximum": 2400},
     "stock": {"minimum": 4, "maximum": 4},

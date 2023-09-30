@@ -3,7 +3,7 @@
     "name": "store-01-courtyard",
     "models":
     [
-        {"value": "unit/npc-fernanda"}
+        {"value": "unit/merchant"}
     ],
     "gold": {"minimum": 600, "maximum": 1400},
     "stock": {"minimum": 1, "maximum": 1},
