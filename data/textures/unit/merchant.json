@@ -1,0 +1,28 @@
+{
+    "texturename" : "units/merchant",
+
+    "dimension-width" : 64,
+    "dimension-height" : 64,
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "animated" : true,
+            "reverse-mode" : true,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.30,
+            "name" : "stand"
+        }
+    ]
+}

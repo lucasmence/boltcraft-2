@@ -55,7 +55,7 @@
             "reverse-mode" : false,
             "loop" : false,
             "side-flip" : true,
-            "speed" : 0.06,
+            "speed" : 0.04,
             "name" : "attack"
         },
         {
