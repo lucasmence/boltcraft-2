@@ -3,7 +3,6 @@
     "caption-menu": "HUNTER",
     "name": "hero-hunter",
     "intelligence": "hero",
-    "icon": "icon/unit/hero",
     "health": 260,
     "health-per-level": 16.0,
     "health-regeneration": 0.50,

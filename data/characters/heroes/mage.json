@@ -3,7 +3,6 @@
     "caption-menu": "MAGE",
     "name": "hero-mage",
     "intelligence": "hero",
-    "icon": "icon/unit/hero",
     "health": 220,
     "health-per-level": 15.0,
     "health-regeneration": 0.25,

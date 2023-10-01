@@ -3,7 +3,6 @@
     "caption-menu": "WARRIOR",
     "name": "hero-warrior",
     "intelligence": "hero",
-    "icon": "icon/unit/hero",
     "health": 400,
     "health-per-level": 25.0,
     "health-regeneration": 0.50,
