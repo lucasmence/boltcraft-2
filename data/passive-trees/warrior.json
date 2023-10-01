@@ -1,0 +1,32 @@
+{
+    "list":
+    [
+        {
+            "level-required": 3,
+            "passives":
+            [
+                {"value": "absorb"},
+                {"value": "archon"},
+                {"value": "bash"}
+            ]
+        },
+        {
+            "level-required": 6,
+            "passives":
+            [
+                {"value": "cheat-death"},
+                {"value": "decimate"},
+                {"value": "critical-acclaim"}
+            ]
+        },
+        {
+            "level-required": 9,
+            "passives":
+            [
+                {"value": "evasion"},
+                {"value": "explosive-shield"},
+                {"value": "overflow"}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "list":
+    [
+        {
+            "level-required": 1,
+            "skills":
+            [
+                {"value": "load-ability/void-ray"},
+                {"value": "cone/dissipate"},
+                {"value": "linear/drain-orb"}
+            ]
+        },
+        {
+            "level-required": 5,
+            "skills":
+            [
+                {"value": "linear/shockwave"},
+                {"value": "aoe/frost-nova"},
+                {"value": "beam/death-beam"}
+            ]
+        },
+        {
+            "level-required": 10,
+            "skills":
+            [
+                {"value": "aoe/earth-totem"},
+                {"value": "cone/volley"},
+                {"value": "aoe/starfall"}
+            ]
+        }
+    ]
+}
