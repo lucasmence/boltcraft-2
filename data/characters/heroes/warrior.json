@@ -18,6 +18,8 @@
     "movement-speed": 300,
     "dust-frequency": 0.3,
     "texture-dust": "particles/dust",
+    "skill-tree": "warrior",
+    "passive-tree": "warrior",
     "texture": "unit/warrior",  
     "weapon": "mobility/punch",
     "level": 1,

@@ -17,6 +17,8 @@
     "level": 1,
     "dust-frequency": 0.3,
     "texture-dust": "particles/dust",
+    "skill-tree": "hunter",
+    "passive-tree": "hunter",
     "texture": "unit/hunter", 
     "weapon": "mobility/punch",
     "attributes":
