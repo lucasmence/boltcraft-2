@@ -1,0 +1,42 @@
+{
+    "caption": "HERO-WARRIOR-CAPTION",
+    "caption-menu": "WARRIOR",
+    "name": "hero-warrior",
+    "intelligence": "hero",
+    "icon": "icon/unit/hero",
+    "health": 400,
+    "health-per-level": 25.0,
+    "health-regeneration": 0.50,
+    "health-regeneration-per-level": 0.10,
+    "energy": 200,
+    "energy-per-level": 10.0,
+    "energy-regeneration": 0.25,
+    "energy-regeneration-per-level": 0.02,
+    "armor-physical": 1,
+    "armor-physical-per-level": 0.02,
+    "armor-magical": 1,
+    "armor-magical-per-level": 0.01,
+    "movement-speed": 300,
+    "dust-frequency": 0.3,
+    "texture-dust": "particles/dust",
+    "texture": "unit/warrior",  
+    "weapon": "mobility/punch",
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 120,
+            "value-per-level": 10
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 40,
+            "value-per-level": 3
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "caption": "HERO-MAGE-CAPTION",
+    "caption-menu": "MAGE",
+    "name": "hero-mage",
+    "intelligence": "hero",
+    "icon": "icon/unit/hero",
+    "health": 220,
+    "health-per-level": 15.0,
+    "health-regeneration": 0.25,
+    "health-regeneration-per-level": 0.02,
+    "energy": 200,
+    "energy-per-level": 20.00,
+    "energy-regeneration": 1.00,
+    "energy-regeneration-per-level": 0.10,
+    "armor-physical": 0,
+    "armor-magical": 1,
+    "armor-magical-per-level": 0.02,
+    "movement-speed": 290,
+    "dust-frequency": 0.3,
+    "texture-dust": "particles/dust",
+    "texture": "unit/mage",
+    "level": 1,
+    "skill-tree": "mage",
+    "passive-tree": "mage",
+    "weapon": "mobility/punch",
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 50,
+            "value-per-level": 3
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 110,
+            "value-per-level": 10
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "caption": "HERO-HUNTER-CAPTION",
+    "caption-menu": "HUNTER",
+    "name": "hero-hunter",
+    "intelligence": "hero",
+    "icon": "icon/unit/hero",
+    "health": 260,
+    "health-per-level": 16.0,
+    "health-regeneration": 0.50,
+    "health-regeneration-per-level": 0.06,
+    "energy": 200,
+    "energy-per-level": 14.0,
+    "energy-regeneration": 0.50,
+    "energy-regeneration-per-level": 0.06,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 320,
+    "level": 1,
+    "dust-frequency": 0.3,
+    "texture-dust": "particles/dust",
+    "texture": "unit/hunter", 
+    "weapon": "mobility/punch",
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100,
+            "value-per-level": 6
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 60,
+            "value-per-level": 4
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
