@@ -87,7 +87,7 @@
             "conditions":
             [
                 {"condition": "get-game-context", "strings": [{"value": "tutorial-combat-0"}]},
-                {"condition": "unit-check-type", "strings": [{"value": "warlock.json"}, {"value": "hero"}]}
+                {"condition": "unit-check-type", "strings": [{"value": "mage.json"}, {"value": "hero"}]}
             ],
             "then": 
             [
@@ -103,7 +103,7 @@
             "conditions":
             [
                 {"condition": "get-game-context", "strings": [{"value": "tutorial-combat-0"}]},
-                {"condition": "unit-check-type", "strings": [{"value": "battlemage.json"}, {"value": "hero"}]}
+                {"condition": "unit-check-type", "strings": [{"value": "warrior.json"}, {"value": "hero"}]}
             ],
             "then": 
             [
@@ -119,7 +119,7 @@
             "conditions":
             [
                 {"condition": "get-game-context", "strings": [{"value": "tutorial-combat-0"}]},
-                {"condition": "unit-check-type", "strings": [{"value": "marksman.json"}, {"value": "hero"}]}
+                {"condition": "unit-check-type", "strings": [{"value": "hunter.json"}, {"value": "hero"}]}
             ],
             "then": 
             [
