@@ -25,7 +25,8 @@
         {"key": "SUBCLASS-LINE-LIMIT", "value": "3"},
         {"key": "SUBCLASS-LINE-DISTANCE", "value": "96"},
         {"key": "SKILLTREE-LINE-LIMIT", "value": "3"},
-        {"key": "SKILLTREE-LINE-DISTANCE", "value": "192"}    
+        {"key": "SKILLTREE-LINE-DISTANCE", "value": "192"},
+        {"key": "CAMPAIGN-START", "value": "custom/procedural"} 
     ],
     "MENU-MAP":
     [     
