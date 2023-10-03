@@ -107,7 +107,7 @@
             "animated" : true,
             "reverse-mode" : false,
             "side-flip" : false,
-            "speed" : 0.15,
+            "speed" : 2.00,
             "loop" : false,
             "name" : "death"
         }
