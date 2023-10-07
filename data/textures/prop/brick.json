@@ -103,11 +103,11 @@
             "sprite-direction-width" : 64,
             "sprite-direction-height" : 64, 
             "sprite-limit" : 0,
-            "sprite-range" : 64,
+            "sprite-range" : 0,
             "animated" : true,
             "reverse-mode" : false,
             "side-flip" : false,
-            "speed" : 2.00,
+            "speed" : 3.0,
             "loop" : false,
             "name" : "death"
         }
