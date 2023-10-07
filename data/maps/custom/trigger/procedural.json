@@ -26,8 +26,7 @@
     "merchant-spawn-chance": 0.25,
     "merchant-spawn":
     [
-        {"value": "store-01-courtyard"},
-        {"value": "store-01-courtyard-b"}   
+        {"value": "store-00-general"} 
     ],
     "exit": "custom/procedural-2",
     "special-exits-chance": 0.25,
