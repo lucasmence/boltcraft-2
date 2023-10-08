@@ -38,5 +38,9 @@
             "name": "CHARGED-POWER",
             "base": 0
         }
+    ],
+    "items-starter":
+    [
+        {"value": "permanents/bow"}
     ]
 }
