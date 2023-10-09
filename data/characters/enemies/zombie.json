@@ -9,7 +9,7 @@
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 225,
+    "movement-speed": 230,
     "wanderer": "wanderer-free",
     "texture": "unit/zombie",
     "abilities":
@@ -28,7 +28,11 @@
     "attributes":
     [
         {
-            "name": "ABILITY-POWER",
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
             "base": 100
         },
         {

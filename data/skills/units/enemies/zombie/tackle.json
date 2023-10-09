@@ -4,7 +4,7 @@
     "caption": "TACKLE-CAPTION",
     "description": "TACKLE-DESCRIPTION",
     "icon": "icon/skill/attack",
-    "distance": 70,
+    "distance": 50,
     "speed": 1000,
     "damage": 0,
     "lifesteal": 0,
@@ -25,10 +25,10 @@
     "attributes":
     [
         {
-            "name": "ABILITY-POWER",
+            "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.40}
+                {"key": "damage", "coefficient": 0.25}
             ]
         }
     ]
