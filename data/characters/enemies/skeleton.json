@@ -9,7 +9,7 @@
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 250,
+    "movement-speed": 260,
     "wanderer": "wanderer",
     "texture": "unit/skeleton",
     "abilities":
@@ -18,13 +18,21 @@
     ],
     "mode-challenge":
     {
+        "abilities":
+        [
+            {"value": "units/enemies/skeleton/arrow-shot-faster"}
+        ],
         "intelligence": "skeleton-challenge"
     },
     "level": 1,
     "attributes":
     [
         {
-            "name": "ABILITY-POWER",
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
             "base": 100
         },
         {

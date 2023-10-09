@@ -1,0 +1,38 @@
+{
+    "type": "linear",
+    "name": "arrowshot",
+    "caption": "ARROWSHOT-CAPTION",
+    "description": "ARROWSHOT-DESCRIPTION",
+    "icon": "icon/skill/arrow",
+    "energy-cost": 0,
+    "cooldown": 1.50,
+    "cast-time": 0.30,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "weapon": true,
+    "sound-name": "arrow",
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 600,
+        "speed": 1500,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/arrow",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.30,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
