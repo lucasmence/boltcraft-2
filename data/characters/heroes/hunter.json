@@ -3,20 +3,19 @@
     "caption-menu": "HUNTER",
     "name": "hero-hunter",
     "intelligence": "hero",
-    "health": 260,
-    "health-per-level": 16.0,
-    "health-regeneration": 0.50,
-    "health-regeneration-per-level": 0.06,
-    "energy": 200,
-    "energy-per-level": 14.0,
-    "energy-regeneration": 0.50,
-    "energy-regeneration-per-level": 0.06,
+    "health": 220,
+    "health-per-level": 10.0,
+    "health-regeneration": 0.30,
+    "health-regeneration-per-level": 0.03,
+    "energy": 150,
+    "energy-per-level": 8.0,
+    "energy-regeneration": 0.30,
+    "energy-regeneration-per-level": 0.03,
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 320,
     "level": 1,
     "dust-frequency": 0.3,
-    "texture-dust": "particles/dust",
     "skill-tree": "hunter",
     "passive-tree": "hunter",
     "texture": "unit/hunter", 
@@ -37,5 +36,9 @@
             "name": "CHARGED-POWER",
             "base": 0
         }
+    ],
+    "items-starter":
+    [
+        {"value": "permanents/bow"}
     ]
 }

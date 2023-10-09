@@ -3,20 +3,19 @@
     "caption-menu": "MAGE",
     "name": "hero-mage",
     "intelligence": "hero",
-    "health": 220,
-    "health-per-level": 15.0,
-    "health-regeneration": 0.25,
-    "health-regeneration-per-level": 0.02,
-    "energy": 200,
-    "energy-per-level": 20.00,
-    "energy-regeneration": 1.00,
-    "energy-regeneration-per-level": 0.10,
+    "health": 200,
+    "health-per-level": 10.0,
+    "health-regeneration": 0.10,
+    "health-regeneration-per-level": 0.01,
+    "energy": 150,
+    "energy-per-level": 10.00,
+    "energy-regeneration": 0.50,
+    "energy-regeneration-per-level": 0.04,
     "armor-physical": 0,
     "armor-magical": 1,
-    "armor-magical-per-level": 0.02,
+    "armor-magical-per-level": 0.00,
     "movement-speed": 290,
     "dust-frequency": 0.3,
-    "texture-dust": "particles/dust",
     "texture": "unit/mage",
     "level": 1,
     "skill-tree": "mage",
@@ -26,13 +25,13 @@
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 50,
-            "value-per-level": 3
+            "base": 20,
+            "value-per-level": 2
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 110,
-            "value-per-level": 10
+            "base": 130,
+            "value-per-level": 8
         },
         {
             "name": "CHARGED-POWER",
@@ -41,6 +40,6 @@
     ],
     "items-starter":
     [
-        {"value": "permanents/bow"}
+        {"value": "permanents/magic-wand"}
     ]
 }
