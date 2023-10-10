@@ -9,7 +9,7 @@
     "sell-value": 500,
     "scale-item": 1.0,
     "scale": 1.0,
-    "ability-weapon": "multi-abilities/sword",
+    "ability-weapon": "weapons/sword/sword-cast",
     "weapon-sfx-angle": true,
     "weapon-sfx": "weapons/sword"
 }
