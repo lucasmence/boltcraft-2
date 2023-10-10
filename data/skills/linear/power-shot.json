@@ -17,7 +17,7 @@
     ],
     "missile":
     {
-        "damage": 60,
+        "damage": 15,
         "damage-type": 1,
         "lifesteal": 0,
         "critical-chance": 0,
@@ -41,8 +41,8 @@
                 "attributes-use": true
             },
             {
-                "name": "ABILITY-POWER",
-                "damage": 0.20,
+                "name": "PHYSICAL-POWER",
+                "damage": 0.50,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
