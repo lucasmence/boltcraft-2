@@ -1,0 +1,20 @@
+{
+    "type": "multi-skill",
+    "name": "sword",
+    "caption": "SWORD-CAPTION",
+    "description": "SWORD-DESCRIPTION",
+    "icon": "icon/skill/nether-blade",
+    "energy-cost": 0,
+    "duration": 1.00,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "is-combo": true,
+    "lock-casting": true,
+    "keyword": "sword",
+    "abilities": [
+        {"value": "weapon/sword/sword-cleave"},
+        {"value": "weapon/sword/sword-piercing"}
+    ],
+    "animation": "attack"
+}
