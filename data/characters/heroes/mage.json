@@ -4,7 +4,7 @@
     "name": "hero-mage",
     "intelligence": "hero",
     "health": 200,
-    "health-per-level": 10.0,
+    "health-per-level": 6.0,
     "health-regeneration": 0.10,
     "health-regeneration-per-level": 0.01,
     "energy": 150,
