@@ -11,7 +11,7 @@
     "energy-per-level": 2.0,
     "energy-regeneration": 0.04,
     "energy-regeneration-per-level": 0.00,
-    "armor-physical": 1,
+    "armor-physical": 2,
     "armor-physical-per-level": 0.02,
     "armor-magical": 1,
     "armor-magical-per-level": 0.01,
@@ -41,6 +41,6 @@
     ],
     "items-starter":
     [
-        {"value": "permanents/sword"}
+        {"value": "weapons/sword"}
     ]
 }

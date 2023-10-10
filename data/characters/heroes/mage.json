@@ -12,7 +12,7 @@
     "energy-regeneration": 0.50,
     "energy-regeneration-per-level": 0.04,
     "armor-physical": 0,
-    "armor-magical": 1,
+    "armor-magical": 2,
     "armor-magical-per-level": 0.00,
     "movement-speed": 290,
     "dust-frequency": 0.3,
@@ -40,6 +40,6 @@
     ],
     "items-starter":
     [
-        {"value": "permanents/magic-wand"}
+        {"value": "weapons/wand"}
     ]
 }
