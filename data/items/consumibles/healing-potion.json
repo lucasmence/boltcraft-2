@@ -3,7 +3,7 @@
     "description": "HEALING-POTION-DESCRIPTION",
     "name": "healing-potion",
     "icon": "icon/item/lesser-healing-potion",
-    "ability": "buff/heal-lesser-healing-potion",
+    "ability": "items/healing-potion/heal-healing-potion",
     "texture": "items/lesser-healing-potion",
     "level": 1,
     "buy-value": 0,
