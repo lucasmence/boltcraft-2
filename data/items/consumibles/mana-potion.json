@@ -1,0 +1,15 @@
+{
+    "caption": "MANA-POTION-CAPTION",
+    "description": "MANA-POTION-DESCRIPTION",
+    "name": "mana-potion",
+    "icon": "icon/item/lesser-energy-potion",
+    "ability": "buff/energy-restore-lesser-energy-potion",
+    "texture": "items/lesser-energy-potion",
+    "level": 1,
+    "buy-value": 0,
+    "sell-value": 0,
+    "scale-item": 1.0,
+    "scale": 1.0,
+    "potion-type": "energy",
+    "consumible": true
+}
