@@ -31,6 +31,6 @@
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "",
-    "combo-trigger": "sword-cleave",
+    "combo-trigger": "sword",
     "position": "ground"
 }

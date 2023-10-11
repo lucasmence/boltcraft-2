@@ -16,7 +16,7 @@
     "duration": 0.40,
     "buff": 
     [
-        {"value": "weapon/sword/combo-sword"}
+        {"value": "weapons/sword/combo-sword"}
     ],
     "missile":
     {

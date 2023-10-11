@@ -13,8 +13,8 @@
     "lock-casting": true,
     "keyword": "sword",
     "abilities": [
-        {"value": "weapon/sword/sword-cleave"},
-        {"value": "weapon/sword/sword-piercing"}
+        {"value": "weapons/sword/sword-cleave"},
+        {"value": "weapons/sword/sword-piercing"}
     ],
     "animation": "attack"
 }
