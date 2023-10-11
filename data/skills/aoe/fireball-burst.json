@@ -7,7 +7,7 @@
     "scale": 1.6,
     "area": 128,
     "range": 9999,
-    "damage": 58,
+    "damage": 10,
     "lifesteal": 0,
     "critical-chance": 0,
     "damage-type": 1,
@@ -29,7 +29,7 @@
             "name": "ABILITY-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.095}
+                {"key": "damage", "coefficient": 0.40}
             ]
         }
     ]
