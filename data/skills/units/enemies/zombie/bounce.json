@@ -17,6 +17,6 @@
     "animation": "dash",
     "attribute-load": "",
     "sound-name": "",
-    "buff": [{"value": "debuff/slow-charge-caster"}],
+    "buff": [{"value": "units/enemies/zombie/slow-bounce-caster"}],
     "abilities": [{"value": "units/enemies/zombie/bounce-active"}]
 }
