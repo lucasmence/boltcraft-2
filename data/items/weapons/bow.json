@@ -12,5 +12,6 @@
     "adrenaline-cost": 3,
     "ability": "cone/volley",
     "ability-weapon": "weapons/bow/arrow-shot",
+    "weapon-sfx-angle": true,
     "weapon-sfx": "weapons/bow"
 }
