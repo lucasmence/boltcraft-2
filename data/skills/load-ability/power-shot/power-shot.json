@@ -18,6 +18,6 @@
     "animation": "bow",
     "attribute-load": "CHARGED-POWER",
     "sound-name": "",
-    "buff": [{"value": "debuff/slow-power-shot"}],
-    "abilities": [{"value": "linear/power-shot"}]
+    "buff": [{"value": "load-ability/power-shot/slow"}],
+    "abilities": [{"value": "load-ability/power-shot/missile"}]
 }

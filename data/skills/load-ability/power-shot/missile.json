@@ -12,8 +12,8 @@
     "animation": "bow-attack",
     "buff":
     [
-        {"value": "debuff/knockback-power-shot"}, 
-        {"value": "debuff/stun-power-shot"}
+        {"value": "load-ability/power-shot/knockback"}, 
+        {"value": "load-ability/power-shot/stun"}
     ],
     "missile":
     {

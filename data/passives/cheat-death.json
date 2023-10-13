@@ -7,7 +7,7 @@
     "level": 4,
     "buy-value": 2900,
     "cooldown": 60.00,
-    "buff": [{"value" : "buff/invulnerable-cheat-death"}],
+    "buff": [{"value" : "passives/cheat-death/invulnerable"}],
     "target-self": true,
     "target-ally": false,
     "target-enemy": false,

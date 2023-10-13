@@ -15,7 +15,7 @@
     "animation": "attack",
     "abilities": 
     [
-        {"value": "aoe/fireball-burst"}
+        {"value": "linear/fireball/blast"}
     ],
     "missile":
     {

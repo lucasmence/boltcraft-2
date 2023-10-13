@@ -6,7 +6,7 @@
     "icon": "icon/skill/attack",
     "distance": 50,
     "speed": 1000,
-    "damage": 5,
+    "damage": 2,
     "lifesteal": 0,
     "critical-chance": 0,
     "damage-type": 0,
@@ -18,7 +18,7 @@
     "auto-return": true,
     "motion-trail": false,
     "special-effect-texture": "",
-    "buff": [{"value": "debuff/knockback-punch"}],
+    "buff": [{"value": "mobility/punch/knockback"}],
     "sound-name": "special-effects/impact-4",
     "animation": "attack",
     "attributes":
