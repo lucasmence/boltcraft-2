@@ -1,0 +1,28 @@
+{
+    "type": "ability-cast",
+    "name": "wanderer",
+    "caption": "WANDERER-CAPTION",
+    "description": "WANDERER-DESCRIPTION",
+    "icon": "icon/passive/command-aura",
+    "buy-value": 0,
+    "level": 1,
+    "cooldown": 0.00,
+    "auto-cast-loop": 7.00,
+    "abilities": 
+    [
+        {"value" : "misc/wanderer-free"}
+    ],
+    "cooldown-random": true,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}
