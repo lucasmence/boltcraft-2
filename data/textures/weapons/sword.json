@@ -54,7 +54,7 @@
             "side-flip" : false,
             "speed" : 0.02,
             "loop" : false,
-            "name" : "attack-3"      
+            "name" : "attack-2"      
         },
         {
             "divided" : false,
@@ -72,7 +72,7 @@
             "side-flip" : false,
             "speed" : 0.02,
             "loop" : false,
-            "name" : "attack-2"      
+            "name" : "attack-3"      
         }
     ]
 }
