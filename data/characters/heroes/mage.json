@@ -20,7 +20,7 @@
     "level": 1,
     "skill-tree": "mage",
     "passive-tree": "mage",
-    "weapon": "mobility/punch",
+    "weapon": "mobility/punch/punch",
     "attributes":
     [
         {

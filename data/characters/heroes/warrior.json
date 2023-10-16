@@ -20,7 +20,7 @@
     "skill-tree": "warrior",
     "passive-tree": "warrior",
     "texture": "unit/warrior",  
-    "weapon": "mobility/punch",
+    "weapon": "mobility/punch/punch",
     "level": 1,
     "attributes":
     [

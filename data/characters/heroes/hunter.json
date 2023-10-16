@@ -19,7 +19,7 @@
     "skill-tree": "hunter",
     "passive-tree": "hunter",
     "texture": "unit/hunter", 
-    "weapon": "mobility/punch",
+    "weapon": "mobility/punch/punch",
     "attributes":
     [
         {
