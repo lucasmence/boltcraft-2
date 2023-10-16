@@ -23,24 +23,11 @@
     [
         {"value": "weapons/sword/charge"}
     ],
-    "missile":
-    {
-        "particles": true,
-        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
-        "damage": 2,
-        "damage-type": 0,
-        "lifesteal": 0,
-        "critical-chance": 1,
-        "range": 0,
-        "speed": 0,
-        "circular-lock-unit": true,
-        "single-target": false,
-        "wave": true,
-        "center": true,
-        "auto-rotate": true,
-        "self-angle": false,
-        "texture": ""
-    },
+    "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+    "damage": 2,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
     "attributes":
     [
         {
