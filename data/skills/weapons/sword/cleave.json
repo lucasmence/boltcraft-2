@@ -13,7 +13,7 @@
     "sound-name": "special-effects/cleave",
     "animation": "attack",
     "animation-weapon": "attack",
-    "duration": 0.40,
+    "duration": 0.20,
     "buff": 
     [
         {"value": "weapons/sword/combo"},
