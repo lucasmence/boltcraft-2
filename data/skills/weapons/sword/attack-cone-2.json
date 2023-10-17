@@ -1,0 +1,42 @@
+{
+    "type": "weapon",
+    "name": "sword-cone-attack-2",
+    "caption": "SWORD-CAPTION",
+    "description": "SWORD-DESCRIPTION",
+    "icon": "icon/skill/arrow",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.05,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack-2",
+    "duration": 0.20,
+    "buff": 
+    [
+        {"value": "weapons/sword/combo"},
+        {"value": "weapons/sword/knockback"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/sword/charge"}
+    ],
+    "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+    "damage": 2,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.10}
+            ]
+        }
+    ]
+}

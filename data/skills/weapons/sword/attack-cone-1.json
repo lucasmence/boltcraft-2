@@ -1,22 +1,24 @@
 {
     "type": "weapon",
-    "name": "sword-piercing",
-    "caption": "SWORD-PIERCING-CAPTION",
-    "description": "SWORD-PIERCING-DESCRIPTION",
+    "name": "sword-cone-attack",
+    "caption": "SWORD-CAPTION",
+    "description": "SWORD-DESCRIPTION",
     "icon": "icon/skill/arrow",
     "energy-cost": 0,
-    "cooldown": 0.30,
+    "cooldown": 0.50,
     "cast-time": 0.05,
     "trigger-ability-on-cast": true,
     "cast-time-show": true,
     "stop-movement": true,
     "sound-name": "special-effects/cleave",
     "animation": "attack",
-    "animation-weapon": "attack-3",
+    "animation-weapon": "attack",
     "duration": 0.20,
     "buff": 
     [
-        {"value": "weapons/sword/knockback"}
+        {"value": "weapons/sword/combo"},
+        {"value": "weapons/sword/knockback"},  
+        {"value": "buff/adrenaline"}
     ],
     "abilities": 
     [

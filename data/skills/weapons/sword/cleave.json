@@ -1,40 +1,37 @@
 {
-    "type": "weapon",
+    "type": "aoe-damage",
     "name": "sword-cleave",
-    "caption": "SWORD-CAPTION",
-    "description": "SWORD-DESCRIPTION",
-    "icon": "icon/skill/arrow",
+    "caption": "SWORD-CLEAVE-CAPTION",
+    "description": "SWORD-CLEAVE-DESCRIPTION",
+    "icon": "icon/skill/war-stomp",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 128,
+    "range": 0,
+    "damage": 2,
+    "lifesteal": 0.50,
+    "critical-chance": 0,
+    "damage-type": 0,
     "energy-cost": 0,
-    "cooldown": 0.50,
-    "cast-time": 0.05,
-    "trigger-ability-on-cast": true,
-    "cast-time-show": true,
-    "stop-movement": true,
-    "sound-name": "special-effects/cleave",
+    "cooldown": 0,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
     "animation": "attack",
-    "animation-weapon": "attack",
-    "duration": 0.20,
+    "special-effect-texture": "abilities/cleave",
     "buff": 
     [
-        {"value": "weapons/sword/combo"},
         {"value": "weapons/sword/knockback"}
     ],
-    "abilities": 
-    [
-        {"value": "weapons/sword/charge"}
-    ],
-    "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
-    "damage": 2,
-    "damage-type": 0,
-    "lifesteal": 0,
-    "critical-chance": 1,
     "attributes":
     [
         {
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.10}
+                {"key": "damage", "coefficient": 0.60}
             ]
         }
     ]

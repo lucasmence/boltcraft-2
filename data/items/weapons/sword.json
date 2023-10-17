@@ -9,6 +9,8 @@
     "sell-value": 500,
     "scale-item": 1.0,
     "scale": 1.0,
+    "adrenaline-cost": 3,
+    "ability": "weapons/sword/cleave",
     "ability-weapon": "weapons/sword/sword",
     "weapon-sfx-angle": true,
     "weapon-sfx": "weapons/sword"
