@@ -1,0 +1,21 @@
+{
+    "type": "load-ability",
+    "name": "bow",
+    "caption": "BOW-CAPTION",
+    "description": "BOW-DESCRIPTION",
+    "icon": "icon/skill/power-shot",
+    "energy-cost": 0,
+    "cooldown": 2.50,
+    "cast-time": 0.00,
+    "load-time": 1.00,
+    "reset-attribute-time": 2.25,
+    "duration": 8.00,
+    "stop-movement": false,
+    "key-pressing": false,
+    "silence": true,
+    "animation": "attack",
+    "attribute-load": "CHARGED-POWER",
+    "sound-name": "",
+    "buff": [{"value": "weapons/bow/slow"}],
+    "abilities": [{"value": "weapons/bow/missile"}]
+}
