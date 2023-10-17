@@ -35,15 +35,26 @@
         "particles-count": 6,
         "particles-duration": 0.4,
         "particles-size": 25.0,
-        "damage": 30,
+        "damage": 5,
         "damage-type": 0,
         "lifesteal": 0,
-        "critical-chance": 30,
+        "critical-chance": 5,
         "range": 600,
         "speed": 1000,
         "single-target": true,
         "wave": false,
         "center": true,
-        "texture": "missile/arrow"
+        "texture": "missile/arrow",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.35,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
     }
 }
