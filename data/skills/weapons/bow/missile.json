@@ -13,7 +13,6 @@
     "buff":
     [
         {"value": "weapons/bow/knockback"}, 
-        {"value": "weapons/bow/stun"},
         {"value": "buff/adrenaline"}
     ],
     "missile":
@@ -40,8 +39,8 @@
         "critical-chance": 1,
         "range": 200,
         "speed": 1000,
-        "single-target": false,
-        "wave": true,
+        "single-target": true,
+        "wave": false,
         "center": true,
         "motion-trail": true,
         "death-effect": true,
