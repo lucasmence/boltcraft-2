@@ -5,7 +5,7 @@
     "description": "BOW-ACTIVE-DESCRIPTION",
     "icon": "icon/skill/power-shot",  
     "energy-cost": 0,
-    "cooldown": 0.50,
+    "cooldown": 0.15,
     "cast-time": 0.05,
     "stop-movement": true,
     "sound-name": "arrow",
@@ -33,11 +33,11 @@
         "particles-count": 6,
         "particles-duration": 0.4,
         "particles-size": 25.0,
-        "damage": 5,
+        "damage": 4,
         "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 1,
-        "range": 200,
+        "range": 100,
         "speed": 1000,
         "single-target": true,
         "wave": false,
@@ -49,7 +49,7 @@
         [
             {
                 "name": "CHARGED-POWER",
-                "damage": 0.60,
+                "damage": 0.15,
                 "critical-chance": 0.00,
                 "speed": 2.00,
                 "range": 4.00,
@@ -58,12 +58,12 @@
             },
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.50,
+                "damage": 0.10,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
                 "scale": 0.00,
-                "attributes-value": 0.30
+                "attributes-value": 1.00
             }
         ]
     }
