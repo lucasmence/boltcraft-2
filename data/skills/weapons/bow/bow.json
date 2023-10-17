@@ -9,7 +9,7 @@
     "cast-time": 0.00,
     "load-time": 0.50,
     "reset-attribute-time": 1.25,
-    "duration": 8.00,
+    "duration": 20.00,
     "stop-movement": false,
     "key-pressing": false,
     "silence": true,
