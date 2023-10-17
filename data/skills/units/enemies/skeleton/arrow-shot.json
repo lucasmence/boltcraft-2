@@ -13,6 +13,11 @@
     "sound-name": "arrow",
     "missile":
     {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
         "damage": 0,
         "damage-type": 0,
         "lifesteal": 0,

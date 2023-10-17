@@ -19,6 +19,7 @@
     "motion-trail": false,
     "special-effect-texture": "",
     "buff": [{"value": "mobility/punch/knockback"}],
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150},
     "sound-name": "special-effects/impact-4",
     "animation": "attack",
     "attributes":
