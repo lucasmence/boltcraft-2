@@ -19,6 +19,7 @@
     "stop-movement": false,
     "sound-name": "",
     "animation": "attack",
+    "animation-weapon": "attack",
     "special-effect-texture": "abilities/cleave",
     "buff": 
     [
