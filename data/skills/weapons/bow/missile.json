@@ -8,7 +8,7 @@
     "cooldown": 0.15,
     "cast-time": 0.05,
     "stop-movement": true,
-    "sound-name": "arrow",
+    "sound-name": "special-effects/arrow-cast",
     "animation": "attack",
     "buff":
     [

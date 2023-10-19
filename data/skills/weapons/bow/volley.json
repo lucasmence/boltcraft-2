@@ -15,6 +15,7 @@
     "damage-once": true,
     "sound-name": "special-effects/arrow-cast",
     "animation": "attack",
+    "animation-weapon": "attack",
     "damage-type": 1,
     "missile":
     {
@@ -36,7 +37,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.60,
+                "damage": 0.40,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
