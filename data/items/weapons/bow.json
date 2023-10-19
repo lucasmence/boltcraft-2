@@ -9,7 +9,7 @@
     "sell-value": 500,
     "scale-item": 1.0,
     "scale": 1.0,
-    "adrenaline-cost": 3,
+    "adrenaline-cost": 10,
     "ability": "weapons/bow/volley",
     "ability-weapon": "weapons/bow/bow",
     "weapon-sfx-angle": true,

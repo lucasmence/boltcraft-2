@@ -1,0 +1,52 @@
+{
+    "type": "cone-damage",
+    "name": "volley",
+    "caption": "VOLLEY-CAPTION",
+    "description": "VOLLEY-DESCRIPTION",
+    "icon": "icon/skill/arcane-volley",
+    "energy-cost": 0,
+    "missiles": 5,
+    "angle": 8.0,
+    "depth": 600,
+    "cooldown": 12.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "damage-once": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "damage-type": 1,
+    "buff":
+    [
+        {"value": "weapons/bow/knockback-missile"}
+    ],
+    "missile":
+    {
+        "death-effect": true,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 600,
+        "speed": 1200,
+        "scale": 1,
+        "damage-reduction": 0.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "texture": "missile/arrow",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

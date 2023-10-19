@@ -10,11 +10,11 @@
     "area": 128,
     "range": 0,
     "damage": 2,
-    "lifesteal": 0.50,
+    "lifesteal": 0.00,
     "critical-chance": 0,
     "damage-type": 0,
     "energy-cost": 0,
-    "cooldown": 12.00,
+    "cooldown": 24.00,
     "cast-time": 0.00,
     "stop-movement": false,
     "sound-name": "",
@@ -23,7 +23,8 @@
     "special-effect-texture": "abilities/cleave",
     "buff": 
     [
-        {"value": "weapons/sword/knockback"}
+        {"value": "weapons/sword/knockback-cleave"},
+        {"value": "weapons/sword/disarm"}
     ],
     "attributes":
     [
