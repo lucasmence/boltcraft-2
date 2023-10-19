@@ -11,7 +11,7 @@
             "sprite-direction-top" : 0,
             "sprite-direction-width" : 256,
             "sprite-direction-height" : 256, 
-            "sprite-limit" : 2304,
+            "sprite-limit" : 2560,
             "sprite-range" : 256,
             "animated" : true,
             "reverse-mode" : false,
