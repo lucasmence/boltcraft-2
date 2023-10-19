@@ -26,8 +26,8 @@
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 130,
-            "value-per-level": 10
+            "base": 50,
+            "value-per-level": 6
         },
         {
             "name": "MAGICAL-POWER",

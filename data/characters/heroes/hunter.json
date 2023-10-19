@@ -24,13 +24,13 @@
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 100,
-            "value-per-level": 6
+            "base": 40,
+            "value-per-level": 4
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 60,
-            "value-per-level": 4
+            "base": 40,
+            "value-per-level": 2
         },
         {
             "name": "CHARGED-POWER",
