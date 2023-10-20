@@ -11,6 +11,6 @@
     "scale": 1.0,
     "adrenaline-cost": 3,
     "ability": "cone/volley",
-    "ability-weapon": "weapons/bow/arrow-shot",
-    "weapon-sfx": "weapons/bow"
+    "ability-weapon": "weapons/wand/wand",
+    "weapon-sfx": "weapons/wand"
 }
