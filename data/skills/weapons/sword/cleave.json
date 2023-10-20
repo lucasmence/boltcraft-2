@@ -24,7 +24,7 @@
     "buff": 
     [
         {"value": "weapons/sword/knockback-cleave"},
-        {"value": "weapons/sword/disarm"}
+        {"value": "weapons/sword/stun"}
     ],
     "attributes":
     [
