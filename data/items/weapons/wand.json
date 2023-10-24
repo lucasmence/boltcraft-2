@@ -12,5 +12,6 @@
     "adrenaline-cost": 3,
     "ability": "cone/volley",
     "ability-weapon": "weapons/wand/wand",
+    "weapon-sfx-angle": true,
     "weapon-sfx": "weapons/wand"
 }

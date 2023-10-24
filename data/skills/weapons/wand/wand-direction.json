@@ -25,6 +25,7 @@
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "",
+    "animation-weapon": "attack",
     "abilities": 
     [
         {"value": "weapons/wand/wand-missile"}
