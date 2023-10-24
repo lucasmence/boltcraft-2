@@ -9,8 +9,8 @@
     "sell-value": 500,
     "scale-item": 1.0,
     "scale": 1.0,
-    "adrenaline-cost": 3,
-    "ability": "cone/volley",
+    "adrenaline-cost": 70,
+    "ability": "weapons/wand/pulse",
     "ability-weapon": "weapons/wand/wand",
     "weapon-sfx-angle": true,
     "weapon-sfx": "weapons/wand"
