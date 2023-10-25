@@ -22,7 +22,8 @@
     "auto-angle": true,
     "disable-cancelling": true,
     "direction-locked": true,
-    "animation": "",
+    "animation": "attack-channel",
+    "animation-weapon": "attack-channel",
     "attribute-load": "",
     "sound-name": "",
     "abilities": [{"value": "weapons/bow/volley-missile"}]
