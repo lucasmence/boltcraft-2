@@ -68,7 +68,7 @@
     "HUD":
     { 
         "bag": {"x": 385.0, "y": 90.0, "visible": true, "scale": 2.0},
-        "gold": {"x": 0.0, "y": 100.0, "visible": true, "scale": 0.4},
+        "gold": {"x": 0.0, "y": 100.0, "visible": true, "scale": 1.0},
         "status": {"x": 485.0, "y": 30.0, "visible": true, "scale": 0.25},
         "portrait": {"x": 5.0, "y": 75.0, "visible": false, "scale": 0.65},
         "info": {"x": 285.0, "y": 39.0, "visible": false, "scale": 1.0}, 
@@ -80,7 +80,7 @@
         "healthBar": {"x": 80.0, "y": 39.0, "visible": true, "scale": 1.0},
         "skill": {"x": 80.0, "y": 85.0, "visible": true, "scale": 0.4},
         "passive": {"x": 80.0, "y": 135.0, "visible": true, "scale": 0.3},
-        "item": {"x": 80.0, "y": 185.0, "visible": true, "scale": 0.4},
+        "item": {"x": 80.0, "y": 185.0, "visible": true, "scale": 1.0},
         "timer": {"x": 0.0, "y": 120.0, "visible": true},
 
         "dimension": {"x": 325.0, "y": 180.0},
