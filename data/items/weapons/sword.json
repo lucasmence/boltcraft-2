@@ -2,7 +2,7 @@
     "caption": "SWORD-CAPTION",
     "description": "SWORD-DESCRIPTION",
     "name": "sword",
-    "icon": "icon/item/unknown",
+    "icon": "icon/item/sword",
     "texture": "items/gold-coin",
     "level": 1,
     "buy-value": 500,

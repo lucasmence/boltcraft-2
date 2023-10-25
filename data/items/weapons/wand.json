@@ -2,7 +2,7 @@
     "caption": "WAND-CAPTION",
     "description": "WAND-DESCRIPTION",
     "name": "wand",
-    "icon": "icon/item/unknown",
+    "icon": "icon/item/wand",
     "texture": "items/gold-coin",
     "level": 1,
     "buy-value": 500,

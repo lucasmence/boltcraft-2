@@ -2,7 +2,7 @@
     "caption": "BOW-CAPTION",
     "description": "BOW-DESCRIPTION",
     "name": "bow",
-    "icon": "icon/item/unknown",
+    "icon": "icon/item/bow",
     "texture": "items/gold-coin",
     "level": 1,
     "buy-value": 500,

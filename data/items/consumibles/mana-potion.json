@@ -2,7 +2,7 @@
     "caption": "MANA-POTION-CAPTION",
     "description": "MANA-POTION-DESCRIPTION",
     "name": "mana-potion",
-    "icon": "icon/item/lesser-energy-potion",
+    "icon": "icon/item/mana-potion",
     "ability": "items/mana-potion/mana-restore-mana-potion",
     "texture": "items/lesser-energy-potion",
     "level": 1,
