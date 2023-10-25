@@ -1,5 +1,5 @@
 {
-    "texturename" : "hud/icons/items/lesser-energy-potion",
+    "texturename" : "hud/icons/items/mana-potion",
 
     "animation" :
     [
@@ -10,12 +10,10 @@
             "divided-y" : 0,
             "sprite-direction-left" : 0,
             "sprite-direction-top" : 0,
-            "sprite-direction-width" : 100,
-            "sprite-direction-height" : 100, 
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 32, 
             "sprite-limit" : 0,
             "sprite-range" : 0,
-            "center-position-x" : 0,
-            "center-position-y" : 0,
             "animated" : false,
             "reverse-mode" : false,
             "side-flip" : false,
