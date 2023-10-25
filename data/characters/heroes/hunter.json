@@ -29,7 +29,7 @@
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 40,
+            "base": 20,
             "value-per-level": 2
         },
         {
