@@ -75,7 +75,7 @@
         "foodBar": {"x": 475.0, "y": 60.0, "visible": true, "scale": 1.0},
         "skillTree": {"x": 475.0, "y": 135.0, "visible": true, "scale": 1.0},
         "passiveTree": {"x": 530.0, "y": 135.0, "visible": true, "scale": 1.0},
-        "experienceBar": {"x": 80.0, "y": 15.0, "visible": true, "scale": 1.0},
+        "experienceBar": {"x": 80.0, "y": 15.0, "visible": false, "scale": 1.0},
         "energyBar": {"x": 80.0, "y": 27.0, "visible": true, "scale": 1.0},
         "healthBar": {"x": 80.0, "y": 39.0, "visible": true, "scale": 1.0},
         "skill": {"x": 80.0, "y": 85.0, "visible": true, "scale": 0.4},
