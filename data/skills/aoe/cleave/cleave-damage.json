@@ -1,0 +1,35 @@
+{
+    "type": "aoe-damage",
+    "name": "cleave-damage",
+    "caption": "CLEAVE-CAPTION",
+    "description": "CLEAVE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "scale": 1.00,
+    "area": 128,
+    "range": 0,
+    "damage": 4,
+    "lifesteal": 0.30,
+    "critical-chance": 1,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.05,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "sound-name": "special-effects/blade-dance",
+    "sound-name-delay": "",
+    "animation": "",
+    "use-collide-model": false,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.40}
+            ]
+        }
+    ]
+}

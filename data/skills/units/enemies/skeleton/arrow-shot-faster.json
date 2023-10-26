@@ -10,7 +10,7 @@
     "cast-time-show": true,
     "stop-movement": true,
     "weapon": true,
-    "sound-name": "arrow",
+    "sound-name": "special-effects/arrow-cast",
     "missile":
     {
         "particles": true,

@@ -5,8 +5,8 @@
             "level-required": 1,
             "skills":
             [
-                {"value": "linear/fireball/fireball"},
-                {"value": "linear/fireball/fireball"},
+                {"value": "aoe/cleave/cleave"},
+                {"value": "linear/axe-throw/axe-throw"},
                 {"value": "linear/fireball/fireball"}
             ]
         },
