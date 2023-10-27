@@ -3,7 +3,7 @@
     "name": "cleave",
     "caption": "CLEAVE-CAPTION",
     "description": "CLEAVE-DESCRIPTION",
-    "icon": "icon/skill/attack",
+    "icon": "icon/skill/cleave",
     "level": 1,
     "buy-value": 0,
     "energy-cost": 0,

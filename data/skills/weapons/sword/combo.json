@@ -4,7 +4,7 @@
     "name": "combo-sword",
     "caption": "COMBO-SWORD-CAPTION",
     "description": "COMBO-DESCRIPTION",
-    "icon": "icon/skill/mark",
+    "icon": "icon/status/mark",
     "caption-status": "MARK-CAPTION",
     "description-status": "MARK-DESCRIPTION",
     "duration": 0.25,

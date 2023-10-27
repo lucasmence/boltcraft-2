@@ -3,7 +3,7 @@
     "name": "charge",
     "caption": "CHARGE-ACTIVE-CAPTION",
     "description": "CHARGE-ACTIVE-DESCRIPTION",
-    "icon": "icon/skill/charge-active",
+    "icon": "icon/skill/attack",
     "distance": 20,
     "speed": 1500,
     "damage": 0,

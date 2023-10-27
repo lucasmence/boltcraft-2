@@ -4,7 +4,7 @@
     "name": "knockback",
     "caption": "KNOCKBACK-CAPTION",
     "description": "KNOCKBACK-DESCRIPTION",
-    "icon": "icon/skill/knockback",
+    "icon": "icon/status/knockback",
     "caption-status": "KNOCKBACK-CAPTION",
     "description-status": "KNOCKBACK-DESCRIPTION",
     "duration": 0.04,

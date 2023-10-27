@@ -3,7 +3,7 @@
     "name": "sword",
     "caption": "SWORD-CAPTION",
     "description": "SWORD-DESCRIPTION",
-    "icon": "icon/skill/nether-blade",
+    "icon": "icon/skill/sword",
     "energy-cost": 0,
     "duration": 1.00,
     "cooldown": 0.00,

@@ -3,7 +3,7 @@
     "name": "bounce",
     "caption": "BOUNCE-CAPTION",
     "description": "BOUNCE-DESCRIPTION",
-    "icon": "icon/skill/bounce",
+    "icon": "icon/skill/attack",
     "level": 1,
     "buy-value": 0,
     "distance": 225,

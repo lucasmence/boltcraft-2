@@ -4,7 +4,7 @@
     "name": "airborne",
     "caption": "AIRBORNE-CAPTION",
     "description": "AIRBORNE-DESCRIPTION",
-    "icon": "icon/skill/airborne",
+    "icon": "icon/status/airborne",
     "caption-status": "AIRBORNE-CAPTION",
     "description-status": "AIRBORNE-DESCRIPTION",
     "duration": 0.40,

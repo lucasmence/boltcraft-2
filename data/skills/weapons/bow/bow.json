@@ -3,7 +3,7 @@
     "name": "bow",
     "caption": "BOW-CAPTION",
     "description": "BOW-DESCRIPTION",
-    "icon": "icon/skill/power-shot",
+    "icon": "icon/skill/arrow",
     "energy-cost": 0,
     "cooldown": 1.50,
     "cast-time": 0.00,

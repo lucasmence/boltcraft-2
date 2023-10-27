@@ -3,7 +3,7 @@
     "name": "wanderer",
     "caption": "WANDERER-CAPTION",
     "description": "WANDERER-DESCRIPTION",
-    "icon": "icon/skill/shield",
+    "icon": "icon/skill/attack",
     "chance": 60,
     "distance-max": 400,
     "energy-cost": 0,

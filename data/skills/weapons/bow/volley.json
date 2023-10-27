@@ -3,7 +3,7 @@
     "name": "volley",
     "caption": "VOLLEY-CAPTION",
     "description": "VOLLEY-DESCRIPTION",
-    "icon": "icon/skill/rake",
+    "icon": "icon/skill/attack",
     "level": 1,
     "buy-value": 500,
     "energy-cost": 0,

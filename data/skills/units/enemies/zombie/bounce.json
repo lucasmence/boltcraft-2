@@ -3,7 +3,7 @@
     "name": "bounce",
     "caption": "BOUNCE-CAPTION",
     "description": "BOUNCE-DESCRIPTION",
-    "icon": "icon/skill/charge",
+    "icon": "icon/skill/attack",
     "energy-cost": 0,
     "cooldown": 3.00,
     "cast-time": 0.00,

@@ -3,7 +3,7 @@
     "name": "wand-direction",
     "caption": "WAND-CAPTION",
     "description": "WAND-DESCRIPTION",
-    "icon": "icon/skill/attack",
+    "icon": "icon/skill/magic-missile",
     "level": 0,
     "buy-value": 0,
     "scale": 4.00,

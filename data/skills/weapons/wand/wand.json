@@ -3,7 +3,7 @@
     "name": "wand",
     "caption": "WAND-CAPTION",
     "description": "WAND-DESCRIPTION",
-    "icon": "icon/skill/attack",
+    "icon": "icon/skill/magic-missile",
     "level": 1,
     "buy-value": 500,
     "energy-cost": 0,

@@ -3,7 +3,7 @@
     "name": "power-shot",
     "caption": "POWER-SHOT-CAPTION",
     "description": "POWER-SHOT-DESCRIPTION",
-    "icon": "icon/skill/power-shot",
+    "icon": "icon/skill/arrow",
     "level": 4,
     "buy-value": 2475,
     "energy-cost": 100,

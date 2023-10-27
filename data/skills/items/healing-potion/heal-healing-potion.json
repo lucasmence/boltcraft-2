@@ -6,7 +6,7 @@
     "description": "HEALING-POTION-DESCRIPTION",
     "caption-status": "HEAL-CAPTION",
     "description-status": "HEAL-DESCRIPTION",
-    "icon": "icon/skill/health-regeneration",
+    "icon": "icon/status/heal",
     "duration": 15,
     "damage": 2,
     "damage-instant": 100,

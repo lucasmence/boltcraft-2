@@ -3,7 +3,7 @@
     "name": "sword-cone-attack-2",
     "caption": "SWORD-CAPTION",
     "description": "SWORD-DESCRIPTION",
-    "icon": "icon/skill/arrow",
+    "icon": "icon/skill/sword",
     "energy-cost": 0,
     "cooldown": 0.50,
     "cast-time": 0.05,

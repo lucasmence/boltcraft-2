@@ -4,7 +4,7 @@
     "name": "invulnerable-cheat-death",
     "caption": "INVULNERABLE-CAPTION",
     "description": "INVULNERABLE-DESCRIPTION",
-    "icon": "icon/skill/invulnerability",
+    "icon": "icon/status/invulnerability",
     "caption-status": "INVULNERABILITY-CAPTION",
     "description-status": "INVULNERABILITY-DESCRIPTION",
     "duration": 2.5,

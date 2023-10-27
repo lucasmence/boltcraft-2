@@ -3,7 +3,7 @@
     "name": "volley",
     "caption": "VOLLEY-CAPTION",
     "description": "VOLLEY-DESCRIPTION",
-    "icon": "icon/skill/arcane-volley",
+    "icon": "icon/skill/attack",
     "level": 1,
     "buy-value": 575,
     "energy-cost": 40,

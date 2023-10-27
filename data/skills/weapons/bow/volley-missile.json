@@ -3,7 +3,7 @@
     "name": "missile",
     "caption": "BOW-ACTIVE-CAPTION",
     "description": "BOW-ACTIVE-DESCRIPTION",
-    "icon": "icon/skill/power-shot",  
+    "icon": "icon/skill/arrow",  
     "energy-cost": 0,
     "cooldown": 0.00,
     "cast-time": 0.00,

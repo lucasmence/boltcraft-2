@@ -4,7 +4,7 @@
     "name": "snare",
     "caption": "SNARE-CAPTION",
     "description": "SNARE-DESCRIPTION",
-    "icon": "icon/skill/snare",
+    "icon": "icon/status/snare",
     "caption-status": "SNARE-CAPTION",
     "description-status": "SNARE-DESCRIPTION",
     "duration": 0.20,

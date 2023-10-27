@@ -3,7 +3,7 @@
     "name": "fireball-burst",
     "caption": "FIREBALL-CAPTION",
     "description": "FIREBALL-DESCRIPTION",
-    "icon": "icon/skill/flame-strike",
+    "icon": "icon/skill/attack",
     "scale": 1.6,
     "area": 128,
     "range": 9999,

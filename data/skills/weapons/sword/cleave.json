@@ -3,7 +3,7 @@
     "name": "sword-cleave",
     "caption": "SWORD-CLEAVE-CAPTION",
     "description": "SWORD-CLEAVE-DESCRIPTION",
-    "icon": "icon/skill/war-stomp",
+    "icon": "icon/skill/attack",
     "level": 1,
     "buy-value": 0,
     "scale": 1.00,

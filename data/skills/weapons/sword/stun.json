@@ -4,7 +4,7 @@
     "name": "stun",
     "caption": "STUN-CAPTION",
     "description": "STUN-DESCRIPTION",
-    "icon": "icon/skill/stun",
+    "icon": "icon/status/stun",
     "caption-status": "STUN-CAPTION",
     "description-status": "STUN-DESCRIPTION",
     "duration": 2.00,

@@ -3,7 +3,7 @@
     "name": "axe-throw",
     "caption": "AXE-THROW-CAPTION",
     "description": "AXE-THROW-DESCRIPTION",
-    "icon": "icon/skill/attack",  
+    "icon": "icon/skill/axe-throw",  
     "energy-cost": 0,
     "cooldown": 8.00,
     "cast-time": 0.05,

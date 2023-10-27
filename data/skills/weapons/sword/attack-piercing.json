@@ -3,7 +3,7 @@
     "name": "sword-piercing",
     "caption": "SWORD-PIERCING-CAPTION",
     "description": "SWORD-PIERCING-DESCRIPTION",
-    "icon": "icon/skill/arrow",
+    "icon": "icon/skill/sword",
     "energy-cost": 0,
     "cooldown": 0.30,
     "cast-time": 0.05,

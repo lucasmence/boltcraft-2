@@ -3,7 +3,7 @@
     "name": "pulse",
     "caption": "PULSE-CAPTION",
     "description": "PULSE-DESCRIPTION",
-    "icon": "icon/skill/arcane-volley",
+    "icon": "icon/skill/magic-missile",
     "energy-cost": 0,
     "missiles": 20,
     "angle": 2.0,

@@ -4,7 +4,7 @@
     "name": "slow",
     "caption": "SLOW-CAPTION",
     "description": "SLOW-DESCRIPTION",
-    "icon": "icon/skill/slow",
+    "icon": "icon/status/slow",
     "caption-status": "SLOW-CAPTION",
     "description-status": "SLOW-DESCRIPTION",
     "duration": 20.00,
