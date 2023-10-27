@@ -1,5 +1,5 @@
 {
-    "texturename" : "abilities/stun",
+    "texturename" : "status/stun",
     "auto-scale": false,
     "animation" :
     [
@@ -10,12 +10,10 @@
             "divided-y" : 0,
             "sprite-direction-left" : 0,
             "sprite-direction-top" : 0,
-            "sprite-direction-width" : 50,
-            "sprite-direction-height" : 75, 
-            "sprite-limit" : 150,
-            "sprite-range" : 50,
-            "center-position-x" : 25,
-            "center-position-y" : 42,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 704,
+            "sprite-range" : 64,
             "animated" : true,
             "reverse-mode" : false,
             "side-flip" : false,
