@@ -2,6 +2,8 @@
     "DATA":
     [
         {"key": "FONT-TYPE", "value": "resources/fonts/retro.ttf"},
+        {"key": "FONT-NANO", "value": "6"},
+        {"key": "FONT-MICRO", "value": "8"},
         {"key": "FONT-VERY-TINY", "value": "10"},
         {"key": "FONT-TINY", "value": "14"},
         {"key": "FONT-LITTLE", "value": "16"},
@@ -52,7 +54,7 @@
     {
         "camera-unlock": false,
         "reset-unit-chase": false,
-        "gold-per-level": 20.0,
+        "gold-per-level": 10.0,
         "storage-ability-passive": false,
         "food": true,
         "food-consumption-per-second": 0.4,
