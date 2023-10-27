@@ -1,49 +1,15 @@
 {
-    "type": "linear",
+    "type": "charged",
     "name": "axe-throw",
     "caption": "AXE-THROW-CAPTION",
     "description": "AXE-THROW-DESCRIPTION",
-    "icon": "icon/skill/axe-throw",  
+    "icon": "icon/skill/axe-throw",
     "energy-cost": 0,
+    "expiration": 0.00,
     "cooldown": 8.00,
-    "cast-time": 0.05,
-    "stop-movement": true,
-    "sound-name": "special-effects/axe",
-    "animation": "attack",
-    "buff":
-    [
-        {"value": "linear/axe-throw/knockback"}, 
-        {"value": "linear/axe-throw/slow"}
-    ],
-    "missile":
-    {
-        "particles": true,
-        "particles-rgba": [{"red": 255}, {"green": 100}, {"blue": 100}, {"alpha": 150}],
-        "particles-count": 12,
-        "particles-duration": 2.0,
-        "particles-size": 25.0,
-        "damage": 2,
-        "damage-type": 0,
-        "lifesteal": 0,
-        "critical-chance": 1,
-        "range": 250,
-        "speed": 1000,
-        "single-target": true,
-        "wave": false,
-        "center": true,
-        "motion-trail": true,
-        "death-effect": true,
-        "texture": "missile/axe-missile",
-        "attributes":
-        [
-            {
-                "name": "PHYSICAL-POWER",
-                "damage": 0.70,
-                "critical-chance": 0.00,
-                "speed": 0.00,
-                "range": 0.00,
-                "scale": 0.00
-            }
-        ]
-    }
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 2,
+    "ability": "linear/axe-throw/axe-throw-missile",
+    "animation": "attack"
 }
