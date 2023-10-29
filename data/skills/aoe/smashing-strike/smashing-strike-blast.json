@@ -1,0 +1,48 @@
+{
+    "type": "aoe-damage",
+    "name": "smashing-strike-blast",
+    "caption": "SMASHING-STRIKE-CAPTION",
+    "description": "SMASHING-STRIKE-DESCRIPTION",
+    "icon": "icon/skill/smashing-strike",
+    "scale": 1.00,
+    "area": 64,
+    "range": 64,
+    "damage": 2,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.20,
+    "camera-shake": 0.00,
+    "special-effect-texture": "abilities/smashing-strike",
+    "special-effect-texture-delay": "",
+    "use-collide-model": true,
+    "sound-name": "special-effects/shield-bash",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "aoe/smashing-strike/stun"},
+        {"value": "aoe/smashing-strike/knockback"}
+    ],
+    "abilities": 
+    [
+        {"value": "aoe/smashing-strike/smashing-strike-shake"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "smashing-strike-shake"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.80}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+{
+    "type": "aoe-damage",
+    "name": "smashing-strike",
+    "caption": "SMASHING-STRIKE-CAPTION",
+    "description": "SMASHING-STRIKE-DESCRIPTION",
+    "icon": "icon/skill/smashing-strike",
+    "scale": 1.00,
+    "area": 0,
+    "range": 64,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 6.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.05,
+    "delay": 0.00,
+    "camera-shake": 0.00,
+    "stop-movement": true,
+    "special-effect-angle": true,
+    "special-effect-texture": "abilities/smashing-sword",
+    "special-effect-texture-delay": "",
+    "sound-name": "",
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "aoe/smashing-strike/smashing-strike-blast"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "smashing-strike-blast"}
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "texturename" : "abilities/smashing-sword",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 128,
+            "sprite-direction-height" : 192, 
+            "sprite-limit" : 1664,
+            "sprite-range" : 128,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : true,
+            "speeds" :  
+            [
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.20},
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.03},
+                {"value": 0.03}
+            ],
+            "loop" : false,
+            "name" : "stand"   
+        }
+    ]
+}
