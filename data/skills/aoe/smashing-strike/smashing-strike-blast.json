@@ -20,6 +20,7 @@
     "special-effect-texture": "abilities/smashing-strike",
     "special-effect-texture-delay": "",
     "use-collide-model": true,
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 200},
     "sound-name": "special-effects/shield-bash",
     "animation": "attack",
     "buff": 
