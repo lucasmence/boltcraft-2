@@ -28,6 +28,7 @@
         "center": true,
         "motion-trail": true,
         "immune": true,
+        "prop-collide": false,
         "texture": "missile/sword-missile",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}]
     }

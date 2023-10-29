@@ -22,6 +22,10 @@
     "sound-name-delay": "",
     "animation": "",
     "use-collide-model": false,
+    "buff": 
+    [
+        {"value": "aoe/cleave/knockback"}
+    ],
     "attributes":
     [
         {
