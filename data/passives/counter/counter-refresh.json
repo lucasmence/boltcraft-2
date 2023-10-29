@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "counter-refresh",
+    "caption": "COUNTER-CAPTION",
+    "description": "COUNTER-DESCRIPTION",
+    "icon": "icon/skill/counter",
+    "cooldown": 1.00,
+    "buff": 
+    [
+        {"value" : "aoe/counter/shield"},
+        {"value" : "aoe/counter/refresh"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    },
+    "trigger-value":
+    [
+        {"field": "damage-instant", "value": 1.00}
+    ]
+}

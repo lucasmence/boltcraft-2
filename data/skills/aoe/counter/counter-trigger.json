@@ -1,0 +1,68 @@
+{
+    "type": "cone-damage",
+    "name": "counter-trigger",
+    "caption": "COUNTER-TRIGGER-CAPTION",
+    "description": "COUNTER-TRIGGER-DESCRIPTION",
+    "icon": "icon/skill/counter",
+    "energy-cost": 0,
+    "missiles": 40,
+    "angle": 9.0,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/steel-clash-single",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff": 
+    [
+        {"value": "aoe/counter/knockback"},
+        {"value": "aoe/counter/disarm"},
+        {"value": "aoe/counter/armor-break"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 0.5, "max": 1.5},
+            "time": {"min": 1.0, "max": 1.0},
+            "color": {"min":{"red": 150, "green": 0, "blue": 0, "alpha": 100}, "max":{"red": 255, "green": 50, "blue": 50, "alpha": 150}},
+            "speed": {"min": 75.0, "max": 150.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.05
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 50}, {"blue": 50}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 2,
+        "damage-type": 0,
+        "lifesteal": 0.50,
+        "critical-chance": 1,
+        "range": 120,
+        "speed": 1200,
+        "scale": 1,
+        "damage-reduction": 0.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": false,
+        "texture": "missile/blood-missile",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.30,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

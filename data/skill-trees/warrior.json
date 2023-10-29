@@ -24,7 +24,7 @@
             "skills":
             [
                 {"value": "aoe/slam/slam"},
-                {"value": "linear/fireball/fireball"},
+                {"value": "aoe/counter/counter"},
                 {"value": "linear/fireball/fireball"}
             ]
         }

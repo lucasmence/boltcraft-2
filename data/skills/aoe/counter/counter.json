@@ -1,0 +1,22 @@
+{
+    "type": "passive",
+    "name": "counter-activate",
+    "caption": "COUNTER-ACTIVATE-CAPTION",
+    "description": "COUNTER-ACTIVATE-DESCRIPTION",
+    "icon": "icon/skill/counter",
+    "energy-cost": 0,
+    "cooldown": 12.00,
+    "cast-time": 0.05,
+    "duration": 0.75,
+    "stop-movement": true,
+    "hud-passive-after": false,
+    "sound-name": "special-effects/reverse",
+    "animation": "attack",
+    "ability-preview": "aoe/counter/disable",
+    "passives":
+    [
+        {"value": "counter/counter-trigger"},
+        {"value": "counter/counter-refresh"}
+    ]
+        
+}
