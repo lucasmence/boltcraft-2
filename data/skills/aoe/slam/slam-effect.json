@@ -1,0 +1,19 @@
+{
+    "type": "simulcast",
+    "name": "slams-effect",
+    "caption": "SLAM-CAPTION",
+    "description": "SLAM-DESCRIPTION",
+    "icon": "icon/skill/slam",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "times": 21,
+    "range-angle": 18,
+    "stop-movement": false,
+    "animation": "attack",
+    "sound-name": "",
+    "abilities": 
+    [
+        {"value": "aoe/slam/slam-direction"}
+    ]
+}

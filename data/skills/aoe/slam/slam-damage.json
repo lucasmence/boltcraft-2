@@ -1,0 +1,42 @@
+{
+    "type": "aoe-damage",
+    "name": "slam-damage",
+    "caption": "SLAM-CAPTION",
+    "description": "SLAM-DESCRIPTION",
+    "icon": "icon/skill/slam",
+    "scale": 1.00,
+    "area": 200,
+    "range": 0,
+    "damage": 2,
+    "lifesteal": 0.00,
+    "critical-chance": 1,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.10,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "sound-name-delay": "",
+    "animation": "",
+    "use-collide-model": false,
+    "camera-shake": 0.50,
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 200},
+    "buff": 
+    [
+        {"value": "aoe/slam/pullback"},
+        {"value": "aoe/slam/stun"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.60}
+            ]
+        }
+    ]
+}

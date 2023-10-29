@@ -1,0 +1,18 @@
+{
+    "type": "multicast",
+    "name": "slam",
+    "caption": "SLAM-CAPTION",
+    "description": "SLAM-DESCRIPTION",
+    "icon": "icon/skill/slam",
+    "energy-cost": 0,
+    "cooldown": 20.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/explosion-1",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "aoe/slam/slam-effect"},
+        {"value": "aoe/slam/slam-damage"}
+    ]        
+}

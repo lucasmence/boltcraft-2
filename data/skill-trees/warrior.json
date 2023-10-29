@@ -23,7 +23,7 @@
             "level-required": 10,
             "skills":
             [
-                {"value": "linear/fireball/fireball"},
+                {"value": "aoe/slam/slam"},
                 {"value": "linear/fireball/fireball"},
                 {"value": "linear/fireball/fireball"}
             ]
