@@ -27,7 +27,7 @@
     "target-enemy": false,
     "target-self": true,
     "invulnerable": true,
-    "special-effect-texture": "status/refresh",
+    "special-effect-texture": "",
     "sound-name": "special-effects/impulse",
     "animation": ""
 }
