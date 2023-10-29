@@ -14,9 +14,9 @@
             "level-required": 5,
             "skills":
             [
-                {"value": "linear/fireball/fireball"},
-                {"value": "linear/fireball/fireball"},
-                {"value": "linear/fireball/fireball"}
+                {"value": "mobility/charge/charge"},
+                {"value": "mobility/leap/leap"},
+                {"value": "aoe/campfire/campfire"}
             ]
         },
         {

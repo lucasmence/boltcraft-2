@@ -1,0 +1,21 @@
+{
+    "type": "load-ability",
+    "name": "charge",
+    "caption": "CHARGE-CAPTION",
+    "description": "CHARGE-DESCRIPTION",
+    "icon": "icon/skill/charge",
+    "energy-cost": 0,
+    "cooldown": 8.00,
+    "cast-time": 0.00,
+    "load-time": 0.50,
+    "reset-attribute-time": 0.75,
+    "duration": 5.00,
+    "stop-movement": false,
+    "key-pressing": false,
+    "silence": true,
+    "animation": "charge",
+    "attribute-load": "CHARGED-POWER",
+    "sound-name": "",
+    "buff": [{"value": "mobility/charge/slow"}],
+    "abilities": [{"value": "mobility/charge/charge-dash"}]
+}
