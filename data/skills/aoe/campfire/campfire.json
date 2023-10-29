@@ -19,13 +19,14 @@
     "cast-time-show": false,
     "delay": 0.0,
     "continuous": true,
-    "duration": 6.00,
-    "interval-damage": 0.50,
+    "duration": 5.00,
+    "interval-damage": 1.00,
     "circle-model-size": [{"x": 256.0}, {"y": 0.0}],
     "rgba-circle-model": [{"red": 100}, {"green": 255}, {"blue": 100}, {"alpha": 10}],
     "particles": {"red": 150, "green": 255, "blue": 150, "alpha": 200},
+    "particles-cast": {"red": 255, "green": 150, "blue": 0, "alpha": 200, "duration": 2.00, "size": 40.0, "count": 12},
     "use-collide-model": false,
-    "special-effect-texture": "particles/dust-decay",
+    "special-effect-texture": "",
     "special-effect-texture-delay": "",
     "special-effect-continuous-texture": "",
     "special-effect-continuous-loop": 0.0,
@@ -43,7 +44,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.05}
+                {"key": "damage", "coefficient": 0.10}
             ]
         }
     ]
