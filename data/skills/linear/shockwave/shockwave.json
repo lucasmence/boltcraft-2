@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "shockwave",
+    "caption": "SHOCKWAVE-CAPTION",
+    "description": "SHOCKWAVE-DESCRIPTION",
+    "icon": "icon/skill/shockwave",
+    "energy-cost": 0,
+    "cooldown": 16.00,
+    "cast-time": 0.05,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "abilities":
+    [
+        {"value": "linear/shockwave/shockwave-missile"},
+        {"value": "linear/shockwave/shockwave-effect"}
+    ]        
+}

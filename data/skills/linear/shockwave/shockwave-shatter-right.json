@@ -1,0 +1,63 @@
+{
+    "type": "cone-damage",
+    "name": "shockwave-shatter-right",
+    "caption": "SHOCKWAVE-SHATTER-CAPTION",
+    "description": "SHOCKWAVE-SHATTER-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "buy-value": 0,
+    "level": 0,
+    "energy-cost": 0,
+    "missiles": 1,
+    "angle": 180,
+    "angle-initial": 270,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "range": 99999,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "caster-angle": true,
+    "sound-name": "",
+    "animation": "",
+    "buff":
+    [
+        {"value": "linear/shockwave/stun"},
+        {"value": "linear/shockwave/shockwave-shatter-damage"}
+    ],
+    "abilities": 
+    [
+        {"value": "linear/shockwave/shockwave-smoke"},
+        {"value": "linear/shockwave/shockwave-summon"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "ability-recast-loop": 0.10,
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 150,
+        "speed": 500,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": false,
+        "prop-collide-center": false,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.0,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

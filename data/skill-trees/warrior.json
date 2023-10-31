@@ -25,7 +25,7 @@
             [
                 {"value": "aoe/slam/slam"},
                 {"value": "aoe/counter/counter"},
-                {"value": "linear/fireball/fireball"}
+                {"value": "linear/shockwave/shockwave"}
             ]
         }
     ]

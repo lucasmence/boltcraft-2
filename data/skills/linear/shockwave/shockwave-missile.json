@@ -1,0 +1,55 @@
+{
+    "type": "linear",
+    "name": "shockwave",
+    "caption": "SHOCKWAVE-CAPTION",
+    "description": "SHOCKWAVE-DESCRIPTION",
+    "icon": "icon/skill/shockwave",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff":
+    [
+        {"value": "linear/shockwave/knockback"}
+    ],
+    "abilities": 
+    [
+        {"value": "linear/shockwave/shockwave-shatter-left"},
+        {"value": "linear/shockwave/shockwave-shatter-right"},
+        {"value": "linear/shockwave/shockwave-summon"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 200,
+        "speed": 1200,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "cast-ability-end": true,
+        "prop-collide": true,
+        "prop-collide-center": true,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.16,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
