@@ -13,7 +13,7 @@
     "stop-movement": true,
     "damage-once": true,
     "cast-point": true,
-    "sound-name": "special-effects/wind-2",
+    "sound-name": "special-effects/wind-4",
     "animation": "attack",  
     "animation-weapon": "attack",  
     "buff": 
