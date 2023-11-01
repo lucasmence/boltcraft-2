@@ -7,7 +7,7 @@
     "scale": 1.00,
     "area": 64,
     "range": 64,
-    "damage": 2,
+    "damage": 1,
     "lifesteal": 0,
     "critical-chance": 1,
     "damage-type": 0,
@@ -44,7 +44,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.80}
+                {"key": "damage", "coefficient": 0.50}
             ]
         }
     ]

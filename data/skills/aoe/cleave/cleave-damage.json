@@ -7,7 +7,7 @@
     "scale": 1.00,
     "area": 128,
     "range": 0,
-    "damage": 4,
+    "damage": 1,
     "lifesteal": 0.30,
     "critical-chance": 1,
     "damage-type": 0,

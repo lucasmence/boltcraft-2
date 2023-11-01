@@ -39,7 +39,7 @@
         "particles-count": 6,
         "particles-duration": 2.0,
         "particles-size": 25.0,
-        "damage": 2,
+        "damage": 1,
         "damage-type": 0,
         "lifesteal": 0.50,
         "critical-chance": 1,

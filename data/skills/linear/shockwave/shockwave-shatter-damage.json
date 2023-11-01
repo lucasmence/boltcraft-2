@@ -8,7 +8,7 @@
     "caption-status": "DAMAGE-CAPTION",
     "description-status": "DAMAGE-DESCRIPTION",
     "duration": 0.15,
-    "damage-instant": 3,
+    "damage-instant": 1,
     "damage-type": 0,
     "movement-speed": 0,
     "attack-speed": 0,
@@ -37,7 +37,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage-instant", "coefficient": 0.30}
+                {"key": "damage-instant", "coefficient": 0.20}
             ]
         }
     ]

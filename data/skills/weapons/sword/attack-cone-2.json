@@ -25,7 +25,7 @@
         {"value": "weapons/sword/charge"}
     ],
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150},
-    "damage": 2,
+    "damage": 1,
     "damage-type": 0,
     "lifesteal": 0,
     "critical-chance": 1,
