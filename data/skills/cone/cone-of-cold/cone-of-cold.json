@@ -1,0 +1,61 @@
+{
+    "type": "cone-damage",
+    "name": "cone-of-cold",
+    "caption": "CONE-OF-COLD-CAPTION",
+    "description": "CONE-OF-COLD-DESCRIPTION",
+    "icon": "icon/skill/cone-of-cold",
+    "energy-cost": 30,
+    "missiles": 12,
+    "angle": 5,
+    "depth": 600,
+    "cooldown": 6.00,
+    "cast-time": 0.00,
+    "stop-movement": true,
+    "damage-once": true,
+    "cast-point": true,
+    "sound-name": "special-effects/wind-2",
+    "animation": "stand",
+    "buff": 
+    [
+        {"value": "cone/cone-of-cold/knockback"},
+        {"value": "cone/cone-of-cold/frostbite"}
+    ],
+    "abilities": 
+    [
+        {"value": "cone/cone-of-cold/cone-of-cold-smoke"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 100}, {"green": 150}, {"blue": 255}, {"alpha": 200}],
+        "particles-count": 16,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "ability-recast-loop": 0.03,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 200,
+        "speed": 1600,
+        "scale": 1.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": false,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 1.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.05,
+                "scale": 0.0
+            }
+        ]
+    }
+}
