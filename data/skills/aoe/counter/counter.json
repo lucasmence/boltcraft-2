@@ -7,7 +7,7 @@
     "energy-cost": 0,
     "cooldown": 12.00,
     "cast-time": 0.05,
-    "duration": 0.75,
+    "duration": 1.50,
     "stop-movement": true,
     "hud-passive-after": false,
     "sound-name": "special-effects/reverse",
