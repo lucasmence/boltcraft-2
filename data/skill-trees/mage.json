@@ -5,18 +5,18 @@
             "level-required": 1,
             "skills":
             [
-                {"value": "linear/fireball/fireball"},
-                {"value": "linear/fireball/fireball"},
-                {"value": "linear/fireball/fireball"}
+                {"value": "linear/flamestream/flamestream"},
+                {"value": "linear/flamestream/flamestream"},
+                {"value": "linear/flamestream/flamestream"}
             ]
         },
         {
             "level-required": 5,
             "skills":
             [
-                {"value": "linear/fireball/fireball"},
-                {"value": "linear/fireball/fireball"},
-                {"value": "linear/fireball/fireball"}
+                {"value": "linear/flamestream/flamestream"},
+                {"value": "linear/flamestream/flamestream"},
+                {"value": "linear/flamestream/flamestream"}
             ]
         },
         {
@@ -24,8 +24,8 @@
             "skills":
             [
                 {"value": "linear/fireball/fireball"},
-                {"value": "linear/fireball/fireball"},
-                {"value": "linear/fireball/fireball"}
+                {"value": "linear/flamestream/flamestream"},
+                {"value": "linear/flamestream/flamestream"}
             ]
         }
     ]
