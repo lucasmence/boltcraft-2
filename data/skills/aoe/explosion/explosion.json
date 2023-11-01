@@ -47,6 +47,7 @@
         "center": true,
         "prop-collide": false,
         "motion-trail": false,
+        "prop-destroy": true,
         "texture": "abilities/fire",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 125}],
         "attributes":
