@@ -1,0 +1,50 @@
+{
+    "type": "buff",
+    "buff-type": "buff",
+    "name": "ice-block",
+    "caption": "ICE-BLOCK-CAPTION",
+    "description": "ICE-BLOCK-DESCRIPTION",
+    "icon": "icon/skill/ice-block",
+    "caption-status": "INVULNERABILITY-CAPTION",
+    "description-status": "INVULNERABILITY-DESCRIPTION",
+    "duration": 3.0,
+    "stun": 3.0,
+    "damage": 1,
+    "damage-instant": 0,
+    "damage-instant-percentage": false,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 30,
+    "cooldown": 20.00,
+    "cast-time": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 100,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "target-self": true,
+    "invulnerable": true,
+    "remove-debuff": true,
+    "animation-speed": 0.0,
+    "ignore-tenacity": true,
+    "special-effect-texture": "",
+    "sound-name": "special-effects/ice-2",
+    "rgba": [{"red": 0}, {"green": 200}, {"blue": 255}, {"alpha": 255}],
+    "particles": {"red": 0, "green": 150, "blue": 255, "alpha": 100},
+    "particles-frequency": 0.08,
+    "animation": "",
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.25}
+            ]
+        }
+    ]
+}

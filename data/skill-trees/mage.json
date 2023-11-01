@@ -14,8 +14,8 @@
             "level-required": 5,
             "skills":
             [
-                {"value": "linear/flamestream/flamestream"},
-                {"value": "linear/flamestream/flamestream"},
+                {"value": "aoe/explosion/explosion"},
+                {"value": "buff/ice-block/ice-block"},
                 {"value": "linear/flamestream/flamestream"}
             ]
         },
