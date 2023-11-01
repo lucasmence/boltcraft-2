@@ -11,7 +11,8 @@
     "stop-movement": true,
     "sfx-casting" : "",
     "sound-name": "special-effects/flamestream",
-    "animation": "attack",   
+    "animation": "attack",  
+    "animation-weapon": "attack",  
     "buff":
     [
         {"value": "linear/flamestream/knockback"}

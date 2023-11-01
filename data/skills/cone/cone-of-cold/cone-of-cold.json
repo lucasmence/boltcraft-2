@@ -14,7 +14,8 @@
     "damage-once": true,
     "cast-point": true,
     "sound-name": "special-effects/wind-2",
-    "animation": "stand",
+    "animation": "attack",  
+    "animation-weapon": "attack",  
     "buff": 
     [
         {"value": "cone/cone-of-cold/knockback"},
