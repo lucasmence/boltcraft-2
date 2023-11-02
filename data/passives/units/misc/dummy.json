@@ -3,7 +3,7 @@
     "name": "cheat-death",
     "caption": "CHEAT-DEATH-CAPTION",
     "description": "CHEAT-DEATH-DESCRIPTION",
-    "icon": "icon/passive/cheat-death",
+    "icon": "icon/skill/attack",
     "level": 4,
     "buy-value": 2900,
     "cooldown": 0.00,

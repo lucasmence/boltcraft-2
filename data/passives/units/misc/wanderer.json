@@ -3,7 +3,7 @@
     "name": "wanderer",
     "caption": "WANDERER-CAPTION",
     "description": "WANDERER-DESCRIPTION",
-    "icon": "icon/passive/command-aura",
+    "icon": "icon/skill/attack",
     "buy-value": 0,
     "level": 1,
     "cooldown": 0.00,
