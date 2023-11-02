@@ -3,46 +3,61 @@
     "name": "volley",
     "caption": "VOLLEY-CAPTION",
     "description": "VOLLEY-DESCRIPTION",
-    "icon": "icon/skill/attack",
-    "level": 1,
-    "buy-value": 575,
-    "energy-cost": 40,
+    "icon": "icon/skill/volley",
+    "energy-cost": 25,
     "missiles": 5,
     "angle": 8.0,
     "depth": 600,
-    "cooldown": 0.50,
+    "cooldown": 8.00,
     "cast-time": 0.05,
     "stop-movement": true,
     "damage-once": true,
     "sound-name": "special-effects/arrow-cast",
-    "animation": "bow-attack",
-    "damage-type": 1,
+    "animation": "attack",
+    "animation-weapon": "attack", 
+    "buff":
+    [
+        {"value": "cone/volley/knockback"}
+    ],
     "missile":
     {
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 200}, {"blue": 200}, {"alpha": 200}],
+        "particles-count": 16,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
         "death-effect": true,
-        "damage": 26,
-        "damage-type": 1,
+        "damage": 1,
+        "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 1,
-        "range": 500,
+        "range": 250,
         "speed": 1200,
         "scale": 1,
-        "damage-reduction": 0.35,
         "auto-rotate": true,
-        "single-target": true,
-        "wave": false,
+        "single-target": false,
+        "wave": true,
         "center": true,
-        "texture": "missile/arcane-arrow",
+        "texture": "missile/arrow",
         "attributes":
         [
             {
-                "name": "ABILITY-POWER",
-                "damage": 0.088,
+                "name": "PHYSICAL-POWER",
+                "damage": 1.00,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
                 "scale": 0.0
+            },
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.00,
+                "critical-chance": 0.10,
+                "speed": 0.00,
+                "range": 1.00,
+                "scale": 0.0
             }
+            
         ]
     }
 }

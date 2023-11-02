@@ -14,7 +14,7 @@
             "level-required": 5,
             "skills":
             [
-                {"value": "linear/fireball/fireball"},
+                {"value": "cone/volley/volley"},
                 {"value": "linear/fireball/fireball"},
                 {"value": "linear/fireball/fireball"}
             ]
