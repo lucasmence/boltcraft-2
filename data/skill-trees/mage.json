@@ -16,7 +16,7 @@
             [
                 {"value": "aoe/explosion/explosion"},
                 {"value": "buff/ice-block/ice-block"},
-                {"value": "linear/flamestream/flamestream"}
+                {"value": "mobility/blink/blink"}
             ]
         },
         {
