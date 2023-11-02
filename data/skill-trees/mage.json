@@ -24,7 +24,7 @@
             "skills":
             [
                 {"value": "linear/fireball/fireball"},
-                {"value": "linear/flamestream/flamestream"},
+                {"value": "aoe/icicle-burst/icicle-burst"},
                 {"value": "linear/flamestream/flamestream"}
             ]
         }
