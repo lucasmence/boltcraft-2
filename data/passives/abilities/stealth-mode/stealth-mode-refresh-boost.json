@@ -1,0 +1,23 @@
+{
+    "type": "ability-cast",
+    "name": "stealth-mode-refresh-boost",
+    "caption": "STEALTH-MODE-CAPTION",
+    "description": "STEALTH-MODE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 0.00,
+    "buff": 
+    [
+        {"value" : "buff/stealth-mode/refresh-boost"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true,
+        "deal-damage-session": false
+    }
+}

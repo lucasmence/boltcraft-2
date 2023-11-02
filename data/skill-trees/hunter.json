@@ -6,7 +6,7 @@
             "skills":
             [
                 {"value": "mobility/pressure-arrow/pressure-arrow"},
-                {"value": "linear/fireball/fireball"},
+                {"value": "buff/stealth-mode/stealth-mode"},
                 {"value": "summon/dummy/dummy"}
             ]
         },

@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "stealth-mode-refresh-slow",
+    "caption": "STEALTH-MODE-CAPTION",
+    "description": "STEALTH-MODE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 0.00,
+    "buffs-whitelist": 
+    [
+        {"value" : "slow-stealth-mode"}
+    ],
+    "buff": 
+    [
+        {"value" : "buff/stealth-mode/refresh-slow"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": true,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}

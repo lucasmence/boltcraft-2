@@ -1,0 +1,21 @@
+{
+    "type": "multicast",
+    "name": "stealth-mode",
+    "caption": "STEALTH-MODE-CAPTION",
+    "description": "STEALTH-MODE-DESCRIPTION",
+    "icon": "icon/skill/stealth-mode",
+    "energy-cost": 15,
+    "cooldown": 16.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "spell",
+    "abilities":
+    [
+        {"value": "buff/stealth-mode/refresh-passive-cast"},
+        {"value": "buff/stealth-mode/disable"},
+        {"value": "buff/stealth-mode/invisibility"},
+        {"value": "buff/stealth-mode/boost"},
+        {"value": "buff/stealth-mode/slow"}
+    ]        
+}
