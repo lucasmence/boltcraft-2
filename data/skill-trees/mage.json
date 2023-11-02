@@ -25,7 +25,7 @@
             [
                 {"value": "linear/fireball/fireball"},
                 {"value": "aoe/icicle-burst/icicle-burst"},
-                {"value": "linear/flamestream/flamestream"}
+                {"value": "linear/chain-lightning/chain-lightning"}
             ]
         }
     ]

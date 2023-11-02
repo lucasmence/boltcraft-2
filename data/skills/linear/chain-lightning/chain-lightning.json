@@ -1,0 +1,73 @@
+{
+    "type": "linear",
+    "name": "chain-lighting",
+    "caption": "CHAIN-LIGHTNING-CAPTION",
+    "description": "CHAIN-LIGHTNING-DESCRIPTION",
+    "icon": "icon/skill/chain-lightning",
+    "energy-cost": 50,
+    "cooldown": 8.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/shock",
+    "animation": "spell",
+    "buff":
+    [
+        {"value": "linear/chain-lightning/slow"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 1.5, "max": 3.5},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 200, "green": 200, "blue": 0, "alpha": 100}, "max":{"red": 255, "green": 255, "blue": 100, "alpha": 150}},
+            "speed": {"min": 150.0, "max": 150.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.03
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 50}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "type": "beam",
+        "damage": 1,
+        "bounce": true,
+        "bounce-reduction-percent": 10,
+        "bounce-reduction-max": 50,
+        "bounce-targets": 5,
+        "bounce-range": 200,
+        "bounce-single-target-energy-reduction": 0,
+        "return-to-caster": false,
+        "return-lifesteal-damage-dealt": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 300,
+        "speed": 2000,
+        "single-target": false,
+        "wave": false,
+        "center": true,
+        "homing": true,
+        "prop-collide": false,
+        "homing-range-check": 192.0,
+        "scale": 1.00,
+        "duration-beam": 0.30,
+        "sound-name-damage": "special-effects/zap-3",
+        "texture": "missile/lightning",
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.90,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
