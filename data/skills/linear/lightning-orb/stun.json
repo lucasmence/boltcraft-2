@@ -21,7 +21,7 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "distance": 99999,
-    "efficiency-range": 600.0,
+    "efficiency-range": 350.0,
     "efficiency-min-value": 0.20,
     "stop-movement": false,
     "target-ally": true,
