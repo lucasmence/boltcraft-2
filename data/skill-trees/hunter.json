@@ -15,7 +15,7 @@
             "skills":
             [
                 {"value": "cone/volley/volley"},
-                {"value": "linear/fireball/fireball"},
+                {"value": "load-ability/power-shot/power-shot"},
                 {"value": "linear/fireball/fireball"}
             ]
         },

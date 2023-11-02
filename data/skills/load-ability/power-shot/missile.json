@@ -3,13 +3,14 @@
     "name": "power-shot",
     "caption": "POWER-SHOT-ACTIVE-CAPTION",
     "description": "POWER-SHOT-ACTIVE-DESCRIPTION",
-    "icon": "icon/skill/arrow",  
+    "icon": "icon/skill/power-shot",  
     "energy-cost": 0,
-    "cooldown": 0.50,
-    "cast-time": 0.05,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
     "stop-movement": true,
-    "sound-name": "arrow",
-    "animation": "bow-attack",
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "animation-weapon": "attack",
     "buff":
     [
         {"value": "load-ability/power-shot/knockback"}, 
@@ -17,18 +18,19 @@
     ],
     "missile":
     {
-        "damage": 15,
-        "damage-type": 1,
+        "damage": 1,
+        "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 0,
-        "range": 150,
+        "range": 50,
         "speed": 1000,
         "single-target": false,
         "wave": true,
         "center": true,
         "motion-trail": true,
         "death-effect": true,
-        "texture": "missile/power-shot",
+        "texture": "missile/power-arrow",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 125}],
         "attributes":
         [
             {

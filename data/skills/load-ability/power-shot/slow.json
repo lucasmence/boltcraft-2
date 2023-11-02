@@ -25,6 +25,8 @@
     "target-enemy": false,
     "target-self": true,
     "ignore-tenacity": true,
+    "particles": {"red": 255, "green": 0, "blue": 200, "alpha": 100},
+    "particles-frequency": 0.05,
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "",
