@@ -11,6 +11,7 @@
     "sound-name": "",
     "animation": "attack",
     "animation-weapon": "attack",
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
     "abilities":
     [
         {"value": "mobility/pressure-arrow/dash"},
