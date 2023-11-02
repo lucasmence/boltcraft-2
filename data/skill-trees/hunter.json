@@ -5,7 +5,7 @@
             "level-required": 1,
             "skills":
             [
-                {"value": "linear/fireball/fireball"},
+                {"value": "mobility/pressure-arrow/pressure-arrow"},
                 {"value": "linear/fireball/fireball"},
                 {"value": "linear/fireball/fireball"}
             ]

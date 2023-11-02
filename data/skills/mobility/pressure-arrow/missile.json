@@ -1,0 +1,54 @@
+{
+    "type": "linear",
+    "name": "missile",
+    "caption": "PRESSURE-ARROW-CAPTION",
+    "description": "PRESSURE-ARROW-DESCRIPTION",
+    "icon": "icon/skill/pressure-arrow",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",  
+    "animation-weapon": "attack",  
+    "buff":
+    [
+        {"value": "mobility/pressure-arrow/knockback"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 200}, {"blue": 200}, {"alpha": 150}],
+        "particles-count": 12,
+        "particles-duration": 2.0,
+        "particles-size": 40.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 250,
+        "speed": 1200,
+		"scale": 1.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "auto-rotate": true,
+        "self-angle": true,
+        "use-particles-center": false,
+        "texture": "missile/pressure-arrow",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.30,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

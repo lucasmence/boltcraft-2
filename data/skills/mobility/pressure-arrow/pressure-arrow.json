@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "pressure-arrow",
+    "caption": "PRESSURE-ARROW-CAPTION",
+    "description": "PRESSURE-ARROW-DESCRIPTION",
+    "icon": "icon/skill/pressure-arrow",
+    "energy-cost": 0,
+    "cooldown": 8.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "abilities":
+    [
+        {"value": "mobility/pressure-arrow/dash"},
+        {"value": "mobility/pressure-arrow/missile"}
+    ]        
+}
