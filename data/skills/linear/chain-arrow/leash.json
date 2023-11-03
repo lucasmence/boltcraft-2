@@ -1,0 +1,57 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "leash",
+    "caption": "LEASH-CAPTION",
+    "description": "LEASH-DESCRIPTION",
+    "icon": "icon/status/snare",
+    "caption-status": "LEASH-CAPTION",
+    "description-status": "LEASH-DESCRIPTION",
+    "duration": 4.00,
+    "leash-speed": -500,
+    "damage": 0,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0.0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "leash-range": 64,
+    "stop-movement": false,
+    "target-ally": true,
+    "target-enemy": true,
+    "target-self": true,
+    "ignore-tenacity": false,
+    "leash": true,
+    "use-custom-position": true,
+    "resetable": false,
+    "special-effect-texture": "",
+    "special-effect-texture-lightning": "missile/chain",
+    "texture-beam-repeat": true,
+    "special-effect-point-texture": "",
+    "scale-beam-sfx": 1.00,
+    "particles": {"red": 200, "green": 200, "blue": 200, "alpha": 150},
+    "particles-frequency": 0.15,
+    "sound-name": "",
+    "animation": "",
+    "position": "ground",
+    "whitelist":
+    [
+        {"value": "mark-chain-arrow"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.004}
+            ]
+        }
+    ]  
+}

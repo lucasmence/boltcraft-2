@@ -24,7 +24,7 @@
             "skills":
             [
                 {"value": "load-ability/barrage/barrage"},
-                {"value": "linear/fireball/fireball"},
+                {"value": "linear/chain-arrow/chain-arrow"},
                 {"value": "linear/fireball/fireball"}
             ]
         }

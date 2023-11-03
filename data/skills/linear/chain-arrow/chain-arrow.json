@@ -1,0 +1,66 @@
+{
+    "type": "linear",
+    "name": "chain-arrow",
+    "caption": "CHAIN-ARROW-CAPTION",
+    "description": "CHAIN-ARROW-DESCRIPTION",
+    "icon": "icon/skill/chain-arrow",
+    "energy-cost": 40,
+    "cooldown": 16.00,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "range": 99999,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/chain-arrow",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff":
+    [
+        {"value": "linear/chain-arrow/knockback"},
+        {"value": "linear/chain-arrow/mark"}
+    ],
+    "abilities": 
+    [
+        {"value": "linear/chain-arrow/chain-arrow-impact"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 0.5, "max": 1.5},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 100, "green": 100, "blue": 100, "alpha": 100}, "max":{"red": 125, "green": 125, "blue": 125, "alpha": 150}},
+            "speed": {"min": 75.0, "max": 150.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.05
+        },
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 500,
+        "speed": 1000,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "cast-ability-end": true,
+        "cast-ability-prop-only": true,
+        "motion-trail": false,
+        "prop-collide-center": true,
+        "texture": "missile/chain-arrow",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.60,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

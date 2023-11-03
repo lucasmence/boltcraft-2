@@ -1,0 +1,29 @@
+{
+    "type": "aoe-damage",
+    "name": "chain-arrow-impact",
+    "caption": "CHAIN-ARROW-CAPTION",
+    "description": "CHAIN-ARROW-DESCRIPTION",
+    "icon": "icon/skill/chain-arrow",
+    "scale": 1.00,
+    "area": 200,
+    "range": 99999,
+    "damage": 0,
+    "lifesteal": 0.00,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.05,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "sound-name": "special-effects/leash",
+    "sound-name-delay": "",
+    "animation": "",
+    "use-collide-model": false,
+    "buff": 
+    [
+        {"value": "linear/chain-arrow/leash"}
+    ]
+}
