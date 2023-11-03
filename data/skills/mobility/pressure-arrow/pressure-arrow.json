@@ -4,7 +4,7 @@
     "caption": "PRESSURE-ARROW-CAPTION",
     "description": "PRESSURE-ARROW-DESCRIPTION",
     "icon": "icon/skill/pressure-arrow",
-    "energy-cost": 10,
+    "energy-cost": 20,
     "cooldown": 8.00,
     "cast-time": 0.00,
     "stop-movement": false,

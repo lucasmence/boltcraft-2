@@ -7,7 +7,7 @@
     "unit": "characters/special/dummy",
     "duration": 8.00,
     "range": 200,
-    "energy-cost": 35,
+    "energy-cost": 40,
     "cooldown": 30.00,
     "cast-time": 0.20,
     "cast-time-show": true,
