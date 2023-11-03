@@ -23,7 +23,7 @@
             "level-required": 10,
             "skills":
             [
-                {"value": "linear/fireball/fireball"},
+                {"value": "load-ability/barrage/barrage"},
                 {"value": "linear/fireball/fireball"},
                 {"value": "linear/fireball/fireball"}
             ]

@@ -1,0 +1,48 @@
+{
+    "type": "linear",
+    "name": "missile",
+    "caption": "BARRAGE-CAPTION",
+    "description": "BARRAGE-DESCRIPTION",
+    "icon": "icon/skill/barrage",  
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "load-ability/barrage/knockback"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 400,
+        "speed": 1200,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "motion-trail": true,
+        "death-effect": true,
+        "texture": "missile/arrow",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.20,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00
+            }
+        ]
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "type": "load-ability",
+    "name": "barrage",
+    "caption": "BARRAGE-CAPTION",
+    "description": "BARRAGE-DESCRIPTION",
+    "icon": "icon/skill/barrage",
+    "energy-cost": 40,
+    "cooldown": 12.00,
+    "cast-time": 0.00,
+    "load-time": 0.50,
+    "reset-attribute-time": 0.50,
+    "duration": 0.50,
+    "ability-cast-loop": 0.10,
+    "stop-movement": false,
+    "key-pressing": false,
+    "silence": true,
+    "stop-movement-final": false,
+    "auto-angle": true,
+    "disable-cancelling": true,
+    "direction-locked": false,
+    "angle-speed": 0.4,
+    "animation": "attack-channel",
+    "animation-weapon": "attack-channel",
+    "attribute-load": "",
+    "sound-name": "",
+    "buff": [{"value": "load-ability/barrage/snare"}],
+    "abilities": [{"value": "load-ability/barrage/barrage-missile"}],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.01, "limit": 10.0},
+                {"key": "load-time", "coefficient": 0.01, "limit": 10.0}
+            ]
+        }
+    ]
+}
