@@ -16,7 +16,7 @@
             [
                 {"value": "cone/volley/volley"},
                 {"value": "load-ability/power-shot/power-shot"},
-                {"value": "linear/fireball/fireball"}
+                {"value": "linear/blast-grenade/blast-grenade"}
             ]
         },
         {
