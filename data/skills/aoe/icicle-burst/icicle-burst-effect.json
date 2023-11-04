@@ -1,0 +1,31 @@
+{
+    "type": "aoe-damage",
+    "name": "icicle-burst",
+    "caption": "ICICLE-BURST-CAPTION",
+    "description": "ICICLE-BURST-DESCRIPTION",
+    "icon": "icon/skill/icicle-burst",
+    "scale": 1.00,
+    "area": 64,
+    "range": 99999,
+    "damage": 0,
+    "damage-type": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.40,
+    "special-effect-texture": "abilities/icicle-burst",
+    "special-effect-texture-delay": "abilities/icicle-burst-birth",
+    "sound-name": "special-effects/ice-2",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "particles": {"red": 125, "green": 220, "blue": 255, "alpha": 200},
+    "particles-cast": {"red": 125, "green": 220, "blue": 255, "alpha": 200, "duration": 2.00, "size": 40.0, "count": 12},
+    "buff": 
+    [
+        {"value": "aoe/icicle-burst/stun"},
+        {"value": "aoe/icicle-burst/icicle-burst-damage"}          
+    ]
+}
