@@ -11,11 +11,11 @@
     "armor-magical": 0,
     "movement-speed": 0,
     "texture": "unit/dummy",
-    "level": 0,
     "passives":
     [
         {"value": "units/misc/taunt"}
     ],
+    "level": 1,
     "attributes":
     [
         {
