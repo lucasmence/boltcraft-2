@@ -1,0 +1,42 @@
+{
+    "type": "summon",
+    "name": "arrow-turret",
+    "caption": "ARROW-TURRET-CAPTION",
+    "description": "ARROW-TURRET-DESCRIPTION",
+    "icon": "icon/skill/arrow-turret",
+    "unit": "characters/special/arrow-turret",
+    "duration": 20.00,
+    "range": 200,
+    "energy-cost": 40,
+    "cooldown": 30.00,
+    "cast-time": 0.20,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "special-effect-texture": "",
+    "scale": 1,
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "sound-name": "special-effects/fire-impact",
+    "animation": "spell",
+    "follower": false,
+    "give-rewards": false,
+    "limit-cast": 0,
+    "attribute-percent": 1.00,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "health", "coefficient": 0.50},
+                {"key": "duration", "coefficient": 0.10}
+            ]
+        },
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "health", "coefficient": 0.10}
+            ]
+        }
+    ]
+}

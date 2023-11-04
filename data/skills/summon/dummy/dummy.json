@@ -5,7 +5,7 @@
     "description": "DUMMY-DESCRIPTION",
     "icon": "icon/skill/dummy",
     "unit": "characters/special/dummy",
-    "duration": 8.00,
+    "duration": 20.00,
     "range": 200,
     "energy-cost": 40,
     "cooldown": 30.00,

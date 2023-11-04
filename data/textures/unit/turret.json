@@ -28,7 +28,7 @@
             "divided-x" : 0,
             "divided-y" : 0,
             "sprite-direction-left" : 0,
-            "sprite-direction-top" : 128,
+            "sprite-direction-top" : 64,
             "sprite-direction-width" : 64,
             "sprite-direction-height" : 64, 
             "sprite-limit" : 320,

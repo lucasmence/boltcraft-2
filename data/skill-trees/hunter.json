@@ -25,7 +25,7 @@
             [
                 {"value": "load-ability/barrage/barrage"},
                 {"value": "linear/chain-arrow/chain-arrow"},
-                {"value": "linear/fireball/fireball"}
+                {"value": "summon/arrow-turret/arrow-turret"}
             ]
         }
     ]
