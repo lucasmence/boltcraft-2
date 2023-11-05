@@ -16,6 +16,7 @@
     "movement-speed": 320,
     "level": 1,
     "dust-frequency": 0.3,
+    "sight-radius": 600.0,
     "skill-tree": "hunter",
     "passive-tree": "hunter",
     "texture": "unit/hunter", 

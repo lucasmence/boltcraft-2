@@ -17,6 +17,7 @@
     "armor-magical-per-level": 0.01,
     "movement-speed": 300,
     "dust-frequency": 0.3,
+    "sight-radius": 600.0,
     "skill-tree": "warrior",
     "passive-tree": "warrior",
     "texture": "unit/warrior",  

@@ -16,6 +16,7 @@
     "armor-magical-per-level": 0.00,
     "movement-speed": 290,
     "dust-frequency": 0.3,
+    "sight-radius": 600.0,
     "texture": "unit/mage",
     "level": 1,
     "skill-tree": "mage",
