@@ -1,0 +1,23 @@
+{
+    "type": "attribute-boost",
+    "name": "cold-mind",
+    "caption": "COLD-MIND-CAPTION",
+    "description": "COLD-MIND-DESCRIPTION",
+    "icon": "icon/passive/cold-mind",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "stats":
+    {
+        "energy": 50
+    }
+}

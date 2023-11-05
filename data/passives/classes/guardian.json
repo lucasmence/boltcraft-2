@@ -1,0 +1,23 @@
+{
+    "type": "attribute-boost",
+    "name": "guardian",
+    "caption": "GUARDIAN-CAPTION",
+    "description": "GUARDIAN-DESCRIPTION",
+    "icon": "icon/passive/guardian",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "stats":
+    {
+        "health-regeneration": 0.50
+    }
+}

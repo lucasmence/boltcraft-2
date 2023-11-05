@@ -1,0 +1,23 @@
+{
+    "type": "attribute-boost",
+    "name": "tinker",
+    "caption": "TINKER-CAPTION",
+    "description": "TINKER-DESCRIPTION",
+    "icon": "icon/passive/tinker",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "stats":
+    {
+        "sight-radius": 100.00
+    }
+}

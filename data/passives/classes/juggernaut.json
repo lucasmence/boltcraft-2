@@ -18,12 +18,6 @@
     },
     "stats":
     {
-        "health": 100,
-        "energy": 100,
-        "movement-speed": 30,
-        "health-regeneration": 1.00,
-        "energy-regeneration": 1.00,
-        "armor-physical": 4,
-        "armor-magical": 4
+        "health": 75
     }
 }
