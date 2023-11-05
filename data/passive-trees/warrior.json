@@ -5,7 +5,7 @@
             "level-required": 3,
             "passives":
             [
-                {"value": "cheat-death"},
+                {"value": "classes/juggernaut"},
                 {"value": "cheat-death"},
                 {"value": "cheat-death"}
             ]
