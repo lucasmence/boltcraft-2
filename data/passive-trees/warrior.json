@@ -6,8 +6,8 @@
             "passives":
             [
                 {"value": "classes/juggernaut"},
-                {"value": "cheat-death"},
-                {"value": "cheat-death"}
+                {"value": "classes/berserker"},
+                {"value": "classes/guardian"}
             ]
         },
         {

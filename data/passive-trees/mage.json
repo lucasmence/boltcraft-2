@@ -5,9 +5,9 @@
             "level-required": 3,
             "passives":
             [
-                {"value": "cheat-death"},
-                {"value": "cheat-death"},
-                {"value": "cheat-death"}
+                {"value": "classes/ember-heart"},
+                {"value": "classes/cold-mind"},
+                {"value": "classes/stormborn"}
             ]
         },
         {
