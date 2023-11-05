@@ -163,6 +163,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="source\game-core-system\passive\subclass\passiveAttributeBoost.cpp" />
     <ClCompile Include="source\game-core-system\sfx\sight.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillAdaptiveCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp" />
@@ -370,6 +371,7 @@
     <ClInclude Include="source\game-core-system\passive\passivepack.hpp" />
     <ClInclude Include="source\game-core-system\passive\passivepath.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveAbilityCast.hpp" />
+    <ClInclude Include="source\game-core-system\passive\subclass\passiveAttributeBoost.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveAttributeStack.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveCooldownReduction.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveRecover.hpp" />

@@ -459,6 +459,9 @@
     <ClCompile Include="source\game-core-system\skill\subclass\skillStackableCast.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
+    <ClCompile Include="source\game-core-system\passive\subclass\passiveAttributeBoost.cpp">
+      <Filter>passive\subclass</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="source\game-core-system\manager.hpp">
@@ -925,6 +928,9 @@
     </ClInclude>
     <ClInclude Include="source\game-core-system\skill\subclass\skillStackableCast.hpp">
       <Filter>skill\subclass</Filter>
+    </ClInclude>
+    <ClInclude Include="source\game-core-system\passive\subclass\passiveAttributeBoost.hpp">
+      <Filter>passive\subclass</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
