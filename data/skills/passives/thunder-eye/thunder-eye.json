@@ -6,6 +6,7 @@
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "radius": 150,
+    "radius-speed": 300,
     "duration": 5.00,
     "missiles-count": 3,
     "cooldown": 0.00,
