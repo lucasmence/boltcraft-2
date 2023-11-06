@@ -1,0 +1,20 @@
+{
+    "type": "ability-cast",
+    "name": "thunder-eye",
+    "caption": "THUNDER-EYE-CAPTION",
+    "description": "THUNDER-EYE-DESCRIPTION",
+    "icon": "icon/passive/thunder-eye",
+    "cooldown": 6.00,
+    "abilities": [{"value" : "passives/thunder-eye/thunder-eye"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": true,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}

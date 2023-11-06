@@ -1,0 +1,52 @@
+{
+    "type": "circular",
+    "name": "thunder-eye",
+    "caption": "THUNDER-EYE-CAPTION",
+    "description": "THUNDER-EYE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "radius": 150,
+    "duration": 5.00,
+    "missiles-count": 3,
+    "cooldown": 0.00,
+    "castTime": 0.0,
+    "stop-movement": false,
+    "soundName": "",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "passives/thunder-eye/knockback"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 50}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 1.0,
+        "critical-chance": 1,
+        "speed": 500,
+        "scale": 1.00,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "motion-trail": true,
+        "prop-collide": false,
+        "texture": "missile/lightning",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

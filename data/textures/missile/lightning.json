@@ -1,6 +1,6 @@
 {
     "texturename" : "missiles/lightning",
-
+    "motion-trail-frequency": 0.04,
     "animation" :
     [
         {

@@ -23,9 +23,9 @@
             "level-required": 9,
             "passives":
             [
-                {"value": "cheat-death"},
-                {"value": "cheat-death"},
-                {"value": "cheat-death"}
+                {"value": "incinerate/incinerate"},
+                {"value": "freezing-feet/freezing-feet"},
+                {"value": "thunder-eye/thunder-eye"}
             ]
         }
     ]
