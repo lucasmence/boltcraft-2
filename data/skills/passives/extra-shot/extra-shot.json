@@ -1,0 +1,64 @@
+{
+    "type": "linear",
+    "name": "extra-shot",
+    "caption": "EXTRA-SHOT-CAPTION",
+    "description": "EXTRA-SHOT-DESCRIPTION",
+    "icon": "icon/passive/extra-shot",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "passives/extra-shot/knockback"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 200}, {"blue": 200}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 350,
+        "speed": 600,
+        "scale": 0.60,
+        "homing": true,
+        "homing-range-check": 600.0,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/arrow",
+        "texture-homing-target": "",
+        
+        "rgba": [{"red": 100}, {"green": 100}, {"blue": 100}, {"alpha": 150}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.30,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            },
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.50,
+                "scale": 0.0
+            }
+        ]
+    }
+}

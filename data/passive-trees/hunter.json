@@ -23,9 +23,9 @@
             "level-required": 9,
             "passives":
             [
-                {"value": "cheat-death"},
-                {"value": "cheat-death"},
-                {"value": "cheat-death"}
+                {"value": "extra-shot/extra-shot"},
+                {"value": "sharpeye/sharpeye"},
+                {"value": "ink-shot/ink-shot"}
             ]
         }
     ]
