@@ -1,0 +1,14 @@
+{
+    "type": "ability-cast",
+    "name": "volatile-fire-death",
+    "caption": "VOLATILE-FIRE-CAPTION",
+    "description": "VOLATILE-FIRE-DESCRIPTION",
+    "icon": "icon/passive/volatile-fire",
+    "cooldown": 0.00,
+    "abilities": [{"value" : "passives/volatile-fire/volatile-fire"}],
+    "events":
+    {
+        "kill-unit": true,
+        "kill-unit-summoned": true
+    }
+}

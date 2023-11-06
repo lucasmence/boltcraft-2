@@ -14,9 +14,9 @@
             "level-required": 6,
             "passives":
             [
-                {"value": "cheat-death"},
-                {"value": "cheat-death"},
-                {"value": "cheat-death"}
+                {"value": "volatile-fire/volatile-fire"},
+                {"value": "chilling-touch/chilling-touch"},
+                {"value": "electrocute/electrocute"}
             ]
         },
         {
