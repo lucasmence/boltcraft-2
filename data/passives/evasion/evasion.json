@@ -1,0 +1,23 @@
+{
+    "type": "ability-cast",
+    "name": "evasion",
+    "caption": "EVASION-CAPTION",
+    "description": "EVASION-DESCRIPTION",
+    "icon": "icon/passive/evasion",
+    "cooldown": 12.00,
+    "buff": [{"value" : "passives/evasion/evasion"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    },
+    "trigger-value":
+    [
+        {"field": "damage-instant", "value": 1.00}
+    ]
+}

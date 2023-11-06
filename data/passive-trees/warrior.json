@@ -14,9 +14,9 @@
             "level-required": 6,
             "passives":
             [
-                {"value": "cheat-death"},
-                {"value": "cheat-death"},
-                {"value": "cheat-death"}
+                {"value": "evasion/evasion"},
+                {"value": "decimate/decimate"},
+                {"value": "toughness/toughness"}
             ]
         },
         {
