@@ -1,5 +1,6 @@
 {
     "texturename" : "missiles/arrow",
+    "motion-trail-frequency": 0.02,
     "animation" :
     [
         {

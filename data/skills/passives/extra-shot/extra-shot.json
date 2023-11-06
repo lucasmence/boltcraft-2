@@ -37,10 +37,11 @@
         "single-target": true,
         "wave": false,
         "center": true,
+        "motion-trail": true,
         "texture": "missile/arrow",
         "texture-homing-target": "",
         
-        "rgba": [{"red": 100}, {"green": 100}, {"blue": 100}, {"alpha": 150}],
+        "rgba": [{"red": 100}, {"green": 100}, {"blue": 100}, {"alpha": 200}],
         "attributes":
         [
             {
