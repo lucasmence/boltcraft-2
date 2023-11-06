@@ -26,7 +26,7 @@
         "particles-size": 25.0,
         "damage": 1,
         "damage-type": 1,
-        "lifesteal": 1.0,
+        "lifesteal": 0.5,
         "critical-chance": 1,
         "speed": 500,
         "scale": 1.00,
