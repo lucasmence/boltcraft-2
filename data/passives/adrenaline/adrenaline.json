@@ -1,0 +1,22 @@
+{
+    "type": "ability-cast",
+    "name": "adrenaline",
+    "caption": "ADRENALINE-CAPTION",
+    "description": "ADRENALINE-DESCRIPTION",
+    "icon": "icon/passive/adrenaline",
+    "cooldown": 0.00,
+    "abilities": 
+    [
+        {"value" : "passives/adrenaline/adrenaline"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    }
+}
