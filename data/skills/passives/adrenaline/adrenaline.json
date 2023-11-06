@@ -32,5 +32,5 @@
     "sound-name": "",
     "animation": "",
     "motion-trail": true,
-    "remove-on-debuff": false
+    "remove-on-debuff": true
 }

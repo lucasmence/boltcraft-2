@@ -31,7 +31,7 @@
         "single-target": true,
         "wave": false,
         "center": true,
-        "motion-trail": true,
+        "motion-trail": false,
         "death-effect": true,
         "texture": "missile/arrow",
         "attributes":

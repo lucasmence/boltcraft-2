@@ -30,10 +30,8 @@
         "lifesteal": 0,
         "critical-chance": 0,
         "range": 350,
-        "speed": 600,
-        "scale": 0.60,
-        "homing": true,
-        "homing-range-check": 600.0,
+        "speed": 100,
+        "scale": 1.00,
         "single-target": true,
         "wave": false,
         "center": true,
@@ -41,7 +39,7 @@
         "texture": "missile/arrow",
         "texture-homing-target": "",
         
-        "rgba": [{"red": 100}, {"green": 100}, {"blue": 100}, {"alpha": 200}],
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
         "attributes":
         [
             {
