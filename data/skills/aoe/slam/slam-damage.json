@@ -26,6 +26,7 @@
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 200},
     "buff": 
     [
+        {"value": "aoe/slam/airborne"},
         {"value": "aoe/slam/pullback"},
         {"value": "aoe/slam/stun"}
     ],
