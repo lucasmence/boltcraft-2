@@ -34,7 +34,7 @@
     "special-effect-texture": "",
     "sound-name": "special-effects/ice-2",
     "rgba": [{"red": 0}, {"green": 200}, {"blue": 255}, {"alpha": 255}],
-    "particles": {"red": 0, "green": 150, "blue": 255, "alpha": 100},
+    "particles": {"red": 0, "green": 150, "blue": 255, "alpha": 150, "size": 50, "duration": 2.00},
     "particles-frequency": 0.08,
     "animation": "",
     "attributes":
