@@ -5,9 +5,11 @@
     "description": "STEAM-DESCRIPTION",
     "icon": "icon/passive/steam",
     "cooldown": 0.25,
-    "abilities": 
+    "range-check-enemy": 250,
+    "buff": 
     [
-        {"value" : "passives/steam/steam"}
+        {"value" : "passives/steam/steam"},
+        {"value" : "passives/steam/mark"}
     ],
     "target-self": false,
     "target-ally": false,
@@ -17,6 +19,7 @@
         "cast-skill": false,
         "take-damage": false,
         "deal-damage": true,
-        "deal-damage-critical": true
+        "deal-damage-critical": true,
+        "deal-damage-session": false
     }
 }
