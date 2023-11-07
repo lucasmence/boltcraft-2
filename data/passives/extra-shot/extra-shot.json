@@ -4,11 +4,12 @@
     "caption": "EXTRA-SHOT-CAPTION",
     "description": "EXTRA-SHOT-DESCRIPTION",
     "icon": "icon/passive/extra-shot",
-    "cooldown": 0.25,
+    "cooldown": 0.35,
+    "range-check-enemy": 450,
     "abilities": [{"value" : "passives/extra-shot/extra-shot"}],
-    "target-self": false,
+    "target-self": true,
     "target-ally": false,
-    "target-enemy": true,
+    "target-enemy": false,
     "events":
     {
         "cast-skill": false,
