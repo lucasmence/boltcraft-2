@@ -4,7 +4,7 @@
     "caption": "EXTRA-SHOT-CAPTION",
     "description": "EXTRA-SHOT-DESCRIPTION",
     "icon": "icon/passive/extra-shot",
-    "cooldown": 0.20,
+    "cooldown": 0.25,
     "abilities": [{"value" : "passives/extra-shot/extra-shot"}],
     "target-self": false,
     "target-ally": false,

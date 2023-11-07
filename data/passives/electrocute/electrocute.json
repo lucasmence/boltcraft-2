@@ -4,7 +4,7 @@
     "caption": "ELECTROCUTE-CAPTION",
     "description": "ELECTROCUTE-DESCRIPTION",
     "icon": "icon/passive/electrocute",
-    "cooldown": 8.00,
+    "cooldown": 16.00,
     "abilities": [{"value" : "passives/electrocute/electrocute"}],
     "target-self": false,
     "target-ally": false,

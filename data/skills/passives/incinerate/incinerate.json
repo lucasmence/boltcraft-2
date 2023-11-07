@@ -7,7 +7,7 @@
     "icon": "icon/skill/fireball",
     "caption-status": "BURN-CAPTION",
     "description-status": "BURN-DESCRIPTION",
-    "duration": 5,
+    "duration": 4,
     "damage": 1,
     "movement-speed": 0,
     "attack-speed": 0,

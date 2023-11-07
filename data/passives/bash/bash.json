@@ -4,7 +4,7 @@
     "caption": "BASH-CAPTION",
     "description": "BASH-DESCRIPTION",
     "icon": "icon/passive/bash",
-    "cooldown": 12.00,
+    "cooldown": 15.00,
     "buff": [{"value" : "passives/bash/bash"}],
     "target-self": false,
     "target-ally": false,

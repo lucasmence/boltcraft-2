@@ -4,7 +4,7 @@
     "caption": "THUNDER-EYE-CAPTION",
     "description": "THUNDER-EYE-DESCRIPTION",
     "icon": "icon/passive/thunder-eye",
-    "cooldown": 6.00,
+    "cooldown": 14.00,
     "abilities": [{"value" : "passives/thunder-eye/thunder-eye"}],
     "target-self": true,
     "target-ally": false,

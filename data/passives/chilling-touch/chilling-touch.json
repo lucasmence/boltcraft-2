@@ -4,7 +4,7 @@
     "caption": "CHILLING-TOUCH-CAPTION",
     "description": "CHILLING-TOUCH-DESCRIPTION",
     "icon": "icon/passive/chilling-touch",
-    "cooldown": 8.00,
+    "cooldown": 16.00,
     "abilities": [{"value" : "passives/chilling-touch/chilling-touch"}],
     "target-self": false,
     "target-ally": false,

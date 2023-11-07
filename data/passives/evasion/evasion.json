@@ -4,7 +4,7 @@
     "caption": "EVASION-CAPTION",
     "description": "EVASION-DESCRIPTION",
     "icon": "icon/passive/evasion",
-    "cooldown": 12.00,
+    "cooldown": 15.00,
     "buff": [{"value" : "passives/evasion/evasion"}],
     "target-self": false,
     "target-ally": false,

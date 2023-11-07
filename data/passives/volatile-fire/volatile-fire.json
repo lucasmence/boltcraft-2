@@ -8,7 +8,7 @@
     [
         {"value" : "volatile-fire/volatile-fire-death"}
     ],
-    "cooldown": 8.00,
+    "cooldown": 16.00,
     "abilities": [{"value" : "passives/volatile-fire/volatile-fire"}],
     "target-self": false,
     "target-ally": false,
