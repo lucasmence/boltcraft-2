@@ -11,6 +11,7 @@
     "armor-magical": 0,
     "movement-speed": 0,
     "texture": "unit/turret",
+    "tenacity": 50,
     "abilities":
     [
         {"value": "units/special/arrow-turret/arrow-shot"}
