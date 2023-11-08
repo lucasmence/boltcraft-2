@@ -14,7 +14,7 @@
     "critical-chance": 0,
     "damage-type": 0,
     "energy-cost": 0,
-    "cooldown": 24.00,
+    "cooldown": 60.00,
     "cast-time": 0.00,
     "stop-movement": false,
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 200},

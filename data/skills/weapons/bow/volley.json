@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 500,
     "energy-cost": 0,
-    "cooldown": 24.00,
+    "cooldown": 60.00,
     "cast-time": 0.00,
     "load-time": 0.30,
     "reset-attribute-time": 0.60,
