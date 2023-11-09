@@ -1,7 +1,7 @@
 {
     "texturename" : "props/tree-stump",
     "texture-original-chance": 8,
-    "edges": {"x": 48, "y": 96, "width": 32, "height": 32},
+    "edges": {"x": 48, "y": 108, "width": 32, "height": 20},
     "animation" :
     [
         {
