@@ -1,7 +1,7 @@
 {
     "texturename" : "environments/torch-1",
     "light-color": {"red": 255, "green": 100, "blue": 0, "alpha": 80},
-    "light-range": 200,
+    "light-range": 100,
     "light-intensity": 0.5,
 
     "animation" :
