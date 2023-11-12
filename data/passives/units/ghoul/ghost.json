@@ -1,0 +1,24 @@
+{
+    "type": "ability-cast",
+    "name": "ghost",
+    "caption": "GHOST-CAPTION",
+    "description": "GHOST-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 1.00,
+    "buff": 
+    [
+        {"value" : "passives/units/ghoul/refresh"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "range-check-cycle": 0.15,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "range-check-enemy": 200
+    }
+}

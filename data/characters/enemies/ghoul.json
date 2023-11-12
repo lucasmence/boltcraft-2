@@ -21,7 +21,8 @@
     {
         "passives":
         [
-            {"value": "units/ghoul/invisibility"}
+            {"value": "units/ghoul/invisibility"},
+            {"value": "units/ghoul/ghost"}
         ]
     },
     "level": 4,

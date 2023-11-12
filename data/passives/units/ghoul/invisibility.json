@@ -6,9 +6,8 @@
     "icon": "icon/skill/attack",
     "cooldown": 0.00,
     "auto-cast-loop": 1.00,
-    "abilities": 
+    "buff": 
     [
-        {"value" : "passives/units/ghoul/refresh"},
         {"value" : "passives/units/ghoul/invisibility"}
     ],
     "cooldown-random": true,
