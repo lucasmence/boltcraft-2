@@ -15,10 +15,10 @@
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
     "procedural-room-size": 7,
-    "prop-wall": "prop/tree-wall",
-    "prop-wall-vertical": "prop/tree-wall",
+    "prop-wall": "prop/forest-stone-wall",
+    "prop-wall-vertical": "prop/forest-stone-wall-vertical",
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 18,
+    "unit-spawn-limit": 24,
     "unit-spawn":
     [
         {"value": "enemies/zombie"},
