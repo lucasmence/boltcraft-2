@@ -1,0 +1,43 @@
+{
+    "caption": "GHOUL-CAPTION",
+    "name": "ghoul",
+    "intelligence": "ghoul",
+    "icon": "",
+    "health": 180,
+    "health-regeneration": 0.50,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 300,
+    "wanderer": "wanderer-free",
+    "texture": "unit/ghoul",
+    "abilities":
+    [
+        {"value": "units/enemies/ghoul/tackle"},
+        {"value": "units/enemies/ghoul/charge"}
+    ],
+    "mode-challenge":
+    {
+        "passives":
+        [
+            {"value": "units/ghoul/invisibility"}
+        ]
+    },
+    "level": 4,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

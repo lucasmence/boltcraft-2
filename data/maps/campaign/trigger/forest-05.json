@@ -22,7 +22,8 @@
     "unit-spawn":
     [
         {"value": "enemies/zombie"},
-        {"value": "enemies/skeleton"}     
+        {"value": "enemies/skeleton"},
+        {"value": "enemies/ghoul"}    
     ],
     "merchant-spawn-chance": 0.25,
     "merchant-spawn":
