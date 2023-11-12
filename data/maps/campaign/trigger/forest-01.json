@@ -14,7 +14,7 @@
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
-    "procedural-room-size": 6,
+    "procedural-room-size": 5,
     "prop-wall": "prop/tree-wall",
     "prop-wall-vertical": "prop/tree-wall",
     "unit-spawn-range": 500.00,
@@ -30,7 +30,7 @@
         {"value": "store-00-general"} 
     ],
     "exit": "campaign/forest-02",
-    "special-exits-chance": 1.00,
+    "special-exits-chance": 0.10,
     "special-exits":
     [
         {"value": "campaign/extras/forest-merchant"}  

@@ -1,0 +1,39 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ],
+    "procedural": true,
+    "procedural-list": "campaign/forest",
+    "procedural-exit-door": "environment/portal",
+    "procedural-room-size": 7,
+    "prop-wall": "prop/tree-wall",
+    "prop-wall-vertical": "prop/tree-wall",
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 15,
+    "unit-spawn":
+    [
+        {"value": "enemies/zombie"},
+        {"value": "enemies/skeleton"}     
+    ],
+    "merchant-spawn-chance": 0.25,
+    "merchant-spawn":
+    [
+        {"value": "store-00-general"} 
+    ],
+    "exit": "campaign/forest-05",
+    "special-exits-chance": 0.20,
+    "special-exits":
+    [
+        {"value": "campaign/extras/forest-merchant"}  
+    ]
+
+}
