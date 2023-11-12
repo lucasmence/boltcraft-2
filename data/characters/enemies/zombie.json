@@ -3,7 +3,7 @@
     "name": "zombie",
     "intelligence": "zombie",
     "icon": "",
-    "health": 140,
+    "health": 120,
     "health-regeneration": 0.20,
     "energy": 0,
     "energy-regeneration": 0.00,
