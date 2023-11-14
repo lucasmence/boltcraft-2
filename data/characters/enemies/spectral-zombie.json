@@ -1,0 +1,44 @@
+{
+    "caption": "ZOMBIE-CAPTION",
+    "name": "zombie",
+    "intelligence": "zombie",
+    "icon": "",
+    "health": 150,
+    "health-regeneration": 1.85,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 260,
+    "wanderer": "wanderer-free",
+    "texture": "unit/spectral-zombie",
+    "motion-trail": true,
+    "abilities":
+    [
+        {"value": "units/enemies/zombie/tackle"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/zombie/tackle"},
+            {"value": "units/enemies/zombie/bounce"}
+        ]
+    },
+    "level": 2,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

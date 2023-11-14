@@ -1,0 +1,44 @@
+{
+    "caption": "SKELETON-CAPTION",
+    "name": "skeleton",
+    "intelligence": "skeleton",
+    "icon": "",
+    "health": 120,
+    "health-regeneration": 0.85,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 270,
+    "wanderer": "wanderer",
+    "texture": "unit/spectral-skeleton",
+    "motion-trail": true,
+    "abilities":
+    [
+        {"value": "units/enemies/skeleton/arrow-shot"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/skeleton/arrow-shot-faster"}
+        ],
+        "intelligence": "skeleton-challenge"
+    },
+    "level": 2,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
