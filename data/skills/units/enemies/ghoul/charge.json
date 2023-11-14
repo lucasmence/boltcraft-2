@@ -15,7 +15,7 @@
     "cast-time": 0.10,
     "allow-collide": false,
     "special-effect-texture": "",
-    "sound-name": "special-effects/locking",
+    "sound-name": "special-effects/wind-3",
     "animation": "attack",
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
     "target-point": false,

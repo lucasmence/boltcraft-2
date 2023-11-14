@@ -10,7 +10,11 @@
     "cast-time-show": true,
     "stop-movement": true,
     "weapon": true,
-    "sound-name": "special-effects/arrow-cast",
+    "sound-name": "special-effects/arrow-cast",  
+    "buff":
+    [
+        {"value": "units/enemies/skeleton/knockback"}
+    ],
     "missile":
     {
         "particles": true,
