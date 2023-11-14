@@ -24,7 +24,8 @@
         {"value": "enemies/zombie"},
         {"value": "enemies/skeleton"},
         {"value": "enemies/ghoul"},
-        {"value": "enemies/beetle-spitter"}         
+        {"value": "enemies/beetle-spitter"},
+        {"value": "enemies/beetle-bomber"}          
     ],
     "merchant-spawn-chance": 0.25,
     "merchant-spawn":

@@ -1,9 +1,9 @@
 {
     "type": "cone-damage",
-    "name": "fireball-blast",
-    "caption": "FIREBLAST-CAPTION",
-    "description": "FIREBLAST-DESCRIPTION",
-    "icon": "icon/skill/fireblast",
+    "name": "blast-grenade",
+    "caption": "BLAST-GRENADE-CAPTION",
+    "description": "BLAST-GRENADE-DESCRIPTION",
+    "icon": "icon/skill/blast-grenade",
     "energy-cost": 0,
     "missiles": 20,
     "angle": 18.0,
