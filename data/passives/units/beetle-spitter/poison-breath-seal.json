@@ -1,0 +1,22 @@
+{
+    "type": "ability-cast",
+    "name": "poison-breath-seal",
+    "caption": "POISON-BREATH-SEAL-CAPTION",
+    "description": "POISON-BREATH-SEAL-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 0.50,
+    "abilities": 
+    [
+        {"value" : "units/enemies/beetle-spitter/poison-breath-seal"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": true,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "caption": "BEETLE-SPITTER-CAPTION",
+    "name": "beetle-spitter",
+    "intelligence": "beetle-spitter",
+    "icon": "",
+    "health": 150,
+    "health-regeneration": 0.30,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 300,
+    "wanderer": "wanderer",
+    "texture": "unit/beetle-spitter",
+    "abilities":
+    [
+        {"value": "units/enemies/beetle-spitter/poisonstream"}
+    ],
+    "mode-challenge":
+    {
+        "passives":
+        [
+            {"value": "units/beetle-spitter/poison-breath-seal"}
+        ],
+        "abilities":
+        [
+            {"value": "units/enemies/beetle-spitter/poison-breath"}
+        ],
+        "intelligence": "beetle-spitter-challenge"
+    },
+    "level": 4,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
