@@ -1,0 +1,46 @@
+{
+    "caption": "SKELETON-CAPTION",
+    "name": "skeleton-guardian",
+    "intelligence": "skeleton-guardian",
+    "icon": "",
+    "health": 700,
+    "health-regeneration": 0.50,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 260,
+    "wanderer": "",
+    "texture": "unit/skeleton-guardian",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/enemies/skeleton-guardian/barrage"},
+        {"value": "units/enemies/skeleton-guardian/blink"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/skeleton-guardian/barrage-faster"},
+            {"value": "units/enemies/skeleton-guardian/blink"}
+        ],
+        "intelligence": "skeleton-guardian-challenge"
+    },
+    "level": 10,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
