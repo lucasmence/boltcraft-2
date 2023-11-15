@@ -1,0 +1,49 @@
+{
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [  
+                {"action" : "music-change", "strings": [{"value" : "boss"}]}  
+            ]
+        }
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ],
+    "procedural": false,
+    "procedural-list": "",
+    "procedural-exit-door": "environment/ladder-down",
+    "procedural-room-size": 0,
+    "unit-spawn-range": 200,
+    "unit-spawn-limit": 1,
+    "unit-spawn":
+    [
+        {"value": "bosses/skeledragon"}  
+    ],
+    "merchant-spawn-chance": 0.0,
+    "merchant-spawn":
+    [
+
+    ],
+    "exit": "",
+    "special-exits-chance": 0.0,
+    "special-exits":
+    [
+
+    ]
+
+}
