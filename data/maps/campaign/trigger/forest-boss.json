@@ -1,6 +1,22 @@
 {
     "trigger":
     [
+        {"events":
+            [
+                {"event": "unit-kill", "unitName": "boss"}
+            ], 
+            "conditions":
+            [ 
+
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "menu-show", "strings": [{"value" : "credits"}], "booleans": [{"value": true}]}
+            ]
+        },
         {
             "events":
             [
