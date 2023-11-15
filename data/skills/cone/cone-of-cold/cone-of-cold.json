@@ -28,8 +28,8 @@
     "missile":
     {
         "particles": true,
-        "particles-rgba": [{"red": 100}, {"green": 150}, {"blue": 255}, {"alpha": 200}],
-        "particles-count": 16,
+        "particles-rgba": [{"red": 100}, {"green": 150}, {"blue": 255}, {"alpha": 0}],
+        "particles-count": 4,
         "particles-duration": 2.0,
         "particles-size": 25.0,
         "ability-recast-loop": 0.03,
