@@ -1,0 +1,67 @@
+{
+    "caption": "SKELEDRAGON-CAPTION",
+    "name": "skeledragon",
+    "intelligence": "skeledragon",
+    "icon": "",
+    "health": 1500,
+    "health-regeneration": 1.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 400,
+    "movement-type": "",
+    "movement-circular-radius": 120.0,
+    "movement-circular-speed": 1.00,
+    "tenacity": 100,
+    "wanderer": "wanderer-free-random",
+    "texture": "unit/skeledragon",
+    "terrain-immune": true,
+    "ethereal": true,
+    "elite": true,
+    "segments": 
+    {
+        "length": 16,
+        "unit": "characters/bosses/skeledragon-spine",
+        "damage-reduction": 0.05,
+        "distance": 5.0
+    },     
+    "abilities":
+    [
+        {"value": "units/bosses/skeledragon/flamestream"},
+        {"value": "units/bosses/skeledragon/fireball"},
+        {"value": "units/bosses/skeledragon/summon-skeletons"}              
+    ],
+    "passives":
+    [
+        {"value": "units/skeledragon/steamroller"},
+        {"value": "units/skeledragon/blue-flame-sfx"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/bosses/skeledragon/flamestream"},
+            {"value": "units/bosses/skeledragon/fireball"},
+            {"value": "units/bosses/skeledragon/charge"},
+            {"value": "units/bosses/skeledragon/summon-skeletons"}   
+        ],
+        "intelligence": "skeledragon-challenge"
+    },
+    "level": 20,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "type": "linear",
+    "name": "flamestream",
+    "caption": "FLAMESTREAM-CAPTION",
+    "description": "FLAMESTREAM-DESCRIPTION",
+    "icon": "icon/skill/flamestream",
+    "energy-cost": 0,
+    "cooldown": 2.50,
+    "cast-time": 0.20,
+    "cast-time-show": false,
+    "stop-movement": true,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/flamestream",
+    "animation": "attack",  
+    "animation-weapon": "attack",  
+    "buff":
+    [
+        {"value": "units/bosses/skeledragon/knockback-flamestream"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/bosses/skeledragon/flamestream-cone"},
+        {"value": "units/bosses/skeledragon/flamestream-smoke"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 0}, {"green": 150}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 12,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "ability-recast-loop": 0.08,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 500,
+        "speed": 1200,
+		"scale": 1.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "auto-rotate": false,
+        "self-angle": false,
+        "use-particles-center": false,
+        "texture": "abilities/fire-blue",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.85,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

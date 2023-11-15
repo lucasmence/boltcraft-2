@@ -1,0 +1,23 @@
+{
+    "type": "ability-cast",
+    "name": "blue-flame-sfx",
+    "caption": "SFX-CAPTION",
+    "description": "SFX-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 0.00,
+    "auto-cast-loop": 1.00,
+    "buff": 
+    [
+        {"value" : "units/bosses/skeledragon/blue-flame"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

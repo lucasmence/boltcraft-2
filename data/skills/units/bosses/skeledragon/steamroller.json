@@ -1,0 +1,37 @@
+{
+    "type": "aoe-damage",
+    "name": "steamroller",
+    "caption": "STEAMROLLER-CAPTION",
+    "description": "STEAMROLLER-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "scale": 1.00,
+    "area": 64,
+    "range": 0,
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "heal": false,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "stand",
+    "buff":
+    [
+        {"value": "units/bosses/skeledragon/knockback-steamroller"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.04}
+            ]
+        }
+    ]
+}
