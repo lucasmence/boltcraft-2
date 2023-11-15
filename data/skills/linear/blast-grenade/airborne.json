@@ -1,6 +1,6 @@
 {
     "type": "buff",
-    "buff-type": "buff",
+    "buff-type": "debuff",
     "name": "airborne",
     "caption": "AIRBORNE-CAPTION",
     "description": "AIRBORNE-DESCRIPTION",

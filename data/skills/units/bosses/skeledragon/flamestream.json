@@ -7,7 +7,7 @@
     "energy-cost": 0,
     "cooldown": 2.50,
     "cast-time": 0.20,
-    "cast-time-show": false,
+    "cast-time-show": true,
     "stop-movement": true,
     "sfx-casting" : "",
     "sound-name": "special-effects/flamestream",
