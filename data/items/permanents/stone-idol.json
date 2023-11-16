@@ -3,12 +3,22 @@
     "description": "STONE-IDOL-DESCRIPTION",
     "name": "stone-idol",
     "icon": "icon/item/stone-idol",
-    "health": 25,
-    "energy": 25,
     "texture": "items/stone-idol",
     "level": 1,
-    "buy-value": 150,
-    "sell-value": 150,
-    "scale-item": 1.0,
-    "scale": 1.0
+    "buy-value": 1000,
+    "sell-value": 1000,
+    "health": 100,
+    "energy": 100,
+    "movement-speed": 10,
+    "health-regeneration": 1.00,
+    "energy-regeneration": 1.00,
+    "armor-physical": 1,
+    "armor-magical": 1, 
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "value": 10
+        }
+    ]
 }
