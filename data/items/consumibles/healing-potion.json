@@ -8,8 +8,6 @@
     "level": 1,
     "buy-value": 0,
     "sell-value": 0,
-    "scale-item": 1.0,
-    "scale": 1.0,
     "potion-type": "health",
     "consumible": true
 }
