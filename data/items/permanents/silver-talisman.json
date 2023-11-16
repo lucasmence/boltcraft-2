@@ -1,0 +1,12 @@
+{
+    "caption": "SILVER-TALISMAN-CAPTION",
+    "description": "SILVER-TALISMAN-DESCRIPTION",
+    "name": "silver-talisman",
+    "icon": "icon/item/silver-talisman",
+    "texture": "items/silver-talisman",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "armor-magical": 1.00, 
+    "critical-chance": 3.00
+}

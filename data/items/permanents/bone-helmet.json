@@ -1,0 +1,12 @@
+{
+    "caption": "BONE-HELMET-CAPTION",
+    "description": "BONE-HELMET-DESCRIPTION",
+    "name": "bone-helmet",
+    "icon": "icon/item/bone-helmet",
+    "texture": "items/bone-helmet",
+    "level": 2,
+    "buy-value": 500,
+    "sell-value": 250,
+    "armor-physical": 1,
+    "scale": 1.0
+}

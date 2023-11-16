@@ -1,0 +1,18 @@
+{
+    "caption": "GRIMOIRE-OF-SOULS-CAPTION",
+    "description": "GRIMOIRE-OF-SOULS-DESCRIPTION",
+    "name": "grimoire-of-souls",
+    "icon": "icon/item/grimoire-of-souls",
+    "texture": "items/grimoire-of-souls",
+    "level": 2,
+    "buy-value": 1000,
+    "sell-value": 500,
+    "energy-regeneration": 0.10,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 5
+        }
+    ]
+}

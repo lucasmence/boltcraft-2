@@ -1,0 +1,18 @@
+{
+    "caption": "LEATHER-CAPE-CAPTION",
+    "description": "LEATHER-CAPE-DESCRIPTION",
+    "name": "leather-cape",
+    "icon": "icon/item/leather-cape",
+    "texture": "items/leather-cape",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "armor-magical": 1, 
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 5
+        }
+    ]
+}

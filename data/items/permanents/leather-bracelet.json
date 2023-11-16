@@ -1,0 +1,17 @@
+{
+    "caption": "LEATHER-BRACELET-CAPTION",
+    "description": "LEATHER-BRACELET-DESCRIPTION",
+    "name": "leather-bracelet",
+    "icon": "icon/item/leather-bracelet",
+    "texture": "items/leather-bracelet",
+    "level": 1,
+    "buy-value": 550,
+    "sell-value": 275,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 10
+        }
+    ]
+}

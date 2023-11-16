@@ -1,0 +1,12 @@
+{
+    "caption": "LEATHER-BOOTS-CAPTION",
+    "description": "LEATHER-BOOTS-DESCRIPTION",
+    "name": "leather-boots",
+    "icon": "icon/item/leather-boots",
+    "texture": "items/leather-boots",
+    "level": 1,
+    "buy-value": 200,
+    "sell-value": 100,
+    "movement-speed": 10,
+    "scale": 1.0
+}

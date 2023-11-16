@@ -1,0 +1,18 @@
+{
+    "caption": "EBONY-GAUNTLET-CAPTION",
+    "description": "EBONY-GAUNTLET-DESCRIPTION",
+    "name": "ebony-gauntlet",
+    "icon": "icon/item/ebony-gauntlet",
+    "texture": "items/ebony-gauntlet",
+    "level": 3,
+    "buy-value": 1400,
+    "sell-value": 700,
+    "armor-physical": 1,    
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "value": 8
+        }
+    ]
+}

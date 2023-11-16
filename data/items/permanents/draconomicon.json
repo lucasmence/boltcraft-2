@@ -1,0 +1,17 @@
+{
+    "caption": "DRACONOMICON-CAPTION",
+    "description": "DRACONOMICON-DESCRIPTION",
+    "name": "draconomicon",
+    "icon": "icon/item/draconomicon",
+    "texture": "items/draconomicon",
+    "level": 3,
+    "buy-value": 1200,
+    "sell-value": 600,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 10
+        }
+    ]
+}

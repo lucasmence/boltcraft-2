@@ -1,0 +1,13 @@
+{
+    "caption": "LEATHER-HELMET-CAPTION",
+    "description": "LEATHER-HELMET-DESCRIPTION",
+    "name": "leather-helmet",
+    "icon": "icon/item/leather-helmet",
+    "texture": "items/leather-helmet",
+    "level": 1,
+    "buy-value": 550,
+    "sell-value": 275,
+    "health": 20,
+    "sight": 30,
+    "armor-physical": 1
+}

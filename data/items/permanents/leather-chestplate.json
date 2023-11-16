@@ -1,0 +1,12 @@
+{
+    "caption": "LEATHER-CHESTPLATE-CAPTION",
+    "description": "LEATHER-CHESTPLATE-DESCRIPTION",
+    "name": "leather-chestplate",
+    "icon": "icon/item/leather-chestplate",
+    "texture": "items/leather-chestplate",
+    "level": 1,
+    "buy-value": 600,
+    "sell-value": 300,
+    "health": 50,
+    "armor-physical": 1
+}

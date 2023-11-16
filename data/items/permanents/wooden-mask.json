@@ -1,0 +1,17 @@
+{
+    "caption": "WOODEN-MASK-CAPTION",
+    "description": "WOODEN-MASK-DESCRIPTION",
+    "name": "wooden-mask",
+    "icon": "icon/item/wooden-mask",
+    "texture": "items/wooden-mask",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "value": 5
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "caption": "MOONSTONE-CAPTION",
+    "description": "MOONSTONE-DESCRIPTION",
+    "name": "moonstone",
+    "icon": "icon/item/moonstone",
+    "texture": "items/moonstone",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "health": 30,
+    "health-regeneration": 0.20
+}

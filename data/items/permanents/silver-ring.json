@@ -1,0 +1,19 @@
+{
+    "caption": "SILVER-RING-CAPTION",
+    "description": "SILVER-RING-DESCRIPTION",
+    "name": "silver-ring",
+    "icon": "icon/item/silver-ring",
+    "texture": "items/silver-ring",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    
+    
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 5
+        }
+    ]
+}
