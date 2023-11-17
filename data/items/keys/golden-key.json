@@ -1,0 +1,11 @@
+{
+    "caption": "GOLDEN-KEY-CAPTION",
+    "description": "GOLDEN-KEY-DESCRIPTION",
+    "name": "golden-key",
+    "icon": "icon/item/golden-key",
+    "texture": "items/golden-key",
+    "level": 2,
+    "buy-value": 800,
+    "sell-value": 400,
+    "ability": "items/keys/golden-key"
+}
