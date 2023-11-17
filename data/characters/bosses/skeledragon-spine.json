@@ -13,6 +13,7 @@
     "wanderer": "",
     "tenacity": 100,
     "texture": "unit/skeledragon-spine",
+    "give-rewards": false,
     "passives":
     [
         {"value": "units/skeledragon/steamroller"}
@@ -21,7 +22,7 @@
     [
         
     ],
-    "level": 1,
+    "level": 0,
     "attributes":
     [
         {
