@@ -1,0 +1,11 @@
+{
+    "caption": "SILVER-KEY-CAPTION",
+    "description": "SILVER-KEY-DESCRIPTION",
+    "name": "silver-key",
+    "icon": "icon/item/silver-key",
+    "texture": "items/silver-key",
+    "level": 1,
+    "buy-value": 300,
+    "sell-value": 150,
+    "ability": "items/keys/silver-key"
+}
