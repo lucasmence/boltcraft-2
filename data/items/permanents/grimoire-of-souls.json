@@ -14,5 +14,9 @@
             "name": "MAGICAL-POWER",
             "value": 5
         }
+    ],
+    "passives":
+    [
+        {"value": "items/grimoire-of-souls/grimoire-of-souls"}
     ]
 }

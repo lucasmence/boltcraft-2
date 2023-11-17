@@ -13,5 +13,9 @@
             "name": "PHYSICAL-POWER",
             "value": 5
         }
+    ],
+    "passives":
+    [
+        {"value": "items/wooden-mask/wooden-mask"}
     ]
 }

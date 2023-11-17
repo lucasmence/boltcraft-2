@@ -7,6 +7,7 @@
     "level": 3,
     "buy-value": 1200,
     "sell-value": 600,
+    "ability": "items/draconomicon/cone-of-fire",
     "attributes":
     [
         {

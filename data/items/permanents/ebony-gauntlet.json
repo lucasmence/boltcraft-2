@@ -14,5 +14,9 @@
             "name": "PHYSICAL-POWER",
             "value": 8
         }
+    ],
+    "passives":
+    [
+        {"value": "items/ebony-gauntlet/ebony-gauntlet"}
     ]
 }

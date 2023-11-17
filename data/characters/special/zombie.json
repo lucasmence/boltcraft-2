@@ -1,0 +1,34 @@
+{
+    "caption": "ZOMBIE-CAPTION",
+    "name": "zombie",
+    "intelligence": "zombie",
+    "icon": "",
+    "health": 80,
+    "health-regeneration": 4.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 230,
+    "texture": "unit/zombie",
+    "abilities":
+    [
+        {"value": "units/enemies/zombie/tackle"}
+    ],
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

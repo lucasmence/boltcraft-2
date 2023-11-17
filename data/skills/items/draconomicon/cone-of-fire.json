@@ -1,0 +1,62 @@
+{
+    "type": "cone-damage",
+    "name": "cone-of-cold",
+    "caption": "CONE-OF-COLD-CAPTION",
+    "description": "CONE-OF-COLD-DESCRIPTION",
+    "icon": "icon/skill/cone-of-cold",
+    "energy-cost": 30,
+    "missiles": 6,
+    "angle": 12,
+    "depth": 600,
+    "cooldown": 40.00,
+    "cast-time": 0.00,
+    "stop-movement": true,
+    "damage-once": true,
+    "cast-point": true,
+    "sound-name": "special-effects/flamestream",
+    "animation": "spell",    
+    "buff": 
+    [
+        {"value": "items/draconomicon/knockback"},
+        {"value": "items/draconomicon/burning"}
+    ],
+    "abilities": 
+    [
+        {"value": "items/draconomicon/flamestream-smoke"},
+        {"value": "items/draconomicon/flamestream-cone"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 150}, {"blue": 0}, {"alpha": 0}],
+        "particles-count": 4,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "ability-recast-loop": 0.04,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 200,
+        "speed": 1200,
+        "scale": 1.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": false,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 1.20,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

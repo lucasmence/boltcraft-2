@@ -1,0 +1,23 @@
+{
+    "type": "ability-cast",
+    "name": "bone-helmet",
+    "caption": "BONE-HELMET-CAPTION",
+    "description": "BONE-HELMET-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 0.00,
+    "buff": [{"value" : "items/bone-helmet/block"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    },
+    "trigger-value":
+    [
+        {"field": "damage-instant", "value": 0.02}
+    ]
+}

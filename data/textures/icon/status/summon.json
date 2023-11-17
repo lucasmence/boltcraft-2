@@ -1,6 +1,5 @@
 {
-    "texturename" : "items/grimoire-of-soul",
-
+    "texturename" : "hud/icons/status/summont",
     "animation" :
     [
         {
@@ -19,7 +18,7 @@
             "side-flip" : false,
             "speed" : 0.0,
             "loop" : false,
-            "name" : "stand"            
+            "name" : "stand"   
         }
-    ]   
+    ]
 }

@@ -1,0 +1,30 @@
+{
+    "type": "summon",
+    "name": "grimoire-of-souls",
+    "caption": "GRIMOIRE-OF-SOULS-CAPTION",
+    "description": "GRIMOIRE-OF-SOULS-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "unit": "characters/special/zombie",
+    "unit-secondary": "",
+    "total": 1,
+    "duration": 60.00,
+    "range": 9999,
+    "distance-spawn": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "give-rewards": false,
+    "copy-attributes": false,
+    "follower": true,
+    "special-effect-texture": "",
+    "scale": 1,
+    "sound-name": "",
+    "animation": "",
+    "attribute-percent": 0.00,
+    "particles": {"red": 0, "green": 100, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "buff":
+    [
+        {"value": "items/grimoire-of-souls/mark-summon"}
+    ]
+}

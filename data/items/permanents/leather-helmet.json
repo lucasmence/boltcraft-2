@@ -8,6 +8,6 @@
     "buy-value": 550,
     "sell-value": 275,
     "health": 20,
-    "sight": 30,
+    "sight-radius": 30,
     "armor-physical": 1
 }
