@@ -4,7 +4,7 @@
     "name": "mana-potion",
     "icon": "icon/item/mana-potion",
     "ability": "items/mana-potion/mana-restore-mana-potion",
-    "texture": "items/lesser-energy-potion",
+    "texture": "items/mana-potion",
     "level": 1,
     "buy-value": 0,
     "sell-value": 0,

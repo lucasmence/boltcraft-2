@@ -4,7 +4,7 @@
     "name": "healing-potion",
     "icon": "icon/item/healing-potion",
     "ability": "items/healing-potion/heal-healing-potion",
-    "texture": "items/lesser-healing-potion",
+    "texture": "items/healing-potion",
     "level": 1,
     "buy-value": 0,
     "sell-value": 0,
