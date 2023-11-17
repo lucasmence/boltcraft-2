@@ -5,7 +5,7 @@
     "description": "STEAMROLLER-DESCRIPTION",
     "icon": "icon/skill/attack",
     "scale": 1.00,
-    "area": 64,
+    "area": 48,
     "range": 0,
     "damage": 1,
     "damage-type": 0,
@@ -20,10 +20,6 @@
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "stand",
-    "buff":
-    [
-        {"value": "units/bosses/skeledragon/knockback-steamroller"}
-    ],
     "attributes":
     [
         {

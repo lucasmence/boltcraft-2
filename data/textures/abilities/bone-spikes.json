@@ -1,0 +1,24 @@
+{
+    "texturename" : "abilities/bone-spikes",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 32,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 32, 
+            "sprite-limit" : 192,
+            "sprite-range" : 64,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.10,
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}

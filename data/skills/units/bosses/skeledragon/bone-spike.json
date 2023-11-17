@@ -1,0 +1,30 @@
+{
+    "type": "aoe-damage",
+    "name": "bone-spike",
+    "caption": "BONE-SPIKE-CAPTION",
+    "description": "BONE-SPIKE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 64,
+    "range": 99999,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "delay": 0.30,
+    "special-effect-texture": "abilities/bone-spikes",
+    "special-effect-texture-delay": "abilities/bone-spikes-cast",
+    "sound-name": "special-effects/ice-2",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/bosses/skeledragon/damage-bone-spike"}
+    ]
+}

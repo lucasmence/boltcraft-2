@@ -29,7 +29,7 @@
     "abilities":
     [
         {"value": "units/bosses/skeledragon/flamestream"},
-        {"value": "units/bosses/skeledragon/fireball"},
+        {"value": "units/bosses/skeledragon/bone-spike-cast"},
         {"value": "units/bosses/skeledragon/summon-skeletons"}              
     ],
     "passives":
@@ -42,7 +42,7 @@
         "abilities":
         [
             {"value": "units/bosses/skeledragon/flamestream"},
-            {"value": "units/bosses/skeledragon/fireball"},
+            {"value": "units/bosses/skeledragon/bone-spike-cast"},
             {"value": "units/bosses/skeledragon/charge"},
             {"value": "units/bosses/skeledragon/summon-skeletons"}   
         ],
