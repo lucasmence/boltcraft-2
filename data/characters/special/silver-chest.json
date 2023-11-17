@@ -1,0 +1,19 @@
+{
+    "caption": "SILVER-CHEST-CAPTION",
+    "name": "silver-chest",
+    "intelligence": "none",
+    "icon": "",
+    "health": 200,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 0,
+    "texture": "unit/silver-chest",
+    "tenacity": 100,
+    "invincible": true,
+    "ethereal": true,
+    "give-rewards": false,
+    "level": 0
+}
