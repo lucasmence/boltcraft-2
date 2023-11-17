@@ -1,0 +1,12 @@
+{
+    "caption": "PROTECTION-POTION-CAPTION",
+    "description": "PROTECTION-POTION-DESCRIPTION",
+    "name": "protection-potion",
+    "icon": "icon/item/protection-potion",
+    "ability": "items/protection-potion/shield-protection-potion",
+    "texture": "items/protection-potion",
+    "level": 2,
+    "buy-value": 500,
+    "sell-value": 250,
+    "consumible": true
+}

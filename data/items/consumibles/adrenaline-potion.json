@@ -1,0 +1,12 @@
+{
+    "caption": "ADRENALINE-POTION-CAPTION",
+    "description": "ADRENALINE-POTION-DESCRIPTION",
+    "name": "adrenaline-potion",
+    "icon": "icon/item/adrenaline-potion",
+    "ability": "items/adrenaline-potion/boost-adrenaline-potion",
+    "texture": "items/adrenaline-potion",
+    "level": 1,
+    "buy-value": 225,
+    "sell-value": 110,
+    "consumible": true
+}

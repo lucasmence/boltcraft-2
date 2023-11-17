@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "mana-restore",
+    "name": "mana-potion",
     "caption": "MANA-POTION-CAPTION",
     "description": "MANA-POTION-DESCRIPTION",
     "caption-status": "MANA-RESTORE-CAPTION",
@@ -12,7 +12,7 @@
     "damage-instant": 0,
     "damage-instant-percentage": false,
     "energy-restore-instant": 80,
-    "energy-restore": 1,
+    "energy-restore": 2,
     "energy-restore-percentage": false,
     "movement-speed": 0,
     "attack-speed": 0,
@@ -32,7 +32,9 @@
     "target-self": true,
     "stackable": true,
     "silent-stack": true,
-    "special-effect-texture": "special-effect/energy-restore",
+    "particles": {"red": 150, "green": 150, "blue": 255, "alpha": 100},
+    "particles-frequency": 0.10,
+    "special-effect-texture": "",
     "sound-name": "special-effects/energy-restore",
     "animation": "body"
 }

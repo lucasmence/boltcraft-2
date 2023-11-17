@@ -1,0 +1,12 @@
+{
+    "caption": "SPEED-POTION-CAPTION",
+    "description": "SPEED-POTION-DESCRIPTION",
+    "name": "speed-potion",
+    "icon": "icon/item/speed-potion",
+    "ability": "items/speed-potion/haste-speed-potion",
+    "texture": "items/speed-potion",
+    "level": 1,
+    "buy-value": 300,
+    "sell-value": 150,
+    "consumible": true
+}
