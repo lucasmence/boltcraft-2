@@ -33,10 +33,7 @@
     "target-self": true,
     "stackable": true,
     "stack-limit": 99,
-    "sound-names": 
-    [
-        {"value": "special-effects/eat-1"}, 
-        {"value": "special-effects/eat-2"}
-    ],
+    "particles": {"red": 150, "green": 150, "blue": 0, "alpha": 125, "count": 8},
+    "sound-name": "special-effects/bubbling",
     "animation": ""
 }
