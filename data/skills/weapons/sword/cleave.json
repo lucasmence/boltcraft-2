@@ -18,7 +18,7 @@
     "cast-time": 0.00,
     "stop-movement": false,
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 200},
-    "sound-name": "",
+    "sound-name": "special-effects/cleave",
     "animation": "attack",
     "animation-weapon": "attack",
     "special-effect-texture": "abilities/cleave",
