@@ -23,7 +23,7 @@
     {
         "length": 16,
         "unit": "characters/bosses/skeledragon-spine",
-        "damage-reduction": 0.05,
+        "damage-reduction": 0.10,
         "distance": 5.0
     },     
     "abilities":
