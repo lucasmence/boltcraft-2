@@ -1,0 +1,12 @@
+{
+    "caption": "APPLE-CAPTION",
+    "description": "APPLE-DESCRIPTION",
+    "name": "apple",
+    "icon": "icon/item/apple",
+    "texture": "items/apple",
+    "ability": "items/foods/apple/apple",
+    "level": 1,
+    "buy-value": 100,
+    "sell-value": 50,
+    "consumible": true
+}

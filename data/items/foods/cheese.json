@@ -1,0 +1,12 @@
+{
+    "caption": "CHEESE-CAPTION",
+    "description": "CHEESE-DESCRIPTION",
+    "name": "cheese",
+    "icon": "icon/item/cheese",
+    "texture": "items/cheese",
+    "ability": "items/foods/cheese/cheese",
+    "level": 1,
+    "buy-value": 100,
+    "sell-value": 50,
+    "consumible": true
+}

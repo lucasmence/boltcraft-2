@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "cheese",
+    "caption": "CHEESE-CAPTION",
+    "description": "CHEESE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 5.00,
+    "cast-time": 2.00,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "",
+    "abilities":
+    [
+        {"value": "items/foods/cheese/food"},
+        {"value": "items/foods/cheese/heal"}
+    ]        
+}

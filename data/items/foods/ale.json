@@ -1,0 +1,12 @@
+{
+    "caption": "ALE-CAPTION",
+    "description": "ALE-DESCRIPTION",
+    "name": "ale",
+    "icon": "icon/item/ale",
+    "texture": "items/ale",
+    "ability": "items/foods/ale/ale",
+    "level": 1,
+    "buy-value": 90,
+    "sell-value": 45,
+    "consumible": true
+}

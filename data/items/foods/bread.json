@@ -1,0 +1,13 @@
+{
+    "caption": "BREAD-CAPTION",
+    "description": "BREAD-DESCRIPTION",
+    "name": "bread",
+    "icon": "icon/item/bread",
+    "texture": "items/bread",
+    "ability": "items/foods/bread/bread",
+    "level": 1,
+    "buy-value": 120,
+    "sell-value": 60,
+    "consumible": true,
+    "stack": 3
+}

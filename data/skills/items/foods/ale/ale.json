@@ -1,0 +1,20 @@
+{
+    "type": "multicast",
+    "name": "ale",
+    "caption": "ALE-CAPTION",
+    "description": "ALE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 5.00,
+    "cast-time": 3.50,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "",
+    "abilities":
+    [
+        {"value": "items/foods/ale/food"},
+        {"value": "items/foods/ale/heal"},
+        {"value": "items/foods/ale/slow"}
+    ]        
+}

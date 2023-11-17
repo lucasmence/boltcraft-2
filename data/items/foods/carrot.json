@@ -1,0 +1,12 @@
+{
+    "caption": "CARROT-CAPTION",
+    "description": "CARROT-DESCRIPTION",
+    "name": "carrot",
+    "icon": "icon/item/carrot",
+    "texture": "items/carrot",
+    "ability": "items/foods/carrot/carrot",
+    "level": 1,
+    "buy-value": 80,
+    "sell-value": 40,
+    "consumible": true
+}
