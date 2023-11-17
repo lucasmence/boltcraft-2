@@ -1,0 +1,15 @@
+{
+    "caption": "SPEAR-CAPTION",
+    "description": "SPEAR-DESCRIPTION",
+    "name": "spear",
+    "icon": "icon/item/spear",
+    "texture": "weapons/spear",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "adrenaline-cost": 32,
+    "ability": "weapons/spear/spear-rain",
+    "ability-weapon": "weapons/spear/spear",
+    "weapon-sfx-angle": true,
+    "weapon-sfx": "weapons/spear"
+}

@@ -1,0 +1,15 @@
+{
+    "caption": "SLINGSHOT-CAPTION",
+    "description": "SLINGSHOT-DESCRIPTION",
+    "name": "slingshot",
+    "icon": "icon/item/slingshot",
+    "texture": "weapons/slingshot",
+    "level": 1,
+    "buy-value": 300,
+    "sell-value": 150,
+    "adrenaline-cost": 10,
+    "ability": "weapons/slingshot/mangonel",
+    "ability-weapon": "weapons/slingshot/slingshot",
+    "weapon-sfx-angle": true,
+    "weapon-sfx": "weapons/slingshot"
+}
