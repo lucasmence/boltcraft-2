@@ -1,0 +1,12 @@
+{
+    "caption": "SCROLL-OF-FIREBALL-CAPTION",
+    "description": "SCROLL-OF-FIREBALL-DESCRIPTION",
+    "name": "scroll-of-fireball",
+    "icon": "icon/item/scroll",
+    "texture": "items/scroll",
+    "ability": "items/spellsbooks/scroll-of-fireball/fireball",
+    "level": 3,
+    "buy-value": 500,
+    "sell-value": 250,
+    "consumible": true
+}

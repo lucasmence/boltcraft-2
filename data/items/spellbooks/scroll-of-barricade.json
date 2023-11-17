@@ -1,0 +1,12 @@
+{
+    "caption": "SCROLL-OF-BARRICADE-CAPTION",
+    "description": "SCROLL-OF-BARRICADE-DESCRIPTION",
+    "name": "scroll-of-barricade",
+    "icon": "icon/item/scroll",
+    "texture": "items/scroll",
+    "ability": "items/spellsbooks/scroll-of-barricade/barricade",
+    "level": 2,
+    "buy-value": 250,
+    "sell-value": 125,
+    "consumible": true
+}

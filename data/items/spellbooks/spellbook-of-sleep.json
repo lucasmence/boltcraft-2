@@ -1,0 +1,11 @@
+{
+    "caption": "SPELLBOOK-OF-SLEEP-CAPTION",
+    "description": "SPELLBOOK-OF-SLEEP-DESCRIPTION",
+    "name": "spellbook-of-sleep",
+    "icon": "icon/item/spellbook",
+    "texture": "items/spellbook",
+    "level": 1,
+    "buy-value": 650,
+    "sell-value": 325,
+    "ability": "items/spellbooks/sleep/sleep"
+}

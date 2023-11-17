@@ -1,0 +1,12 @@
+{
+    "caption": "SCROLL-OF-WATER-GUN-CAPTION",
+    "description": "SCROLL-OF-WATER-GUN-DESCRIPTION",
+    "name": "scroll-of-water-gun",
+    "icon": "icon/item/scroll",
+    "texture": "items/scroll",
+    "ability": "items/spellsbooks/scroll-of-water-gun/water-gun",
+    "level": 1,
+    "buy-value": 125,
+    "sell-value": 60,
+    "consumible": true
+}

@@ -1,0 +1,12 @@
+{
+    "caption": "SCROLL-OF-RIPTIDE-CAPTION",
+    "description": "SCROLL-OF-RIPTIDE-DESCRIPTION",
+    "name": "scroll-of-riptide",
+    "icon": "icon/item/scroll",
+    "texture": "items/scroll",
+    "ability": "items/spellsbooks/scroll-of-riptide/riptide",
+    "level": 1,
+    "buy-value": 140,
+    "sell-value": 70,
+    "consumible": true
+}
