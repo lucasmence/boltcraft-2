@@ -9,7 +9,7 @@
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 230,
+    "movement-speed": 280,
     "texture": "unit/zombie",
     "abilities":
     [
@@ -20,11 +20,11 @@
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 100
+            "base": 75
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 100
+            "base": 75
         },
         {
             "name": "CHARGED-POWER",
