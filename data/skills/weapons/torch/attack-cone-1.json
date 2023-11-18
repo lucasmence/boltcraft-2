@@ -1,0 +1,44 @@
+{
+    "type": "weapon",
+    "name": "torch-cone-attack",
+    "caption": "TORCH-CAPTION",
+    "description": "TORCH-DESCRIPTION",
+    "icon": "icon/skill/torch",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.05,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/torch-swing",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "duration": 0.20,
+    "buff": 
+    [
+        {"value": "weapons/torch/combo"},
+        {"value": "weapons/torch/knockback"}, 
+        {"value": "weapons/torch/burning"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/torch/charge"},
+        {"value": "weapons/torch/attack-smoke"}
+    ],
+    "particles": {"red": 255, "green": 150, "blue": 0, "alpha": 150, "count": 6, "duration": 0.4, "size": 25.0},
+    "damage": 1,
+    "damage-type": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.22}
+            ]
+        }
+    ]
+}
