@@ -1,0 +1,41 @@
+{
+    "type": "weapon",
+    "name": "dagger-piercing",
+    "caption": "DAGGER-PIERCING-CAPTION",
+    "description": "DAGGER-PIERCING-DESCRIPTION",
+    "icon": "icon/skill/dagger",
+    "energy-cost": 0,
+    "cooldown": 0.15,
+    "cast-time": 0.05,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack-2",
+    "duration": 0.15,
+    "buff": 
+    [
+        {"value": "weapons/dagger/knockback"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/dagger/charge"}
+    ],
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.18}
+            ]
+        }
+    ]
+}
