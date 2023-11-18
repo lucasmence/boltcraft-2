@@ -1,0 +1,28 @@
+{
+    "type": "summon",
+    "name": "raise-dead-minion",
+    "caption": "RAISE-DEAD-CAPTION",
+    "description": "RAISE-DEAD-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "unit": "characters/special/skeleton",
+    "duration": 0.00,
+    "range": 99999,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "scale": 1,
+    "particles": {"red": 150, "green": 0, "blue": 150, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "sound-name": "special-effects/fire-impact",
+    "animation": "",
+    "follower": true,
+    "dies-with-summoner": false,
+    "give-rewards": false,
+    "attribute-percent": 0.00,
+    "buff":
+    [
+        {"value": "items/spellbooks/scroll-of-raise-dead/mark-summon"}
+    ]
+}

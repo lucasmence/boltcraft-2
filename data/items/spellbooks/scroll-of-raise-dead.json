@@ -4,7 +4,7 @@
     "name": "scroll-of-raise-dead",
     "icon": "icon/item/scroll",
     "texture": "items/scroll",
-    "ability": "items/spellsbooks/scroll-of-raise-dead/raise-dead",
+    "ability": "items/spellbooks/scroll-of-raise-dead/raise-dead",
     "level": 2,
     "buy-value": 300,
     "sell-value": 150,

@@ -7,5 +7,5 @@
     "level": 1,
     "buy-value": 650,
     "sell-value": 325,
-    "ability": "items/spellbooks/sleep/sleep"
+    "ability": "items/spellbooks/spellbook-of-sleep/sleep-cast"
 }

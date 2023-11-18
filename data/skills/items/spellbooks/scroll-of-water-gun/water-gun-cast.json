@@ -1,0 +1,52 @@
+{
+    "type": "linear",
+    "name": "water-gun",
+    "caption": "WATER-GUN-CAPTION",
+    "description": "WATER-GUN-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "items/spellbooks/scroll-of-water-gun/knockback"}
+    ],
+    "abilities": 
+    [
+        {"value": "items/spellbooks/scroll-of-water-gun/water-gun-blast"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "kill-energy-restore": 0,
+        "range": 100,
+        "speed": 1000,
+        "scale": 1.00,
+        "single-target": false,
+        "death-effect": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "cast-ability-end": true,
+        "texture": "missile/water",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.02,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

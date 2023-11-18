@@ -4,7 +4,7 @@
     "name": "scroll-of-water-gun",
     "icon": "icon/item/scroll",
     "texture": "items/scroll",
-    "ability": "items/spellsbooks/scroll-of-water-gun/water-gun",
+    "ability": "items/spellbooks/scroll-of-water-gun/water-gun",
     "level": 1,
     "buy-value": 125,
     "sell-value": 60,
