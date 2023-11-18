@@ -3,7 +3,7 @@
     "description": "SWORD-DESCRIPTION",
     "name": "sword",
     "icon": "icon/item/sword",
-    "texture": "weapons/sword",
+    "texture": "items/sword",
     "level": 1,
     "buy-value": 400,
     "sell-value": 200,

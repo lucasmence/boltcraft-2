@@ -3,7 +3,7 @@
     "description": "WAND-DESCRIPTION",
     "name": "wand",
     "icon": "icon/item/wand",
-    "texture": "weapons/wand",
+    "texture": "items/wand",
     "level": 1,
     "buy-value": 400,
     "sell-value": 200,

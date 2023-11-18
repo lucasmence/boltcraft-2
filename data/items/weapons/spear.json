@@ -3,7 +3,7 @@
     "description": "SPEAR-DESCRIPTION",
     "name": "spear",
     "icon": "icon/item/spear",
-    "texture": "weapons/spear",
+    "texture": "items/spear",
     "level": 1,
     "buy-value": 500,
     "sell-value": 250,

@@ -3,7 +3,7 @@
     "description": "BOW-DESCRIPTION",
     "name": "bow",
     "icon": "icon/item/bow",
-    "texture": "weapons/bow",
+    "texture": "items/bow",
     "level": 1,
     "buy-value": 400,
     "sell-value": 200,

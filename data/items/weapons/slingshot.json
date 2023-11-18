@@ -3,7 +3,7 @@
     "description": "SLINGSHOT-DESCRIPTION",
     "name": "slingshot",
     "icon": "icon/item/slingshot",
-    "texture": "weapons/slingshot",
+    "texture": "items/slingshot",
     "level": 1,
     "buy-value": 300,
     "sell-value": 150,

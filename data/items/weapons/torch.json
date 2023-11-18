@@ -3,7 +3,7 @@
     "description": "TORCH-DESCRIPTION",
     "name": "torch",
     "icon": "icon/item/torch",
-    "texture": "weapons/torch",
+    "texture": "items/torch",
     "level": 1,
     "buy-value": 400,
     "sell-value": 200,
@@ -11,5 +11,6 @@
     "ability": "weapons/torch/flamethrower",
     "ability-weapon": "weapons/torch/torch",
     "weapon-sfx-angle": true,
-    "weapon-sfx": "weapons/torch"
+    "weapon-sfx": "weapons/torch",
+    "sight-radius": 100
 }
