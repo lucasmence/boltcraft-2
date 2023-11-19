@@ -1,0 +1,21 @@
+{
+    "type": "adaptive-cast",
+    "name": "spear",
+    "caption": "SPEAR-CAPTION",
+    "description": "SPEAR-DESCRIPTION",
+    "icon": "icon/skill/spear",
+    "energy-cost": 0,
+    "cooldown": 1.00,
+    "cast-time": 0.00,
+    "range": 64,
+    "radius": 64,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "abilities":
+    [
+        {"value": "weapons/spear/spear-piercing"},
+        {"value": "weapons/spear/spear-missile"}
+    ]        
+}

@@ -1,0 +1,50 @@
+{
+    "type": "linear",
+    "name": "spear-rain-missile",
+    "caption": "SPEAR-MISSILE-CAPTION",
+    "description": "SPEAR-MISSILE-DESCRIPTION",
+    "icon": "icon/skill/spear",  
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "weapons/spear/knockback-spear-rain"},
+        {"value": "weapons/spear/stun"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 300,
+        "speed": 1000,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "death-effect": true,
+        "texture": "missile/spear",        
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.06,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00
+            }
+        ]
+    }
+}
