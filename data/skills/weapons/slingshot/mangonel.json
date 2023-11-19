@@ -1,0 +1,16 @@
+{
+    "type": "simulcast",
+    "name": "mangonel",
+    "caption": "MANGONEL-CAPTION",
+    "description": "MANGONEL-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 20.00,
+    "cast-time": 0.00,
+    "times": 4,
+    "range-angle": 10,
+    "stop-movement": false,
+    "animation": "attack",
+    "sound-name": "special-effects/impulse",
+    "abilities": [{"value": "weapons/slingshot/mangonel-missile"}]
+}

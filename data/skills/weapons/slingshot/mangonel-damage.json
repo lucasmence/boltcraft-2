@@ -1,0 +1,44 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "managonel-damage",
+    "caption": "MANGONEL-CAPTION",
+    "description": "MANGONEL-DESCRIPTION",
+    "icon": "icon/status/mark",
+    "caption-status": "DAMAGE-CAPTION",
+    "description-status": "DAMAGE-DESCRIPTION",
+    "duration": 1.00,
+    "damage-instant": 1,
+    "damage-type": 0,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": true,
+    "target-enemy": true,
+    "target-self": true,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "position": "ground",
+    "particles": {"red": 150, "green": 150, "blue": 150, "alpha": 200},
+    "particles-frequency": 1.00,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage-instant", "coefficient": 0.40}
+            ]
+        }
+    ]
+}

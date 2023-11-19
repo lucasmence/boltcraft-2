@@ -1,0 +1,60 @@
+{
+    "type": "linear",
+    "name": "slingshot",
+    "caption": "SLINGSHOT-CAPTION",
+    "description": "SLINGSHOT-DESCRIPTION",
+    "icon": "icon/skill/slingshot",
+    "energy-cost": 0,
+    "cooldown": 0.75,
+    "cast-time": 0.15,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "special-effects/banish",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff": 
+    [
+        {"value": "weapons/slingshot/knockback"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 200}, {"blue": 200}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "bounce": true,
+        "bounce-reduction-percent": 50,
+        "bounce-reduction-max": 50,
+        "bounce-targets": 1,
+        "bounce-range": 150,
+        "range": 350,
+        "speed": 1000,
+        "scale": 1,
+        "single-target": false,
+        "wave": false,
+        "center": true,
+        "motion-trail": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": false,
+        "bounce-wall-limit": 0,
+        "texture": "missile/rock",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.15,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
