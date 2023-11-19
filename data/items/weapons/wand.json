@@ -11,5 +11,6 @@
     "ability": "weapons/wand/pulse",
     "ability-weapon": "weapons/wand/wand",
     "weapon-sfx-angle": true,
+    "weapon-sfx-flip": {"x": true, "y": true},
     "weapon-sfx": "weapons/wand"
 }

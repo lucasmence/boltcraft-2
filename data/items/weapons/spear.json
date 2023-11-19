@@ -11,5 +11,6 @@
     "ability": "weapons/spear/spear-rain",
     "ability-weapon": "weapons/spear/spear",
     "weapon-sfx-angle": true,
+    "weapon-sfx-flip": {"x": false, "y": true},
     "weapon-sfx": "weapons/spear"
 }
