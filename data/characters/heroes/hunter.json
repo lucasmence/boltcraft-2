@@ -40,6 +40,8 @@
     ],
     "items-starter":
     [
-        {"value": "weapons/bow"}
+        {"value": "weapons/bow"},
+        {"value": "consumibles/speed-potion"},
+        {"value": "foods/cheese"}
     ]
 }

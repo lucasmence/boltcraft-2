@@ -42,6 +42,8 @@
     ],
     "items-starter":
     [
-        {"value": "weapons/sword"}
+        {"value": "weapons/sword"},
+        {"value": "consumibles/healing-potion"},
+        {"value": "foods/apple"}
     ]
 }

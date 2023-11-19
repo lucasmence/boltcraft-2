@@ -41,6 +41,8 @@
     ],
     "items-starter":
     [
-        {"value": "weapons/wand"}
+        {"value": "weapons/wand"},
+        {"value": "consumibles/mana-potion"},
+        {"value": "foods/bread"}
     ]
 }
