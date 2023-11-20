@@ -17,6 +17,18 @@
     [
         {"value": "special/silver-chest"}
     ],
+    "min-items-spawn": 2,
+    "max-items-spawn": 4,
+    "list-items-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "consumibles/health-potion"},
+        {"value": "consumibles/mana-potion"},
+        {"value": "power-ups/gold-coin-level-1"},
+        {"value": "spellbooks/scrol-of-water-gun"}
+    ],
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
