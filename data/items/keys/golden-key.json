@@ -6,6 +6,5 @@
     "texture": "items/golden-key",
     "level": 2,
     "buy-value": 800,
-    "sell-value": 400,
-    "ability": "items/keys/golden-key"
+    "sell-value": 400
 }

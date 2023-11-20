@@ -18,7 +18,7 @@
             "animated" : true,
             "reverse-mode" : false,
             "loop" : true,
-            "side-flip" : true,
+            "side-flip" : false,
             "speed" : 0.20,
             "name" : "stand"
         },

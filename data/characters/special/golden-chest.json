@@ -15,5 +15,9 @@
     "invincible": true,
     "ethereal": true,
     "give-rewards": false,
-    "level": 0
+    "level": 0,
+    "passives":
+    [
+        {"value": "items/keys/golden-key"}
+    ]
 }
