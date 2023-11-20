@@ -5,11 +5,70 @@
     ],
     "item-drop":
     [
-
+        {
+            "name": "silver-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"},
+                {"value": "consumibles/protection-potion"},
+                {"value": "consumibles/adrenaline-potion"},
+                {"value": "consumibles/speed-potion"},
+                {"value": "power-ups/gold-coin-level-2"},
+                {"value": "power-ups/gold-coin-level-3"},
+                {"value": "spellbooks/scroll-of-fireball"},
+                {"value": "spellbooks/scroll-of-raise-dead"},
+                {"value": "spellbooks/scroll-of-barricade"},
+                {"value": "spellbooks/scroll-of-entangling-roots"},
+                {"value": "permanents/bone-helmet"},
+                {"value": "permanents/moonstone"},
+                {"value": "permanents/silver-necklace"},
+                {"value": "permanents/silver-ring"},
+                {"value": "permanents/silver-talisman"},
+                {"value": "permanents/wooden-mask"}
+            ]
+        }
     ],
     "item-drop-list":
     [
-        
+        {
+            "chance": 5, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "foods/bread"},
+                {"value": "foods/carrot"},
+                {"value": "foods/cheese"},
+                {"value": "permanents/leather-helmet"},
+                {"value": "permanents/leather-boots"},
+                {"value": "permanents/leather-bracelet"},
+                {"value": "permanents/leather-cape"},
+                {"value": "permanents/leather-chestplate"},
+                {"value": "permanents/leather-hood"},
+                {"value": "power-ups/gold-coin-level-1"}
+            ]
+        }    
+    ],
+    "min-items-spawn": 2,
+    "max-items-spawn": 4,
+    "list-items-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"},
+        {"value": "foods/cheese"},
+        {"value": "consumibles/healing-potion"},
+        {"value": "consumibles/mana-potion"},
+        {"value": "power-ups/gold-coin-level-1"},
+        {"value": "spellbooks/scroll-of-water-gun"},
+        {"value": "spellbooks/scroll-of-barricade"}
     ],
     "min-chests-spawn": 0,
     "max-chests-spawn": 1,
