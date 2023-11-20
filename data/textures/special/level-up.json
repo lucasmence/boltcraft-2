@@ -1,5 +1,5 @@
 {
-    "texturename" : "abilities/level-up",
+    "texturename" : "status/level-up",
     "animation" :
     [
         {
@@ -9,16 +9,14 @@
             "divided-y" : 0,
             "sprite-direction-left" : 0,
             "sprite-direction-top" : 0,
-            "sprite-direction-width" : 50,
-            "sprite-direction-height" : 50, 
-            "sprite-limit" : 300,
-            "sprite-range" : 50,
-            "center-position-x" : 25,
-            "center-position-y" : 25,
+            "sprite-direction-width" : 128,
+            "sprite-direction-height" : 128, 
+            "sprite-limit" : 1792,
+            "sprite-range" : 128,
             "animated" : true,
             "reverse-mode" : false,
             "side-flip" : false,
-            "speed" : 0.15,
+            "speed" : 0.05,
             "loop" : true,
             "name" : "stand"   
         }
