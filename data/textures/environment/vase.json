@@ -109,7 +109,8 @@
             "side-flip" : false,
             "speed" : 2.00,
             "loop" : false,
-            "name" : "death"
+            "name" : "death", 
+            "sound" : "special-effects/clay-break"
         }
     ]
     

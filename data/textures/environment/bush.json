@@ -54,7 +54,8 @@
             "side-flip" : false,
             "speed" : 2.0,
             "loop" : false,
-            "name" : "death"
+            "name" : "death", 
+            "sound" : "special-effects/grass"
         }
     ]
     
