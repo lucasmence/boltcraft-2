@@ -7,11 +7,9 @@
     "level": 1,
     "buy-value": 0,
     "sell-value": 0,
-    
-    
     "type": "power-up",
     "power-ups": 
     [
-        {"type": "gold", "value": 100}
+        {"type": "gold", "value": 200}
     ]
 }
