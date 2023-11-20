@@ -9,7 +9,7 @@
     "cast-time": 0.00,
     "stop-movement": false,
     "sfx-casting" : "",
-    "sound-name": "special-effects/fire-5",
+    "sound-name": "special-effects/flame-burst",
     "animation": "attack",
     "buff": 
     [

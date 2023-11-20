@@ -13,7 +13,7 @@
     "cast-time": 0.00,
     "stop-movement": false,
     "damage-once": true,
-    "sound-name": "special-effects/fire-4",
+    "sound-name": "special-effects/starfall",
     "animation": "",
     "animation-weapon": "",
     "buff": 
