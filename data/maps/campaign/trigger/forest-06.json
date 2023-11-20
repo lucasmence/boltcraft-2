@@ -11,6 +11,12 @@
     [
         
     ],
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 2,
+    "list-chests-spawn":
+    [
+        {"value": "special/silver-chest"}
+    ],
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
