@@ -1,11 +1,11 @@
 {
     "type": "aoe-damage",
-    "name": "smoke",
+    "name": "attack-smoke",
     "caption": "SMOKE-CAPTION",
     "description": "SMOKE-DESCRIPTION",
     "icon": "icon/skill/attack",
     "scale": 1.00,
-    "area": 64,
+    "area": 32,
     "range": 99999,
     "damage": 1,
     "lifesteal": 0,
@@ -15,8 +15,8 @@
     "cooldown": 0,
     "cooldown-reduction": 0,
     "cast-time": 0.00,
-    "delay": 0.15,
-    "duration": 6.00,
+    "delay": 0.05,
+    "duration": 1.00,
     "interval-damage": 0.50,
     "stop-movement": false, 
     "continuous": true,
@@ -30,23 +30,9 @@
     "special-effect-continuous-texture": "abilities/mark",
     "special-effect-continuous-loop": 0.05,
     "special-effect-continuous-random": true,
-    "special-effect-continuous-distance": 1.0,
-    "particles-continuous": {"red": 150, "green": 150, "blue": 150, "alpha": 75, "duration": 0.40, "count": 10, "size": 30},
+    "special-effect-continuous-distance": 10.0,
+    "particles-continuous": {"red": 150, "green": 150, "blue": 150, "alpha": 100, "duration": 0.40, "count": 4, "size": 40},
     "sound-name": "",
     "sound-name-delay": "",
-    "animation": "",  
-    "buff":
-    [
-        {"value": "weapons/torch/burning"}
-    ],
-    "attributes":
-    [
-        {
-            "name": "MAGICAL-POWER",
-            "fields":
-            [
-                {"key": "damage", "coefficient": 0.10}
-            ]
-        }
-    ]
+    "animation": ""
 }
