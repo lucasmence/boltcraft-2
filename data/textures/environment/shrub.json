@@ -1,6 +1,7 @@
 {
     "texturename" : "environments/shrub",
     "texture-original-chance": 20,
+    "camouflage": true,
     "animation" :
     [
         {
@@ -92,6 +93,25 @@
             "speed" : 0.20,
             "loop" : true,
             "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 0,
+            "sprite-direction-height" : 0, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 2.0,
+            "loop" : false,
+            "name" : "death",
+            "sound" : "special-effects/grass"
         }
     ]
     
