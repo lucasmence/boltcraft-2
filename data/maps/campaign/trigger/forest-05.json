@@ -57,7 +57,8 @@
                 {"value": "permanents/leather-cape"},
                 {"value": "permanents/leather-chestplate"},
                 {"value": "permanents/leather-hood"},
-                {"value": "power-ups/gold-coin-level-1"}
+                {"value": "power-ups/gold-coin-level-1"},
+                {"value": "keys/silver-key"}
             ]
         }           
     ],

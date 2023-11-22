@@ -42,7 +42,8 @@
                 {"value": "permanents/leather-bracelet"},
                 {"value": "permanents/leather-cape"},
                 {"value": "permanents/leather-chestplate"},
-                {"value": "permanents/leather-hood"}
+                {"value": "permanents/leather-hood"},
+                {"value": "keys/silver-key"}
             ]
         }    
     ],
