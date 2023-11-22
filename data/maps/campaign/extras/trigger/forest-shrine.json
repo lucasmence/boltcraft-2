@@ -1,0 +1,49 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "golden-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "permanents/grimoire-of-souls"},
+                {"value": "permanents/ebony-gauntlet"},
+                {"value": "permanents/draconomicon"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 100, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "keys/golden-key"}
+            ]
+        }    
+    ],
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 0,
+    "list-chests-spawn":
+    [
+    ],
+    "procedural": false,
+    "procedural-list": "campaign/forest",
+    "procedural-exit-door": "environment/portal",
+    "procedural-room-size": 0,
+    "prop-wall": "prop/forest-stone-wall",
+    "prop-wall-vertical": "prop/forest-stone-wall-vertical",
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 1,
+    "unit-spawn":
+    [
+        {"value": "enemies/skeleton-guardian"}     
+    ]
+
+}

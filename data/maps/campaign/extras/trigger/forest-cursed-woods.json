@@ -1,0 +1,121 @@
+{
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then":
+            [  
+                {"action" : "change-mass-environment", "strings": [{"value" : "environment/torch-1"}, {"value" : "environment/torch-2"}]},
+                {"action" : "apply-map-fog", "integers": [{"value": 350}]},
+                {"action" : "trigger-reset"}  
+            ]
+        }
+    ],
+    "item-drop":
+    [
+        {
+            "name": "silver-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"},
+                {"value": "consumibles/protection-potion"},
+                {"value": "consumibles/adrenaline-potion"},
+                {"value": "consumibles/speed-potion"},
+                {"value": "power-ups/gold-coin-level-2"},
+                {"value": "power-ups/gold-coin-level-3"},
+                {"value": "spellbooks/scroll-of-fireball"},
+                {"value": "spellbooks/scroll-of-raise-dead"},
+                {"value": "spellbooks/scroll-of-barricade"},
+                {"value": "spellbooks/scroll-of-entangling-roots"},
+                {"value": "permanents/bone-helmet"},
+                {"value": "permanents/moonstone"},
+                {"value": "permanents/silver-necklace"},
+                {"value": "permanents/silver-ring"},
+                {"value": "permanents/silver-talisman"},
+                {"value": "permanents/wooden-mask"},
+                {"value": "weapons/bow"},
+                {"value": "weapons/dagger"},
+                {"value": "weapons/slingshot"},
+                {"value": "weapons/spear"},
+                {"value": "weapons/sword"},
+                {"value": "weapons/torch"},
+                {"value": "weapons/wand"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 10, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "foods/bread"},
+                {"value": "foods/carrot"},
+                {"value": "foods/cheese"},
+                {"value": "permanents/leather-helmet"},
+                {"value": "permanents/leather-boots"},
+                {"value": "permanents/leather-bracelet"},
+                {"value": "permanents/leather-cape"},
+                {"value": "permanents/leather-chestplate"},
+                {"value": "permanents/leather-hood"},
+                {"value": "power-ups/gold-coin-level-1"},
+                {"value": "keys/silver-key"}
+            ]
+        }           
+    ],
+    "min-items-spawn": 5,
+    "max-items-spawn": 7,
+    "list-items-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"},
+        {"value": "foods/cheese"},
+        {"value": "consumibles/healing-potion"},
+        {"value": "consumibles/mana-potion"},
+        {"value": "power-ups/gold-coin-level-1"}
+    ],
+    "min-chests-spawn": 1,
+    "max-chests-spawn": 3,
+    "list-chests-spawn":
+    [
+        {"value": "special/silver-chest"}
+    ],
+    "procedural": true,
+    "procedural-list": "campaign/forest",
+    "procedural-exit-door": "environment/portal",
+    "procedural-room-size": 7,
+    "prop-wall": "prop/forest-stone-wall",
+    "prop-wall-vertical": "prop/forest-stone-wall-vertical",
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 18,
+    "unit-spawn":
+    [
+        {"value": "enemies/spectral-zombie"},
+        {"value": "enemies/spectral-skeleton"}       
+    ],
+    "merchant-spawn-chance": 0.25,
+    "merchant-spawn":
+    [
+        {"value": "store-forest-01"} 
+    ],
+    "exit": "",
+    "special-exits-chance": 0.00
+
+}
