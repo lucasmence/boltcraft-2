@@ -13,6 +13,7 @@
     "wanderer": "wanderer",
     "texture": "unit/spectral-skeleton",
     "motion-trail": true,
+    "silent": true,
     "abilities":
     [
         {"value": "units/enemies/skeleton/arrow-shot"}

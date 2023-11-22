@@ -13,6 +13,7 @@
     "wanderer": "wanderer-free",
     "texture": "unit/spectral-zombie",
     "motion-trail": true,
+    "silent": true,
     "abilities":
     [
         {"value": "units/enemies/zombie/tackle"}
