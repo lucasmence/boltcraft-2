@@ -3,6 +3,22 @@
     "prop-generation": "prop/tree-stump",
     "texture-original-chance": 20,
     "shadow": true,
+    "hit-particle-texture": "particles/leaf-particles",
+    "hit-particle-count": 6,
+    "hit-particle-radius": 64.0, 
+    "hit-texture-origin": {"x" : -1, "y": 0},
+    "hit-texture-position": {"x": 0, "y": -20},
+    "hit-particle-sound": "special-effects/grass",
+    "hit-vibration-duration": 0.20,
+    "hit-vibration-speed": 4.00,
+    "hit-vibration-movement-speed": 64.00,
+    "hit-vibration-distance": 128.00,
+    "hit-cooldown": 1.50,
+    "hit-variants-exception": 
+    [
+        {"value": 5},
+        {"value": 6}
+    ],
     "animation" :
     [
         {
