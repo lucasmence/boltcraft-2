@@ -1,5 +1,5 @@
 {
-    "texturename" : "units/golden-chest",
+    "texturename" : "units/chest",
 
     "motion-trail-frequency": 0.02,
     "animation" :
@@ -10,7 +10,7 @@
             "divided-x" : 0,
             "divided-y" : 0,
             "sprite-direction-left" : 0,
-            "sprite-direction-top" : 0,
+            "sprite-direction-top" : 64,
             "sprite-direction-width" : 64,
             "sprite-direction-height" : 64, 
             "sprite-limit" : 192,
@@ -28,7 +28,7 @@
             "divided-x" : 0,
             "divided-y" : 0,
             "sprite-direction-left" : 0,
-            "sprite-direction-top" : 0,
+            "sprite-direction-top" : 64,
             "sprite-direction-width" : 64,
             "sprite-direction-height" : 64, 
             "sprite-limit" : 0,
