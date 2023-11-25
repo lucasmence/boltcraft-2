@@ -1,5 +1,5 @@
 {
-    "texturename" : "props/fence-horizontal",
+    "texturename" : "environments/fence-horizontal-complete",
     "animation" :
     [
         {
@@ -9,7 +9,7 @@
             "divided-y" : 0,
             "sprite-direction-left" : 0,
             "sprite-direction-top" : 0,
-            "sprite-direction-width" : 52,
+            "sprite-direction-width" : 64,
             "sprite-direction-height" : 32, 
             "sprite-limit" : 0,
             "sprite-range" : 0,
