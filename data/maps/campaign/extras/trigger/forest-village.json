@@ -1,0 +1,64 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "silver-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"},
+                {"value": "consumibles/protection-potion"},
+                {"value": "consumibles/adrenaline-potion"},
+                {"value": "consumibles/speed-potion"},
+                {"value": "power-ups/gold-coin-level-2"},
+                {"value": "power-ups/gold-coin-level-3"},
+                {"value": "spellbooks/scroll-of-fireball"},
+                {"value": "spellbooks/scroll-of-raise-dead"},
+                {"value": "spellbooks/scroll-of-barricade"},
+                {"value": "spellbooks/scroll-of-entangling-roots"},
+                {"value": "permanents/bone-helmet"},
+                {"value": "permanents/moonstone"},
+                {"value": "permanents/silver-necklace"},
+                {"value": "permanents/silver-ring"},
+                {"value": "permanents/silver-talisman"},
+                {"value": "permanents/wooden-mask"},
+                {"value": "weapons/bow"},
+                {"value": "weapons/dagger"},
+                {"value": "weapons/slingshot"},
+                {"value": "weapons/spear"},
+                {"value": "weapons/sword"},
+                {"value": "weapons/torch"},
+                {"value": "weapons/wand"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        
+    ],
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 2,
+    "list-chests-spawn":
+    [
+        {"value": "special/silver-chest"}
+    ],
+    "min-items-spawn": 8,
+    "max-items-spawn": 12,
+    "list-items-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"},
+        {"value": "foods/cheese"},
+        {"value": "keys/silver-key"},
+        {"value": "power-ups/gold-coin-level-1"}
+    ]
+
+}
