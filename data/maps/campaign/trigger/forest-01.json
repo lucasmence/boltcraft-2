@@ -87,7 +87,8 @@
     "special-exits-chance": 0.10,
     "special-exits":
     [
-        {"value": "campaign/extras/forest-merchant"}  
+        {"value": "campaign/extras/forest-village"},
+        {"value": "campaign/extras/forest-merchant"}      
     ]
 
 }

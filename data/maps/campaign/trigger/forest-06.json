@@ -106,10 +106,14 @@
         {"value": "store-forest-01"} 
     ],
     "exit": "campaign/forest-07",
-    "special-exits-chance": 0.20,
+    "special-exits-chance": 0.35,
     "special-exits":
     [
-        {"value": "campaign/extras/forest-merchant"}  
+        {"value": "campaign/extras/forest-merchant"},
+        {"value": "campaign/extras/forest-village"},
+        {"value": "campaign/extras/forest-shrine"},
+        {"value": "campaign/extras/forest-oasis"},
+        {"value": "campaign/extras/forest-cursed-woods"}     
     ]
 
 }
