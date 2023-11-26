@@ -3,7 +3,7 @@
     "name": "skeledragon",
     "intelligence": "skeledragon",
     "icon": "",
-    "health": 900,
+    "health": 1000,
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 5.00,
@@ -23,7 +23,7 @@
     {
         "length": 16,
         "unit": "characters/bosses/skeledragon-spine",
-        "damage-reduction": 0.10,
+        "damage-reduction": 0.05,
         "distance": 5.0
     },     
     "abilities":
