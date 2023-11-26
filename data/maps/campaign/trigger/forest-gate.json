@@ -1,0 +1,14 @@
+{
+    "min-items-spawn": 0,
+    "max-items-spawn": 3,
+    "list-items-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"},
+        {"value": "foods/cheese"}
+    ]
+
+}
