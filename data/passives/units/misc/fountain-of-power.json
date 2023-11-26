@@ -1,0 +1,25 @@
+{
+    "type": "ability-cast",
+    "name": "fountain-of-power",
+    "caption": "FOUNTAIN-OF-POWER-CAPTION",
+    "description": "FOUNTAIN-OF-POWER-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 0.00,
+    "auto-cast-loop": 0.50,
+    "abilities": 
+    [
+        {"value" : "misc/fountain-of-power/restore-aura"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}
