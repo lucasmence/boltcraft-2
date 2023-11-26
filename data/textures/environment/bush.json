@@ -1,5 +1,6 @@
 {
     "texturename" : "environments/bush",
+    "texture-original-chance": 20,
     "animation" :
     [
         {
@@ -11,13 +12,13 @@
             "sprite-direction-top" : 0,
             "sprite-direction-width" : 64,
             "sprite-direction-height" : 64, 
-            "sprite-limit" : 0,
+            "sprite-limit" : 256,
             "sprite-range" : 64,
             "animated" : true,
             "reverse-mode" : false,
             "side-flip" : false,
-            "speed" : 0.0,
-            "loop" : false,
+            "speed" : 0.20,
+            "loop" : true,
             "name" : "stand"
         },
         {
@@ -34,9 +35,63 @@
             "animated" : true,
             "reverse-mode" : false,
             "side-flip" : false,
-            "speed" : 0.06,
-            "loop" : false,
-            "name" : "move"
+            "speed" : 0.20,
+            "loop" : true,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 128,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.20,
+            "loop" : true,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 192,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64,  
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.20,
+            "loop" : true,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 256,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.20,
+            "loop" : true,
+            "name" : "stand"
         },
         {
             "divided" : false,
