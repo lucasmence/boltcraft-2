@@ -60,7 +60,9 @@
         "food-consumption-per-second": 0.3,
         "starvation-damage-per-second": 0.05,
         "elite-percentage-damage-reduction": 0.75,
-        "tenacity-percentage-damage-reduction": 0.5
+        "tenacity-percentage-damage-reduction": 0.5,
+        "items-gravity": true,
+        "items-bounce": true
     },
     "GAME-MODE":
     [
