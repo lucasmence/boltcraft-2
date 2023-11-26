@@ -74,7 +74,7 @@
         "bag": {"x": 385.0, "y": 90.0, "visible": true, "scale": 1.0},
         "gold": {"x": 0.0, "y": 100.0, "visible": true, "scale": 1.0},
         "status": {"x": 485.0, "y": 30.0, "visible": true, "scale": 1.00},
-        "portrait": {"x": 5.0, "y": 75.0, "visible": false, "scale": 0.65},
+        "portrait": {"x": 5.0, "y": 75.0, "visible": false, "scale": 1.00},
         "info": {"x": 285.0, "y": 39.0, "visible": false, "scale": 1.0}, 
         "foodBar": {"x": 475.0, "y": 60.0, "visible": true, "scale": 1.0},
         "skillTree": {"x": 475.0, "y": 135.0, "visible": true, "scale": 1.0},
