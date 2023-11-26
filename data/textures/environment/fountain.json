@@ -1,5 +1,5 @@
 {
-    "texturename" : "props/fountain",
+    "texturename" : "environments/fountain",
     "motion-trail-frequency": 0.02,
     "animation" :
     [

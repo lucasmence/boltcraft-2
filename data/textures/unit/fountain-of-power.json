@@ -2,7 +2,7 @@
     "texturename" : "units/fountain-of-power",
     "light-color": {"red": 255, "green": 0, "blue": 255, "alpha": 128},
     "light-range": 300,
-    "light-intensity": 0.5,
+    "light-intensity": 0.8,
     "motion-trail-frequency": 0.02,
     "animation" :
     [
