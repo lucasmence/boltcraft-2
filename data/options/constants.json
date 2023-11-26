@@ -71,22 +71,26 @@
     ],
     "HUD":
     { 
-        "bag": {"x": 385.0, "y": 90.0, "visible": true, "scale": 1.0},
-        "gold": {"x": 0.0, "y": 100.0, "visible": true, "scale": 1.0},
-        "status": {"x": 485.0, "y": 30.0, "visible": true, "scale": 1.00},
         "portrait": {"x": 5.0, "y": 75.0, "visible": false, "scale": 1.00},
         "info": {"x": 285.0, "y": 39.0, "visible": false, "scale": 1.0}, 
-        "foodBar": {"x": 475.0, "y": 60.0, "visible": true, "scale": 1.0},
-        "skillTree": {"x": 475.0, "y": 135.0, "visible": true, "scale": 1.0},
-        "passiveTree": {"x": 530.0, "y": 135.0, "visible": true, "scale": 1.0},
-        "experienceBar": {"x": 80.0, "y": 15.0, "visible": false, "scale": 1.0},
-        "energyBar": {"x": 80.0, "y": 27.0, "visible": true, "scale": 1.0},
-        "healthBar": {"x": 80.0, "y": 39.0, "visible": true, "scale": 1.0},
-        "skill": {"x": 80.0, "y": 85.0, "visible": true, "scale": 1.0},
-        "passive": {"x": 80.0, "y": 135.0, "visible": true, "scale": 1.0},
-        "item": {"x": 80.0, "y": 185.0, "visible": true, "scale": 1.0},
-        "timer": {"x": 0.0, "y": 120.0, "visible": true},
+        "experienceBar": {"x": 900.0, "y": 30.0, "visible": false, "scale": 1.0},
 
+        "gold": {"x": 1200.0, "y": 700.0, "visible": true, "scale": 1.0},
+        "timer": {"x": 1200.0, "y": 720.0, "visible": true},
+        
+        "bag": {"x": 1170.0, "y": 50.0, "visible": true, "scale": 1.0},
+        "skillTree": {"x": 1205.0, "y": 50.0, "visible": true, "scale": 1.0},
+        "passiveTree": {"x": 1240.0, "y": 50.0, "visible": true, "scale": 1.0},
+
+        "healthBar": {"x": 425.0, "y": 30.0, "visible": true, "scale": 1.0},
+        "energyBar": {"x": 650.0, "y": 30.0, "visible": true, "scale": 1.0},
+        "foodBar": {"x": 900.0, "y": 30.0, "visible": true, "scale": 1.0},
+        "status": {"x": 425.0, "y": 18.0, "visible": true, "scale": 0.50},
+
+        "passive": {"x": 25.0, "y": 40.0, "visible": true, "scale": 1.0},
+        "skill": {"x": 375.0, "y": 70.0, "visible": true, "scale": 1.0},
+        "item": {"x": 650.0, "y": 70.0, "visible": true, "scale": 1.0},
+  
         "dimension": {"x": 325.0, "y": 180.0},
         "tooltip": {"visible": true, "unit": false}
     },
