@@ -16,6 +16,7 @@
     "cooldown-reduction": 0,
     "cast-time": 0.00,
     "stop-movement": false,
+    "heal": true,
     "level": 1,
     "special-effect-texture": "",
     "sound-name": "",
