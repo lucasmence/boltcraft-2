@@ -10,7 +10,7 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 280,
-    "texture": "unit/zombie",
+    "texture": "unit/summoned-zombie",
     "abilities":
     [
         {"value": "units/enemies/zombie/tackle"}

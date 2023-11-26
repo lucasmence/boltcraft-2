@@ -10,7 +10,7 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 280,
-    "texture": "unit/skeleton",
+    "texture": "unit/summoned-skeleton",
     "abilities":
     [
         {"value": "units/enemies/skeleton/arrow-shot"}

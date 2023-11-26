@@ -20,9 +20,5 @@
     "follower": true,
     "dies-with-summoner": false,
     "give-rewards": false,
-    "attribute-percent": 0.00,
-    "buff":
-    [
-        {"value": "items/spellbooks/scroll-of-raise-dead/mark-summon"}
-    ]
+    "attribute-percent": 0.00
 }

@@ -22,9 +22,5 @@
     "sound-name": "",
     "animation": "",
     "attribute-percent": 0.00,
-    "particles": {"red": 150, "green": 0, "blue": 150, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
-    "buff":
-    [
-        {"value": "items/grimoire-of-souls/mark-summon"}
-    ]
+    "particles": {"red": 150, "green": 0, "blue": 150, "alpha": 100, "duration": 2.00, "count": 24, "size": 40}
 }
