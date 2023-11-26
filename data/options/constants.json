@@ -88,8 +88,8 @@
         "status": {"x": 425.0, "y": 18.0, "visible": true, "scale": 0.50},
 
         "passive": {"x": 25.0, "y": 40.0, "visible": true, "scale": 1.0},
-        "skill": {"x": 375.0, "y": 70.0, "visible": true, "scale": 1.0},
-        "item": {"x": 650.0, "y": 70.0, "visible": true, "scale": 1.0},
+        "skill": {"x": 375.0, "y": 75.0, "visible": true, "scale": 1.0},
+        "item": {"x": 650.0, "y": 75.0, "visible": true, "scale": 1.0},
   
         "dimension": {"x": 325.0, "y": 180.0},
         "tooltip": {"visible": true, "unit": false}
