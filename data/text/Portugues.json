@@ -156,7 +156,8 @@
     "WARRIOR-DESCRIPTION": "Especializado em combate de curto alcance com um nível elevado de resistência.",
     "MAGE-DESCRIPTION": "Consegue causar dano elevado e aplica controle de grupo com frequência.",
     "ROGUE-DESCRIPTION": "???",
-    "UNKNOWN-DESCRIPTION": "Informação da classe não disponível."
+    "UNKNOWN-DESCRIPTION": "Informação da classe não disponível.",
+    "FOOD-LOW-INFO" : "Eu estou faminto... D:"
   },
   "ATTRIBUTES" :
   {

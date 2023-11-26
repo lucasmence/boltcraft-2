@@ -158,7 +158,8 @@
     "ROGUE-DESCRIPTION": "???",
     "UNKNOWN-DESCRIPTION": "Class information not available.",
     "CRASH-LOG-CAPTION": "Last session problem",
-    "CRASH-LOG-TYPE": "Code:"
+    "CRASH-LOG-TYPE": "Code:",
+    "FOOD-LOW-INFO" : "I'm hungry... D:"
   },
   "ATTRIBUTES" :
   {
