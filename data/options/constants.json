@@ -28,7 +28,7 @@
         {"key": "SUBCLASS-LINE-DISTANCE", "value": "96"},
         {"key": "SKILLTREE-LINE-LIMIT", "value": "3"},
         {"key": "SKILLTREE-LINE-DISTANCE", "value": "96"},
-        {"key": "CAMPAIGN-START", "value": "campaign/forest-01"} 
+        {"key": "CAMPAIGN-START", "value": "campaign/forest-gate"} 
     ],
     "MENU-MAP":
     [     
