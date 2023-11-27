@@ -54,7 +54,7 @@
     {
         "camera-unlock": false,
         "reset-unit-chase": false,
-        "gold-per-level": 10.0,
+        "gold-per-level": 5.0,
         "storage-ability-passive": false,
         "food": true,
         "food-consumption-per-second": 0.3,
@@ -62,7 +62,9 @@
         "elite-percentage-damage-reduction": 0.75,
         "tenacity-percentage-damage-reduction": 0.5,
         "items-gravity": true,
-        "items-bounce": true
+        "items-bounce": true,
+        "level-cap": 10,
+        "save-stages": false
     },
     "GAME-MODE":
     [
