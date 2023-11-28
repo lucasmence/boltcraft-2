@@ -5,6 +5,7 @@
         {"key": "FONT-NANO", "value": "6"},
         {"key": "FONT-MICRO", "value": "8"},
         {"key": "FONT-VERY-TINY", "value": "10"},
+        {"key": "FONT-SMALL", "value": "12"},
         {"key": "FONT-TINY", "value": "14"},
         {"key": "FONT-LITTLE", "value": "16"},
         {"key": "FONT-NORMAL", "value": "18"},
