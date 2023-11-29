@@ -247,10 +247,100 @@
   },
   "SKILLS" :
   {
+    "CAMPFIRE-CAPTION": "Campfire",
+    "CLEAVE-CAPTION": "Cleave",
+    "COUNTER-CAPTION": "Counter",
+    "EXPLOSION-CAPTION": "Explosion",
+    "ICICLE-BURST-CAPTION": "Icicle Burst",
+    "SLAM-CAPTION": "Slam",
+    "SMASHING-STRIKE-CAPTION": "Smashing Strike",
+
+    "ICE-BLOCK-CAPTION": "Ice Block",
+    "STEALTH-MODE-CAPTION": "Stealth Mode",
+
+    "CONE-OF-COLD-CAPTION": "Cone of Cold",
+    "VOLLEY-CAPTION": "Volley",
+
+    "AXE-THROW-CAPTION": "Axe Throw",
+    "BLAST-GRENADE-CAPTION": "Blast Grenade",
+    "CHAIN-ARROW-CAPTION": "Chain Arrow",
+    "CHAIN-LIGHTNING-CAPTION": "Chain Lightning",
     "FIREBALL-CAPTION": "Fireball",
-    "FIREBALL-DESCRIPTION": "Fires a fireball at linear area bursting at first enemy target dealing {cyan}[<fireball-burst>damage]@ [<fireball-burst>damage-type] damage at small AoE, the primary target takes {cyan}[damage]@ bonus [damage-type] damage.",
-    
-    "HEALING-POTION-DESCRIPTION" : "Restores HP when used and grants temporary regeneration. \n{info}Heal value:@ {green}[damage-instant]@ \n{info}HP Regeneration (per second):@ {green}[damage]@ \n{info}Duration:@ {yellow}[duration]@ seconds(s)" 
+    "FLAMESTREAM-CAPTION": "Flamestream",
+    "LIGHTNING-ORB-CAPTION": "Lightning Orb",
+    "SHOCKWAVE-CAPTION": "Shockwave",
+
+    "BARRAGE-CAPTION": "Barrage",
+    "POWER-SHOT-CAPTION": "Power Shot",
+
+    "BLINK-CAPTION": "Blink",
+    "CHARGE-CAPTION": "Charge",
+    "LEAP-CAPTION": "Leap",
+    "PRESSURE-ARROW-CAPTION": "Pressure Arrow",
+    "PUNCH-CAPTION": "Punch",
+
+    "ARROW-TURRET-CAPTION": "Arrow Turret",
+    "DUMMY-CAPTION": "Dummy",
+
+    "BOW-DESCRIPTION": "",
+    "DAGGER-DESCRIPTION": "",
+    "SLINGSHOT-DESCRIPTION": "",
+    "SPEAR-DESCRIPTION": "",
+    "SWORD-DESCRIPTION": "",
+    "TORCH-DESCRIPTION": "",
+    "WAND-DESCRIPTION": "",
+
+    "CAMPFIRE-DESCRIPTION": "",
+    "CLEAVE-DESCRIPTION": "",
+    "COUNTER-DESCRIPTION": "",
+    "EXPLOSION-DESCRIPTION": "",
+    "ICICLE-BURST-DESCRIPTION": "",
+    "SLAM-DESCRIPTION": "",
+    "SMASHING-STRIKE-DESCRIPTION": "",
+
+    "ICE-BLOCK-DESCRIPTION": "",
+    "STEALTH-MODE-DESCRIPTION": "",
+
+    "CONE-OF-COLD-DESCRIPTION": "",
+    "VOLLEY-DESCRIPTION": "",
+
+    "AXE-THROW-DESCRIPTION": "",
+    "BLAST-GRENADE-DESCRIPTION": "",
+    "CHAIN-ARROW-DESCRIPTION": "",
+    "CHAIN-LIGHTNING-DESCRIPTION": "",
+    "FIREBALL-DESCRIPTION": "",
+    "FLAMESTREAM-DESCRIPTION": "",
+    "LIGHTNING-ORB-DESCRIPTION": "",
+    "SHOCKWAVE-DESCRIPTION": "",
+
+    "BARRAGE-DESCRIPTION": "",
+    "POWER-SHOT-DESCRIPTION": "",
+
+    "BLINK-DESCRIPTION": "",
+    "CHARGE-DESCRIPTION": "",
+    "LEAP-DESCRIPTION": "",
+    "PRESSURE-ARROW-DESCRIPTION": "",
+    "PUNCH-DESCRIPTION": "",
+
+    "ARROW-TURRET-DESCRIPTION": "",
+    "DUMMY-DESCRIPTION": "",
+
+    "ADRENALINE-POTION-DESCRIPTION": "",
+    "CONE-OF-FIRE-DESCRIPTION": "",
+    "FOOD-DESCRIPTION": "",
+    "ALE-DESCRIPTION": "",
+    "CARROT-DESCRIPTION": "",
+    "CHEESE-DESCRIPTION": "",
+    "HEALING-POTION-DESCRIPTION": "",
+    "MANA-POTION-DESCRIPTION": "",
+    "PROTECTION-POTION-DESCRIPTION": "",
+    "SPEED-POTION-DESCRIPTION": "",
+    "SCROLL-OF-BARRICADE-DESCRIPTION": "",
+    "SCROLL-OF-ENTANGLING-ROOTS-DESCRIPTION": "",
+    "SCROLL-OF-FIREBALL-DESCRIPTION": "",
+    "SCROLL-OF-RAISE-DEAD-DESCRIPTION": "",
+    "SCROLL-OF-WATER-GUN-DESCRIPTION": "",
+    "SPELLBOOK-OF-SLEEP-DESCRIPTION": ""  
   },
   "PASSIVES":
   {  

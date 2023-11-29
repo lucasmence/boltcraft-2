@@ -245,10 +245,100 @@
   },
   "SKILLS" :
   {
+    "CAMPFIRE-CAPTION": "Fogueira",
+    "CLEAVE-CAPTION": "Cutilada",
+    "COUNTER-CAPTION": "Contra-Ataque",
+    "EXPLOSION-CAPTION": "Explosão",
+    "ICICLE-BURST-CAPTION": "Agulhas Gélidas",
+    "SLAM-CAPTION": "Batida",
+    "SMASHING-STRIKE-CAPTION": "Golpe Esmagador",
+
+    "ICE-BLOCK-CAPTION": "Bloco de Gelo",
+    "STEALTH-MODE-CAPTION": "Modo Furtivo",
+
+    "CONE-OF-COLD-CAPTION": "Cone de Gelo",
+    "VOLLEY-CAPTION": "Rajada",
+
+    "AXE-THROW-CAPTION": "Arremessar Machado",
+    "BLAST-GRENADE-CAPTION": "Granada de Explosão",
+    "CHAIN-ARROW-CAPTION": "Flecha Corrente",
+    "CHAIN-LIGHTNING-CAPTION": "Corrente de Raios",
     "FIREBALL-CAPTION": "Bola de Fogo",
-    "FIREBALL-DESCRIPTION": "Atira uma bola de fogo em linha reta explodindo no primeiro inimigo que toca causando dano aos inimigos em uma curta área envolta, o alvo primário recebe dano extra. \n{info}Dano - Área:@ {cyan}[<fireball-burst>damage]@ [<fireball-burst>damage-type] \n{info}Dano extra:@ {cyan}[damage]@ [damage-type]",
-    
-    "HEALING-POTION-DESCRIPTION" : "Restaura PV quando usado e concede regeneração temporária. \n{info}Valor de cura:@ {green}[damage-instant]@ \n{info}Regeneração de PV (por segundo):@ {green}[damage]@ \n{info}Duração:@ {yellow}[duration]@ segundo(s)"
+    "FLAMESTREAM-CAPTION": "Onda de Chamas",
+    "LIGHTNING-ORB-CAPTION": "Orbe de Raios",
+    "SHOCKWAVE-CAPTION": "Onda de Choque",
+
+    "BARRAGE-CAPTION": "Barragem",
+    "POWER-SHOT-CAPTION": "Tiro Poderoso",
+
+    "BLINK-CAPTION": "Lampejo",
+    "CHARGE-CAPTION": "Investida",
+    "LEAP-CAPTION": "Salto",
+    "PRESSURE-ARROW-CAPTION": "Flecha de Pressão",
+    "PUNCH-CAPTION": "Punho",
+
+    "ARROW-TURRET-CAPTION": "Torreta de Flechas",
+    "DUMMY-CAPTION": "Saco de Pancadas",
+
+    "BOW-DESCRIPTION": "",
+    "DAGGER-DESCRIPTION": "",
+    "SLINGSHOT-DESCRIPTION": "",
+    "SPEAR-DESCRIPTION": "",
+    "SWORD-DESCRIPTION": "",
+    "TORCH-DESCRIPTION": "",
+    "WAND-DESCRIPTION": "",
+
+    "CAMPFIRE-DESCRIPTION": "",
+    "CLEAVE-DESCRIPTION": "",
+    "COUNTER-DESCRIPTION": "",
+    "EXPLOSION-DESCRIPTION": "",
+    "ICICLE-BURST-DESCRIPTION": "",
+    "SLAM-DESCRIPTION": "",
+    "SMASHING-STRIKE-DESCRIPTION": "",
+
+    "ICE-BLOCK-DESCRIPTION": "",
+    "STEALTH-MODE-DESCRIPTION": "",
+
+    "CONE-OF-COLD-DESCRIPTION": "",
+    "VOLLEY-DESCRIPTION": "",
+
+    "AXE-THROW-DESCRIPTION": "",
+    "BLAST-GRENADE-DESCRIPTION": "",
+    "CHAIN-ARROW-DESCRIPTION": "",
+    "CHAIN-LIGHTNING-DESCRIPTION": "",
+    "FIREBALL-DESCRIPTION": "",
+    "FLAMESTREAM-DESCRIPTION": "",
+    "LIGHTNING-ORB-DESCRIPTION": "",
+    "SHOCKWAVE-DESCRIPTION": "",
+
+    "BARRAGE-DESCRIPTION": "",
+    "POWER-SHOT-DESCRIPTION": "",
+
+    "BLINK-DESCRIPTION": "",
+    "CHARGE-DESCRIPTION": "",
+    "LEAP-DESCRIPTION": "",
+    "PRESSURE-ARROW-DESCRIPTION": "",
+    "PUNCH-DESCRIPTION": "",
+
+    "ARROW-TURRET-DESCRIPTION": "",
+    "DUMMY-DESCRIPTION": "",
+
+    "ADRENALINE-POTION-DESCRIPTION": "",
+    "CONE-OF-FIRE-DESCRIPTION": "",
+    "FOOD-DESCRIPTION": "",
+    "ALE-DESCRIPTION": "",
+    "CARROT-DESCRIPTION": "",
+    "CHEESE-DESCRIPTION": "",
+    "HEALING-POTION-DESCRIPTION": "",
+    "MANA-POTION-DESCRIPTION": "",
+    "PROTECTION-POTION-DESCRIPTION": "",
+    "SPEED-POTION-DESCRIPTION": "",
+    "SCROLL-OF-BARRICADE-DESCRIPTION": "",
+    "SCROLL-OF-ENTANGLING-ROOTS-DESCRIPTION": "",
+    "SCROLL-OF-FIREBALL-DESCRIPTION": "",
+    "SCROLL-OF-RAISE-DEAD-DESCRIPTION": "",
+    "SCROLL-OF-WATER-GUN-DESCRIPTION": "",
+    "SPELLBOOK-OF-SLEEP-DESCRIPTION": ""  
   },
   "PASSIVES":
   {
