@@ -152,11 +152,6 @@
     "PRESS": "Press",
     "ENTER": "Enter",
     "SPACE": "Spacebar",
-    "HUNTER-DESCRIPTION" : "Long range unit, adept to deal continuous damage and keep distance from the enemies.",
-    "WARRIOR-DESCRIPTION": "Melee range unit, it has a high resistance level.",
-    "MAGE-DESCRIPTION": "It has high damage and consistent crowd control abilities.",
-    "ROGUE-DESCRIPTION": "???",
-    "UNKNOWN-DESCRIPTION": "Class information not available.",
     "CRASH-LOG-CAPTION": "Last session problem",
     "CRASH-LOG-TYPE": "Code:",
     "FOOD-LOW-INFO" : "I'm hungry... D:"
@@ -174,16 +169,67 @@
     "HERO-WARRIOR-CAPTION" : "Warrior",
     "HERO-ROGUE-CAPTION" : "Rogue",
     "DUMMY-CAPTION" : "Dummy",
-    "TURRET-CAPTION" : "Turret",
-    "CHEST-CAPTION" : "Treasure Chest",
     "SKELETON-CAPTION" : "Skeleton",
-    "ZOMBIE-CAPTION" : "Zombie"
+    "ZOMBIE-CAPTION" : "Zombie",
+    "ARROW-TURRET-CAPTION" : "Arrow Turret",
+    "SILVER-CHEST-CAPTION" : "Silver Chest",
+    "GOLDEN-CHEST-CAPTION": "Golden Chest",
+    "SKELEDRAGON-CAPTION" : "Skeledragon",
+    "BEETLE-BOMBER-CAPTION" : "Beetle Bomber",
+    "BEETLE-SPITTER-CAPTION" : "Beetle Spitter",
+    "GHOUL-CAPTION" : "Ghoul",
+    "GUARDIAN-CAPTION" : "Guardian",
+    "FOUNTAIN-OF-POWER-CAPTION" : "Fountain of Power"
   },
   "ITEMS" :
   {
-    "HEALING-POTION-CAPTION" : "Healing Potion",
+    "ADRENALINE-POTION-CAPTION": "Adrenaline Potion",
+    "HEALING-POTION-CAPTION": "Healing Potion",
+    "MANA-POTION-CAPTION": "Mana Potion",
+    "PROTECTION-POTION-CAPTION": "Protection Potion",
+    "SPEED-POTION-CAPTION": "Speed Potion",
 
-    "HEALING-POTION-DESCRIPTION" : "Reliable and good."
+    "ALE-CAPTION": "Ale",
+    "APPLE-CAPTION": "Apple",
+    "BREAD-CAPTION": "Bread",
+    "CARROT-CAPTION": "Carrot",
+    "CHEESE-CAPTION": "Cheese",
+
+    "BONE-HELMET-CAPTION": "Bone Helmet",
+    "DRACONOMICON-CAPTION": "Draconomicon",
+    "EBONY-GAUNTLET-CAPTION": "Ebony Gauntlet",
+    "GRIMOIRE-OF-SOULS-CAPTION": "Grimoire of Souls",
+    "LEATHER-BOOTS-CAPTION": "Leather Boots",
+    "LEATHER-BRACELET-CAPTION": "Leather Bracelet",
+    "LEATHER-CAPE-CAPTION": "Leather Cape",
+    "LEATHER-CHESTPLATE-CAPTION": "Leather Chestplate",
+    "LEATHER-HELMET-CAPTION": "Leather Helmet",
+    "LEATHER-HOOD-CAPTION": "Leather Hood",
+    "MOONSTONE-CAPTION": "Moonstone",
+    "SILVER-NECKLACE-CAPTION": "Silver Necklace",
+    "SILVER-RING-CAPTION": "Silver Ring",
+    "SILVER-TALISMAN-CAPTION": "Silver Talisman",
+    "WOODEN-MASK-CAPTION": "Wooden Mask",
+
+    "SCROLL-OF-BARRICADE-CAPTION": "Scroll of Barricade",
+    "SCROLL-OF-ENTANGLING-ROOTS-CAPTION": "Scroll of Entangling Roots",
+    "SCROLL-OF-FIREBALL-CAPTION": "Scroll of Fireball",
+    "SCROLL-OF-RAISE-DEAD-CAPTION": "Scroll of Raise Dead",
+    "SCROLL-OF-WATER-GUN-CAPTION": "Scroll of Water Gun",
+    "SPELLBOOK-OF-SLEEP-CAPTION": "Spellbook of Sleep",
+
+    "BOW-CAPTION": "Bow",
+    "DAGGER-CAPTION": "Dagger",
+    "SLINGSHOT-CAPTION": "Slingshot",
+    "SPEAR-CAPTION": "Spear",
+    "SWORD-CAPTION": "Sword",
+    "TORCH-CAPTION": "Torch",
+    "WAND-CAPTION": "Wand",
+
+    "GOLDEN-KEY-CAPTION": "Golden Key",
+    "SILVER-KEY-CAPTION": "Silver Key",
+
+    "GOLD-COIN-CAPTION": "Gold Coin"
   },
   "SKILLS" :
   {

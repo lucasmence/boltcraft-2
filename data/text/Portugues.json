@@ -152,11 +152,6 @@
     "PRESS": "Pressione",
     "ENTER": "Enter",
     "SPACE": "Espaço",
-    "HUNTER-DESCRIPTION" : "Causa dano continuo de longe sempre procurando se manter distante dos inimigos.",
-    "WARRIOR-DESCRIPTION": "Especializado em combate de curto alcance com um nível elevado de resistência.",
-    "MAGE-DESCRIPTION": "Consegue causar dano elevado e aplica controle de grupo com frequência.",
-    "ROGUE-DESCRIPTION": "???",
-    "UNKNOWN-DESCRIPTION": "Informação da classe não disponível.",
     "FOOD-LOW-INFO" : "Eu estou faminto... D:"
   },
   "ATTRIBUTES" :
@@ -171,17 +166,68 @@
     "HERO-MAGE-CAPTION" : "Mago",
     "HERO-WARRIOR-CAPTION" : "Guerreiro",
     "HERO-ROGUE-CAPTION" : "Ladino",
-    "DUMMY-CAPTION" : "Boneco de Testes",
-    "TURRET-CAPTION" : "Torreta",
-    "CHEST-CAPTION" : "Baú do Tesouro",
+    "DUMMY-CAPTION" : "Boneco",
     "SKELETON-CAPTION" : "Esqueleto",
-    "ZOMBIE-CAPTION" : "Zumbi"
+    "ZOMBIE-CAPTION" : "Zumbi",
+    "ARROW-TURRET-CAPTION" : "Torreta de Flechas",
+    "SILVER-CHEST-CAPTION" : "Baú Prateado",
+    "GOLDEN-CHEST-CAPTION": "Baú Dourado",
+    "SKELEDRAGON-CAPTION" : "Dragão Esqueleto",
+    "BEETLE-BOMBER-CAPTION" : "Besouro Bombardeiro",
+    "BEETLE-SPITTER-CAPTION" : "Besouro Cuspidor",
+    "GHOUL-CAPTION" : "Carniçal",
+    "GUARDIAN-CAPTION" : "Guardião",
+    "FOUNTAIN-OF-POWER-CAPTION" : "Fonte de Poder"
   },
   "ITEMS" :
   {
-    "HEALING-POTION-CAPTION" : "Poção de Cura",
+    "ADRENALINE-POTION-CAPTION": "Poção de Adrenalina",
+    "HEALING-POTION-CAPTION": "Poção de Cura",
+    "MANA-POTION-CAPTION": "Poção de Mana",
+    "PROTECTION-POTION-CAPTION": "Poção de Proteção",
+    "SPEED-POTION-CAPTION": "Poção de Velocidade",
 
-    "HEALING-POTION-DESCRIPTION" : "Confiável e duradoura."
+    "ALE-CAPTION": "Cerveja",
+    "APPLE-CAPTION": "Maçã",
+    "BREAD-CAPTION": "Pão",
+    "CARROT-CAPTION": "Cenoura",
+    "CHEESE-CAPTION": "Queijo",
+
+    "BONE-HELMET-CAPTION": "Capacete de Osso",
+    "DRACONOMICON-CAPTION": "Draconomicon",
+    "EBONY-GAUNTLET-CAPTION": "Manopla de Ébano",
+    "GRIMOIRE-OF-SOULS-CAPTION": "Grimório das Almas",
+    "LEATHER-BOOTS-CAPTION": "Calças de Couro",
+    "LEATHER-BRACELET-CAPTION": "Bracelete de Couro",
+    "LEATHER-CAPE-CAPTION": "Capa de Couro",
+    "LEATHER-CHESTPLATE-CAPTION": "Peitoral de Couro",
+    "LEATHER-HELMET-CAPTION": "Elmo de Couro",
+    "LEATHER-HOOD-CAPTION": "Capuz de Couro",
+    "MOONSTONE-CAPTION": "Pedra Lunar",
+    "SILVER-NECKLACE-CAPTION": "Colar de Prata",
+    "SILVER-RING-CAPTION": "Anel de Prata",
+    "SILVER-TALISMAN-CAPTION": "Talismã de PRata",
+    "WOODEN-MASK-CAPTION": "Máscara de Madeira",
+
+    "SCROLL-OF-BARRICADE-CAPTION": "Pergaminho de Barricada",
+    "SCROLL-OF-ENTANGLING-ROOTS-CAPTION": "Pergaminho de Raizes Enredantes",
+    "SCROLL-OF-FIREBALL-CAPTION": "Pergaminho de Bola de Fogo",
+    "SCROLL-OF-RAISE-DEAD-CAPTION": "Pergaminho de Levantar os Mortos",
+    "SCROLL-OF-WATER-GUN-CAPTION": "Pergaminho de Arma d'Água",
+    "SPELLBOOK-OF-SLEEP-CAPTION": "Livro de Feitiço de Sono",
+
+    "BOW-CAPTION": "Arco",
+    "DAGGER-CAPTION": "Adaga",
+    "SLINGSHOT-CAPTION": "Estilingue",
+    "SPEAR-CAPTION": "Lança",
+    "SWORD-CAPTION": "Espada",
+    "TORCH-CAPTION": "Tocha",
+    "WAND-CAPTION": "Varinha",
+
+    "GOLDEN-KEY-CAPTION": "Chave Dourada",
+    "SILVER-KEY-CAPTION": "Chave Prateada",
+
+    "GOLD-COIN-CAPTION": "Moeda de Ouro"
   },
   "SKILLS" :
   {
