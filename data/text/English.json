@@ -282,7 +282,7 @@
     "ARROW-TURRET-CAPTION": "Arrow Turret",
     "DUMMY-CAPTION": "Dummy",
 
-    "BOW-DESCRIPTION": "",
+    "BOW-DESCRIPTION": "{info}Damage - Min.:@ ? \n{info}Damage - Max.:@ ? \n{info}Damage type:@ ? \n{info}Charging time:@ ? second(s) ",
     "DAGGER-DESCRIPTION": "",
     "SLINGSHOT-DESCRIPTION": "",
     "SPEAR-DESCRIPTION": "",
