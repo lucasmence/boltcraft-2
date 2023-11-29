@@ -24,7 +24,7 @@
         {"key": "INVENTORY-ITEMS-LIMIT", "value": "8"},
         {"key": "PASSIVES-LIMIT", "value": "8"},
         {"key": "ABILITIES-LIMIT", "value": "6"},
-        {"key": "STORAGE-ITEMS-LIMIT", "value": "77"},
+        {"key": "STORAGE-ITEMS-LIMIT", "value": "45"},
         {"key": "SUBCLASS-LINE-LIMIT", "value": "3"},
         {"key": "SUBCLASS-LINE-DISTANCE", "value": "96"},
         {"key": "SKILLTREE-LINE-LIMIT", "value": "3"},
