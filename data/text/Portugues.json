@@ -86,7 +86,21 @@
   },
   "MAP" :
   {
-    "SANDBOX": "A Sandbox"
+    "FOREST-01": "Fronteira da Floresta",
+    "FOREST-02": "Floresta",
+    "FOREST-03": "Floresta",
+    "FOREST-04": "Centro da Floresta",
+    "FOREST-05": "Centro da Floresta",
+    "FOREST-06": "Profundezas da Floresta",
+    "FOREST-07": "Profundezas da Floresta",
+    "FOREST-BOSS": "Portão das Ruínas",
+    "FOREST-GATE": "Portão da Floresta",
+    "FOREST-CURSED-WOODS": "Bosque Amaldiçoado",
+    "FOREST-MERCHANT": "Mercado da Floresta",
+    "FOREST-OASIS": "Oasis da Floresta",
+    "FOREST-SHRINE": "Relicário da Floresta",
+    "FOREST-VILLAGE": "Vilarejo da Floresta",
+    "SANDBOX": "Sandbox"
   },
   "LOADING" :
   {
@@ -238,8 +252,63 @@
   },
   "PASSIVES":
   {
-    "VAMPIRIC-AURA-CAPTION": "Aura Vampiríca",
-    "VAMPIRIC-AURA-DESCRIPTION": "Causar {orange}dano@ cura com uma % equivalente ao dano causado. \n{info}Roubo de vida:@ {cyan}[trigger-value-damage-instant]%@"
+    "BERSERKER-CAPTION": "Berserker",
+    "COLD-MIND-CAPTION": "Mente Fria",
+    "EMBER-HEART-CAPTION": "Coração Abrasivo",
+    "GUARDIAN-CAPTION": "Guardião",
+    "JUGGERNAUT-CAPTION": "Jaganata",
+    "RANGER-CAPTION": "Patrulheiro",
+    "SEEKER-CAPTION": "Exterminador",
+    "STORMBORN-CAPTION": "Nascido da Tormenta",
+    "TINKER-CAPTION": "Inventor",
+
+    "ADRENALINE-CAPTION": "Adrenalina",
+    "BASH-CAPTION": "Pancada",
+    "BATTLECHASER-CAPTION": "Caçador de Batalha",
+    "BONE-BREAK-CAPTION": "Quebra-ossos",
+    "CHILLING-TOUCH-CAPTION": "Toque Gelado",
+    "DECIMATE-CAPTION": "Dizimar",
+    "ELECTROCUTE-CAPTION": "Eletrocutar",
+    "EVASION-CAPTION": "Evasão",
+    "EXTRA-SHOT-CAPTION": "Tiro Extra",
+    "FREEZING-FEET-CAPTION": "Pés Congelados",
+    "INCINERATE-CAPTION": "Incinerar",
+    "INK-SHOT-CAPTION": "Tiro de Tinta",
+    "PIERCING-STRIKE-CAPTION": "Golpe Perfurante",
+    "SHARPEYE-CAPTION": "Olho Afiado",
+    "STEAM-CAPTION": "Vapor",
+    "THUNDER-EYE-CAPTION": "Olho do Trovão",
+    "TOUGHNESS-CAPTION": "Durão",
+    "VOLATILE-FIRE-CAPTION": "Fogo Volátil",
+
+    "BERSERKER-DESCRIPTION": "",
+    "COLD-MIND-DESCRIPTION": "",
+    "EMBER-HEART-DESCRIPTION": "",
+    "GUARDIAN-DESCRIPTION": "",
+    "JUGGERNAUT-DESCRIPTION": "",
+    "RANGER-DESCRIPTION": "",
+    "SEEKER-DESCRIPTION": "",
+    "STORMBORN-DESCRIPTION": "",
+    "TINKER-DESCRIPTION": "",
+
+    "ADRENALINE-DESCRIPTION": "",
+    "BASH-DESCRIPTION": "",
+    "BATTLECHASER-DESCRIPTION": "",
+    "BONE-BREAK-DESCRIPTION": "",
+    "CHILLING-TOUCH-DESCRIPTION": "",
+    "DECIMATE-DESCRIPTION": "",
+    "ELECTROCUTE-DESCRIPTION": "",
+    "EVASION-DESCRIPTION": "",
+    "EXTRA-SHOT-DESCRIPTION": "",
+    "FREEZING-FEET-DESCRIPTION": "",
+    "INCINERATE-DESCRIPTION": "",
+    "INK-SHOT-DESCRIPTION": "",
+    "PIERCING-STRIKE-DESCRIPTION": "",
+    "SHARPEYE-DESCRIPTION": "",
+    "STEAM-DESCRIPTION": "",
+    "THUNDER-EYE-DESCRIPTION": "",
+    "TOUGHNESS-DESCRIPTION": "",
+    "VOLATILE-FIRE-DESCRIPTION": ""
   },
   "STATUS":
   {

@@ -86,7 +86,21 @@
   },
   "MAP" :
   {
-    "SANDBOX": "The Sandbox"
+    "FOREST-01": "Forest Edge",
+    "FOREST-02": "Forest",
+    "FOREST-03": "Forest",
+    "FOREST-04": "Forest Center",
+    "FOREST-05": "Forest Center",
+    "FOREST-06": "Forest Deeps",
+    "FOREST-07": "Forest Deeps",
+    "FOREST-BOSS": "Ruins Gate",
+    "FOREST-GATE": "Forest Gate",
+    "FOREST-CURSED-WOODS": "Cursed Woods",
+    "FOREST-MERCHANT": "Forest Merchant",
+    "FOREST-OASIS": "Forest Oasis",
+    "FOREST-SHRINE": "Forest Shrine",
+    "FOREST-VILLAGE": "Forest Village",
+    "SANDBOX": "Sandbox"
   },
   "LOADING" :
   {
@@ -240,8 +254,63 @@
   },
   "PASSIVES":
   {  
-    "VAMPIRIC-AURA-CAPTION": "Vampiric Aura",
-    "VAMPIRIC-AURA-DESCRIPTION": "When the user {orange}deal damage@ heals equal {cyan}[trigger-value-damage-instant]%@ of damage dealt."
+    "BERSERKER-CAPTION": "Berserker",
+    "COLD-MIND-CAPTION": "Cold Mind",
+    "EMBER-HEART-CAPTION": "Ember Heart",
+    "GUARDIAN-CAPTION": "Guardian",
+    "JUGGERNAUT-CAPTION": "Juggernaut",
+    "RANGER-CAPTION": "Ranger",
+    "SEEKER-CAPTION": "Seeker",
+    "STORMBORN-CAPTION": "Stormborn",
+    "TINKER-CAPTION": "Tinker",
+
+    "ADRENALINE-CAPTION": "Adrenaline",
+    "BASH-CAPTION": "Bash",
+    "BATTLECHASER-CAPTION": "Battlechaser",
+    "BONE-BREAK-CAPTION": "Bone Break",
+    "CHILLING-TOUCH-CAPTION": "Chilling Touch",
+    "DECIMATE-CAPTION": "Decimate",
+    "ELECTROCUTE-CAPTION": "Electrocute",
+    "EVASION-CAPTION": "Evasion",
+    "EXTRA-SHOT-CAPTION": "Extra Shot",
+    "FREEZING-FEET-CAPTION": "Freezing Feet",
+    "INCINERATE-CAPTION": "Incinerate",
+    "INK-SHOT-CAPTION": "Ink Shot",
+    "PIERCING-STRIKE-CAPTION": "Piercing Strike",
+    "SHARPEYE-CAPTION": "Sharpeye",
+    "STEAM-CAPTION": "Steam",
+    "THUNDER-EYE-CAPTION": "Thunder Eye",
+    "TOUGHNESS-CAPTION": "Toughness",
+    "VOLATILE-FIRE-CAPTION": "Volatile Fire",
+
+    "BERSERKER-DESCRIPTION": "",
+    "COLD-MIND-DESCRIPTION": "",
+    "EMBER-HEART-DESCRIPTION": "",
+    "GUARDIAN-DESCRIPTION": "",
+    "JUGGERNAUT-DESCRIPTION": "",
+    "RANGER-DESCRIPTION": "",
+    "SEEKER-DESCRIPTION": "",
+    "STORMBORN-DESCRIPTION": "",
+    "TINKER-DESCRIPTION": "",
+
+    "ADRENALINE-DESCRIPTION": "",
+    "BASH-DESCRIPTION": "",
+    "BATTLECHASER-DESCRIPTION": "",
+    "BONE-BREAK-DESCRIPTION": "",
+    "CHILLING-TOUCH-DESCRIPTION": "",
+    "DECIMATE-DESCRIPTION": "",
+    "ELECTROCUTE-DESCRIPTION": "",
+    "EVASION-DESCRIPTION": "",
+    "EXTRA-SHOT-DESCRIPTION": "",
+    "FREEZING-FEET-DESCRIPTION": "",
+    "INCINERATE-DESCRIPTION": "",
+    "INK-SHOT-DESCRIPTION": "",
+    "PIERCING-STRIKE-DESCRIPTION": "",
+    "SHARPEYE-DESCRIPTION": "",
+    "STEAM-DESCRIPTION": "",
+    "THUNDER-EYE-DESCRIPTION": "",
+    "TOUGHNESS-DESCRIPTION": "",
+    "VOLATILE-FIRE-DESCRIPTION": ""
   },
   "STATUS":
   {
