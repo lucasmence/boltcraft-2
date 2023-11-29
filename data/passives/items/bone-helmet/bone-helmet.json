@@ -1,8 +1,8 @@
 {
     "type": "ability-cast",
     "name": "bone-helmet",
-    "caption": "BONE-HELMET-CAPTION",
-    "description": "BONE-HELMET-DESCRIPTION",
+    "caption": "BLOCK-CAPTION",
+    "description": "BLOCK-DESCRIPTION",
     "icon": "icon/skill/attack",
     "cooldown": 0.00,
     "buff": [{"value" : "items/bone-helmet/block"}],

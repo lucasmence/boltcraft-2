@@ -1,8 +1,8 @@
 {
     "type": "ability-cast",
     "name": "ebony-gauntlet",
-    "caption": "EBONY-GAUNTLET-CAPTION",
-    "description": "EBONY-GAUNTLET-DESCRIPTION",
+    "caption": "WEAKNESS-CAPTION",
+    "description": "WEAKNESS-DESCRIPTION",
     "icon": "icon/skill/attack",
     "cooldown": 0.00,
     "buff": [{"value" : "items/ebony-gauntlet/weakness"}],

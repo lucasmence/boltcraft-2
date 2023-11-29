@@ -1,8 +1,8 @@
 {
     "type": "ability-cast",
     "name": "silver-ring",
-    "caption": "SILVER-RING-CAPTION",
-    "description": "SILVER-RING-DESCRIPTION",
+    "caption": "MANA-COST-REDUCTION-CAPTION",
+    "description": "MANA-COST-REDUCTION-DESCRIPTION",
     "icon": "icon/skill/attack",
     "cooldown": 0.00,
     "auto-cast-loop": 1.00,
