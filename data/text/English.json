@@ -302,13 +302,13 @@
     "SWORD-CONE-DESCRIPTION": "{info}Damage:@ [<sword-cone>damage] \n{info}Damage type:@ [<sword-cone>damage-type] ",
     "SWORD-CONE-SECOND-DESCRIPTION": "{info}Damage:@ [<sword-cone-second>damage] \n{info}Damage type:@ [<sword-cone-second>damage-type] ",
     "SWORD-PIERCING-DESCRIPTION": "{info}Damage:@ [<sword-piercing>damage] \n{info}Damage type:@ [<sword-piercing>damage-type] ",
-    "TORCH-DESCRIPTION": "{info}Damage:@ [<torch-cone>damage] \n{info}Damage type:@ [<torch-cone>damage-type] \n{info}Burning - damage:@ [<torch-cone><burning>damage] \n{info}Burning - damage type:@ [<torch-cone><burning>damage-type] \n{info}Burning - duration:@ [<torch-cone><burning>duration] ",
+    "TORCH-DESCRIPTION": "{info}Damage:@ [<torch-cone>damage] \n{info}Damage type:@ [<torch-cone>damage-type] \n{info}Burning - damage:@ [<torch-cone><burning>damage] \n{info}Burning - damage type:@ [<torch-cone><burning>damage-type] \n{info}Burning - duration:@ [<torch-cone><burning>duration] second(s) ",
     "WAND-DESCRIPTION": "{info}Damage:@ [<wand-direction><wand-missile>damage] \n{info}Damage type:@ [<wand-direction><wand-missile>damage-type] \n{info}Cooldown per missile:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s) ",
 
     "CAMPFIRE-DESCRIPTION": "{info}Heal per second:@ [damage] \n{info}Duration:@ [duration] second(s) ",
     "CLEAVE-DESCRIPTION": "{info}Damage:@ [<cleave-damage>damage] \n{info}Damage type:@ [<cleave-damage>damage-type] \n{info}Lifesteal scale:@ [<cleave-damage>lifesteal]x ",
     "COUNTER-DESCRIPTION": "{info}Duration:@ [duration]",
-    "EXPLOSION-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Stun - duration:@ [<stun>duration] ",
+    "EXPLOSION-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Stun - duration:@ [<stun>duration] second(s) ",
     "ICICLE-BURST-DESCRIPTION": "{info}Damage:@ [<icicle-burst><damage-icicle-burst>damage-instant] \n{info}Damage type:@ [<icicle-burst><damage-icicle-burst>damage-type] \n{info}Stun - duration:@ [<icicle-burst><stun>duration] second(s) ",
     "SLAM-DESCRIPTION": "{info}Damage:@ [<slam-damage>damage] \n{info}Damage type:@ [<slam-damage>damage-type] \n{info}Range:@ [<slam-damage>area] \n{info}Stun - duration:@ [<slam-damage><stun>duration] second(s) ",
     "SMASHING-STRIKE-DESCRIPTION": "{info}Damage:@ [<smashing-strike-blast>damage] \n{info}Damage type:@ [<smashing-strike-blast>damage-type] \n{info}Stun - duration:@ [<smashing-strike-blast><stun>duration] second(s) ",
@@ -339,8 +339,8 @@
     "PRESSURE-ARROW-DESCRIPTION": "{info}Distance:@ [<dash>distance] \n{info}Damage:@ [<missile>damage] \n{info}Damage type:@ [<missile>damage-type]",
     "PUNCH-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type]",
 
-    "ARROW-TURRET-DESCRIPTION": "",
-    "DUMMY-DESCRIPTION": "",
+    "ARROW-TURRET-DESCRIPTION": "{info}Unit:@ [unit-name] \n{info}Duration:@ [duration] second(s)",
+    "DUMMY-DESCRIPTION": "{info}Unit:@ [unit-name] \n{info}Duration:@ [duration] second(s)",
 
     "ADRENALINE-POTION-DESCRIPTION": "",
     "CONE-OF-FIRE-DESCRIPTION": "",
