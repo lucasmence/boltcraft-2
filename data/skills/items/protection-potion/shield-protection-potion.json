@@ -21,7 +21,7 @@
     "shield-value": 200,
     "armor-physical": 0,
     "armor-magical": 0,
-    "tenacity": 30,
+    "tenacity": 0,
     "distance": 0,
     "stop-movement": false,
     "target-ally": false,

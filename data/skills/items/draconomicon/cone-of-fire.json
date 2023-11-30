@@ -1,9 +1,9 @@
 {
     "type": "cone-damage",
-    "name": "cone-of-cold",
-    "caption": "CONE-OF-COLD-CAPTION",
-    "description": "CONE-OF-COLD-DESCRIPTION",
-    "icon": "icon/skill/cone-of-cold",
+    "name": "cone-of-fire",
+    "caption": "CONE-OF-FIRE-CAPTION",
+    "description": "CONE-OF-FIRE-DESCRIPTION",
+    "icon": "icon/skill/attack",
     "energy-cost": 30,
     "missiles": 6,
     "angle": 12,

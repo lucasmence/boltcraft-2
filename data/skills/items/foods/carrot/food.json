@@ -1,9 +1,9 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "ale",
-    "caption": "FOOD-RESTORE-CAPTION",
-    "description": "FOOD-RESTORE-DESCRIPTION",
+    "name": "food-carrot",
+    "caption": "FOOD-CAPTION",
+    "description": "FOOD-DESCRIPTION",
     "caption-status": "FOOD-RESTORE-CAPTION",
     "description-status": "FOOD-RESTORE-DESCRIPTION",
     "icon": "icon/status/food",

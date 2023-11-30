@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "healing-cheese",
+    "name": "heal-cheese",
     "caption": "HEALING-POTION-CAPTION",
     "description": "HEALING-POTION-DESCRIPTION",
     "caption-status": "HEAL-CAPTION",

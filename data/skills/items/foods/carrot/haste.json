@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "speed-potion",
+    "name": "haste-carrot",
     "caption": "SPEED-POTION-CAPTION",
     "description": "SPEED-POTION-DESCRIPTION",
     "caption-status": "HASTE-CAPTION",
