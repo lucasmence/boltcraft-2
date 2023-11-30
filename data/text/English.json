@@ -351,13 +351,13 @@
     "HEALING-POTION-DESCRIPTION": "\n{info}Heal:@ [damage-instant] \n{info}Heal per second:@ [damage] \n{info}Regeneration - Duration:@ [duration] second(s)",
     "MANA-POTION-DESCRIPTION": "\n{info}Mana:@ [energy-restore-instant] \n{info}Mana per second:@ [energy-restore] \n{info}Regeneration - Duration:@ [duration] second(s)",
     "PROTECTION-POTION-DESCRIPTION": "\n{info}Shield:@ [shield-value] \n{info}Duration:@ [duration] second(s)",
-    "SPEED-POTION-DESCRIPTION": "",
-    "SCROLL-OF-BARRICADE-DESCRIPTION": "",
-    "SCROLL-OF-ENTANGLING-ROOTS-DESCRIPTION": "",
-    "SCROLL-OF-FIREBALL-DESCRIPTION": "",
-    "SCROLL-OF-RAISE-DEAD-DESCRIPTION": "",
-    "SCROLL-OF-WATER-GUN-DESCRIPTION": "",
-    "SPELLBOOK-OF-SLEEP-DESCRIPTION": ""  
+    "SPEED-POTION-DESCRIPTION": "\n{info}Speed:@ [movement-speed]% \n{info}Duration:@ [duration] second(s)",
+    "SCROLL-OF-BARRICADE-DESCRIPTION": "\n{info}Duration:@ [] second(s)",
+    "SCROLL-OF-ENTANGLING-ROOTS-DESCRIPTION": "\n{info}Damage:@ [] \n{info}Damage type:@ [] \n{info}Snare - duration:@ [] second(s)",
+    "SCROLL-OF-FIREBALL-DESCRIPTION": "\n{info}Damage:@ [] \n{info}Damage type:@ [] \n{info}AoE:@ []",
+    "SCROLL-OF-RAISE-DEAD-DESCRIPTION": "\n{info}Unit:@ [unit-name] \n{info}Duration:@ Until it dies.",
+    "SCROLL-OF-WATER-GUN-DESCRIPTION": "\n{info}Damage:@ [] \n{info}Damage type:@ [] \n{info}Duration:@ [] second(s)",
+    "SPELLBOOK-OF-SLEEP-DESCRIPTION": "\n{info}Sleep - duration:@ [] second(s)"  
   },
   "PASSIVES":
   {  
