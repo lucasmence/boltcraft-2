@@ -148,6 +148,8 @@
     "SHIELD-REGENERATION": "Regeneração de Escudo",
     "MOVEMENT-SPEED": "Velocidade de Movimento",
     "TENACITY": "Tenacidade",
+    "CRITICAL-CHANCE": "Acerto Crítico",
+    "SIGHT-RADIUS": "Raio de Visão",
     "ACTIVATE": "Ativar",
     "PASSIVE": "Passiva",
     "GOLD-MERCHANT": "Ouro do Mercado",
@@ -245,6 +247,14 @@
   },
   "SKILLS" :
   {
+    "BOW-CAPTION": "Arco",
+    "DAGGER-CAPTION": "Adaga",
+    "SLINGSHOT-CAPTION": "Estilingue",
+    "SPEAR-CAPTION": "Lança",
+    "SWORD-CAPTION": "Espada",
+    "TORCH-CAPTION": "Tocha",
+    "WAND-CAPTION": "Varinha",
+
     "CAMPFIRE-CAPTION": "Fogueira",
     "CLEAVE-CAPTION": "Cutilada",
     "COUNTER-CAPTION": "Contra-Ataque",
