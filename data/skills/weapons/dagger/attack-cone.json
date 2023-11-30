@@ -1,6 +1,6 @@
 {
     "type": "weapon",
-    "name": "dagger-cone-attack",
+    "name": "dagger-cone",
     "caption": "DAGGER-CAPTION",
     "description": "DAGGER-DESCRIPTION",
     "icon": "icon/skill/dagger",

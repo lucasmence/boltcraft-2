@@ -1,6 +1,6 @@
 {
     "type": "weapon",
-    "name": "spear-piercing",
+    "name": "spear-melee",
     "caption": "SPEAR-PIERCING-CAPTION",
     "description": "SPEAR-PIERCING-DESCRIPTION",
     "icon": "icon/skill/spear",

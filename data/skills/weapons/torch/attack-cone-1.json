@@ -1,6 +1,6 @@
 {
     "type": "weapon",
-    "name": "torch-cone-attack",
+    "name": "torch-cone",
     "caption": "TORCH-CAPTION",
     "description": "TORCH-DESCRIPTION",
     "icon": "icon/skill/torch",

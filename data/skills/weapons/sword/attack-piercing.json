@@ -1,7 +1,7 @@
 {
     "type": "weapon",
     "name": "sword-piercing",
-    "caption": "SWORD-PIERCING-CAPTION",
+    "caption": "SWORD-CAPTION",
     "description": "SWORD-PIERCING-DESCRIPTION",
     "icon": "icon/skill/sword",
     "energy-cost": 0,

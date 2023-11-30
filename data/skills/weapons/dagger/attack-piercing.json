@@ -1,7 +1,7 @@
 {
     "type": "weapon",
     "name": "dagger-piercing",
-    "caption": "DAGGER-PIERCING-CAPTION",
+    "caption": "DAGGER-CAPTION",
     "description": "DAGGER-PIERCING-DESCRIPTION",
     "icon": "icon/skill/dagger",
     "energy-cost": 0,

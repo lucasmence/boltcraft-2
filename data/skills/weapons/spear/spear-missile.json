@@ -1,6 +1,6 @@
 {
     "type": "linear",
-    "name": "spear-missile",
+    "name": "spear-ranged",
     "caption": "SPEAR-MISSILE-CAPTION",
     "description": "SPEAR-MISSILE-DESCRIPTION",
     "icon": "icon/skill/spear",  
