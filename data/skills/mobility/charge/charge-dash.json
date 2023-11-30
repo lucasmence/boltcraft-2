@@ -1,7 +1,7 @@
 {
     "type": "dash",
     "name": "charge",
-    "caption": "CHARGE-ACTIVE-CAPTION",
+    "caption": "CHARGE-CAPTION",
     "description": "CHARGE-ACTIVE-DESCRIPTION",
     "icon": "icon/skill/charge",
     "distance": 50,

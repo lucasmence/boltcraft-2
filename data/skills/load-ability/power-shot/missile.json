@@ -1,7 +1,7 @@
 {
     "type": "linear",
     "name": "power-shot",
-    "caption": "POWER-SHOT-ACTIVE-CAPTION",
+    "caption": "POWER-SHOT-CAPTION",
     "description": "POWER-SHOT-ACTIVE-DESCRIPTION",
     "icon": "icon/skill/power-shot",  
     "energy-cost": 0,
