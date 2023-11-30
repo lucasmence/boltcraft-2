@@ -1,8 +1,8 @@
 {
     "type": "ability-cast",
     "name": "counter-refresh",
-    "caption": "COUNTER-CAPTION",
-    "description": "COUNTER-DESCRIPTION",
+    "caption": "COUNTER-REFRESH-CAPTION",
+    "description": "COUNTER-REFRESH-DESCRIPTION",
     "icon": "icon/skill/counter",
     "cooldown": 1.00,
     "buff": 

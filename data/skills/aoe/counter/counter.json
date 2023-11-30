@@ -1,8 +1,8 @@
 {
     "type": "passive",
     "name": "counter-activate",
-    "caption": "COUNTER-ACTIVATE-CAPTION",
-    "description": "COUNTER-ACTIVATE-DESCRIPTION",
+    "caption": "COUNTER-CAPTION",
+    "description": "COUNTER-DESCRIPTION",
     "icon": "icon/skill/counter",
     "energy-cost": 0,
     "cooldown": 12.00,

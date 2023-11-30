@@ -305,13 +305,13 @@
     "TORCH-DESCRIPTION": "{info}Damage:@ [<torch-cone>damage] \n{info}Damage type:@ [<torch-cone>damage-type] \n{info}Burning - damage:@ [<torch-cone><burning>damage] \n{info}Burning - damage type:@ [<torch-cone><burning>damage-type] \n{info}Burning - duration:@ [<torch-cone><burning>duration] ",
     "WAND-DESCRIPTION": "{info}Damage:@ [<wand-direction><wand-missile>damage] \n{info}Damage type:@ [<wand-direction><wand-missile>damage-type] \n{info}Cooldown per missile:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s) ",
 
-    "CAMPFIRE-DESCRIPTION": "",
-    "CLEAVE-DESCRIPTION": "",
-    "COUNTER-DESCRIPTION": "",
-    "EXPLOSION-DESCRIPTION": "",
-    "ICICLE-BURST-DESCRIPTION": "",
-    "SLAM-DESCRIPTION": "",
-    "SMASHING-STRIKE-DESCRIPTION": "",
+    "CAMPFIRE-DESCRIPTION": "{info}Heal per second:@ [damage] \n{info}Duration:@ [duration] second(s) ",
+    "CLEAVE-DESCRIPTION": "{info}Damage:@ [<cleave-damage>damage] \n{info}Damage type:@ [<cleave-damage>damage-type] \n{info}Lifesteal scale:@ [<cleave-damage>lifesteal]x ",
+    "COUNTER-DESCRIPTION": "{info}Duration:@ [duration]",
+    "EXPLOSION-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Stun - duration:@ [<stun>duration] ",
+    "ICICLE-BURST-DESCRIPTION": "{info}Damage:@ [<icicle-burst><damage-icicle-burst>damage-instant] \n{info}Damage type:@ [<icicle-burst><damage-icicle-burst>damage-type] \n{info}Stun - duration:@ [<icicle-burst><stun>duration] second(s) ",
+    "SLAM-DESCRIPTION": "{info}Damage:@ [<slam-damage>damage] \n{info}Damage type:@ [<slam-damage>damage-type] \n{info}Range:@ [<slam-damage>area] \n{info}Stun - duration:@ [<slam-damage><stun>duration] second(s) ",
+    "SMASHING-STRIKE-DESCRIPTION": "{info}Damage:@ [<smashing-strike-blast>damage] \n{info}Damage type:@ [<smashing-strike-blast>damage-type] \n{info}Stun - duration:@ [<smashing-strike-blast><stun>duration] second(s) ",
 
     "ICE-BLOCK-DESCRIPTION": "",
     "STEALTH-MODE-DESCRIPTION": "",
@@ -398,6 +398,8 @@
     "STORMBORN-DESCRIPTION": "",
     "TINKER-DESCRIPTION": "",
 
+    "COUNTER-DESCRIPTION": "\n{info}Damage:@ [<counter-trigger>damage] \n{info}Damage type:@ [<counter-trigger>damage-type] \n{info}Physical Armor reduction:@ [<counter-trigger><armor-break>armor-physical] \n{info}Reduction - duration:@ [<counter-trigger><armor-break>duration] second(s) \n{info}Disarm - duration:@ [<counter-trigger><disarm>duration] second(s)",
+
     "ADRENALINE-DESCRIPTION": "",
     "BASH-DESCRIPTION": "",
     "BATTLECHASER-DESCRIPTION": "",
@@ -416,7 +418,7 @@
     "THUNDER-EYE-DESCRIPTION": "",
     "TOUGHNESS-DESCRIPTION": "",
     "VOLATILE-FIRE-DESCRIPTION": "",
-    
+
     "BLOCK-DESCRIPTION": "",
     "WEAKNESS-DESCRIPTION": "",
     "GRIMOIRE-OF-SOULS-DESCRIPTION": "",
