@@ -1,6 +1,6 @@
 {
     "type": "linear",
-    "name": "shockwave",
+    "name": "shockwave-effect",
     "caption": "SHOCKWAVE-CAPTION",
     "description": "SHOCKWAVE-DESCRIPTION",
     "icon": "icon/skill/shockwave",
