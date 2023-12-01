@@ -2,7 +2,7 @@
     "type": "linear",
     "name": "entangling-roots",
     "caption": "ENTANGLING-ROOTS-CAPTION",
-    "description": "ENTANGLING-ROOTS-DESCRIPTION",
+    "description": "SCROLL-OF-ENTANGLING-ROOTS-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "cooldown": 5.00,

@@ -1,7 +1,6 @@
 {
     "type": "linear",
     "name": "water-gun",
-    "caption": "WATER-GUN-CAPTION",
     "description": "WATER-GUN-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,

@@ -2,7 +2,7 @@
     "type": "load-ability",
     "name": "water-gun",
     "caption": "WATER-GUN-CAPTION",
-    "description": "WATER-GUN-DESCRIPTION",
+    "description": "SCROLL-OF-WATER-GUN-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "cooldown": 2.00,

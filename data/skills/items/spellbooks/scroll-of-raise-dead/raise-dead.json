@@ -2,7 +2,7 @@
     "type": "load-ability",
     "name": "summon-skeletons",
     "caption": "RAISE-DEAD-CAPTION",
-    "description": "RAISE-DEAD-DESCRIPTION",
+    "description": "SCROLL-OF-RAISE-DEAD-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "cooldown": 20.00,

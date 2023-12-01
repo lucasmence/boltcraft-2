@@ -2,7 +2,7 @@
     "type": "cone-damage",
     "name": "barricade",
     "caption": "BARRICADE-CAPTION",
-    "description": "BARRICADE-DESCRIPTION",
+    "description": "SCROLL-OF-BARRICADE-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "missiles": 8,
