@@ -1,8 +1,8 @@
 {
     "type": "ability-cast",
     "name": "wooden-mask",
-    "caption": "DAMAGE-INCREASE-CAPTION",
-    "description": "DAMAGE-INCREASE-DESCRIPTION",
+    "caption": "DAMAGE-INCREASE-MELEE-CAPTION",
+    "description": "DAMAGE-INCREASE-MELEE-DESCRIPTION",
     "icon": "icon/skill/attack",
     "cooldown": 0.00,
     "buff": [{"value" : "items/wooden-mask/damage"}],

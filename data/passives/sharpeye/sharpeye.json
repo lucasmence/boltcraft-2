@@ -2,7 +2,7 @@
     "type": "cooldown-reduction",
     "name": "sharpeye",
     "caption": "SHARPEYE-CAPTION",
-    "description": "SSHARPEYE-DESCRIPTION",
+    "description": "SHARPEYE-DESCRIPTION",
     "icon": "icon/passive/sharpeye",
     "cooldown": 0.00,
     "cooldown-reduction-value": 1.00,

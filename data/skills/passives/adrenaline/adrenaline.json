@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "adrenaline",
+    "name": "haste-adrenaline",
     "caption": "ADRENALINE-CAPTION",
     "description": "ADRENALINE-DESCRIPTION",
     "icon": "icon/passive/adrenaline",

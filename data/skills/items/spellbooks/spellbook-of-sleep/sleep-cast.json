@@ -1,8 +1,8 @@
 {
     "type": "linear",
     "name": "sleep-cast",
-    "caption": "SLEEP-CAPTION",
-    "description": "SLEEP-DESCRIPTION",
+    "caption": "SPELLBOOK-OF-SLEEP-CAPTION",
+    "description": "SPELLBOOK-OF-SLEEP-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 12,
     "cooldown": 6.00,

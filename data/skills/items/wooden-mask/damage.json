@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "debuff",
-    "name": "damage-wooden-mask",
+    "name": "damage-increase-melee",
     "caption": "WOODEN-MASK-CAPTION",
     "description": "WOODEN-MASK-DESCRIPTION",
     "icon": "icon/status/mark",
@@ -29,7 +29,8 @@
     "target-enemy": true,
     "target-self": false,
     "ignore-tenacity": true,
-    "stackable": false,
+    "stackable": true,
+    "resetable": false,
     "stack-limit": 0,
     "damage-type": 0,
     "position": "ground",
