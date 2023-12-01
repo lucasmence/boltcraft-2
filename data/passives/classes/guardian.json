@@ -18,6 +18,6 @@
     },
     "stats":
     {
-        "health-regeneration": 0.50
+        "health-regeneration": 1.00
     }
 }
