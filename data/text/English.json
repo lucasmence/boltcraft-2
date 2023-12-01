@@ -390,15 +390,15 @@
     "TOUGHNESS-CAPTION": "Toughness",
     "VOLATILE-FIRE-CAPTION": "Volatile Fire",
 
-    "BERSERKER-DESCRIPTION": "{info}Physical Power bonus:@ 10",
-    "COLD-MIND-DESCRIPTION": "{info}Mana bonus:@ 75",
-    "EMBER-HEART-DESCRIPTION": "{info}Magical Power bonus:@ 10",
-    "GUARDIAN-DESCRIPTION": "{info}Health Regeneration bonus:@ 1.00",
-    "JUGGERNAUT-DESCRIPTION": "{info}Health bonus:@ 100",
-    "RANGER-DESCRIPTION": "{info}Movement Speed bonus:@ 25",
-    "SEEKER-DESCRIPTION": "{info}Critical Chance bonus:@ 6%",
-    "STORMBORN-DESCRIPTION": "{info}Mana regeneration bonus:@ 0.50",
-    "TINKER-DESCRIPTION": "{info}Sight Radius bonus:@ 100",
+    "BERSERKER-DESCRIPTION": "{info}[PHYSICAL-POWER-CAPTION] bonus:@ [PHYSICAL-POWER]",
+    "COLD-MIND-DESCRIPTION": "{info}Mana bonus:@ [energy]",
+    "EMBER-HEART-DESCRIPTION": "{info}[MAGICAL-POWER-CAPTION] bonus:@ [MAGICAL-POWER]",
+    "GUARDIAN-DESCRIPTION": "{info}Health Regeneration bonus:@ [health-regeneration]",
+    "JUGGERNAUT-DESCRIPTION": "{info}Health bonus:@ [health]",
+    "RANGER-DESCRIPTION": "{info}Movement Speed bonus:@ [movement-speed]",
+    "SEEKER-DESCRIPTION": "{info}Critical Chance bonus:@ [critical-chance]%",
+    "STORMBORN-DESCRIPTION": "{info}Mana regeneration bonus:@ [energy-regeneration]",
+    "TINKER-DESCRIPTION": "{info}Sight Radius bonus:@ [sight-radius]",
 
     "COUNTER-DESCRIPTION": "\n{info}Damage:@ [<counter-trigger>damage] \n{info}Damage type:@ [<counter-trigger>damage-type] \n{info}Physical Armor reduction:@ [<counter-trigger><armor-break>armor-physical] \n{info}Reduction - duration:@ [<counter-trigger><armor-break>duration] second(s) \n{info}Disarm - duration:@ [<counter-trigger><disarm>duration] second(s)",
 
@@ -418,7 +418,7 @@
     "SHARPEYE-DESCRIPTION": "{info}Cooldown reduction after using an ability:@ [cooldown-reduction-value] second(s)",
     "STEAM-DESCRIPTION": "{info}Knockback - duration:@ [<knockback>duration] second(s) \n{info}Range maximum:@ [range-check-enemy]",
     "THUNDER-EYE-DESCRIPTION": "{info}Damage:@ [<thunder-eye>damage] \n{info}Damage type:@ [<thunder-eye>damage-type] \n{info}Lifesteal scale:@ [<thunder-eye>lifesteal]x \n{info}Total missiles:@ [<thunder-eye>missiles-count] \n{info}Duration:@ [<thunder-eye>duration] second(s)",
-    "TOUGHNESS-DESCRIPTION": "{info}Physical Armor bonus:@ 5",
+    "TOUGHNESS-DESCRIPTION": "{info}Physical Armor bonus:@ [armor-physical]",
     "VOLATILE-FIRE-DESCRIPTION": "{info}Damage:@ [<volatile-fire>damage] \n{info}Damage type:@ [<volatile-fire>damage-type]",
     "VOLATILE-FIRE-DEATH-DESCRIPTION": "{info}Triggers on enemy deaths as well.@",
 
