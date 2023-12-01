@@ -2,7 +2,7 @@
     "type": "aoe-damage",
     "name": "sword-cleave",
     "caption": "SWORD-CLEAVE-CAPTION",
-    "description": "SWORD-CLEAVE-DESCRIPTION",
+    "description": "SWORD-WEAPON-DESCRIPTION",
     "icon": "icon/skill/attack",
     "level": 1,
     "buy-value": 0,

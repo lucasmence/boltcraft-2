@@ -2,7 +2,7 @@
     "type": "simulcast",
     "name": "mangonel",
     "caption": "MANGONEL-CAPTION",
-    "description": "MANGONEL-DESCRIPTION",
+    "description": "SLINGSHOT-WEAPON-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "cooldown": 20.00,

@@ -307,7 +307,7 @@
 
     "CAMPFIRE-DESCRIPTION": "{info}Heal per second:@ [damage] \n{info}Duration:@ [duration] second(s) ",
     "CLEAVE-DESCRIPTION": "{info}Damage:@ [<cleave-damage>damage] \n{info}Damage type:@ [<cleave-damage>damage-type] \n{info}Lifesteal scale:@ [<cleave-damage>lifesteal]x ",
-    "COUNTER-DESCRIPTION": "{info}Duration:@ [duration]",
+    "COUNTER-DESCRIPTION": "{info}Effect - duration:@ [duration] second(s)",
     "EXPLOSION-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Stun - duration:@ [<stun>duration] second(s) ",
     "ICICLE-BURST-DESCRIPTION": "{info}Damage:@ [<icicle-burst><damage-icicle-burst>damage-instant] \n{info}Damage type:@ [<icicle-burst><damage-icicle-burst>damage-type] \n{info}Stun - duration:@ [<icicle-burst><stun>duration] second(s) ",
     "SLAM-DESCRIPTION": "{info}Damage:@ [<slam-damage>damage] \n{info}Damage type:@ [<slam-damage>damage-type] \n{info}Range:@ [<slam-damage>area] \n{info}Stun - duration:@ [<slam-damage><stun>duration] second(s) ",

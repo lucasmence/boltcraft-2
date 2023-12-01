@@ -2,7 +2,7 @@
     "type": "cone-damage",
     "name": "pulse",
     "caption": "PULSE-CAPTION",
-    "description": "PULSE-DESCRIPTION",
+    "description": "WAND-WEAPON-DESCRIPTION",
     "icon": "icon/skill/magic-missile",
     "energy-cost": 0,
     "missiles": 20,

@@ -2,7 +2,7 @@
     "type": "load-ability",
     "name": "spear-rain-cast",
     "caption": "SPEAR-RAIN-CAPTION",
-    "description": "SPEAR-RAIN-DESCRIPTION",
+    "description": "SPEAR-WEAPON-DESCRIPTION",
     "icon": "icon/skill/spear",
     "energy-cost": 0,
     "cooldown": 60.00,

@@ -2,7 +2,7 @@
     "type": "load-ability",
     "name": "flamethrower",
     "caption": "FLAMETHROWER-CAPTION",
-    "description": "FLAMETHROWER-DESCRIPTION",
+    "description": "TORCH-WEAPON-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "cooldown": 40.00,

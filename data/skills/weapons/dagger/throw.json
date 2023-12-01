@@ -2,7 +2,7 @@
     "type": "linear",
     "name": "dagger-throw",
     "caption": "DAGGER-THROW-CAPTION",
-    "description": "DAGGER-THROW-DESCRIPTION",
+    "description": "DAGGER-WEAPON-DESCRIPTION",
     "icon": "icon/skill/dagger",  
     "energy-cost": 0,
     "cooldown": 8.00,

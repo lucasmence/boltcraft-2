@@ -2,7 +2,7 @@
     "type": "load-ability",
     "name": "volley",
     "caption": "VOLLEY-CAPTION",
-    "description": "VOLLEY-DESCRIPTION",
+    "description": "BOW-WEAPON-DESCRIPTION",
     "icon": "icon/skill/attack",
     "level": 1,
     "buy-value": 500,
