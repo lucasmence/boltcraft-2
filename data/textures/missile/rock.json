@@ -1,6 +1,6 @@
 {
     "texturename" : "missiles/rock",
-    "motion-trail-frequency": 0.02,
+    "motion-trail-frequency": 0.01,
 
     "animation" :
     [
