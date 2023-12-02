@@ -19,8 +19,9 @@
     "allow-collide": false,
     "use-ability-on-cast": true,
     "stop-movement": true,
+    "particles": {"red": 200, "green": 100, "blue": 0, "alpha": 150},
     "special-effect-texture": "",
-    "special-effect-end-texture": "particles/dust",
+    "special-effect-end-texture": "",
     "buff": [{"value": "units/enemies/zombie/airborne-bounce"}],
     "sound-name": "special-effects/jump",
     "animation": "stand"
