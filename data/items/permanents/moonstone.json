@@ -5,8 +5,8 @@
     "icon": "icon/item/moonstone",
     "texture": "items/moonstone",
     "level": 1,
-    "buy-value": 500,
-    "sell-value": 250,
+    "buy-value": 380,
+    "sell-value": 190,
     "health": 30,
     "health-regeneration": 0.20
 }

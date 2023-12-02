@@ -6,7 +6,7 @@
     "texture": "items/scroll",
     "ability": "items/spellbooks/scroll-of-barricade/barricade",
     "level": 2,
-    "buy-value": 250,
-    "sell-value": 125,
+    "buy-value": 150,
+    "sell-value": 75,
     "consumible": true
 }

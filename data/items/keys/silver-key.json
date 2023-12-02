@@ -5,6 +5,6 @@
     "icon": "icon/item/silver-key",
     "texture": "items/silver-key",
     "level": 1,
-    "buy-value": 300,
-    "sell-value": 150
+    "buy-value": 150,
+    "sell-value": 75
 }

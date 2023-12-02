@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 400,
     "sell-value": 200,
-    "adrenaline-cost": 20,
+    "adrenaline-cost": 10,
     "ability": "weapons/dagger/throw",
     "ability-weapon": "weapons/dagger/dagger",
     "weapon-sfx-angle": true,

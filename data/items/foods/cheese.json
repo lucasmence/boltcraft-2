@@ -6,7 +6,7 @@
     "texture": "items/cheese",
     "ability": "items/foods/cheese/cheese",
     "level": 1,
-    "buy-value": 100,
-    "sell-value": 50,
+    "buy-value": 80,
+    "sell-value": 40,
     "consumible": true
 }

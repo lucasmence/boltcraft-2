@@ -5,8 +5,8 @@
     "icon": "icon/item/scroll",
     "texture": "items/scroll",
     "ability": "items/spellbooks/scroll-of-fireball/fireball",
-    "level": 3,
-    "buy-value": 500,
-    "sell-value": 250,
+    "level": 2,
+    "buy-value": 200,
+    "sell-value": 100,
     "consumible": true
 }
