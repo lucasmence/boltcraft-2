@@ -1,0 +1,52 @@
+{
+    "type": "item",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "consumibles/mana-potion", "minimum": 10, "maximum": 10},
+                {"value": "consumibles/healing-potion", "minimum": 10, "maximum": 10},
+                {"value": "consumibles/adrenaline-potion", "minimum": 10, "maximum": 10},
+                {"value": "consumibles/protection-potion", "minimum": 10, "maximum": 10},
+                {"value": "consumibles/speed-potion", "minimum": 10, "maximum": 10},
+                {"value": "spellbooks/scroll-of-barricade", "minimum": 10, "maximum": 10},
+                {"value": "spellbooks/scroll-of-entangling-roots", "minimum": 10, "maximum": 10},
+                {"value": "spellbooks/scroll-of-fireball", "minimum": 10, "maximum": 10},
+                {"value": "spellbooks/scroll-of-raise-dead", "minimum": 10, "maximum": 10},
+                {"value": "spellbooks/scroll-of-water-gun", "minimum": 10, "maximum": 10},
+                {"value": "spellbooks/spellbook-of-sleep", "minimum": 10, "maximum": 10},
+                {"value": "keys/silver-key", "minimum": 10, "maximum": 10},
+                {"value": "keys/golden-key", "minimum": 10, "maximum": 10},
+                {"value": "permanents/bone-helmet", "minimum": 10, "maximum": 10},
+                {"value": "permanents/leather-boots", "minimum": 10, "maximum": 10},
+                {"value": "permanents/leather-bracelet", "minimum": 10, "maximum": 10},
+                {"value": "permanents/leather-cape", "minimum": 10, "maximum": 10},
+                {"value": "permanents/leather-chestplate", "minimum": 10, "maximum": 10},
+                {"value": "permanents/leather-helmet", "minimum": 10, "maximum": 10},
+                {"value": "permanents/leather-hood", "minimum": 10, "maximum": 10},
+                {"value": "permanents/moonstone", "minimum": 10, "maximum": 10},
+                {"value": "permanents/silver-necklace", "minimum": 10, "maximum": 10},
+                {"value": "permanents/silver-ring", "minimum": 10, "maximum": 10},
+                {"value": "permanents/silver-talisman", "minimum": 10, "maximum": 10},
+                {"value": "permanents/wooden-mask", "minimum": 10, "maximum": 10},
+                {"value": "permanents/ebony-gauntlet", "minimum": 10, "maximum": 10},
+                {"value": "permanents/draconomicon", "minimum": 10, "maximum": 10},
+                {"value": "permanents/grimoire-of-souls", "minimum": 10, "maximum": 10},
+                {"value": "weapons/bow", "minimum": 10, "maximum": 10},
+                {"value": "weapons/dagger", "minimum": 10, "maximum": 10},
+                {"value": "weapons/slingshot", "minimum": 10, "maximum": 10},
+                {"value": "weapons/spear", "minimum": 10, "maximum": 10},
+                {"value": "weapons/sword", "minimum": 10, "maximum": 10},
+                {"value": "weapons/torch", "minimum": 10, "maximum": 10},
+                {"value": "weapons/wand", "minimum": 10, "maximum": 10},
+                {"value": "foods/ale", "minimum": 10, "maximum": 10},
+                {"value": "foods/apple", "minimum": 10, "maximum": 10},
+                {"value": "foods/bread", "minimum": 10, "maximum": 10},
+                {"value": "foods/carrot", "minimum": 10, "maximum": 10},
+                {"value": "foods/cheese", "minimum": 10, "maximum": 10}
+            ]
+        }
+    ]
+}
