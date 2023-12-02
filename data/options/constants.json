@@ -33,8 +33,12 @@
     ],
     "MENU-MAP":
     [     
-        {"map": "maps/misc/menu-1", "x": -410, "y": -100, "x-max": 0, "y-max": 700, "duration": 30.00},
-        {"map": "maps/misc/menu-2", "x": -50, "y": -200, "x-max": 1000, "y-max": 0, "duration": 45.00}             
+        {"map": "maps/misc/menu-1", "x": 800, "y": 850, "x-max": 500, "y-max": 0, "duration": 30.00}             
+    ],
+    "MENU-MAP-UNUSED":
+    [     
+        {"map": "maps/misc/menu-1", "x": 800, "y": 850, "x-max": 500, "y-max": 0, "duration": 30.00},
+        {"map": "maps/misc/menu-2", "x": 625, "y": 400, "x-max": 0, "y-max": 1000, "duration": 60.00}             
     ],
     "MENU-MUSIC":
     [
@@ -99,7 +103,7 @@
     },
     "MENU-BUILD-LABELS": 
     [
-        {"frame": "", "category": "MAIN-MENU", "fieldname": "TITLE", "x" : 700.0, "y": 50.0, "font-size": 68, "name": "title-caption", "size": 0, "screen-type": "menu","center": true, "red": 200, "green": 0, "blue": 250, "alpha": 255},
+        {"frame": "", "category": "MAIN-MENU", "fieldname": "TITLE", "x" : 700.0, "y": 50.0, "font-size": 68, "name": "title-caption", "size": 0, "screen-type": "menu","center": true, "red": 255, "green": 0, "blue": 255, "alpha": 255},
         {"frame": "game-over-hardcore", "category": "GAME-OVER", "fieldname": "TITLE", "x" : 640.0, "y": 300.0, "font-size": 48, "name": "game-over-hardcore-title-caption", "size": 0, "screen-type": "menu","center": true, "red": 120, "green": 0, "blue": 0, "alpha": 255},
         {"frame": "game-over", "category": "GAME-OVER", "fieldname": "TITLE", "x" : 640.0, "y": 300.0, "font-size": 48, "name": "game-over-title-caption", "size": 0, "screen-type": "menu","center": true, "red": 255, "green": 50, "blue": 0, "alpha": 255},
         {"frame": "start-select-hero", "category": "MAIN-MENU", "fieldname": "", "x" : 0.0, "y": 150.0, "font-size": 20, "name": "hero-description", "size": 0, "screen-type": "menu","center": true, "red": 255, "green": 150, "blue": 50, "alpha": 255},
