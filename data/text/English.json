@@ -53,7 +53,7 @@
     "HUNTER" : "Hunter",  
     "MAGE" : "Mage",  
     "ROGUE" : "Rogue",
-    "SELECT-HERO" : "Select a hero to start.",  
+    "SELECT-HERO" : "Select a character to start.",  
     "PRESS-KEY-INTRO" : "Press any key to start.",  
     "PLAYER-NAME-CAPTION" : "Character name",
     "GAME-MODE-CAPTION": "Select the game mode:",  

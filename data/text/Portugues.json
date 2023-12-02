@@ -53,7 +53,7 @@
     "HUNTER" : "Caçador",  
     "MAGE" : "Mago",
     "ROGUE" : "Ladino", 
-    "SELECT-HERO" : "Selecione um herói para iniciar.",  
+    "SELECT-HERO" : "Selecione um personagem para iniciar.",  
     "PRESS-KEY-INTRO" : "Pressione qualquer tecla para começar.",    
     "PLAYER-NAME-CAPTION" : "Nome do personagem",
     "GAME-MODE-CAPTION": "Selecione o modo de jogo:",  
