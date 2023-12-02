@@ -7,8 +7,8 @@
     "icon": "icon/skill/ice-block",
     "caption-status": "INVULNERABILITY-CAPTION",
     "description-status": "INVULNERABILITY-DESCRIPTION",
-    "duration": 3.0,
-    "stun": 3.0,
+    "duration": 2.0,
+    "stun": 2.0,
     "damage": 1,
     "damage-instant": 0,
     "damage-instant-percentage": false,
@@ -16,7 +16,7 @@
     "attack-speed": 0,
     "attack-damage": 0,
     "lifesteal": 0,
-    "energy-cost": 30,
+    "energy-cost": 15,
     "cooldown": 20.00,
     "cast-time": 0.00,
     "armor-physical": 0,
@@ -43,7 +43,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.25}
+                {"key": "damage", "coefficient": 0.375}
             ]
         }
     ]

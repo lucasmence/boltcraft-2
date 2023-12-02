@@ -28,7 +28,7 @@
         "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 1,
-        "range": 250,
+        "range": 300,
         "speed": 1200,
 		"scale": 1.00,
         "single-target": false,
@@ -43,7 +43,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.50,
+                "damage": 0.40,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,

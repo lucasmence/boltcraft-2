@@ -6,7 +6,7 @@
     "icon": "icon/skill/axe-throw",
     "energy-cost": 0,
     "expiration": 0.00,
-    "cooldown": 6.00,
+    "cooldown": 9.00,
     "cast-time": 0.00,
     "stop-movement": false,
     "charges": 2,

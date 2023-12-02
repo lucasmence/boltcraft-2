@@ -4,7 +4,7 @@
     "caption": "BARRAGE-CAPTION",
     "description": "BARRAGE-DESCRIPTION",
     "icon": "icon/skill/barrage",
-    "energy-cost": 40,
+    "energy-cost": 30,
     "cooldown": 12.00,
     "cast-time": 0.00,
     "load-time": 0.50,

@@ -12,7 +12,7 @@
     "critical-chance": 1,
     "damage-type": 0,
     "energy-cost": 0,
-    "cooldown": 10.00,
+    "cooldown": 12.00,
     "cooldown-reduction": 0,
     "cast-time": 0.05,
     "delay": 0.00,

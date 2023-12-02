@@ -4,7 +4,7 @@
     "caption": "STEALTH-MODE-CAPTION",
     "description": "STEALTH-MODE-DESCRIPTION",
     "icon": "icon/skill/stealth-mode",
-    "energy-cost": 30,
+    "energy-cost": 10,
     "cooldown": 16.00,
     "cast-time": 0.00,
     "stop-movement": false,

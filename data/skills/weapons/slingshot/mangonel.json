@@ -5,7 +5,7 @@
     "description": "SLINGSHOT-WEAPON-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
-    "cooldown": 20.00,
+    "cooldown": 10.00,
     "cast-time": 0.00,
     "times": 4,
     "range-angle": 10,

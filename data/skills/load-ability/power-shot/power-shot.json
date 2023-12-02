@@ -4,7 +4,7 @@
     "caption": "POWER-SHOT-CAPTION",
     "description": "POWER-SHOT-DESCRIPTION",
     "icon": "icon/skill/power-shot",
-    "energy-cost": 50,
+    "energy-cost": 30,
     "cooldown": 16.00,
     "cast-time": 0.00,
     "load-time": 4.00,

@@ -4,7 +4,7 @@
     "caption": "ICICLE-BURST-CAPTION",
     "description": "ICICLE-BURST-DESCRIPTION",
     "icon": "icon/skill/icicle-burst",
-    "energy-cost": 40,
+    "energy-cost": 25,
     "missiles": 1,
     "angle": 0,
     "angle-initial": 0,
