@@ -488,6 +488,8 @@
     "LEASH-DESCRIPTION": "Esta unidade não pode fugir.",
     "MAGICAL-SHIELD-CAPTION": "Escudo Mágico",
     "MAGICAL-SHIELD-DESCRIPTION": "Esta unidade está sob a proteção de um {purple}escudo mágico@, recebendo {purple}dano mágico@ reduzido.",
+    "MANA-COST-REDUCTION-CAPTION": "Redção de Custo de Mana",
+    "MANA-COST-REDUCTION-DESCRIPTION": "Esta unidade esta com o custo das habilidades reduzido.",
     "MANA-RESTORE-CAPTION": "Restauração de Mana",
     "MANA-RESTORE-DESCRIPTION": "Esta unidade está restaurando mana por segundo.",
     "MARK-CAPTION": "Marcado",

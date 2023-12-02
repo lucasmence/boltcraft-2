@@ -490,6 +490,8 @@
     "LEASH-DESCRIPTION": "This unit cannot runaway.",
     "MAGICAL-SHIELD-CAPTION": "Magical Shield",
     "MAGICAL-SHIELD-DESCRIPTION": "This unit has surrounded by a {purple}magical shield@, taking less {purple}magical damage@.",
+    "MANA-COST-REDUCTION-CAPTION": "Mana Cost Reduction",
+    "MANA-COST-REDUCTION-DESCRIPTION": "This unit abilities have reduced mana cost.",
     "MANA-RESTORE-CAPTION": "Mana Restore",
     "MANA-RESTORE-DESCRIPTION": "This unit is restoring mana per second.",
     "MARK-CAPTION": "Marked",
