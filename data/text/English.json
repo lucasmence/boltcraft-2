@@ -68,6 +68,8 @@
     "WARNING-CAPTION": "Warning",
     "WARNING-PLAYER-NAME-EMPTY": "Character's name cannot be empty!",
     "WARNING-LANGUAGE-PAUSE": "Reload or change the current stage to apply the language configuration!",
+    "GAME-SETTINGS-CAPTION": "Choose a Game mode",
+    "HARDCORE-CAPTION": "Hardcore",
     "INFO-KEYBOARD-PRESS-WAIT": "Press a key..."       
   },
   "GAME-MODE":
@@ -170,7 +172,9 @@
     "SPACE": "Spacebar",
     "CRASH-LOG-CAPTION": "Last session problem",
     "CRASH-LOG-TYPE": "Code:",
-    "FOOD-LOW-INFO" : "I'm hungry... D:"
+    "FOOD-LOW-INFO" : "I'm hungry... D:",
+    "SKILLTREE-CHOOSE": "Choose a skill",
+    "PASSIVETREE-CHOOSE": "Choose a trait"
   },
   "ATTRIBUTES" :
   {
