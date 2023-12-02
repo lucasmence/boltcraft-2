@@ -45,8 +45,9 @@
     "misc-language":"English",
     "misc-print-console":false,
     "misc-save-to-file":false,
-    "sound-volume-general":5,
+    "sound-volume-general":4,
     "sound-volume-music":1,
+    "debug-mode":false,
     "video-fullscreen":false,
     "video-resolution-height":720,
     "video-resolution-width":1280
