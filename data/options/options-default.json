@@ -45,7 +45,7 @@
     "misc-language":"English",
     "misc-print-console":false,
     "misc-save-to-file":false,
-    "sound-volume-general":4,
+    "sound-volume-general":3,
     "sound-volume-music":1,
     "debug-mode":false,
     "video-fullscreen":false,
