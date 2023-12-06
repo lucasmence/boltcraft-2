@@ -178,7 +178,6 @@
   },
   "HELP":
   {
-    "LABEL": "Press H for help...",
     "CAPTION": "Help",
     "DESCRIPTION": "{orange}Controls:@\nW, A, S and D -> {yellow}Move@\nLeft mouse button -> {yellow}Attack@\nRight mouse button -> {yellow}First Skill@\nE -> {yellow}Second Skill (if any)@\nR -> {yellow}Third Skill (if any)@\nG -> {yellow}Open backpack@\nH -> {yellow}Open skill tree@\nJ -> {yellow}Open passive effects tree@\nV -> {yellow}Interact with merchant@\n1..8 -> {yellow}Use active items.@\n\nH -> {cyan}Show this dialog again!@"
   },
