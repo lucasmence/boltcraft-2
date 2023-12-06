@@ -7,7 +7,7 @@ Archieved
 - ~~[ ] Multiplayer~~
 - [X] Procedural Generation
 - [X] Fog of War
-- [ ] Game Content -> Current Development
-- [ ] Alpha
+- [X] Game Content
+- [ ] Alpha -> Current Development
 - [ ] Beta
 - [ ] Final release
