@@ -5,8 +5,8 @@
     "icon": "icon/item/bone-helmet",
     "texture": "items/bone-helmet",
     "level": 2,
-    "buy-value": 500,
-    "sell-value": 250,
+    "buy-value": 400,
+    "sell-value": 200,
     "armor-physical": 1,
     "scale": 1.0,
     "passives":

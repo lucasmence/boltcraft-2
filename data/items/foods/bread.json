@@ -6,7 +6,7 @@
     "texture": "items/bread",
     "ability": "items/foods/bread/bread",
     "level": 1,
-    "buy-value": 30,
-    "sell-value": 15,
+    "buy-value": 25,
+    "sell-value": 10,
     "consumible": true
 }

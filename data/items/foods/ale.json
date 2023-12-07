@@ -6,7 +6,7 @@
     "texture": "items/ale",
     "ability": "items/foods/ale/ale",
     "level": 1,
-    "buy-value": 80,
-    "sell-value": 40,
+    "buy-value": 75,
+    "sell-value": 30,
     "consumible": true
 }

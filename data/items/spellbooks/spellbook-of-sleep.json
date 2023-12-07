@@ -5,7 +5,7 @@
     "icon": "icon/item/spellbook",
     "texture": "items/spellbook",
     "level": 1,
-    "buy-value": 650,
-    "sell-value": 325,
+    "buy-value": 450,
+    "sell-value": 225,
     "ability": "items/spellbooks/spellbook-of-sleep/sleep-cast"
 }

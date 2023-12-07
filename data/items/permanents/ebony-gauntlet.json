@@ -5,8 +5,8 @@
     "icon": "icon/item/ebony-gauntlet",
     "texture": "items/ebony-gauntlet",
     "level": 3,
-    "buy-value": 1400,
-    "sell-value": 700,
+    "buy-value": 1200,
+    "sell-value": 600,
     "armor-physical": 1,    
     "attributes":
     [

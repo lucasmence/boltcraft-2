@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 550,
     "sell-value": 275,
-    "health": 20,
-    "sight-radius": 30,
+    "health": 25,
+    "sight-radius": 25,
     "armor-physical": 1
 }

@@ -5,6 +5,6 @@
     "icon": "icon/item/golden-key",
     "texture": "items/golden-key",
     "level": 2,
-    "buy-value": 800,
-    "sell-value": 400
+    "buy-value": 600,
+    "sell-value": 300
 }

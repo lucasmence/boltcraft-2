@@ -6,7 +6,7 @@
     "texture": "items/scroll",
     "ability": "items/spellbooks/scroll-of-entangling-roots/entangling-roots",
     "level": 1,
-    "buy-value": 140,
-    "sell-value": 70,
+    "buy-value": 120,
+    "sell-value": 60,
     "consumible": true
 }

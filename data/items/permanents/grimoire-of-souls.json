@@ -5,8 +5,8 @@
     "icon": "icon/item/grimoire-of-souls",
     "texture": "items/grimoire-of-souls",
     "level": 2,
-    "buy-value": 1000,
-    "sell-value": 500,
+    "buy-value": 1200,
+    "sell-value": 600,
     "energy-regeneration": 0.10,
     "attributes":
     [

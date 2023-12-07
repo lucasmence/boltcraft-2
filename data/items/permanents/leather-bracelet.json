@@ -5,8 +5,8 @@
     "icon": "icon/item/leather-bracelet",
     "texture": "items/leather-bracelet",
     "level": 1,
-    "buy-value": 550,
-    "sell-value": 275,
+    "buy-value": 450,
+    "sell-value": 225,
     "attributes":
     [
         {
