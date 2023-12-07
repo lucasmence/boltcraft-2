@@ -33,7 +33,7 @@
         "particles-count": 6,
         "particles-duration": 2.0,
         "particles-size": 25.0,
-        "ability-recast-loop": 0.02,
+        "ability-recast-loop": 0.06,
         "caster-position-spawn": false,
         "damage": 1,
         "damage-type": 1,
