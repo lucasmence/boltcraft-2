@@ -2,8 +2,6 @@
 
 
 **Project Stages**
-
-Archieved
 - [X] Procedural Generation
 - [X] Fog of War
 - [X] Game Content
