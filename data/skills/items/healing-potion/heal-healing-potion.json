@@ -7,7 +7,7 @@
     "caption-status": "HEAL-CAPTION",
     "description-status": "HEAL-DESCRIPTION",
     "icon": "icon/status/heal",
-    "duration": 20.0,
+    "duration": 10.0,
     "damage": 2,
     "damage-instant": 100,
     "damage-instant-percentage": false,
