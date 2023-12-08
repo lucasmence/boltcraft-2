@@ -16,14 +16,14 @@
     "abilities":
     [
         {"value": "units/enemies/skeleton-guardian/barrage"},
-        {"value": "units/enemies/skeleton-guardian/blink"}
+        {"value": "units/enemies/skeleton-guardian/charge-cast"}
     ],
     "mode-challenge":
     {
         "abilities":
         [
             {"value": "units/enemies/skeleton-guardian/barrage-faster"},
-            {"value": "units/enemies/skeleton-guardian/blink"}
+            {"value": "units/enemies/skeleton-guardian/charge-cast"}
         ],
         "intelligence": "skeleton-guardian-challenge"
     },
