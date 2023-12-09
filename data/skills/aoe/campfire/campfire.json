@@ -19,6 +19,7 @@
     "cast-time-show": false,
     "delay": 0.0,
     "continuous": true,
+    "sfx-behind": true,
     "duration": 5.00,
     "interval-damage": 1.00,
     "circle-model-size": [{"x": 256.0}, {"y": 0.0}],
@@ -44,7 +45,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.25}
+                {"key": "damage", "coefficient": 0.18}
             ]
         }
     ]
