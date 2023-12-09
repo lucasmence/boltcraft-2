@@ -1,8 +1,8 @@
 {
     "type": "aoe-damage",
-    "name": "charge-cast",
-    "caption": "CHARGE-CAPTION",
-    "description": "CHARGE-DESCRIPTION",
+    "name": "bounce-cast",
+    "caption": "BOUNCE-CAPTION",
+    "description": "BOUNCE-DESCRIPTION",
     "icon": "icon/skill/attack",
     "level": 0,
     "buy-value": 0,
@@ -17,7 +17,7 @@
     "critical-chance": 0,
     "damage-type": 1,
     "energy-cost": 0,
-    "cooldown": 3.00,
+    "cooldown": 1.50,
     "cooldown-reduction": 0,
     "cast-time": 0.00,
     "delay": 0.00,
@@ -27,10 +27,10 @@
     "animation": "",
     "abilities": 
     [
-        {"value": "units/enemies/skeleton-guardian/charge"}
+        {"value": "units/enemies/skeleton-guardian/bounce-active"}
     ],
     "abilities-pos-cast": 
     [
-        {"value": "charge"}
+        {"value": "bounce"}
     ]
 }
