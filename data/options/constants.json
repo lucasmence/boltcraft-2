@@ -66,6 +66,7 @@
         "starvation-damage-per-second": 0.05,
         "elite-percentage-damage-reduction": 0.75,
         "tenacity-percentage-damage-reduction": 0.5,
+        "health-restore-per-level": 0.20, 
         "items-gravity": true,
         "items-bounce": true,
         "level-cap": 10,
