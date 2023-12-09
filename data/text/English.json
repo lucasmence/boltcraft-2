@@ -173,13 +173,14 @@
     "CRASH-LOG-CAPTION": "Last session problem",
     "CRASH-LOG-TYPE": "Code:",
     "FOOD-LOW-INFO" : "I'm hungry... D:",
+    "CHEST-KEY-INFO" : "Requires a key...",
     "SKILLTREE-CHOOSE": "Choose a skill",
     "PASSIVETREE-CHOOSE": "Choose a trait"
   },
   "HELP":
   {
     "CAPTION": "Help",
-    "DESCRIPTION": "{orange}Controls:@\nW, A, S and D -> {yellow}Move@\nLeft mouse button -> {yellow}Attack@\nRight mouse button -> {yellow}First Skill@\nE -> {yellow}Second Skill (if any)@\nR -> {yellow}Third Skill (if any)@\nG -> {yellow}Open backpack@\nH -> {yellow}Open skill tree@\nJ -> {yellow}Open passive effects tree@\nV -> {yellow}Interact with merchant@\n1..8 -> {yellow}Use active items.@\n\nH -> {cyan}Show this dialog again!@"
+    "DESCRIPTION": "{orange}Controls:@\nW, A, S and D -> {yellow}Move@\nLeft mouse button -> {yellow}Attack@\nRight mouse button -> {yellow}First Skill@\nE -> {yellow}Second Skill (if any)@\nR -> {yellow}Third Skill (if any)@\nG -> {yellow}Open backpack@\nJ -> {yellow}Open skill tree@\nK -> {yellow}Open passive effects tree@\nV -> {yellow}Interact with merchant@\n1..8 -> {yellow}Use active items.@\n\nH -> {cyan}Show this dialog again!@"
   },
   "ATTRIBUTES" :
   {
