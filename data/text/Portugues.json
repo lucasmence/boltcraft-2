@@ -174,7 +174,8 @@
     "PASSIVETREE-CHOOSE": "Escolha uma especialização",
     "FOOD-LOW-INFO" : "Eu estou faminto... D:",
     "CHEST-KEY-INFO" : "Requer uma chave...",
-    "INTERACT": "V para Interagir"
+    "INTERACT": "V para Interagir",
+    "SPECIAL-ABILITY-READY": "Habilidade especial pronta!"
   },
   "HELP":
   {

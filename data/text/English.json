@@ -176,7 +176,8 @@
     "CHEST-KEY-INFO" : "Requires a key...",
     "SKILLTREE-CHOOSE": "Choose a skill",
     "PASSIVETREE-CHOOSE": "Choose a trait",
-    "INTERACT": "V to Interact"
+    "INTERACT": "V to Interact",
+    "SPECIAL-ABILITY-READY": "Special ability ready!"
   },
   "HELP":
   {
