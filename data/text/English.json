@@ -175,7 +175,8 @@
     "FOOD-LOW-INFO" : "I'm hungry... D:",
     "CHEST-KEY-INFO" : "Requires a key...",
     "SKILLTREE-CHOOSE": "Choose a skill",
-    "PASSIVETREE-CHOOSE": "Choose a trait"
+    "PASSIVETREE-CHOOSE": "Choose a trait",
+    "INTERACT": "V to Interact"
   },
   "HELP":
   {
