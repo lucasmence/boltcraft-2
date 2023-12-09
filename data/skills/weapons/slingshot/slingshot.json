@@ -9,7 +9,7 @@
     "cast-time": 0.10,
     "cast-time-show": true,
     "stop-movement": false,
-    "sound-name": "special-effects/banish",
+    "sound-name": "special-effects/shot-2",
     "animation": "attack",
     "animation-weapon": "attack",
     "buff": 
@@ -49,7 +49,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.08,
+                "damage": 0.10,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
