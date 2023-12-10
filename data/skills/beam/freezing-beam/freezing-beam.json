@@ -9,7 +9,7 @@
     "cast-time": 0.00,
     "stop-movement": false,
     "sound-name": "",
-    "animation": "attack",
+    "animation": "spell",
     "abilities":
     [
         {"value": "beam/freezing-beam/freezing-beam-effect"},
