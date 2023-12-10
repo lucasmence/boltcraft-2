@@ -271,9 +271,10 @@
     "CLEAVE-CAPTION": "Cutilada",
     "COUNTER-CAPTION": "Contra-Ataque",
     "EXPLOSION-CAPTION": "Explosão",
-    "ICICLE-BURST-CAPTION": "Agulhas Gélidas",
     "SLAM-CAPTION": "Batida",
     "SMASHING-STRIKE-CAPTION": "Golpe Esmagador",
+
+    "FREEZING-BEAM-CAPTION": "Raio Congelante",
 
     "ICE-BLOCK-CAPTION": "Bloco de Gelo",
     "STEALTH-MODE-CAPTION": "Modo Furtivo",
@@ -319,10 +320,11 @@
     "CLEAVE-DESCRIPTION": "{info}Dano:@ [<cleave-damage>damage] \n{info}Tipo de dano:@ [<cleave-damage>damage-type] \n{info}Escala de roubo de vida:@ [<cleave-damage>lifesteal]x ",
     "COUNTER-DESCRIPTION": "{info}Efeito - duração:@ [duration] segundo(s)",
     "EXPLOSION-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Atordoamento - duração:@ [<stun>duration] segundo(s) ",
-    "ICICLE-BURST-DESCRIPTION": "{info}Dano:@ [<icicle-burst><damage-icicle-burst>damage-instant] \n{info}Tipo de dano:@ [<icicle-burst><damage-icicle-burst>damage-type] \n{info}Atordoamento - duração:@ [<icicle-burst><stun>duration] segundo(s) ",
     "SLAM-DESCRIPTION": "{info}Dano:@ [<slam-damage>damage] \n{info}Tipo de dano:@ [<slam-damage>damage-type] \n{info}Alcançe:@ [<slam-damage>area] \n{info}Atordoamento - duração:@ [<slam-damage><stun>duration] segundo(s) ",
     "SMASHING-STRIKE-DESCRIPTION": "{info}Dano:@ [<smashing-strike-blast>damage] \n{info}Tipo de dano:@ [<smashing-strike-blast>damage-type] \n{info}Atordoamento - duração:@ [<smashing-strike-blast><stun>duration] segundo(s) ",
 
+    "FREEZING-BEAM-DESCRIPTION": "{info}Dano:@ [<freezing-beam>damage] \n{info}Tipo de dano:@ [<freezing-beam>damage-type] \n{info}Frio - lentidão:@ [<freezing-beam><frostbite>movement-speed]% \n{info}Frio - duração:@ [<freezing-beam><frostbite>duration] segundo(s) ",
+    
     "ICE-BLOCK-DESCRIPTION": "{info}Cura por segundo:@ [damage] \n{info}Duração:@ [duration] segundo(s) ",
     "STEALTH-MODE-DESCRIPTION": "{info}Bônus de Poder Físico no próximo ataque:@ [<boost-stealth-mode>attributes-scale] \n{info}Bônus - duração:@ [<boost-stealth-mode>duration] segundo(s) \n{info}Invisibilidade - duração:@ [<invisibility-stealth-mode>duration] segundo(s) ",
 
@@ -423,7 +425,7 @@
     "EXTRA-SHOT-DESCRIPTION": "{info}Contagem para gatilho:@ [trigger-count] \n{info}Dano:@ [<extra-shot>damage] \n{info}Tipo de dano:@ [<extra-shot>damage-type]",
     "FREEZING-FEET-DESCRIPTION": "{info}Congelamento - duração:@ [<freeze>duration] segundo(s)",
     "INCINERATE-DESCRIPTION": "{info}Queimadura - dano:@ [<burn-incinerate>damage] \n{info}Queimadura - Tipo de dano:@ [<burn-incinerate>damage-type] \n{info}Queimadura - duração:@ [<burn-incinerate>duration] segundo(s)",
-    "INK-SHOT-DESCRIPTION": "{info}Slowness:@ [<ink-shot><slow-ink-shot>movement-speed]% \n{info}Slowness - duração:@ [<ink-shot><slow-ink-shot>duration] segundo(s)",
+    "INK-SHOT-DESCRIPTION": "{info}Lentidão:@ [<ink-shot><slow-ink-shot>movement-speed]% \n{info}Lentidão - duração:@ [<ink-shot><slow-ink-shot>duration] segundo(s)",
     "PIERCING-STRIKE-DESCRIPTION": "{info}Dano extra:@ [trigger-value-damage-instant]% \n{info}Tipo de dano:@ [<damage-piercing-strike>damage-type] \n{info}Alcançe mínimo:@ [<damage-piercing-strike>distance-minimum]",
     "SHARPEYE-DESCRIPTION": "{info}Redução de tempo de recarga após utilizar habilidade:@ [cooldown-reduction-value] segundo(s)",
     "STEAM-DESCRIPTION": "{info}Empurrar - duração:@ [<knockback>duration] segundo(s) \n{info}Alcançe máximo:@ [range-check-enemy]",
