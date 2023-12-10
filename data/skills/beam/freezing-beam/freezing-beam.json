@@ -1,0 +1,18 @@
+{
+    "type": "multicast",
+    "name": "freezing-beam",
+    "caption": "FREEZING-BEAM-CAPTION",
+    "description": "FREEZING-BEAM-DESCRIPTION",
+    "icon": "icon/skill/freezing-beam",
+    "energy-cost": 40,
+    "cooldown": 10.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "beam/freezing-beam/freezing-beam-effect"},
+        {"value": "beam/freezing-beam/freezing-beam-damage"}
+    ]        
+}

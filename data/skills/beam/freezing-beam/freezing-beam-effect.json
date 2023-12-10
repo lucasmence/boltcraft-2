@@ -1,0 +1,39 @@
+{
+    "type": "linear",
+    "name": "freezing-beam-effect",
+    "caption": "FREEZING-BEAM-CAPTION",
+    "description": "FREEZING-BEAM-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "",  
+    "animation-weapon": "",  
+    "abilities": 
+    [
+        {"value": "beam/freezing-beam/freezing-beam-smoke"}
+    ],
+    "missile":
+    {
+        "ability-recast-loop": 0.03,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 400,
+        "speed": 1800,
+		"scale": 1.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "auto-rotate": false,
+        "self-angle": false,
+        "use-particles-center": false,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}]
+    }
+}

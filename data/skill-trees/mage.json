@@ -24,7 +24,7 @@
             "skills":
             [
                 {"value": "linear/fireball/fireball"},
-                {"value": "aoe/icicle-burst/icicle-burst"},
+                {"value": "beam/freezing-beam/freezing-beam"},
                 {"value": "linear/chain-lightning/chain-lightning"}
             ]
         }
