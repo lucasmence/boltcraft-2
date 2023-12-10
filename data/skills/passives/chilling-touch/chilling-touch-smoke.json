@@ -31,7 +31,7 @@
     "special-effect-continuous-loop": 0.05,
     "special-effect-continuous-random": true,
     "special-effect-continuous-distance": 1.0,
-    "particles-continuous": {"red": 50, "green": 150, "blue": 255, "alpha": 20, "duration": 1.00, "count": 5, "size": 40},
+    "particles-continuous": {"red": 200, "green": 200, "blue": 255, "alpha": 20, "duration": 1.00, "count": 5, "size": 40},
     "sound-name": "",
     "sound-name-delay": "",
     "animation": ""

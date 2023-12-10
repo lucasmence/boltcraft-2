@@ -26,7 +26,7 @@
     "target-self": true,
     "special-effect-texture": "",
     "rgba": [{"red": 50}, {"green": 150}, {"blue": 255}, {"alpha": 255}],
-    "particles": {"red": 0, "green": 150, "blue": 255, "alpha": 100},
+    "particles": {"red": 200, "green": 200, "blue": 255, "alpha": 100},
     "particles-frequency": 0.25,
     "sound-name": "",
     "animation": "",
