@@ -32,6 +32,7 @@
     "target-enemy": false,
     "target-self": true,
     "stackable": true,
+    "resetable": false,
     "stack-limit": 99,
     "particles": {"red": 150, "green": 150, "blue": 0, "alpha": 125, "count": 8},
     "sound-names": 
