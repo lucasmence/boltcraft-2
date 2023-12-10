@@ -25,7 +25,7 @@
         "lifesteal": 0,
         "critical-chance": 1,
         "range": 400,
-        "speed": 1800,
+        "speed": 1600,
 		"scale": 1.00,
         "single-target": false,
         "wave": true,
@@ -33,7 +33,7 @@
         "auto-rotate": false,
         "self-angle": false,
         "use-particles-center": false,
-        "prop-collide": false,
+        "prop-collide": true,
         "texture": "missile/projectile",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}]
     }
