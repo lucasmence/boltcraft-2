@@ -25,6 +25,7 @@
     "target-enemy": true,
     "target-self": false,
     "taunt": true,
+    "force-taunt": true,
     "ignore-tenacity": true,
     "special-effect-texture": "",
     "sound-name": "",
