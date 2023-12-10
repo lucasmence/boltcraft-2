@@ -354,7 +354,7 @@
     "ARROW-TURRET-DESCRIPTION": "{info}Unidade:@ [unit-name] \n{info}Duração:@ [duration] segundo(s)",
     "DUMMY-DESCRIPTION": "{info}Unidade:@ [unit-name] \n{info}Duração:@ [duration] segundo(s)",
 
-    "ADRENALINE-POTION-DESCRIPTION": "\n{info}Adrenaline por segundo:@ [adrenaline-restore] \n{info}Duração:@ [duration] segundo(s)",
+    "ADRENALINE-POTION-DESCRIPTION": "\n{info}Adrenalina por segundo:@ [adrenaline-restore] \n{info}Duração:@ [duration] segundo(s)",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Queimadura - dano:@ [<burning>damage] \n{info}Queimadura - Tipo de dano:@ [<burning>damage-type] \n{info}Queimadura - duração:@ [<burning>duration] segundo(s) ",
     "FOOD-DESCRIPTION": "\n{info}Comida por segundo:@ [food] \n{info}Duração:@ [duration] segundo(s)",
     "ALE-DESCRIPTION": "\n{info}Comida por segundo:@ [<food-ale>food] \n{info}Duração:@ [<food-ale>duration] segundo(s) \n{info}Cura:@ [<heal-ale>damage-instant]% \n{info}Velocidade:@ [<slow-ale>movement-speed]% \n{info}Velocidade - duração:@ [<slow-ale>duration] segundo(s)",
