@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "poisonstream-double",
+    "caption": "POISONSTREAM-CAPTION",
+    "description": "POISONSTREAM-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 1.50,
+    "cast-time": 0.30,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "units/enemies/beetle-spitter/poisonstream-double-effect"},
+        {"value": "units/enemies/beetle-spitter/poisonstream-double-missile"}
+    ]        
+}

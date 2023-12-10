@@ -1,20 +1,22 @@
 {
     "type": "linear",
-    "name": "poison-breath-missile",
-    "caption": "FLAMESTREAM-CAPTION",
-    "description": "FLAMESTREAM-DESCRIPTION",
+    "name": "poison-stream",
+    "caption": "POISONSTREAM-CAPTION",
+    "description": "POISONSTREAM-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "cooldown": 0.00,
     "cast-time": 0.00,
-    "cast-time-show": false,
+    "cast-time-show": true,
     "stop-movement": true,
     "sfx-casting" : "",
     "sound-name": "special-effects/locking",
-    "animation": "attack-channel",
+    "animation": "attack",  
+    "animation-weapon": "attack",  
     "buff":
     [
-        {"value": "units/enemies/beetle-spitter/knockback-poison-breath"},
+        {"value": "units/enemies/beetle-spitter/knockback"},
+        {"value": "units/enemies/beetle-spitter/poisonstream-double-damage"},
         {"value": "units/enemies/beetle-spitter/poison"}
     ],
     "abilities": 
@@ -28,13 +30,13 @@
         "particles-count": 12,
         "particles-duration": 2.0,
         "particles-size": 25.0,
-        "ability-recast-loop": 0.08,
+        "ability-recast-loop": 0.03,
         "damage": 1,
         "damage-type": 1,
         "lifesteal": 0,
         "critical-chance": 1,
         "range": 250,
-        "speed": 600,
+        "speed": 1200,
 		"scale": 1.00,
         "single-target": false,
         "wave": true,
@@ -43,17 +45,6 @@
         "self-angle": false,
         "use-particles-center": false,
         "texture": "missile/projectile",
-        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
-        "attributes":
-        [
-            {
-                "name": "MAGICAL-POWER",
-                "damage": 0.18,
-                "critical-chance": 0.00,
-                "speed": 0.00,
-                "range": 0.00,
-                "scale": 0.0
-            }
-        ]
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}]
     }
 }

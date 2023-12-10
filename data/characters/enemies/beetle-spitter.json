@@ -18,13 +18,9 @@
     ],
     "mode-challenge":
     {
-        "passives":
-        [
-            {"value": "units/beetle-spitter/poison-breath-seal"}
-        ],
         "abilities":
         [
-            {"value": "units/enemies/beetle-spitter/poison-breath"}
+            {"value": "units/enemies/beetle-spitter/poisonstream-double"}
         ],
         "intelligence": "beetle-spitter-challenge"
     },
