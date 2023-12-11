@@ -40,7 +40,7 @@
         [
             {
                 "name": "MAGICAL-POWER",
-                "damage": 0.02,
+                "damage": 0.01,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
