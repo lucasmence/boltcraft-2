@@ -1,0 +1,61 @@
+{
+    "type": "cone-damage",
+    "name": "frost-ray-blast",
+    "caption": "FROST-RAY-BLAST-CAPTION",
+    "description": "FROST-RAY-BLAST-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "missiles": 4,
+    "angle": 4,
+    "depth": 99999,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "range": 0,
+    "buff": 
+    [
+        {"value": "items/spellbooks/scroll-of-frost-ray/knockback"},
+        {"value": "items/spellbooks/scroll-of-frost-ray/frostbite"}
+    ],
+    "abilities": 
+    [
+        {"value": "cone/cone-of-cold/cone-of-cold-smoke"}
+    ],
+    "sound-name": "",
+    "animation": "",
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 200}, {"blue": 255}, {"alpha": 100}],
+        "particles-count": 2,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "caster-position-spawn": false,
+        "ability-recast-loop": 0.03,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 250,
+        "speed": 800,
+        "scale": 1.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
