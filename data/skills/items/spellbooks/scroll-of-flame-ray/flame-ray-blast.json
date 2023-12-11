@@ -1,6 +1,6 @@
 {
     "type": "cone-damage",
-    "name": "flame-ray-blast",
+    "name": "flame-ray",
     "caption": "FLAME-RAY-BLAST-CAPTION",
     "description": "FLAME-RAY-BLAST-DESCRIPTION",
     "icon": "icon/skill/attack",

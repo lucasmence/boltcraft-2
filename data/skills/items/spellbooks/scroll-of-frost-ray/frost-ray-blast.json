@@ -1,6 +1,6 @@
 {
     "type": "cone-damage",
-    "name": "frost-ray-blast",
+    "name": "frost-ray",
     "caption": "FROST-RAY-BLAST-CAPTION",
     "description": "FROST-RAY-BLAST-DESCRIPTION",
     "icon": "icon/skill/attack",
