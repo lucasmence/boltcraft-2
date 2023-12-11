@@ -10,8 +10,6 @@
             "chance": 100,
             "drops":
             [
-                {"value": "consumibles/healing-potion"},
-                {"value": "consumibles/mana-potion"},
                 {"value": "consumibles/protection-potion"},
                 {"value": "consumibles/adrenaline-potion"},
                 {"value": "consumibles/speed-potion"},
@@ -19,8 +17,6 @@
                 {"value": "power-ups/gold-coin-level-3"},
                 {"value": "spellbooks/scroll-of-fireball"},
                 {"value": "spellbooks/scroll-of-raise-dead"},
-                {"value": "spellbooks/scroll-of-barricade"},
-                {"value": "spellbooks/scroll-of-entangling-roots"},
                 {"value": "permanents/bone-helmet"},
                 {"value": "permanents/moonstone"},
                 {"value": "permanents/silver-necklace"},
@@ -76,7 +72,9 @@
         {"value": "consumibles/mana-potion"},
         {"value": "power-ups/gold-coin-level-1"},
         {"value": "spellbooks/scroll-of-water-gun"},
-        {"value": "spellbooks/scroll-of-barricade"}
+        {"value": "spellbooks/scroll-of-barricade"},
+        {"value": "spellbooks/scroll-of-flame-ray"},
+        {"value": "spellbooks/scroll-of-frost-ray"}
     ],
     "min-chests-spawn": 0,
     "max-chests-spawn": 1,

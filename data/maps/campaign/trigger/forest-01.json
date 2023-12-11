@@ -10,12 +10,10 @@
             "chance": 100,
             "drops":
             [
-                {"value": "consumibles/healing-potion"},
                 {"value": "power-ups/gold-coin-level-2"},
                 {"value": "power-ups/gold-coin-level-3"},
                 {"value": "spellbooks/scroll-of-fireball"},
                 {"value": "spellbooks/scroll-of-raise-dead"},
-                {"value": "spellbooks/scroll-of-barricade"},
                 {"value": "weapons/bow"},
                 {"value": "weapons/dagger"},
                 {"value": "weapons/slingshot"},
@@ -63,7 +61,9 @@
         {"value": "consumibles/healing-potion"},
         {"value": "consumibles/mana-potion"},
         {"value": "power-ups/gold-coin-level-1"},
-        {"value": "spellbooks/scroll-of-water-gun"}
+        {"value": "spellbooks/scroll-of-water-gun"},
+        {"value": "spellbooks/scroll-of-flame-ray"},
+        {"value": "spellbooks/scroll-of-frost-ray"}
     ],
     "procedural": true,
     "procedural-list": "campaign/forest",
