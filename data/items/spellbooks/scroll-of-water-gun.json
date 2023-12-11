@@ -6,7 +6,7 @@
     "texture": "items/scroll",
     "ability": "items/spellbooks/scroll-of-water-gun/water-gun",
     "level": 1,
-    "buy-value": 100,
-    "sell-value": 50,
+    "buy-value": 80,
+    "sell-value": 40,
     "consumible": true
 }
