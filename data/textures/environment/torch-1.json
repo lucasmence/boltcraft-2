@@ -3,6 +3,9 @@
     "light-color": {"red": 255, "green": 100, "blue": 0, "alpha": 80},
     "light-range": 100,
     "light-intensity": 0.5,
+    "shadow": true,
+    "shadow-scale": 0.25,
+    "shadow-position": {"x": 0.11, "y": 0.1},
 
     "animation" :
     [
