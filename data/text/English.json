@@ -282,7 +282,6 @@
     "CAMPFIRE-CAPTION": "Campfire",
     "CLEAVE-CAPTION": "Cleave",
     "COUNTER-CAPTION": "Counter",
-    "EXPLOSION-CAPTION": "Explosion",
     "SLAM-CAPTION": "Slam",
     "SMASHING-STRIKE-CAPTION": "Smashing Strike",
 
@@ -332,7 +331,6 @@
     "CAMPFIRE-DESCRIPTION": "{info}Heal per second:@ [damage] \n{info}Duration:@ [duration] second(s) ",
     "CLEAVE-DESCRIPTION": "{info}Damage:@ [<cleave-damage>damage] \n{info}Damage type:@ [<cleave-damage>damage-type] \n{info}Lifesteal scale:@ [<cleave-damage>lifesteal]x ",
     "COUNTER-DESCRIPTION": "{info}Effect - duration:@ [duration] second(s)",
-    "EXPLOSION-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Stun - duration:@ [<stun>duration] second(s) ",
     "SLAM-DESCRIPTION": "{info}Damage:@ [<slam-damage>damage] \n{info}Damage type:@ [<slam-damage>damage-type] \n{info}Range:@ [<slam-damage>area] \n{info}Stun - duration:@ [<slam-damage><stun>duration] second(s) ",
     "SMASHING-STRIKE-DESCRIPTION": "{info}Damage:@ [<smashing-strike-blast>damage] \n{info}Damage type:@ [<smashing-strike-blast>damage-type] \n{info}Stun - duration:@ [<smashing-strike-blast><stun>duration] second(s) ",
 

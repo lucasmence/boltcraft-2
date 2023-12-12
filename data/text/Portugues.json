@@ -280,7 +280,6 @@
     "CAMPFIRE-CAPTION": "Fogueira",
     "CLEAVE-CAPTION": "Cutilada",
     "COUNTER-CAPTION": "Contra-Ataque",
-    "EXPLOSION-CAPTION": "Explosão",
     "SLAM-CAPTION": "Batida",
     "SMASHING-STRIKE-CAPTION": "Golpe Esmagador",
 
@@ -300,6 +299,7 @@
     "FLAMESTREAM-CAPTION": "Onda de Chamas",
     "LIGHTNING-ORB-CAPTION": "Orbe de Raios",
     "SHOCKWAVE-CAPTION": "Onda de Choque",
+    "FIREWALL-CAPTION": "Parede de Fogo",
 
     "BARRAGE-CAPTION": "Barragem",
     "POWER-SHOT-CAPTION": "Tiro Poderoso",
@@ -329,7 +329,6 @@
     "CAMPFIRE-DESCRIPTION": "{info}Cura por segundo:@ [damage] \n{info}Duração:@ [duration] segundo(s) ",
     "CLEAVE-DESCRIPTION": "{info}Dano:@ [<cleave-damage>damage] \n{info}Tipo de dano:@ [<cleave-damage>damage-type] \n{info}Escala de roubo de vida:@ [<cleave-damage>lifesteal]x ",
     "COUNTER-DESCRIPTION": "{info}Efeito - duração:@ [duration] segundo(s)",
-    "EXPLOSION-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Atordoamento - duração:@ [<stun>duration] segundo(s) ",
     "SLAM-DESCRIPTION": "{info}Dano:@ [<slam-damage>damage] \n{info}Tipo de dano:@ [<slam-damage>damage-type] \n{info}Alcançe:@ [<slam-damage>area] \n{info}Atordoamento - duração:@ [<slam-damage><stun>duration] segundo(s) ",
     "SMASHING-STRIKE-DESCRIPTION": "{info}Dano:@ [<smashing-strike-blast>damage] \n{info}Tipo de dano:@ [<smashing-strike-blast>damage-type] \n{info}Atordoamento - duração:@ [<smashing-strike-blast><stun>duration] segundo(s) ",
 
@@ -349,6 +348,7 @@
     "FLAMESTREAM-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type]",
     "LIGHTNING-ORB-DESCRIPTION": "{info}Dano - projétil:@ [damage] \n{info}Dano - explosão:@ [<lightning-orb-blast>damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Atordoamento - duração max.:@ [<lightning-orb-blast><stun>duration] segundo(s)",
     "SHOCKWAVE-DESCRIPTION": "{info}Dano - projétil:@ [<shockwave>damage] \n{info}Dano - onda:@ [<shockwave><shockwave-shatter-left><shockwave-shatter-damage>damage-instant] \n{info}Tipo de dano:@ [<shockwave>damage-type] \n{info}Onda - Atordoamento - duração:@ [<shockwave><shockwave-shatter-left><stun>duration] segundo(s) \n{info}Onda - Parede - duração:@ [<shockwave><shockwave-shatter-left><wall>duration] segundo(s)",
+    "FIREWALL-DESCRIPTION": "{info}Dano:@ [<firewall-smoke><firewall-shatter-damage>damage-instant] \n{info}Tipo de dano:@ [<firewall-smoke><firewall-shatter-damage>damage-type] \n{info}Intervalo:@ [<firewall-smoke><firewall-shatter-damage>duration] segundo(s) \n{info}Duração:@ [<firewall-smoke><firewall-smoke>duration] segundo(s)",
 
     "BARRAGE-DESCRIPTION": "{info}Dano - por projétil:@ [<missile>damage] \n{info}Tipo de dano:@ [<missile>damage-type] \n{info}Tempo de recarga por projétil:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s)",
     "POWER-SHOT-DESCRIPTION": "{info}Dano - Min.:@ [<power-shot>damage,empty] \n{info}Dano - Max.:@ [<power-shot>damage,full] \n{info}Tipo de dano:@ [<power-shot>damage-type] \n{info}Tipo de carregamento:@ [load-time] segundo(s) \n{info}Atordoamento - duração máx.:@ [<power-shot><stun>stun,full] segundo(s)",
