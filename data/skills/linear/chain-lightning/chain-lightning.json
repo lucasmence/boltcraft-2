@@ -46,7 +46,7 @@
         "damage-type": 1,
         "lifesteal": 0,
         "critical-chance": 1,
-        "range": 300,
+        "range": 450,
         "speed": 2000,
         "single-target": false,
         "wave": false,
