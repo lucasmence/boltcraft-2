@@ -302,6 +302,7 @@
     "FLAMESTREAM-CAPTION": "Flamestream",
     "LIGHTNING-ORB-CAPTION": "Lightning Orb",
     "SHOCKWAVE-CAPTION": "Shockwave",
+    "FIREWALL-CAPTION": "Firewall",
 
     "BARRAGE-CAPTION": "Barrage",
     "POWER-SHOT-CAPTION": "Power Shot",
@@ -351,6 +352,7 @@
     "FLAMESTREAM-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type]",
     "LIGHTNING-ORB-DESCRIPTION": "{info}Damage - projectile:@ [damage] \n{info}Damage - blast:@ [<lightning-orb-blast>damage] \n{info}Damage type:@ [damage-type] \n{info}Stun - max. duration:@ [<lightning-orb-blast><stun>duration] second(s)",
     "SHOCKWAVE-DESCRIPTION": "{info}Damage - missile:@ [<shockwave>damage] \n{info}Damage - wave:@ [<shockwave><shockwave-shatter-left><shockwave-shatter-damage>damage-instant] \n{info}Damage type:@ [<shockwave>damage-type] \n{info}Wave - Stun - duration:@ [<shockwave><shockwave-shatter-left><stun>duration] second(s) \n{info}Wave - Wall - duration:@ [<shockwave><shockwave-shatter-left><wall>duration] second(s)",
+    "FIREWALL-DESCRIPTION": "{info}Damage:@ [<firewall-smoke><firewall-shatter-damage>damage-instant] \n{info}Damage type:@ [<firewall-smoke><firewall-shatter-damage>damage-type] \n{info}Interval:@ [<firewall-smoke><firewall-shatter-damage>duration] second(s) \n{info}Duration:@ [<firewall-smoke><firewall-smoke>duration] second(s)",
 
     "BARRAGE-DESCRIPTION": "{info}Damage - per missile:@ [<missile>damage] \n{info}Damage type:@ [<missile>damage-type] \n{info}Cooldown per missile:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s)",
     "POWER-SHOT-DESCRIPTION": "{info}Damage - Min.:@ [<power-shot>damage,empty] \n{info}Damage - Max.:@ [<power-shot>damage,full] \n{info}Damage type:@ [<power-shot>damage-type] \n{info}Charging time:@ [load-time] second(s) \n{info}Stun - max. duration:@ [<power-shot><stun>stun,full] second(s)",

@@ -14,7 +14,7 @@
             "level-required": 5,
             "skills":
             [
-                {"value": "aoe/explosion/explosion"},
+                {"value": "linear/firewall/firewall"},
                 {"value": "buff/ice-block/ice-block"},
                 {"value": "mobility/blink/blink"}
             ]
