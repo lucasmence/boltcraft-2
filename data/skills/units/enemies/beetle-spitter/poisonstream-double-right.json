@@ -43,7 +43,7 @@
         "single-target": false,
         "wave": true,
         "center": true,
-        "prop-collide": false,
+        "prop-collide": true,
         "prop-collide-center": false,
         "texture": "missile/projectile",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}]

@@ -46,7 +46,7 @@
         "single-target": false,
         "wave": true,
         "center": true,
-        "prop-collide": false,
+        "prop-collide": true,
         "motion-trail": false,
         "prop-destroy": false,
         "texture": "abilities/fire-blue",
