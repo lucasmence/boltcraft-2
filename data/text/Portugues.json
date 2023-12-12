@@ -79,12 +79,20 @@
   },
   "CREDITS":
   {
+    "TRANSLATION-BY" : "Traduzido por",
+    "TRANSLATION-AUTHOR" : "",
+    "VERSION" : "Versão",
     "CREATED-BY" : "Criado por",
     "TESTERS" : "Testadores",
+    "GAMEPLAY-FEEDBACK" : "Feedback de Jogo",
+    "FEATURES-FEEDBACK" : "Feedback de Mecânicas",
+    "ART-FEEDBACK" : "Feedback de Arte",
+    "MUSIC-FEEDBACK" : "Feedback de Musica",
+    "LEGACY-TESTERS" : "Testadores - versão Legado",
+    "LIBRARIES" : "Bibliotecas",
+    "TOOLS" : "Ferramentas",
     "SPECIAL-THANKS-TO" : "Agradecimento especial para",
-    "YOU" : "Você",
-    "TRANSLATION-BY" : "Traduzido por",
-    "TRANSLATION-AUTHOR" : ""
+    "YOU" : "Você"
   },
   "MAP" :
   {

@@ -81,9 +81,17 @@
   {
     "TRANSLATION-BY" : "Translated by",
     "TRANSLATION-AUTHOR" : "",
-    "SPECIAL-THANKS-TO" : "Special thanks to",
+    "VERSION" : "Version",
     "CREATED-BY" : "By",
     "TESTERS" : "Testers",
+    "GAMEPLAY-FEEDBACK" : "Gameplay Feedback",
+    "FEATURES-FEEDBACK" : "Features Feedback",
+    "ART-FEEDBACK" : "Art Feedback",
+    "MUSIC-FEEDBACK" : "Music Feedback",
+    "LEGACY-TESTERS" : "Legacy Testers",
+    "LIBRARIES" : "Libraries",
+    "TOOLS" : "Tools",
+    "SPECIAL-THANKS-TO" : "Special thanks to",
     "YOU" : "You"
   },
   "MAP" :
