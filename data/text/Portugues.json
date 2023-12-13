@@ -318,7 +318,7 @@
     "DAGGER-DESCRIPTION": "{info}Dano:@ [<dagger-cone>damage] \n{info}Tipo de dano:@ [<dagger-cone>damage-type] ",
     "DAGGER-PIERCING-DESCRIPTION": "{info}Dano:@ [<dagger-piercing>damage] \n{info}Tipo de dano:@ [<dagger-piercing>damage-type] ",
     "SLINGSHOT-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Alvos extras:@ [bounce-targets] ",
-    "SPEAR-DESCRIPTION": "{info}Dano corpo-a-corpo:@ [<spear-melee>damage] \n{info}Dano longo-alcançe:@ [<spear-ranged>damage] \n{info}Tipo de dano:@ [<spear-melee>damage-type] ",
+    "SPEAR-DESCRIPTION": "{info}Dano corpo-a-corpo:@ [<spear-melee>damage] \n{info}Dano longo-alcançe:@ [<spear-ranged>damage] \n{info}Tipo de dano:@ [<spear-melee>damage-type]  \n{info}Atordoamento (apenas longo-alcançe) - duração:@ [<spear-ranged><stun>duration] segundo(s",
     "SWORD-DESCRIPTION": "{info}Dano:@ [<sword-cone>damage] \n{info}Tipo de dano:@ [<sword-cone>damage-type] ",
     "SWORD-CONE-DESCRIPTION": "{info}Dano:@ [<sword-cone>damage] \n{info}Tipo de dano:@ [<sword-cone>damage-type] ",
     "SWORD-CONE-SECOND-DESCRIPTION": "{info}Dano:@ [<sword-cone-second>damage] \n{info}Tipo de dano:@ [<sword-cone-second>damage-type] ",

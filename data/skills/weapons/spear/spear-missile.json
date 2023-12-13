@@ -12,7 +12,8 @@
     "animation": "attack",
     "buff":
     [
-        {"value": "weapons/spear/knockback"}, 
+        {"value": "weapons/spear/knockback-missile"}, 
+        {"value": "weapons/spear/stun-missile"}, 
         {"value": "buff/adrenaline"}
     ],
     "missile":
@@ -28,8 +29,8 @@
         "critical-chance": 1,
         "range": 300,
         "speed": 1200,
-        "single-target": false,
-        "wave": true,
+        "single-target": true,
+        "wave": false,
         "center": true,
         "motion-trail": true,
         "death-effect": true,
@@ -38,7 +39,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.16,
+                "damage": 0.80,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,

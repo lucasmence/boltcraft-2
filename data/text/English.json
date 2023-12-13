@@ -320,7 +320,7 @@
     "DAGGER-DESCRIPTION": "{info}Damage:@ [<dagger-cone>damage] \n{info}Damage type:@ [<dagger-cone>damage-type] ",
     "DAGGER-PIERCING-DESCRIPTION": "{info}Damage:@ [<dagger-piercing>damage] \n{info}Damage type:@ [<dagger-piercing>damage-type] ",
     "SLINGSHOT-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Extra targets:@ [bounce-targets] ",
-    "SPEAR-DESCRIPTION": "{info}Damage melee:@ [<spear-melee>damage] \n{info}Damage ranged:@ [<spear-ranged>damage] \n{info}Damage type:@ [<spear-melee>damage-type] ",
+    "SPEAR-DESCRIPTION": "{info}Damage melee:@ [<spear-melee>damage] \n{info}Damage ranged:@ [<spear-ranged>damage] \n{info}Damage type:@ [<spear-melee>damage-type] \n{info}Stun (ranged only) - duration:@ [<spear-ranged><stun>duration] second(s)",
     "SWORD-DESCRIPTION": "{info}Damage:@ [<sword-cone>damage] \n{info}Damage type:@ [<sword-cone>damage-type] ",
     "SWORD-CONE-DESCRIPTION": "{info}Damage:@ [<sword-cone>damage] \n{info}Damage type:@ [<sword-cone>damage-type] ",
     "SWORD-CONE-SECOND-DESCRIPTION": "{info}Damage:@ [<sword-cone-second>damage] \n{info}Damage type:@ [<sword-cone-second>damage-type] ",

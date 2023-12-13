@@ -5,11 +5,13 @@
     "description": "SPEAR-DESCRIPTION",
     "icon": "icon/skill/spear",
     "energy-cost": 0,
-    "cooldown": 1.00,
+    "cooldown": 5.00,
     "cast-time": 0.00,
     "range": 64,
     "radius": 64,
     "stop-movement": false,
+    "weapon-color-trigger": true,
+    "trigger-cast-event": false,
     "sound-name": "",
     "animation": "attack",
     "animation-weapon": "attack",
@@ -17,5 +19,9 @@
     [
         {"value": "weapons/spear/spear-piercing"},
         {"value": "weapons/spear/spear-missile"}
-    ]        
+    ],
+    "passives":
+    [
+        {"value": "abilities/spear/spear-melee-cooldown-reduction"}
+    ]            
 }
