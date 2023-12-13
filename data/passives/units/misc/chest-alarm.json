@@ -4,7 +4,7 @@
     "caption": "CHEST-CAPTION",
     "description": "CHEST-DESCRIPTION",
     "icon": "icon/skill/attack",
-    "range": 800,
+    "range": 600,
     "target-self": false,
     "target-ally": false,
     "target-enemy": false,
