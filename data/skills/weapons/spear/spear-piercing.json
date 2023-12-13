@@ -27,7 +27,7 @@
     "damage": 1,
     "damage-type": 0,
     "lifesteal": 0,
-    "critical-chance": 1,
+    "critical-chance": 5,
     "attributes":
     [
         {
