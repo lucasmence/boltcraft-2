@@ -17,7 +17,7 @@
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
     "sound-name": "special-effects/fire-impact",
     "animation": "",
-    "follower": false,
+    "follower": true,
     "dies-with-summoner": true,
     "give-rewards": false,
     "attribute-percent": 0.00
