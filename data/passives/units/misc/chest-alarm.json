@@ -1,0 +1,19 @@
+{
+    "type": "chest-alarm",
+    "name": "chest-alarm",
+    "caption": "CHEST-CAPTION",
+    "description": "CHEST-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "range": 800,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": true
+    }
+}
