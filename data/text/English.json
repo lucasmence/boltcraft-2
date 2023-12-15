@@ -248,7 +248,6 @@
     "WOODEN-MASK-CAPTION": "Wooden Mask",
 
     "SCROLL-OF-BARRICADE-CAPTION": "Scroll of Barricade",
-    "SCROLL-OF-ENTANGLING-ROOTS-CAPTION": "Scroll of Entangling Roots",
     "SCROLL-OF-FIREBALL-CAPTION": "Scroll of Fireball",
     "SCROLL-OF-RAISE-DEAD-CAPTION": "Scroll of Raise Dead",
     "SCROLL-OF-WATER-GUN-CAPTION": "Scroll of Water Gun",
@@ -377,7 +376,6 @@
     "PROTECTION-POTION-DESCRIPTION": "\n{info}Shield:@ [shield-value] \n{info}Duration:@ [duration] second(s)",
     "SPEED-POTION-DESCRIPTION": "\n{info}Haste:@ [movement-speed]% \n{info}Duration:@ [duration] second(s)",
     "SCROLL-OF-BARRICADE-DESCRIPTION": "\n{info}Duration:@ [<barricade><wall>duration] second(s)",
-    "SCROLL-OF-ENTANGLING-ROOTS-DESCRIPTION": "\n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Snare - duration:@ [<snare-entangling-roots>duration] second(s)",
     "SCROLL-OF-FIREBALL-DESCRIPTION": "\n{info}Damage:@ [<fireball-blast>damage] \n{info}Damage type:@ [<fireball-blast>damage-type] \n{info}AoE:@ [<fireball-blast>range]",
     "SCROLL-OF-RAISE-DEAD-DESCRIPTION": "\n{info}Unit:@ [<raise-dead-area><raise-dead-minion>unit-name] \n{info}Duration:@ Until it dies.",
     "SCROLL-OF-WATER-GUN-DESCRIPTION": "\n{info}Damage:@ [<water-gun>damage] \n{info}Damage - splash:@ [<water-gun><water-gun-blast>damage] \n{info}Damage type:@ [<water-gun>damage-type] \n{info}Frequency:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s)",

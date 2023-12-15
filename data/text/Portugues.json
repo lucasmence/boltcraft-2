@@ -246,7 +246,6 @@
     "WOODEN-MASK-CAPTION": "Máscara de Madeira",
 
     "SCROLL-OF-BARRICADE-CAPTION": "Pergaminho de Barricada",
-    "SCROLL-OF-ENTANGLING-ROOTS-CAPTION": "Pergaminho de Raizes Enredantes",
     "SCROLL-OF-FIREBALL-CAPTION": "Pergaminho de Bola de Fogo",
     "SCROLL-OF-RAISE-DEAD-CAPTION": "Pergaminho de Levantar os Mortos",
     "SCROLL-OF-WATER-GUN-CAPTION": "Pergaminho de Arma d'Água",
@@ -375,7 +374,6 @@
     "PROTECTION-POTION-DESCRIPTION": "\n{info}Escudo:@ [shield-value] \n{info}Duração:@ [duration] segundo(s)",
     "SPEED-POTION-DESCRIPTION": "\n{info}Velocidade:@ [movement-speed]% \n{info}Duração:@ [duration] segundo(s)",
     "SCROLL-OF-BARRICADE-DESCRIPTION": "\n{info}Duração:@ [<barricade><wall>duration] segundo(s)",
-    "SCROLL-OF-ENTANGLING-ROOTS-DESCRIPTION": "\n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Enraizamento - duração:@ [<snare-entangling-roots>duration] segundo(s)",
     "SCROLL-OF-FIREBALL-DESCRIPTION": "\n{info}Dano:@ [<fireball-blast>damage] \n{info}Tipo de dano:@ [<fireball-blast>damage-type] \n{info}AoE:@ [<fireball-blast>range]",
     "SCROLL-OF-RAISE-DEAD-DESCRIPTION": "\n{info}Unidade:@ [<raise-dead-area><raise-dead-minion>unit-name] \n{info}Duração:@ Até morrer.",
     "SCROLL-OF-WATER-GUN-DESCRIPTION": "\n{info}Dano:@ [<water-gun>damage] \n{info}Dano - respingo:@ [<water-gun><water-gun-blast>damage] \n{info}Tipo de dano:@ [<water-gun>damage-type] \n{info}Frequência:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s)",

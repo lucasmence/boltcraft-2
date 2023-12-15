@@ -12,7 +12,6 @@
                 {"value": "consumibles/protection-potion", "minimum": 10, "maximum": 10},
                 {"value": "consumibles/speed-potion", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-barricade", "minimum": 10, "maximum": 10},
-                {"value": "spellbooks/scroll-of-entangling-roots", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-fireball", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-raise-dead", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-water-gun", "minimum": 10, "maximum": 10},
