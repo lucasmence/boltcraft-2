@@ -69,7 +69,7 @@
     "WARNING-PLAYER-NAME-EMPTY": "Character's name cannot be empty!",
     "WARNING-LANGUAGE-PAUSE": "Reload or change the current stage to apply the language configuration!",
     "GAME-SETTINGS-CAPTION": "Choose a Game mode",
-    "HARDCORE-CAPTION": "Hardcore",
+    "HARDCORE-CAPTION": "Permadeath",
     "INFO-KEYBOARD-PRESS-WAIT": "Press a key..."       
   },
   "GAME-MODE":
