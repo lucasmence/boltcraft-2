@@ -266,7 +266,15 @@
     "GOLDEN-KEY-CAPTION": "Golden Key",
     "SILVER-KEY-CAPTION": "Silver Key",
 
-    "GOLD-COIN-CAPTION": "Gold Coin"
+    "GOLD-COIN-CAPTION": "Gold Coin",
+
+    "BOW-DESCRIPTION": "{info}Type:@ Ranged \n{info}Damage:@ Medium \n{info}Attack rate:@ Slow \n{info}Dash:@ False \n{info}Turns:@ 1 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n{info}Special effects:@ None",
+    "DAGGER-DESCRIPTION": "{info}Type:@ Melee \n{info}Damage:@ Very Low \n{info}Attack rate:@ Very Fast \n{info}Dash:@ True \n{info}Turns:@ 2 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n{info}Special effects:@ High critical hit ratio.",
+    "SLINGSHOT-DESCRIPTION": "{info}Type:@ Ranged \n{info}Damage:@ Very Low \n{info}Attack rate:@ Very Fast \n{info}Dash:@ False \n{info}Turns:@ 1 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n{info}Special effects:@ None",
+    "SPEAR-DESCRIPTION": "{info}Type:@ Melee/Ranged \n{info}Damage:@ Medium/High \n{info}Attack rate:@ Fast/Very Slow \n{info}Dash:@ True/False \n{info}Turns:@ 1 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n{info}Special effects:@ High critical hit ratio.",
+    "SWORD-DESCRIPTION": "{info}Type:@ Melee \n{info}Damage:@ Low\n{info}Attack rate:@ Fast \n{info}Dash:@ True \n{info}Turns:@ 3 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n{info}Special effects:@ None",
+    "TORCH-DESCRIPTION": "{info}Type:@ Melee \n{info}Damage:@ Low \n{info}Attack rate:@ Medium \n{info}Dash:@ True \n{info}Turns:@ 2 \n{info}Damage type:@ Magical \n{info}Scale:@ Physical Power \n{info}Special effects:@ Inflicts burning.",
+    "WAND-DESCRIPTION": "{info}Type:@ Ranged \n{info}Damage:@ Medium \n{info}Attack rate:@ Very Fast \n{info}Dash:@ False \n{info}Turns:@ 1 \n{info}Damage type:@ Magical \n{info}Scale:@ Magical Power \n{info}Special effects:@ None"
   },
   "SKILLS" :
   {
