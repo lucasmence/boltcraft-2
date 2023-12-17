@@ -91,15 +91,15 @@
         "skillTree": {"x": 1205.0, "y": 50.0, "visible": true, "scale": 1.0},
         "passiveTree": {"x": 1240.0, "y": 50.0, "visible": true, "scale": 1.0},
 
-        "healthBar": {"x": 380.0, "y": 80.0, "visible": true, "scale": 1.0},
-        "energyBar": {"x": 650.0, "y": 80.0, "visible": true, "scale": 1.0},
-        "experienceBar": {"x": 565.0, "y": 120.0, "visible": true, "scale": 1.0},
-        "foodBar": {"x": 590.0, "y": 80.0, "visible": true, "scale": 1.0},
-        "status": {"x": 425.0, "y": 18.0, "visible": true, "scale": 0.50},
+        "healthBar": {"x": 430.0, "y": 80.0, "visible": true, "scale": 1.0},
+        "energyBar": {"x": 700.0, "y": 80.0, "visible": true, "scale": 1.0},
+        "experienceBar": {"x": 615.0, "y": 120.0, "visible": true, "scale": 1.0},
+        "foodBar": {"x": 640.0, "y": 80.0, "visible": true, "scale": 1.0},
+        "status": {"x": 475.0, "y": 18.0, "visible": true, "scale": 0.50},
         
         "passive": {"x": 25.0, "y": 50.0, "visible": true, "scale": 1.0},
-        "skill": {"x": 375.0, "y": 50.0, "visible": true, "scale": 1.0},
-        "item": {"x": 650.0, "y": 50.0, "visible": true, "scale": 1.0},
+        "skill": {"x": 405.0, "y": 50.0, "visible": true, "scale": 1.0},
+        "item": {"x": 680.0, "y": 50.0, "visible": true, "scale": 1.0},
   
         "dimension": {"x": 325.0, "y": 180.0},
         "tooltip": {"visible": true, "unit": false}
