@@ -8,7 +8,7 @@
     "description-status": "HEAL-DESCRIPTION",
     "icon": "icon/status/heal",
     "duration": 30.0,
-    "damage": 4,
+    "damage": 2,
     "damage-instant": 0,
     "damage-instant-percentage": false,
     "movement-speed": 0,
