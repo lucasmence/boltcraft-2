@@ -183,7 +183,10 @@
     "FOOD-LOW-INFO" : "Eu estou faminto... D:",
     "CHEST-KEY-INFO" : "Requer uma chave...",
     "INTERACT": "V para Interagir",
-    "SPECIAL-ABILITY-READY": "Habilidade especial pronta!"
+    "SPECIAL-ABILITY-READY": "Habilidade especial pronta!",
+    "QUEST-ENEMIES-DEFEAT": "Derrote #/& inimigo(s).",
+    "QUEST-ACCOMPLISHED": "Missão concluída!",
+    "QUEST-REQUIRED": "Conclua a missão!"
   },
   "HELP":
   {

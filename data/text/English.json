@@ -185,7 +185,10 @@
     "SKILLTREE-CHOOSE": "Choose a skill",
     "PASSIVETREE-CHOOSE": "Choose a trait",
     "INTERACT": "V to Interact",
-    "SPECIAL-ABILITY-READY": "Special ability ready!"
+    "SPECIAL-ABILITY-READY": "Special ability ready!",
+    "QUEST-ENEMIES-DEFEAT": "Defeat #/& enemies.",
+    "QUEST-ACCOMPLISHED": "Quest completed!",
+    "QUEST-REQUIRED": "Complete the quest!"
   },
   "HELP":
   {
