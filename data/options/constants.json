@@ -102,6 +102,7 @@
         "item": {"x": 680.0, "y": 50.0, "visible": true, "scale": 1.0},
   
         "dimension": {"x": 325.0, "y": 180.0},
+        "quest": {"x": 20.0, "y": 700.0},
         "tooltip": {"visible": true, "unit": false}
     },
     "MENU-BUILD-LABELS": 
