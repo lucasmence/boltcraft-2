@@ -84,6 +84,7 @@
     [
         {"value": "special/silver-chest"}
     ],
+    "quest-defeat-enemies": 5,
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",

@@ -65,6 +65,7 @@
         {"value": "spellbooks/scroll-of-flame-ray"},
         {"value": "spellbooks/scroll-of-frost-ray"}
     ],
+    "quest-defeat-enemies": 3,
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",

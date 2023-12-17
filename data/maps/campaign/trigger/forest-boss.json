@@ -11,7 +11,7 @@
             ],
             "then": 
             [
-                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "system-sleep", "floatValue": 3.0},
                 {"action" : "game-event-change", "integerValue": 3},
                 {"action" : "system-sleep", "floatValue": 2.0},
                 {"action" : "menu-show", "strings": [{"value" : "credits"}], "booleans": [{"value": true}]}
@@ -40,6 +40,7 @@
     [
         
     ],
+    "quest-defeat-enemies": 1,
     "procedural": false,
     "procedural-list": "",
     "procedural-exit-door": "environment/ladder-down",
