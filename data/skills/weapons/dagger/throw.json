@@ -43,6 +43,7 @@
         "lifesteal": 0,
         "critical-chance": 1,
         "range": 250,
+        "range-pos-hit": 100,
         "speed": 1000,
         "single-target": true,
         "wave": false,
