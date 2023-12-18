@@ -44,12 +44,12 @@
             },
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.50,
+                "damage": 0.00,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
                 "scale": 0.0,
-                "attributes-value": 0.30
+                "attributes-value": 2.50
             }
         ]
     }
