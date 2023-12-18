@@ -70,7 +70,8 @@
     "WARNING-LANGUAGE-PAUSE": "Reload or change the current stage to apply the language configuration!",
     "GAME-SETTINGS-CAPTION": "Choose a Game mode",
     "HARDCORE-CAPTION": "Permadeath",
-    "INFO-KEYBOARD-PRESS-WAIT": "Press a key..."       
+    "INFO-KEYBOARD-PRESS-WAIT": "Press a key...",
+    "WARNING-SAVE-CONFIRM-DELETE": "Press again to confirm save delete!"     
   },
   "GAME-MODE":
   {

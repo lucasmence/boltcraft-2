@@ -70,7 +70,8 @@
     "WARNING-LANGUAGE-PAUSE": "Recarregue ou altere o estagio atual para aplicar as configurações de linguagem!",
     "GAME-SETTINGS-CAPTION": "Escola um Modo de jogo",
     "HARDCORE-CAPTION": "Morte permanente",
-    "INFO-KEYBOARD-PRESS-WAIT": "Pressione uma tecla..."            
+    "INFO-KEYBOARD-PRESS-WAIT": "Pressione uma tecla...",
+    "WARNING-SAVE-CONFIRM-DELETE": "Pressione novamente para confirmar a exclusão!"            
   },
   "GAME-MODE":
   {
