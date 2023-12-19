@@ -10,6 +10,7 @@
     "adrenaline-cost": 70,
     "ability": "weapons/wand/pulse",
     "ability-weapon": "weapons/wand/wand",
+    "active-tooltip": false,
     "weapon-sfx-angle": true,
     "weapon-sfx-flip": {"x": true, "y": true},
     "weapon-sfx": "weapons/wand"

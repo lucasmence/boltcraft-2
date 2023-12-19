@@ -10,6 +10,7 @@
     "adrenaline-cost": 10,
     "ability": "weapons/bow/volley",
     "ability-weapon": "weapons/bow/bow",
+    "active-tooltip": false,
     "weapon-sfx-angle": true,
     "weapon-sfx": "weapons/bow"
 }

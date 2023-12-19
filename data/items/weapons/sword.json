@@ -10,6 +10,7 @@
     "adrenaline-cost": 30,
     "ability": "weapons/sword/cleave",
     "ability-weapon": "weapons/sword/sword",
+    "active-tooltip": false,
     "weapon-sfx-angle": true,
     "weapon-sfx": "weapons/sword"
 }

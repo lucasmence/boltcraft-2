@@ -10,6 +10,7 @@
     "adrenaline-cost": 25,
     "ability": "weapons/torch/flamethrower",
     "ability-weapon": "weapons/torch/torch",
+    "active-tooltip": false,
     "weapon-sfx-angle": true,
     "weapon-sfx-flip": {"x": true, "y": true},
     "weapon-sfx": "weapons/torch",
