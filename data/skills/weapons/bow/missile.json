@@ -1,7 +1,7 @@
 {
     "type": "linear",
     "name": "missile",
-    "caption": "BOW-ACTIVE-CAPTION",
+    "caption": "BOW-CAPTION",
     "description": "BOW-ACTIVE-DESCRIPTION",
     "icon": "icon/skill/arrow",  
     "energy-cost": 0,
