@@ -4,14 +4,14 @@
     "caption": "CHARGE-CAPTION",
     "description": "CHARGE-ACTIVE-DESCRIPTION",
     "icon": "icon/skill/charge",
-    "distance": 250,
+    "distance": 300,
     "speed": 800,
     "damage": 1,
     "lifesteal": 0,
     "critical-chance": 1,
     "damage-type": 0,
     "energy-cost": 0,
-    "cooldown": 1.50,
+    "cooldown": 1.20,
     "cast-time": 0.0,
     "allow-collide": true,
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150},
@@ -23,7 +23,7 @@
         {"value": "units/enemies/skeleton-knight/airborne"}
     ],
     "sound-name": "special-effects/punch",
-    "animation": "charge",
+    "animation": "dash",
     "attributes":
     [
         {
