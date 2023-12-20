@@ -11,7 +11,7 @@
     "critical-chance": 1,
     "damage-type": 0,
     "energy-cost": 0,
-    "cooldown": 1.00,
+    "cooldown": 1.50,
     "cast-time": 0.0,
     "allow-collide": true,
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150},
