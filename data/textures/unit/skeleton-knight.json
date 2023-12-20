@@ -71,10 +71,10 @@
             "sprite-range" : 64,
             "animated" : true,
             "reverse-mode" : false,
-            "loop" : false,
+            "loop" : true,
             "side-flip" : true,
-            "speed" : 0.04,
-            "name" : "dash"
+            "speed" : 0.20,
+            "name" : "charge"
         },
         {
             "divided" : false,

@@ -1,0 +1,37 @@
+{
+    "type": "dash",
+    "name": "charge",
+    "caption": "CHARGE-CAPTION",
+    "description": "CHARGE-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/charge",
+    "distance": 250,
+    "speed": 800,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 1.00,
+    "cast-time": 0.0,
+    "allow-collide": true,
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150},
+    "special-effect-texture": "",
+    "motion-trail": false,
+    "buff": 
+    [
+        {"value": "units/enemies/skeleton-knight/knockback-charge"},
+        {"value": "units/enemies/skeleton-knight/airborne"}
+    ],
+    "sound-name": "special-effects/punch",
+    "animation": "charge",
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 1.00}
+            ]
+        }
+    ]
+}

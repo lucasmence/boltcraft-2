@@ -1,0 +1,28 @@
+{
+    "type": "ability-cast",
+    "name": "haste-seal",
+    "caption": "HASTE-SEAL-CAPTION",
+    "description": "HASTE-SEAL-DESCRIPTION",
+    "icon": "icon/passive/thunder-eye",
+    "cooldown": 0.50,
+    "buff": 
+    [
+        {"value" : "units/enemies/skeleton-knight/haste-seal"}, 
+        {"value": "units/enemies/skeleton-knight/haste-seal"}
+    ],
+    "buffs-blacklist":
+    [
+        {"value": "haste-seal"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": true,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}

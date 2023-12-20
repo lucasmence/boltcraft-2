@@ -1,0 +1,22 @@
+{
+    "type": "load-ability",
+    "name": "charge",
+    "caption": "CHARGE-CAPTION",
+    "description": "CHARGE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 6.00,
+    "cast-time": 0.00,
+    "load-time": 1.00,
+    "reset-attribute-time": 0.20,
+    "duration": 1.00,
+    "disable-cancelling": true,
+    "stop-movement": false,
+    "key-pressing": false,
+    "silence": true,
+    "animation": "dash",
+    "attribute-load": "",
+    "sound-name": "",
+    "buff": [{"value": "units/enemies/skeleton-knight/slow-charge-caster"}],
+    "abilities": [{"value": "units/enemies/skeleton-knight/charge-active"}]
+}
