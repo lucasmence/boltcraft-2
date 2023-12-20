@@ -13,7 +13,7 @@
     "stop-movement": false,
     "key-pressing": false,
     "silence": true,
-    "animation": "charge",
+    "animation": "dash",
     "attribute-load": "CHARGED-POWER",
     "sound-name": "",
     "buff": [{"value": "mobility/charge/slow"}],

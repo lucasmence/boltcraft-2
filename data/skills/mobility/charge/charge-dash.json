@@ -21,7 +21,7 @@
         {"value": "mobility/charge/knockback"}
     ],
     "sound-name": "special-effects/punch",
-    "animation": "charge",
+    "animation": "dash",
     "attributes":
     [
         {
