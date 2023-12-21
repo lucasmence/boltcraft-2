@@ -266,6 +266,8 @@
     "SWORD-CAPTION": "Espada",
     "TORCH-CAPTION": "Tocha",
     "WAND-CAPTION": "Varinha",
+    "STAFF-OF-THE-DEAD-CAPTION": "Cajado dos Mortos",
+    "SPARKLING-GLOVES-CAPTION": "Luva Cintilante",
 
     "GOLDEN-KEY-CAPTION": "Chave Dourada",
     "SILVER-KEY-CAPTION": "Chave Prateada",
@@ -278,7 +280,9 @@
     "SPEAR-DESCRIPTION": "{cyan}Arma@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Rápido \n{info}Investida:@ Sim \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Alta chance de acerto crítico. \n\n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Alto \n{info}Frequência de ataque:@ Muito Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Nenhum.",
     "SWORD-DESCRIPTION": "{cyan}Arma@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Baixo\n{info}Frequência de ataque:@ Rápido \n{info}Investida:@ Sim \n{info}Turnos:@ 3 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Nenhum.",
     "TORCH-DESCRIPTION": "{cyan}Arma@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Baixo \n{info}Frequência de ataque:@ Médio \n{info}Investida:@ Sim \n{info}Turnos:@ 2 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Inflinge queimadura.",
-    "WAND-DESCRIPTION": "{cyan}Arma@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Muito Rápido \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Nenhum."
+    "WAND-DESCRIPTION": "{cyan}Arma@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Muito Rápido \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Nenhum.",
+    "STAFF-OF-THE-DEAD-DESCRIPTION": "{cyan}Arma@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Muito Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Cajado de invocação.",
+    "SPARKLING-GLOVES-DESCRIPTION": "{cyan}Arma@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Nenhum."
   },
   "SKILLS" :
   {
