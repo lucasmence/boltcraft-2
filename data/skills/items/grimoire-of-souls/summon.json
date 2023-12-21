@@ -4,7 +4,7 @@
     "caption": "GRIMOIRE-OF-SOULS-CAPTION",
     "description": "GRIMOIRE-OF-SOULS-DESCRIPTION",
     "icon": "icon/skill/attack",
-    "unit": "characters/special/zombie",
+    "unit": "characters/special/zombie-grimoire",
     "unit-secondary": "",
     "total": 1,
     "duration": 60.00,
