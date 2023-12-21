@@ -99,7 +99,9 @@
         {"value": "enemies/skeleton"},
         {"value": "enemies/ghoul"},
         {"value": "enemies/beetle-spitter"},
-        {"value": "enemies/beetle-bomber"}         
+        {"value": "enemies/beetle-bomber"},
+        {"value": "enemies/skeleton-knight"},
+        {"value": "enemies/necromancer"}         
     ],
     "merchant-spawn-chance": 0.30,
     "merchant-spawn":
