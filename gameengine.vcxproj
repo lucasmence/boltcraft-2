@@ -168,6 +168,7 @@
     <ClCompile Include="source\game-core-system\passive\subclass\passiveChestKey.cpp" />
     <ClCompile Include="source\game-core-system\sfx\sight.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillAdaptiveCast.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillAnimateDead.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillStackableCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillWeapon.cpp" />
@@ -395,6 +396,7 @@
     <ClInclude Include="source\game-core-system\skill\skillpath.hpp" />
     <ClInclude Include="source\game-core-system\skill\skillSelectUnit.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAdaptiveCast.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillAnimateDead.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAoeDamage.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAoeDamageOverTime.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAoeTarget.hpp" />
