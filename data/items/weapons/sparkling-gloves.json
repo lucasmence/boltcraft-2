@@ -1,0 +1,17 @@
+{
+    "caption": "SPARKLING-GLOVES-CAPTION",
+    "description": "SPARKLING-GLOVES-DESCRIPTION",
+    "name": "sparkling-gloves",
+    "icon": "icon/item/sparkling-gloves",
+    "texture": "items/sparkling-gloves",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "adrenaline-cost": 0,
+    "ability": "",
+    "ability-weapon": "weapons/sparkling-gloves/sparkling-gloves",
+    "active-tooltip": false,
+    "weapon-sfx-angle": true,
+    "weapon-sfx-flip": {"x": true, "y": true},
+    "weapon-sfx": "weapons/sparkling-gloves"
+}
