@@ -24,6 +24,7 @@
     "special-effect-texture-delay": "",
     "sound-name": "",
     "animation": "attack",
+    "weapon": true,
     "abilities": 
     [
         {"value": "units/enemies/skeleton-knight/smashing-strike-blast"}
