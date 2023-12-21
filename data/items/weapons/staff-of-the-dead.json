@@ -1,0 +1,17 @@
+{
+    "caption": "STAFF-OF-THE-DEAD-CAPTION",
+    "description": "STAFF-OF-THE-DEAD-DESCRIPTION",
+    "name": "staff-of-the-dead",
+    "icon": "icon/item/staff-of-the-dead",
+    "texture": "items/staff-of-the-dead",
+    "level": 1,
+    "buy-value": 550,
+    "sell-value": 275,
+    "adrenaline-cost": 10,
+    "ability": "weapons/staff-of-the-dead/staff-of-the-dead",
+    "ability-weapon": "weapons/staff-of-the-dead/staff-of-the-dead",
+    "active-tooltip": false,
+    "weapon-sfx-angle": true,
+    "weapon-sfx-flip": {"x": true, "y": true},
+    "weapon-sfx": "weapons/staff-of-the-dead"
+}
