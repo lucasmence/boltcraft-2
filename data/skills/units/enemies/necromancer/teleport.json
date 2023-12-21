@@ -8,9 +8,10 @@
     "energy-cost": 0,
     "cooldown": 30.00,
     "cast-time": 0.00,
-    "forget-target": true,
     "special-effect-texture": "",
     "sound-name": "special-effects/teleport",
     "animation": "attack",
-    "random" : true
+    "random" : true,
+    "forget-target": true,
+    "motion-trail": true
 }
