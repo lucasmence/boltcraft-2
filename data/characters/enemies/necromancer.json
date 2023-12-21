@@ -1,0 +1,46 @@
+{
+    "caption": "NECROMANCER-CAPTION",
+    "name": "necromancer",
+    "intelligence": "necromancer",
+    "icon": "",
+    "health": 250,
+    "health-regeneration": 0.50,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical": 5,
+    "movement-speed": 280,
+    "wanderer": "wanderer-free",
+    "texture": "unit/necromancer",
+    "abilities":
+    [
+        {"value": "units/enemies/necromancer/magic-missile"},
+        {"value": "units/enemies/necromancer/animate-dead"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/necromancer/magic-missile"},
+            {"value": "units/enemies/necromancer/animate-dead"},
+            {"value": "units/enemies/necromancer/teleport"}
+        ],
+        "intelligence": "necromancer-challenge"
+    },
+    "level": 9,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "type": "animate-dead",
+    "name": "animate-dead",
+    "caption": "ANIMATE-DEAD-CAPTION",
+    "description": "ANIMATE-DEAD-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "graveyard-remove": true,
+    "total": 1,
+    "duration": 0.00,
+    "range": 100,
+    "distance-spawn": 0,
+    "damage-per-second": 0.03,
+    "energy-cost": 0,
+    "cooldown": 10.0,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "give-rewards": false,
+    "copy-attributes": false,
+    "follower": false,
+    "special-effect-texture": "",
+    "scale": 1,
+    "sound-name": "special-effects/fire-impact",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/enemies/necromancer/animate-dead-mark"}
+    ],
+    "attribute-percent": 0.00,
+    "particles": {"red": 100, "green": 120, "blue": 100, "alpha": 100, "duration": 2.00, "count": 24, "size": 40}
+}
