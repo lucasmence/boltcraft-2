@@ -294,6 +294,7 @@
     "TORCH-CAPTION": "Tocha",
     "WAND-CAPTION": "Varinha",
     "STAFF-OF-THE-DEAD-CAPTION": "Cajado dos Mortos",
+    "SPARKLING-GLOVES-CAPTION": "Luva Cintilante",
 
     "CAMPFIRE-CAPTION": "Fogueira",
     "CLEAVE-CAPTION": "Cutilada",
@@ -344,7 +345,8 @@
     "TORCH-DESCRIPTION": "{info}Dano:@ [<torch-cone>damage] \n{info}Tipo de dano:@ [<torch-cone>damage-type] \n{info}Queimadura - dano:@ [<torch-cone><burning>damage] \n{info}Queimadura - tipo de dano:@ [<torch-cone><burning>damage-type] \n{info}Queimadura - duração:@ [<torch-cone><burning>duration] segundo(s)",
     "WAND-DESCRIPTION": "{info}Dano:@ [<wand-direction><wand-missile>damage] \n{info}Tipo de dano:@ [<wand-direction><wand-missile>damage-type] \n{info}Tempo de recarga por projétil:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s) ",
     "STAFF-OF-THE-DEAD-DESCRIPTION": "{info}Unidade:@ [unit-name] \n{info}Limite:@ [limit-cast] unidades(s)",
-
+    "SPARKLING-GLOVES-DESCRIPTION": "{info}Dano:@ [<sparkling-gloves-blast>damage] \n{info}Tipo de dano:@ [<sparkling-gloves-blast>damage-type] \n{info}Armadilha - duração:@ [duration] segundo(s) \n{info}Atordoamento - duração:@ [<sparkling-gloves-blast><stun>duration] segundo(s)",
+    
     "CAMPFIRE-DESCRIPTION": "{info}Cura por segundo:@ [damage] \n{info}Duração:@ [duration] segundo(s) ",
     "CLEAVE-DESCRIPTION": "{info}Dano:@ [<cleave-damage>damage] \n{info}Tipo de dano:@ [<cleave-damage>damage-type] \n{info}Escala de roubo de vida:@ [<cleave-damage>lifesteal]x ",
     "COUNTER-DESCRIPTION": "{info}Efeito - duração:@ [duration] segundo(s)",
