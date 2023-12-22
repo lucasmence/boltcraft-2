@@ -46,7 +46,8 @@
                 {"value": "weapons/spear"},
                 {"value": "weapons/sword"},
                 {"value": "weapons/torch"},
-                {"value": "weapons/wand"}
+                {"value": "weapons/wand"},
+                {"value": "weapons/staff-of-the-dead"}
             ]
         }
     ],
