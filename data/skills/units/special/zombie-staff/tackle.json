@@ -23,6 +23,10 @@
     "sound-name": "special-effects/impact-4",
     "animation": "attack",
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150},
+    "abilities": 
+    [
+        {"value": "units/special/zombie-staff/adrenaline-aoe"}
+    ],
     "attributes":
     [
         {

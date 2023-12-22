@@ -295,6 +295,7 @@
     "SWORD-CAPTION": "Sword",
     "TORCH-CAPTION": "Torch",
     "WAND-CAPTION": "Wand",
+    "STAFF-OF-THE-DEAD-CAPTION": "Staff of the Dead",
 
     "CAMPFIRE-CAPTION": "Campfire",
     "CLEAVE-CAPTION": "Cleave",
@@ -344,6 +345,7 @@
     "SWORD-PIERCING-DESCRIPTION": "{info}Damage:@ [<sword-piercing>damage] \n{info}Damage type:@ [<sword-piercing>damage-type] ",
     "TORCH-DESCRIPTION": "{info}Damage:@ [<torch-cone>damage] \n{info}Damage type:@ [<torch-cone>damage-type] \n{info}Burning - damage:@ [<torch-cone><burning>damage] \n{info}Burning - damage type:@ [<torch-cone><burning>damage-type] \n{info}Burning - duration:@ [<torch-cone><burning>duration] second(s) ",
     "WAND-DESCRIPTION": "{info}Damage:@ [<wand-direction><wand-missile>damage] \n{info}Damage type:@ [<wand-direction><wand-missile>damage-type] \n{info}Cooldown per missile:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s) ",
+    "STAFF-OF-THE-DEAD-DESCRIPTION": "{info}Unit:@ [unit-name] \n{info}Limit:@ [limit-cast] units(s)",
 
     "CAMPFIRE-DESCRIPTION": "{info}Heal per second:@ [damage] \n{info}Duration:@ [duration] second(s) ",
     "CLEAVE-DESCRIPTION": "{info}Damage:@ [<cleave-damage>damage] \n{info}Damage type:@ [<cleave-damage>damage-type] \n{info}Lifesteal scale:@ [<cleave-damage>lifesteal]x ",
