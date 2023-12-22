@@ -33,7 +33,7 @@
             "speed": {"min": 200.0, "max": 200.0},
             "fade-time": {"min": 1.0, "max": 3.0},
             "radius": {"min": 16.0, "max": 32.0},
-            "frequency": 0.03
+            "frequency": 0.02
         },
         "damage": 1,
         "damage-type": 1,
