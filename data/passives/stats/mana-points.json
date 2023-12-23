@@ -10,6 +10,7 @@
     "target-self": false,
     "target-ally": false,
     "target-enemy": false,
+    "restore": true,
     "events":
     {
         "cast-skill": false,
@@ -20,6 +21,6 @@
     },
     "stats":
     {
-        "mana": 15
+        "energy": 15
     }
 }
