@@ -1,5 +1,6 @@
 {
     "texturename" : "units/beetle-bomber",
+    "texture-blood": "status/blood-insect",
 
     "motion-trail-frequency": 0.02,
     "animation" :

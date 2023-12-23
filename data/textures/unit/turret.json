@@ -1,5 +1,6 @@
 {
     "texturename" : "units/turret",
+    "texture-blood": "status/machine-dust",
 
     "motion-trail-frequency": 0.02,
     "animation" :

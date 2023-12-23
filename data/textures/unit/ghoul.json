@@ -1,5 +1,6 @@
 {
     "texturename" : "units/ghoul",
+    "texture-blood": "status/bone-dust",
 
     "motion-trail-frequency": 0.02,
     "animation" :
