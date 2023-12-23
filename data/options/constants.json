@@ -21,6 +21,7 @@
         {"key": "HUD-CURSOR-MODEL", "value": "interface/cursor"},
         {"key": "HUD-ALERT-TARGET-SFX", "value": "special/alert"},
         {"key": "HUD-ALERT-TARGET-SOUND", "value": "special-effects/alert"},
+        {"key": "BLOOD-DEFAULT", "value": "status/blood"},
         {"key": "INVENTORY-ITEMS-LIMIT", "value": "8"},
         {"key": "PASSIVES-LIMIT", "value": "10"},
         {"key": "ABILITIES-LIMIT", "value": "6"},
