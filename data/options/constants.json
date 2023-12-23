@@ -22,13 +22,13 @@
         {"key": "HUD-ALERT-TARGET-SFX", "value": "special/alert"},
         {"key": "HUD-ALERT-TARGET-SOUND", "value": "special-effects/alert"},
         {"key": "INVENTORY-ITEMS-LIMIT", "value": "8"},
-        {"key": "PASSIVES-LIMIT", "value": "8"},
+        {"key": "PASSIVES-LIMIT", "value": "10"},
         {"key": "ABILITIES-LIMIT", "value": "6"},
         {"key": "STORAGE-ITEMS-LIMIT", "value": "45"},
         {"key": "SUBCLASS-LINE-LIMIT", "value": "3"},
         {"key": "SUBCLASS-LINE-DISTANCE", "value": "96"},
-        {"key": "SKILLTREE-LINE-LIMIT", "value": "3"},
-        {"key": "SKILLTREE-LINE-DISTANCE", "value": "96"},
+        {"key": "SKILLTREE-LINE-LIMIT", "value": "6"},
+        {"key": "SKILLTREE-LINE-DISTANCE", "value": "64"},
         {"key": "CAMPAIGN-START", "value": "campaign/forest-gate"} 
     ],
     "MENU-MAP":
@@ -57,6 +57,7 @@
     ],
     "CONFIGURATION":
     {
+        "passives-limit-enabled": false,
         "camera-unlock": false,
         "reset-unit-chase": false,
         "gold-per-level": 5.0,
@@ -66,7 +67,7 @@
         "starvation-damage-per-second": 0.02,
         "elite-percentage-damage-reduction": 0.75,
         "tenacity-percentage-damage-reduction": 0.5,
-        "health-restore-per-level": 0.20, 
+        "health-restore-per-level": 0.12, 
         "path-node-size": 64.0,
         "path-show": false,
         "items-gravity": true,
