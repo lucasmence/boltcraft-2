@@ -2,12 +2,64 @@
     "list":
     [
         {
+            "level-required": 1,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/health-points-regeneration"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/physical-armor"},
+                {"value": "stats/magical-armor"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 2,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/health-points-regeneration"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/physical-armor"},
+                {"value": "stats/magical-armor"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
             "level-required": 3,
             "passives":
             [
                 {"value": "classes/juggernaut"},
                 {"value": "classes/berserker"},
                 {"value": "classes/guardian"}
+            ]
+        },
+        {
+            "level-required": 4,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/health-points-regeneration"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/physical-armor"},
+                {"value": "stats/magical-armor"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 5,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/health-points-regeneration"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/physical-armor"},
+                {"value": "stats/magical-armor"},
+                {"value": "stats/movement-speed"}
             ]
         },
         {
@@ -20,12 +72,51 @@
             ]
         },
         {
+            "level-required": 7,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/health-points-regeneration"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/physical-armor"},
+                {"value": "stats/magical-armor"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 8,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/health-points-regeneration"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/physical-armor"},
+                {"value": "stats/magical-armor"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
             "level-required": 9,
             "passives":
             [
                 {"value": "battlechaser/battlechaser"},
                 {"value": "bone-break/bone-break"},
                 {"value": "bash/bash"}
+            ]
+        },
+        {
+            "level-required": 10,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/health-points-regeneration"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/physical-armor"},
+                {"value": "stats/magical-armor"},
+                {"value": "stats/movement-speed"}
             ]
         }
     ]
