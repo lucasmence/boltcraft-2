@@ -4,13 +4,13 @@
     "name": "hero-mage",
     "intelligence": "hero",
     "health": 300,
-    "health-per-level": 8.0,
-    "health-regeneration": 0.25,
-    "health-regeneration-per-level": 0.01,
+    "health-per-level": 0.0,
+    "health-regeneration": 0.30,
+    "health-regeneration-per-level": 0.00,
     "energy": 150,
-    "energy-per-level": 10.00,
+    "energy-per-level": 0.00,
     "energy-regeneration": 0.50,
-    "energy-regeneration-per-level": 0.04,
+    "energy-regeneration-per-level": 0.00,
     "armor-physical": 0,
     "armor-magical": 2,
     "armor-magical-per-level": 0.00,
@@ -26,13 +26,13 @@
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 10,
-            "value-per-level": 1
+            "base": 30,
+            "value-per-level": 0
         },
         {
             "name": "MAGICAL-POWER",
             "base": 50,
-            "value-per-level": 5
+            "value-per-level": 0
         },
         {
             "name": "CHARGED-POWER",

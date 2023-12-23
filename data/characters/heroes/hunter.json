@@ -4,13 +4,13 @@
     "name": "hero-hunter",
     "intelligence": "hero",
     "health": 320,
-    "health-per-level": 10.0,
-    "health-regeneration": 0.25,
-    "health-regeneration-per-level": 0.03,
+    "health-per-level": 0.0,
+    "health-regeneration": 0.35,
+    "health-regeneration-per-level": 0.00,
     "energy": 150,
-    "energy-per-level": 8.0,
-    "energy-regeneration": 0.40,
-    "energy-regeneration-per-level": 0.02,
+    "energy-per-level": 0.0,
+    "energy-regeneration": 0.35,
+    "energy-regeneration-per-level": 0.0,
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 320,
@@ -25,13 +25,13 @@
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 40,
-            "value-per-level": 4
+            "base": 50,
+            "value-per-level": 0
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 20,
-            "value-per-level": 2
+            "base": 40,
+            "value-per-level": 0
         },
         {
             "name": "CHARGED-POWER",
