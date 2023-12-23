@@ -1,0 +1,28 @@
+{
+    "type": "attribute-boost",
+    "name": "magical-power",
+    "caption": "MAGICAL-POWER-CAPTION",
+    "description": "MAGICAL-POWER-DESCRIPTION",
+    "icon": "icon/passive/stats-magical-power",
+    "cooldown": 0.00,
+    "hidden": true,
+    "stackable": true,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 5
+        }
+    ]
+}

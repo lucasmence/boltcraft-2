@@ -1,0 +1,25 @@
+{
+    "type": "attribute-boost",
+    "name": "movement-speed",
+    "caption": "MOVEMENT-SPEED-CAPTION",
+    "description": "MOVEMENT-SPEED-DESCRIPTION",
+    "icon": "icon/passive/stats-movement-speed",
+    "cooldown": 0.00,
+    "hidden": true,
+    "stackable": true,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "stats":
+    {
+        "movement-speed": 10.00
+    }
+}

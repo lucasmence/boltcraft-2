@@ -407,6 +407,17 @@
   },
   "PASSIVES":
   {  
+    "HEALTH-POINTS-CAPTION": "Health Points",
+    "MANA-POINTS-CAPTION": "Mana Points",
+    "HEALTH-POINTS-REGENERATION-CAPTION": "Health Points Regeneration",
+    "MANA-POINTS-REGENERATION-CAPTION": "Mana Points Regeneration",
+    "PHYSICAL-POWER-CAPTION": "Physical Power",
+    "MAGICAL-POWER-CAPTION": "Magical Power",
+    "PHYSICAL-ARMOR-CAPTION": "Physical Armor",
+    "MAGICAL-ARMOR-CAPTION": "Magical Armor",
+    "CRITICAL-CHANCE-CAPTION": "Critical Chance",
+    "MOVEMENT-SPEED-CAPTION": "Movement Speed",
+
     "BERSERKER-CAPTION": "Berserker",
     "COLD-MIND-CAPTION": "Cold Mind",
     "EMBER-HEART-CAPTION": "Ember Heart",
@@ -435,6 +446,17 @@
     "THUNDER-EYE-CAPTION": "Thunder Eye",
     "TOUGHNESS-CAPTION": "Toughness",
     "VOLATILE-FIRE-CAPTION": "Volatile Fire",
+
+    "HEALTH-POINTS-DESCRIPTION": "{info}Health:@ [health]",
+    "MANA-POINTS-DESCRIPTION": "{info}Mana:@ [energy]",
+    "HEALTH-POINTS-REGENERATION-DESCRIPTION": "{info}Health Regeneration:@ [health-regeneration]",
+    "MANA-POINTS-REGENERATION-DESCRIPTION": "{info}Mana regeneration:@ [energy-regeneration]",
+    "PHYSICAL-POWER-DESCRIPTION": "{info}[PHYSICAL-POWER-CAPTION]:@ [PHYSICAL-POWER]",
+    "MAGICAL-POWER-DESCRIPTION": "{info}[MAGICAL-POWER-CAPTION]:@ [MAGICAL-POWER]",
+    "PHYSICAL-ARMOR-DESCRIPTION": "{info}Physical Armor:@ [physical-armor]",
+    "MAGICAL-ARMOR-DESCRIPTION": "{info}Magical Armor:@ [magical-armor]",
+    "CRITICAL-CHANCE-DESCRIPTION": "{info}Critical Chance:@ [critical-chance]%",
+    "MOVEMENT-SPEED-DESCRIPTION": "{info}Movement Speed:@ [movement-speed]",
 
     "BERSERKER-DESCRIPTION": "{info}[PHYSICAL-POWER-CAPTION] bonus:@ [PHYSICAL-POWER]",
     "COLD-MIND-DESCRIPTION": "{info}Mana bonus:@ [energy]",

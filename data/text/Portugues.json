@@ -405,6 +405,17 @@
   },
   "PASSIVES":
   {
+    "HEALTH-POINTS-CAPTION": "Pontos de Vida",
+    "MANA-POINTS-CAPTION": "Pontos de Mana",
+    "HEALTH-POINTS-REGENERATION-CAPTION": "Regeneracao de Pontos de Vida",
+    "MANA-POINTS-REGENERATION-CAPTION": "Regeneracao de Pontos de Mana",
+    "PHYSICAL-POWER-CAPTION": "Poder Fisico",
+    "MAGICAL-POWER-CAPTION": "Poder Magico",
+    "PHYSICAL-ARMOR-CAPTION": "Armadura Fisica",
+    "MAGICAL-ARMOR-CAPTION": "Armadura Magica",
+    "CRITICAL-CHANCE-CAPTION": "Acerto Critico",
+    "MOVEMENT-SPEED-CAPTION": "Velocidade de Movimento",
+
     "BERSERKER-CAPTION": "Berserker",
     "COLD-MIND-CAPTION": "Mente Fria",
     "EMBER-HEART-CAPTION": "Coração Abrasivo",
@@ -433,6 +444,17 @@
     "THUNDER-EYE-CAPTION": "Olho do Trovão",
     "TOUGHNESS-CAPTION": "Durão",
     "VOLATILE-FIRE-CAPTION": "Fogo Volátil",
+
+    "HEALTH-POINTS-DESCRIPTION": "{info}Pontos de Vida:@ [health]",
+    "MANA-POINTS-DESCRIPTION": "{info}Pontos de Mana:@ [energy]",
+    "HEALTH-POINTS-REGENERATION-DESCRIPTION": "{info}Regeneracao de Pontos de Vida:@ [health-regeneration]",
+    "MANA-POINTS-REGENERATION-DESCRIPTION": "{info}Regeneracao de Pontos de Mana:@ [energy-regeneration]",
+    "PHYSICAL-POWER-DESCRIPTION": "{info}[PHYSICAL-POWER-CAPTION]:@ [PHYSICAL-POWER]",
+    "MAGICAL-POWER-DESCRIPTION": "{info}[MAGICAL-POWER-CAPTION]:@ [MAGICAL-POWER]",
+    "PHYSICAL-ARMOR-DESCRIPTION": "{info}Armadura Fisica:@ [physical-armor]",
+    "MAGICAL-ARMOR-DESCRIPTION": "{info}Armadura Magica:@ [magical-armor]",
+    "CRITICAL-CHANCE-DESCRIPTION": "{info}Acerto Critico:@ [critical-chance]%",
+    "MOVEMENT-SPEED-DESCRIPTION": "{info}Velocidade de Movimento:@ [movement-speed]",
 
     "BERSERKER-DESCRIPTION": "{info}Bônus de [PHYSICAL-POWER-CAPTION]:@ [PHYSICAL-POWER]",
     "COLD-MIND-DESCRIPTION": "{info}Bônus de mana:@ [energy]",
