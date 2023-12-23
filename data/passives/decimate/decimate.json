@@ -5,7 +5,15 @@
     "description": "DECIMATE-DESCRIPTION",
     "icon": "icon/passive/decimate",
     "cooldown": 0.00,
-    "buff": [{"value" : "passives/decimate/decimate"}],
+    "buff": 
+    [
+        {"value" : "passives/decimate/decimate"},
+        {"value" : "passives/decimate/decimate-seal"}
+    ],
+    "buffs-blacklist":
+    [
+        {"value": "seal-damage-decimate"}
+    ],
     "target-self": false,
     "target-ally": false,
     "target-enemy": true,

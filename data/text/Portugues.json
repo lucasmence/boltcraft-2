@@ -473,7 +473,7 @@
     "BATTLECHASER-DESCRIPTION": "{info}Dano:@ [<damage-battlechaser>damage-instant]% \n{info}Tipo de dano:@ [<damage-battlechaser>damage-type] \n{info}Escala de roubo de vida:@ [<damage-battlechaser>lifesteal]x \n{info}Tempo de recarga por alvo:@ [<damage-battlechaser>duration] segundo(s)",
     "BONE-BREAK-DESCRIPTION": "{info}Redução de Armadura Física:@ [<bone-break-armor-break>armor-physical] \n{info}Duração:@ [<bone-break-armor-break>duration] segundo(s)",
     "CHILLING-TOUCH-DESCRIPTION": "{info}AoE:@ [<chilling-touch>range] \n{info}Frio - lentidão:@ [<chilling-touch><frostbite>movement-speed]% \n{info}Frio - duração:@ [<chilling-touch><frostbite>duration] segundo(s)",
-    "DECIMATE-DESCRIPTION": "{info}Dano:@ [<damage-decimate>damage-instant] \n{info}Tipo de dano:@ [<damage-decimate>damage-type] \n{info}Tempo de recarga por alvo:@ [<damage-decimate>duration] segundo(s)",
+    "DECIMATE-DESCRIPTION": "{info}Dano:@ [<damage-decimate>damage] \n{info}Tipo de dano:@ [<damage-decimate>damage-type] \n{info}Sagramento - duração:@ [<damage-decimate>duration] segundo(s) \n{info}Tempo de recarga por alvo:@ [<seal-damage-decimate>duration] segundo(s)",
     "ELECTROCUTE-DESCRIPTION": "{info}Dano:@ [<electrocute>damage] \n{info}Tipo de dano:@ [<electrocute>damage-type] \n{info}Alvos extras:@ [<electrocute>bounce-targets]",
     "EVASION-DESCRIPTION": "{info}Dano absorvido:@ [trigger-value-damage-instant]%",
     "EXTRA-SHOT-DESCRIPTION": "{info}Contagem para gatilho:@ [trigger-count] \n{info}Dano:@ [<extra-shot>damage] \n{info}Tipo de dano:@ [<extra-shot>damage-type]",

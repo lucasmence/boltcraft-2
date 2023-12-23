@@ -475,7 +475,7 @@
     "BATTLECHASER-DESCRIPTION": "{info}Damage:@ [<damage-battlechaser>damage-instant]% \n{info}Damage type:@ [<damage-battlechaser>damage-type] \n{info}Lifesteal scale:@ [<damage-battlechaser>lifesteal]x \n{info}Cooldown per target:@ [<damage-battlechaser>duration] second(s)",
     "BONE-BREAK-DESCRIPTION": "{info}Armor Physical reduction:@ [<bone-break-armor-break>armor-physical] \n{info}Duration:@ [<bone-break-armor-break>duration] second(s)",
     "CHILLING-TOUCH-DESCRIPTION": "{info}AoE:@ [<chilling-touch>range] \n{info}Frostbite - slowness:@ [<chilling-touch><frostbite>movement-speed]% \n{info}Frostbite - duration:@ [<chilling-touch><frostbite>duration] second(s)",
-    "DECIMATE-DESCRIPTION": "{info}Damage:@ [<damage-decimate>damage-instant] \n{info}Damage type:@ [<damage-decimate>damage-type] \n{info}Cooldown per target:@ [<damage-decimate>duration] second(s)",
+    "DECIMATE-DESCRIPTION": "{info}Damage:@ [<damage-decimate>damage] \n{info}Damage type:@ [<damage-decimate>damage-type] \n{info}Bleeding - duration:@ [<damage-decimate>duration] second(s) \n{info}Cooldown per target:@ [<seal-damage-decimate>duration] second(s)",
     "ELECTROCUTE-DESCRIPTION": "{info}Damage:@ [<electrocute>damage] \n{info}Damage type:@ [<electrocute>damage-type] \n{info}Extra targets:@ [<electrocute>bounce-targets]",
     "EVASION-DESCRIPTION": "{info}Damage absorbed:@ [trigger-value-damage-instant]%",
     "EXTRA-SHOT-DESCRIPTION": "{info}Trigger count:@ [trigger-count] \n{info}Damage:@ [<extra-shot>damage] \n{info}Damage type:@ [<extra-shot>damage-type]",

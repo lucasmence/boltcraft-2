@@ -7,9 +7,9 @@
     "icon": "icon/passive/decimate",
     "caption-status": "DAMAGE-CAPTION",
     "description-status": "DAMAGE-DESCRIPTION",
-    "duration": 24.00,
-    "damage": 0.0,
-    "damage-instant": 1,
+    "duration": 6.00,
+    "damage": 1.0,
+    "damage-instant": 0,
     "damage-instant-percentage": false,
     "damage-instant-percentage-missing-health": 0,
     "target-kill-cooldown-reduction-percentage": 0,
@@ -35,6 +35,9 @@
     "stack-limit": 0,
     "damage-type": 0,
     "particles-cast": {"red": 150, "green": 25, "blue": 25, "alpha": 200, "size": 40.0, "duration": 2.0},
+    "special-effect-texture-loop": "status/blood",
+    "special-effect-texture-loop-cycle": 0.05,
+    "special-effect-texture-loop-random": true,    
     "special-effect-texture": "",
     "position": "ground",
     "sound-name": "",
@@ -45,7 +48,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage-instant", "coefficient": 0.15}
+                {"key": "damage", "coefficient": 0.10}
             ]
         }
     ]
