@@ -8,6 +8,7 @@
     "target-self": false,
     "target-ally": false,
     "target-enemy": false,
+    "restore": true,
     "events":
     {
         "cast-skill": false,
