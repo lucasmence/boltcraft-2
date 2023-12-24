@@ -34,6 +34,7 @@
         "center": false,
         "auto-rotate": false,
         "death-effect": true,
+        "environments-destroy": false,
         "texture": "missile/lightning-trap"
     }
 }
