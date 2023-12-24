@@ -193,7 +193,7 @@
   "HELP":
   {
     "CAPTION": "Ajuda",
-    "DESCRIPTION": "{orange}Controles:@\nW, A, S e D -> {yellow}Mover@\nBotão esquerdo do mouse -> {yellow}Atacar@\nBotão direito do mouse -> {yellow}Primeira habilidade@\nE -> {yellow}Segunda habilidade (se houver)@\nR -> {yellow}Terceira habilidade (se houver)@\nG -> {yellow}Abrir mochila@\nJ -> {yellow}Abrir árvore de habilidades@\nK -> {yellow}Abrir árvore de efeitos passivos@\nV -> {yellow}Interagir com o mercador@\n1..8 -> {yellow}Usar itens ativos.@\n\nH -> {cyan}Mostrar esta janela novamente!@"
+    "DESCRIPTION": "{orange}Controles:@\nW, A, S e D -> {yellow}Mover@\nBotão esquerdo do mouse -> {yellow}Atacar@\nBotão direito do mouse -> {yellow}Primeira habilidade@\nE -> {yellow}Segunda habilidade (se houver)@\nR -> {yellow}Terceira habilidade (se houver)@\nT -> {yellow}Utilizar habilidade especial da arma@\nY -> {yellow}Trocar de armas@\nG -> {yellow}Abrir mochila@\nJ -> {yellow}Abrir árvore de habilidades@\nK -> {yellow}Abrir árvore de efeitos passivos@\nV -> {yellow}Interagir com o mercador@\n1..8 -> {yellow}Usar itens ativos.@\n\nH -> {cyan}Mostrar esta janela novamente!@"
   },
   "ATTRIBUTES" :
   {
