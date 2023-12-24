@@ -453,8 +453,8 @@
     "MANA-POINTS-REGENERATION-DESCRIPTION": "{info}Mana regeneration:@ [energy-regeneration]",
     "PHYSICAL-POWER-DESCRIPTION": "{info}[PHYSICAL-POWER-CAPTION]:@ [PHYSICAL-POWER]",
     "MAGICAL-POWER-DESCRIPTION": "{info}[MAGICAL-POWER-CAPTION]:@ [MAGICAL-POWER]",
-    "PHYSICAL-ARMOR-DESCRIPTION": "{info}Physical Armor:@ [physical-armor]",
-    "MAGICAL-ARMOR-DESCRIPTION": "{info}Magical Armor:@ [magical-armor]",
+    "PHYSICAL-ARMOR-DESCRIPTION": "{info}Physical Armor:@ [armor-physical]",
+    "MAGICAL-ARMOR-DESCRIPTION": "{info}Magical Armor:@ [armor-magical]",
     "CRITICAL-CHANCE-DESCRIPTION": "{info}Critical Chance:@ [critical-chance]%",
     "MOVEMENT-SPEED-DESCRIPTION": "{info}Movement Speed:@ [movement-speed]",
 

@@ -451,8 +451,8 @@
     "MANA-POINTS-REGENERATION-DESCRIPTION": "{info}Regeneração de Pontos de Mana:@ [energy-regeneration]",
     "PHYSICAL-POWER-DESCRIPTION": "{info}[PHYSICAL-POWER-CAPTION]:@ [PHYSICAL-POWER]",
     "MAGICAL-POWER-DESCRIPTION": "{info}[MAGICAL-POWER-CAPTION]:@ [MAGICAL-POWER]",
-    "PHYSICAL-ARMOR-DESCRIPTION": "{info}Armadura Física:@ [physical-armor]",
-    "MAGICAL-ARMOR-DESCRIPTION": "{info}Armadura Mágica:@ [magical-armor]",
+    "PHYSICAL-ARMOR-DESCRIPTION": "{info}Armadura Física:@ [armor-physical]",
+    "MAGICAL-ARMOR-DESCRIPTION": "{info}Armadura Mágica:@ [armor-magical]",
     "CRITICAL-CHANCE-DESCRIPTION": "{info}Acerto Crítico:@ [critical-chance]%",
     "MOVEMENT-SPEED-DESCRIPTION": "{info}Velocidade de Movimento:@ [movement-speed]",
 
