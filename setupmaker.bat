@@ -1,4 +1,4 @@
-set smpath=%USERPROFILE%\Desktop\Boltcraft-II
+set smpath=%HOMEDRIVE%\Boltcraft-II
 set sevenZipPath=%PROGRAMFILES%\7-Zip\7z.exe
 
 if not exist %smpath% mkdir %smpath%
