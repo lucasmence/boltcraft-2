@@ -4,7 +4,7 @@
     "caption": "FIREBALL-CAPTION",
     "description": "FIREBALL-DESCRIPTION",
     "icon": "icon/skill/fireball",
-    "energy-cost": 35,
+    "energy-cost": 40,
     "cooldown": 8.00,
     "cast-time": 0.05,
     "stop-movement": true,

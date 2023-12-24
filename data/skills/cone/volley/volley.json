@@ -4,7 +4,7 @@
     "caption": "VOLLEY-CAPTION",
     "description": "VOLLEY-DESCRIPTION",
     "icon": "icon/skill/volley",
-    "energy-cost": 20,
+    "energy-cost": 25,
     "missiles": 5,
     "angle": 8.0,
     "depth": 600,

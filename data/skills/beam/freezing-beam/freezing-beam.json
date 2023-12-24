@@ -4,7 +4,7 @@
     "caption": "FREEZING-BEAM-CAPTION",
     "description": "FREEZING-BEAM-DESCRIPTION",
     "icon": "icon/skill/freezing-beam",
-    "energy-cost": 40,
+    "energy-cost": 45,
     "cooldown": 10.00,
     "cast-time": 0.00,
     "stop-movement": false,

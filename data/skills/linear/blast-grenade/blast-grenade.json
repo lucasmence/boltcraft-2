@@ -4,7 +4,7 @@
     "caption": "BLAST-GRENADE-CAPTION",
     "description": "BLAST-GRENADE-DESCRIPTION",
     "icon": "icon/skill/blast-grenade",
-    "energy-cost": 20,
+    "energy-cost": 25,
     "cooldown": 6.00,
     "cast-time": 0.05,
     "cast-time-show": false,

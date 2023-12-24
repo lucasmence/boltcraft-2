@@ -4,7 +4,7 @@
     "caption": "FLAMESTREAM-CAPTION",
     "description": "FLAMESTREAM-DESCRIPTION",
     "icon": "icon/skill/flamestream",
-    "energy-cost": 15,
+    "energy-cost": 20,
     "cooldown": 2.50,
     "cast-time": 0.05,
     "cast-time-show": false,

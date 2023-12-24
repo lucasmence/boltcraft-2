@@ -4,7 +4,7 @@
     "caption": "CHAIN-ARROW-CAPTION",
     "description": "CHAIN-ARROW-DESCRIPTION",
     "icon": "icon/skill/chain-arrow",
-    "energy-cost": 25,
+    "energy-cost": 30,
     "cooldown": 16.00,
     "cast-time": 0.05,
     "stop-movement": true,

@@ -4,7 +4,7 @@
     "caption": "FIREWALL-CAPTION",
     "description": "FIREWALL-DESCRIPTION",
     "icon": "icon/skill/firewall",
-    "energy-cost": 25,
+    "energy-cost": 30,
     "cooldown": 12.00,
     "cast-time": 0.10,
     "cast-time-show": true,

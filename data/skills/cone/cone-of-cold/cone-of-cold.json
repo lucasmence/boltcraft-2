@@ -4,7 +4,7 @@
     "caption": "CONE-OF-COLD-CAPTION",
     "description": "CONE-OF-COLD-DESCRIPTION",
     "icon": "icon/skill/cone-of-cold",
-    "energy-cost": 15,
+    "energy-cost": 25,
     "missiles": 12,
     "angle": 5,
     "depth": 600,
