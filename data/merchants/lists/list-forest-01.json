@@ -35,11 +35,11 @@
                 {"value": "weapons/wand", "minimum": 1, "maximum": 1},
                 {"value": "weapons/staff-of-the-dead", "minimum": 1, "maximum": 1},   
                 {"value": "weapons/sparkling-gloves", "minimum": 1, "maximum": 1},
-                {"value": "foods/ale", "minimum": 1, "maximum": 3},
-                {"value": "foods/apple", "minimum": 1, "maximum": 3},
-                {"value": "foods/bread", "minimum": 3, "maximum": 8},
-                {"value": "foods/carrot", "minimum": 1, "maximum": 3},
-                {"value": "foods/cheese", "minimum": 1, "maximum": 3}
+                {"value": "foods/ale", "minimum": 1, "maximum": 2},
+                {"value": "foods/apple", "minimum": 1, "maximum": 2},
+                {"value": "foods/bread", "minimum": 2, "maximum": 4},
+                {"value": "foods/carrot", "minimum": 1, "maximum": 2},
+                {"value": "foods/cheese", "minimum": 1, "maximum": 2}
             ]
         }
     ]
