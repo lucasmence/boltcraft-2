@@ -48,6 +48,8 @@
     "control-weapon-swap-joystick":"Y",
     "control-weapon-special":"T",
     "control-weapon-special-joystick":"T",
+    "control-skill-choose":"P",
+    "control-skill-choose-joystick":"P",
     "misc-language":"English",
     "misc-print-console":false,
     "misc-save-to-file":false,

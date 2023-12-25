@@ -48,6 +48,8 @@
     "control-weapon-primary-joystick":"Mouse-Left",
     "control-weapon-secondary":"A",
     "control-weapon-secondary-joystick":"SPACE",
+    "control-skill-choose":"P",
+    "control-skill-choose-joystick":"P",
     "debug-mode":false,
     "misc-language":"English",
     "misc-language-changed":true,

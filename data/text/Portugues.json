@@ -188,7 +188,8 @@
     "SPECIAL-ABILITY-READY": "Habilidade especial pronta!",
     "QUEST-ENEMIES-DEFEAT": "Derrote #/& inimigo(s).",
     "QUEST-ACCOMPLISHED": "Missão concluída!",
-    "QUEST-REQUIRED": "Conclua a missão!"
+    "QUEST-REQUIRED": "Conclua a missão!",
+    "SKILL-TREE-UNCHOOSE": "Pressione P para escolher uma habilidade/talento!"
   },
   "HELP":
   {

@@ -190,7 +190,8 @@
     "SPECIAL-ABILITY-READY": "Special ability ready!",
     "QUEST-ENEMIES-DEFEAT": "Defeat #/& enemies.",
     "QUEST-ACCOMPLISHED": "Quest completed!",
-    "QUEST-REQUIRED": "Complete the quest!"
+    "QUEST-REQUIRED": "Complete the quest!",
+    "SKILL-TREE-UNCHOOSE": "Press P to choose a skill/trait!"
   },
   "HELP":
   {
