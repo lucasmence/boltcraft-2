@@ -1,7 +1,7 @@
 {
-    "min-range": 400,
+    "min-range": 300,
     "max-range": 0,
-    "default-range": 400,
+    "default-range": 300,
     "follower-range": 250,
     "chase-time": 16.00,
     "reset-time": 0.00,
@@ -11,7 +11,7 @@
     "kite-cooldown-max": 0.05,
     "skill-range": 
     [
-        {"value": 600},
+        {"value": 400},
         {"value": 800}
     ]
 }

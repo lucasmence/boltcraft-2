@@ -1,5 +1,5 @@
 {
-    "min-range": 400,
+    "min-range": 300,
     "max-range": 0,
     "default-range": 400,
     "follower-range": 250,
@@ -11,7 +11,7 @@
     "kite-cooldown-max": 0.05,
     "skill-range": 
     [
-        {"value": 600},
+        {"value": 500},
         {"value": 800},
         {"value": 1000, "health-lesser-than": 60}
     ]

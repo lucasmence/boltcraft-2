@@ -9,7 +9,7 @@
     "energy-regeneration": 2.00,
     "armor-physical": 0,
     "armor-magical": 5,
-    "movement-speed": 280,
+    "movement-speed": 240,
     "wanderer": "wanderer-free",
     "texture": "unit/necromancer",
     "abilities":
