@@ -28,8 +28,9 @@
         "critical-chance": 1,
         "range": 600,
         "speed": 1000,
+        "range-pos-hit": 50,
         "single-target": true,
-        "wave": false,
+        "wave": true,
         "center": true,
         "texture": "missile/arrow",
         "attributes":
