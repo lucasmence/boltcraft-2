@@ -389,7 +389,7 @@
     "ARROW-TURRET-DESCRIPTION": "{info}Unit:@ [unit-name] \n{info}Duration:@ [duration] second(s)",
     "DUMMY-DESCRIPTION": "{info}Unit:@ [unit-name] \n{info}Duration:@ [duration] second(s)",
 
-    "ADRENALINE-POTION-DESCRIPTION": "\n{info}Adrenaline per second:@ [adrenaline-restore] \n{info}Duration:@ [duration] second(s)",
+    "ADRENALINE-POTION-DESCRIPTION": "\n{info}Makes the use of the weapon's special ability available (do not use while the special ability is on cooldown).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Burning - damage:@ [<burning>damage] \n{info}Burning - damage type:@ [<burning>damage-type] \n{info}Burning - duration:@ [<burning>duration] second(s) ",
     "FOOD-DESCRIPTION": "\n{info}Food per second:@ [food] \n{info}Duration:@ [duration] second(s)",
     "ALE-DESCRIPTION": "\n{info}Food per second:@ [<food-ale>food] \n{info}Duration:@ [<food-ale>duration] second(s) \n{info}Heal:@ [<heal-ale>damage-instant]% \n{info}Haste:@ [<slow-ale>movement-speed]% \n{info}Haste - duration:@ [<slow-ale>duration] second(s)",
