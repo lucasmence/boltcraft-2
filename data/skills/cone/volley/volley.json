@@ -4,7 +4,7 @@
     "caption": "VOLLEY-CAPTION",
     "description": "VOLLEY-DESCRIPTION",
     "icon": "icon/skill/volley",
-    "energy-cost": 25,
+    "energy-cost": 30,
     "missiles": 5,
     "angle": 8.0,
     "depth": 600,
@@ -43,7 +43,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 1.00,
+                "damage": 0.80,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
