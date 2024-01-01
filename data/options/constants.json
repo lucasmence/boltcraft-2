@@ -74,7 +74,8 @@
         "items-gravity": true,
         "items-bounce": true,
         "level-cap": 10,
-        "save-stages": false
+        "save-stages": false,
+        "minimap-check-interval": 0.15
     },
     "GAME-MODE":
     [
