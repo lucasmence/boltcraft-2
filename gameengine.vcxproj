@@ -163,6 +163,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="source\game-core-system\hud\minimap.cpp" />
     <ClCompile Include="source\game-core-system\passive\subclass\passiveAttributeBoost.cpp" />
     <ClCompile Include="source\game-core-system\passive\subclass\passiveChestAlarm.cpp" />
     <ClCompile Include="source\game-core-system\passive\subclass\passiveChestKey.cpp" />
@@ -342,6 +343,7 @@
     <ClInclude Include="source\game-core-system\external\steam\steam_api_internal.h" />
     <ClInclude Include="source\game-core-system\external\steam\steam_gameserver.h" />
     <ClInclude Include="source\game-core-system\hud\hud.hpp" />
+    <ClInclude Include="source\game-core-system\hud\minimap.hpp" />
     <ClInclude Include="source\game-core-system\hud\sourceBar.hpp" />
     <ClInclude Include="source\game-core-system\item\inventory.hpp" />
     <ClInclude Include="source\game-core-system\item\item.hpp" />

@@ -471,6 +471,9 @@
     <ClCompile Include="source\game-core-system\skill\subclass\skillAnimateDead.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
+    <ClCompile Include="source\game-core-system\hud\minimap.cpp">
+      <Filter>hud</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="source\game-core-system\manager.hpp">
@@ -949,6 +952,9 @@
     </ClInclude>
     <ClInclude Include="source\game-core-system\skill\subclass\skillAnimateDead.hpp">
       <Filter>skill\subclass</Filter>
+    </ClInclude>
+    <ClInclude Include="source\game-core-system\hud\minimap.hpp">
+      <Filter>hud</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
