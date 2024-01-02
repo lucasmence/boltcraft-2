@@ -33,10 +33,10 @@
             "frequency": 0.10
         },
         "particles": true,
-        "particles-rgba": [{"red": 255}, {"green": 0}, {"blue": 180}, {"alpha": 125}],
-        "particles-count": 6,
+        "particles-rgba": [{"red": 255}, {"green": 0}, {"blue": 180}, {"alpha": 100}],
+        "particles-count": 12,
         "particles-duration": 2.0,
-        "particles-size": 25.0,
+        "particles-size": 40.0,
         "damage": 1,
         "damage-type": 1,
         "lifesteal": 0,

@@ -26,7 +26,7 @@
         {"value": "weapons/torch/charge"},
         {"value": "weapons/torch/attack-smoke"}
     ],
-    "particles": {"red": 255, "green": 150, "blue": 0, "alpha": 150},
+    "particles": {"red": 255, "green": 150, "blue": 0, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
     "damage": 1,
     "damage-type": 1,
     "lifesteal": 0,

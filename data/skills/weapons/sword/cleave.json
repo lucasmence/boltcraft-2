@@ -17,7 +17,7 @@
     "cooldown": 60.00,
     "cast-time": 0.00,
     "stop-movement": false,
-    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 200},
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150, "count": 14, "duration": 0.8, "size": 40.0, "speed": 8.0},
     "sound-name": "special-effects/cleave",
     "animation": "attack",
     "animation-weapon": "attack",
