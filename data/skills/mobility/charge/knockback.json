@@ -27,6 +27,6 @@
     "target-enemy": true,
     "target-self": false,
     "special-effect-texture": "",
-    "sound-name": "special-effects/arrow-impact",
+    "sound-name": "special-effects/impact-2",
     "animation": ""  
 }
