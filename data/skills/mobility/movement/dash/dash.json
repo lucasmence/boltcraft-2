@@ -1,0 +1,16 @@
+{
+    "type": "charged",
+    "name": "dash",
+    "caption": "DASH-CAPTION",
+    "description": "DASH-DESCRIPTION",
+    "icon": "icon/skill/movement-dash",
+    "energy-cost": 0,
+    "expiration": 0.00,
+    "cooldown": 0.00,
+    "cooldown-per-charge": 5.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 2,
+    "ability": "mobility/movement/dash/dash-active",
+    "animation": "dash"
+}
