@@ -10,6 +10,7 @@
     "cast-time": 0.00,
     "stop-movement": false,
     "motion-trail": true,
+    "force-cast": true,
     "special-effect-texture": "",
     "sound-name": "special-effects/teleport",
     "animation": ""
