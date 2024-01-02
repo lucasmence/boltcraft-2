@@ -22,6 +22,7 @@
     "passive-tree": "warrior",
     "texture": "unit/warrior",  
     "weapon": "mobility/punch/punch",
+    "movement-ability": "mobility/movement/dash/dash",
     "level": 1,
     "attributes":
     [

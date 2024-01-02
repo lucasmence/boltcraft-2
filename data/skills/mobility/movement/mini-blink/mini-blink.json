@@ -1,0 +1,16 @@
+{
+    "type": "charged",
+    "name": "mini-blink",
+    "caption": "MINI-BLINK-CAPTION",
+    "description": "MINI-BLINK-DESCRIPTION",
+    "icon": "icon/skill/movement-blink",
+    "energy-cost": 0,
+    "expiration": 0.00,
+    "cooldown": 0.00,
+    "cooldown-per-charge": 6.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 1,
+    "ability": "mobility/movement/mini-blink/mini-blink-active",
+    "animation": ""
+}

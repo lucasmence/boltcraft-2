@@ -22,6 +22,7 @@
     "skill-tree": "mage",
     "passive-tree": "mage",
     "weapon": "mobility/punch/punch",
+    "movement-ability": "mobility/movement/mini-blink/mini-blink",
     "attributes":
     [
         {

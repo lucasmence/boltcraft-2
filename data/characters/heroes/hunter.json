@@ -21,6 +21,7 @@
     "passive-tree": "hunter",
     "texture": "unit/hunter", 
     "weapon": "mobility/punch/punch",
+    "movement-ability": "mobility/movement/rollout/rollout",
     "attributes":
     [
         {

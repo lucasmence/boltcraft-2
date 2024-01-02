@@ -1,0 +1,16 @@
+{
+    "type": "charged",
+    "name": "rollout",
+    "caption": "ROLLOUT-CAPTION",
+    "description": "ROLLOUT-DESCRIPTION",
+    "icon": "icon/skill/movement-rollout",
+    "energy-cost": 0,
+    "expiration": 0.00,
+    "cooldown": 0.00,
+    "cooldown-per-charge": 5.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 3,
+    "ability": "mobility/movement/rollout/rollout-active",
+    "animation": ""
+}
