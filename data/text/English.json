@@ -379,7 +379,7 @@
     "POWER-SHOT-DESCRIPTION": "{info}Damage - Min.:@ [<power-shot>damage,empty] \n{info}Damage - Max.:@ [<power-shot>damage,full] \n{info}Damage type:@ [<power-shot>damage-type] \n{info}Charging time:@ [load-time] second(s) \n{info}Stun - max. duration:@ [<power-shot><stun>stun,full] second(s)",
     "POWER-SHOT-ACTIVE-DESCRIPTION": "{info}Damage:@ [<power-shot>damage] \n{info}Damage type:@ [<power-shot>damage-type] \n{info}Stun - duration:@ [<power-shot><stun>stun] second(s)",
 
-    "BLINK-DESCRIPTION": "{info}Distance:@ [distance]",
+    "BLINK-DESCRIPTION": "{info}Distance:@ [distance] \n{info}Decoy - duration:@ [<decoy>duration] second(s)",
     "CHARGE-DESCRIPTION": "{info}Charging time:@ [load-time] second(s) \n{info}Range - Min.:@ [<charge>distance,empty] \n{info}Range - Max.:@ [<charge>distance,full] \n{info}Damage:@ [<charge>damage] \n{info}Damage type:@ [<charge>damage-type]",
     "CHARGE-ACTIVE-DESCRIPTION": "{info}Range:@ [<charge>distance] \n{info}Damage:@ [<charge>damage] \n{info}Damage type:@ [<charge>damage-type]",
     "LEAP-DESCRIPTION": "{info}Distance:@ [distance]",

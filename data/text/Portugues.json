@@ -377,7 +377,7 @@
     "POWER-SHOT-DESCRIPTION": "{info}Dano - Min.:@ [<power-shot>damage,empty] \n{info}Dano - Max.:@ [<power-shot>damage,full] \n{info}Tipo de dano:@ [<power-shot>damage-type] \n{info}Tipo de carregamento:@ [load-time] segundo(s) \n{info}Atordoamento - duração máx.:@ [<power-shot><stun>stun,full] segundo(s)",
     "POWER-SHOT-ACTIVE-DESCRIPTION": "{info}Dano:@ [<power-shot>damage] \n{info}Tipo de dano:@ [<power-shot>damage-type] \n{info}Atordoamento - duração:@ [<power-shot><stun>stun] segundo(s)",
 
-    "BLINK-DESCRIPTION": "{info}Distância:@ [distance]",
+    "BLINK-DESCRIPTION": "{info}Distância:@ [distance] \n{info}Ilusão - duração:@ [<decoy>duration] segundo(s)",
     "CHARGE-DESCRIPTION": "{info}Tipo de carregamento:@ [load-time] segundo(s) \n{info}Alcançe - Min.:@ [<charge>distance,empty] \n{info}Alcançe - Max.:@ [<charge>distance,full] \n{info}Dano:@ [<charge>damage] \n{info}Tipo de dano:@ [<charge>damage-type]",
     "CHARGE-ACTIVE-DESCRIPTION": "{info}Alcançe:@ [<charge>distance] \n{info}Dano:@ [<charge>damage] \n{info}Tipo de dano:@ [<charge>damage-type]",
     "LEAP-DESCRIPTION": "{info}Distância:@ [distance]",

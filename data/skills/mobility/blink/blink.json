@@ -12,10 +12,15 @@
     "special-effect-texture": "",
     "sound-name": "special-effects/teleport",
     "animation": "",
+    "use-ability-on-cast": true,
+    "abilities": 
+    [
+        {"value": "mobility/blink/decoy"}
+    ],
     "attributes":
     [
         {
-            "name": "ABILITY-POWER",
+            "name": "MAGICAL-POWER",
             "fields":
             [
                 {"key": "distance", "coefficient": 0.50}
