@@ -12,5 +12,5 @@
     "stop-movement": false,
     "charges": 2,
     "ability": "mobility/movement/dash/dash-active",
-    "animation": "dash"
+    "animation": ""
 }

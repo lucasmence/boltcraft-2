@@ -10,7 +10,8 @@
     "cast-time-show": false,
     "stop-movement": false,
     "sfx-casting" : "",
-    "sound-name": "special-effects/impulse",
+    "sound-name": "special-effects/impulse",  
+    "animation": "attack",
     "abilities": 
     [
         {"value": "weapons/slingshot/mangonel-area"}
