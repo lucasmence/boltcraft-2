@@ -5,7 +5,7 @@
     "description": "DECOY-DESCRIPTION",
     "icon": "icon/skill/blink",
     "unit": "",
-    "duration": 3.00,
+    "duration": 1.50,
     "range": 0,
     "energy-cost": 0,
     "cooldown": 0.00,
