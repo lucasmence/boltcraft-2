@@ -67,6 +67,16 @@
         {"value": "spellbooks/scroll-of-flame-ray"},
         {"value": "spellbooks/scroll-of-frost-ray"}
     ],
+    "min-food-spawn": 1,
+    "max-food-spawn": 1,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"}
+    ],
     "quest-defeat-enemies": 3,
     "procedural": true,
     "procedural-list": "campaign/forest",

@@ -48,7 +48,6 @@
                 {"value": "foods/ale"},
                 {"value": "foods/bread"},
                 {"value": "foods/carrot"},
-                {"value": "foods/cheese"},
                 {"value": "permanents/leather-helmet"},
                 {"value": "permanents/leather-boots"},
                 {"value": "permanents/leather-bracelet"},
@@ -69,7 +68,6 @@
         {"value": "foods/ale"},
         {"value": "foods/bread"},
         {"value": "foods/carrot"},
-        {"value": "foods/cheese"},
         {"value": "consumibles/healing-potion"},
         {"value": "consumibles/mana-potion"},
         {"value": "power-ups/gold-coin-level-1"},
@@ -77,6 +75,16 @@
         {"value": "spellbooks/scroll-of-barricade"},
         {"value": "spellbooks/scroll-of-flame-ray"},
         {"value": "spellbooks/scroll-of-frost-ray"}
+    ],
+    "min-food-spawn": 1,
+    "max-food-spawn": 1,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"}
     ],
     "min-chests-spawn": 0,
     "max-chests-spawn": 1,
