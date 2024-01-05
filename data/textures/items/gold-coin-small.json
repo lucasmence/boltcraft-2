@@ -1,0 +1,28 @@
+{
+    "texturename" : "items/gold-coin-small",
+    "light-color": {"red": 200, "green": 200, "blue": 255, "alpha": 128},
+    "light-range": 48,
+    "light-intensity": 0.2,
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 16,
+            "sprite-direction-height" : 16, 
+            "sprite-limit" : 80,
+            "sprite-range" : 16,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.10,
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}
