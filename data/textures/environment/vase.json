@@ -1,6 +1,7 @@
 {
     "texturename" : "environments/vase",
     "texture-original-chance": 10,
+    "item-drop": true,
     "animation" :
     [
         {
