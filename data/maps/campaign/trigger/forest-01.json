@@ -46,12 +46,31 @@
                 {"value": "keys/silver-key"}
             ]
         }    
-    ],
-    "min-chests-spawn": 0,
-    "max-chests-spawn": 1,
-    "list-chests-spawn":
+    ],    
+    "environments-drop": 
     [
-        {"value": "special/silver-chest"}
+        {
+            "chance": 50, 
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-enviroment"}
+            ] 
+        },
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"},
+                {"value": "spellbooks/scroll-of-water-gun"},
+                {"value": "spellbooks/scroll-of-flame-ray"},
+                {"value": "spellbooks/scroll-of-frost-ray"}
+            ] 
+        }
+           
     ],
     "min-items-spawn": 2,
     "max-items-spawn": 4,
@@ -76,6 +95,12 @@
         {"value": "foods/ale"},
         {"value": "foods/bread"},
         {"value": "foods/carrot"}
+    ],
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 1,
+    "list-chests-spawn":
+    [
+        {"value": "special/silver-chest"}
     ],
     "quest-defeat-enemies": 3,
     "procedural": true,

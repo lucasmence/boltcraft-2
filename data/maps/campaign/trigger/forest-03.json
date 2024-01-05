@@ -77,6 +77,31 @@
         {"value": "spellbooks/scroll-of-barricade"},
         {"value": "spellbooks/scroll-of-flame-ray"},
         {"value": "spellbooks/scroll-of-frost-ray"}
+    ],    
+    "environments-drop": 
+    [
+        {
+            "chance": 50, 
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-enviroment"}
+            ] 
+        },
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"},
+                {"value": "spellbooks/scroll-of-water-gun"},
+                {"value": "spellbooks/scroll-of-flame-ray"},
+                {"value": "spellbooks/scroll-of-frost-ray"}
+            ] 
+        }
+           
     ],
     "min-food-spawn": 1,
     "max-food-spawn": 1,
