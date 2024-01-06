@@ -14,6 +14,7 @@
     "hit-vibration-movement-speed": 64.00,
     "hit-vibration-distance": 128.00,
     "hit-cooldown": 1.50,
+    "hit-drop": true,
     "hit-variants-exception": 
     [
         {"value": 5},
