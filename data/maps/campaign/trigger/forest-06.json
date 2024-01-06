@@ -83,8 +83,18 @@
                 {"value": "spellbooks/scroll-of-flame-ray"},
                 {"value": "spellbooks/scroll-of-frost-ray"}
             ] 
-        }
-           
+        }  
+    ],
+    "environments-drop-hit": 
+    [
+        {
+            "chance": 1, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "keys/silver-key"}
+            ] 
+        }       
     ],
     "min-items-spawn": 2,
     "max-items-spawn": 5,

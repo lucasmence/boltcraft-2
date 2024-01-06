@@ -124,6 +124,17 @@
         }
            
     ],
+    "environments-drop-hit": 
+    [
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "keys/silver-key"}
+            ] 
+        }       
+    ],
     "min-chests-spawn": 1,
     "max-chests-spawn": 3,
     "list-chests-spawn":
