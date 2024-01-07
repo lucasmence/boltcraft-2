@@ -21,6 +21,7 @@
     "continuous": true,
     "duration": 0.10,
     "interval-damage": 0.10,
+    "camera-shake-damage": 0.20,
     "circle-model-size": [{"x": 0.0}, {"y": 0.0}],
     "rgba-circle-model": [{"red": 100}, {"green": 255}, {"blue": 100}, {"alpha": 0}],
     "use-collide-model": false,

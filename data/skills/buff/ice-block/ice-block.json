@@ -23,6 +23,7 @@
     "armor-magical": 0,
     "tenacity": 100,
     "distance": 99999,
+    "camera-shake": 2.25,
     "stop-movement": false,
     "target-ally": false,
     "target-enemy": false,

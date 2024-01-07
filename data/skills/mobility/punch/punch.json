@@ -14,6 +14,7 @@
     "cooldown": 1.00,
     "cast-time": 0.10,
     "cast-time-show": true,
+    "camera-shake": 0.10,
     "allow-collide": false,
     "auto-return": true,
     "motion-trail": false,

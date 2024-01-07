@@ -7,6 +7,7 @@
     "energy-cost": 0,
     "cooldown": 0.00,
     "cast-time": 0.00,
+    "camera-shake": 0.50,
     "stop-movement": true,
     "sound-name": "special-effects/arrow-cast",
     "animation": "attack",

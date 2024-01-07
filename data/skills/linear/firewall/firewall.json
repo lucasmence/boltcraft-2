@@ -6,6 +6,7 @@
     "icon": "icon/skill/firewall",
     "energy-cost": 30,
     "cooldown": 12.00,
+    "camera-shake": 0.50,
     "cast-time": 0.10,
     "cast-time-show": true,
     "stop-movement": false,

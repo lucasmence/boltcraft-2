@@ -11,6 +11,7 @@
     "range": 99999,
     "cooldown": 0.00,
     "cast-time": 0.00,
+    "camera-shake": 0.20,
     "stop-movement": false,
     "damage-once": true,
     "sound-name": "special-effects/zap-3",

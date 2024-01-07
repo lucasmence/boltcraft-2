@@ -47,6 +47,7 @@
         "speed": 1200,
         "scale": 1,
         "damage-reduction": 0.00,
+        "camera-shake-damage": 0.30,
         "auto-rotate": true,
         "single-target": false,
         "wave": true,

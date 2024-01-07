@@ -42,6 +42,7 @@
         "range": 500,
         "speed": 1000,
 		"scale": 1,
+        "camera-shake-damage": 0.10,
         "single-target": false,
         "wave": true,
         "center": true,

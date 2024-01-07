@@ -10,6 +10,7 @@
     "depth": 600,
     "cooldown": 8.00,
     "cast-time": 0.05,
+    "camera-shake": 0.10,
     "stop-movement": true,
     "damage-once": true,
     "sound-name": "special-effects/arrow-cast",

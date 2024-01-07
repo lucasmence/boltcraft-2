@@ -48,6 +48,7 @@
         "critical-chance": 1,
         "range": 450,
         "speed": 2000,
+        "camera-shake-damage": 0.10,
         "single-target": false,
         "wave": false,
         "center": true,

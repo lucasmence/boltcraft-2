@@ -22,6 +22,7 @@
     "sound-name-delay": "",
     "animation": "",
     "use-collide-model": false,
+    "camera-shake-damage": 0.10,
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 200},
     "buff": 
     [

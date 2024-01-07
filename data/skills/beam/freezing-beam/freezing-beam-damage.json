@@ -28,6 +28,7 @@
     "sfx-cast-bound" : false,
     "sfx-damage" : "",
     "sfx-damage-scale": 1.00,
+    "camera-shake-beam": 0.20,
     "buff": 
     [
         {"value": "beam/freezing-beam/frostbite"},
