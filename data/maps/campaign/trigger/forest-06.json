@@ -162,6 +162,12 @@
         {"value": "campaign/extras/forest-shrine"},
         {"value": "campaign/extras/forest-oasis"},
         {"value": "campaign/extras/forest-cursed-woods"}     
+    ],
+    "musics": 
+    [
+        {"value": "woods"},
+        {"value": "woods-2"},
+        {"value": "woods-3"}
     ]
 
 }

@@ -157,6 +157,12 @@
     "special-exits":
     [
         {"value": "campaign/extras/forest-merchant"}  
+    ],
+    "musics": 
+    [
+        {"value": "woods"},
+        {"value": "woods-2"},
+        {"value": "woods-3"}
     ]
 
 }
