@@ -37,6 +37,7 @@
         "range-pos-hit": 50,
         "speed": 1000,
         "scale": 1,
+        "camera-shake-damage": 0.10,
         "single-target": false,
         "wave": false,
         "center": true,

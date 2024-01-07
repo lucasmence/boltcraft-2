@@ -14,6 +14,7 @@
     "animation": "attack",
     "animation-weapon": "attack",
     "duration": 0.20,
+    "camera-shake-damage": 0.10,
     "buff": 
     [
         {"value": "weapons/torch/combo"},

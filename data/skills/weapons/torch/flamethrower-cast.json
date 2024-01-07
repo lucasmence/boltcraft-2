@@ -37,6 +37,7 @@
         "center": true,
         "motion-trail": true,
         "cast-ability-end": true,
+        "camera-shake-damage": 0.10,
         "texture": "missile/fireball",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
         "attributes":
