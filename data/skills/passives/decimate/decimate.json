@@ -7,7 +7,7 @@
     "icon": "icon/passive/decimate",
     "caption-status": "DAMAGE-CAPTION",
     "description-status": "DAMAGE-DESCRIPTION",
-    "duration": 6.00,
+    "duration": 4.00,
     "damage": 1.0,
     "damage-instant": 0,
     "damage-instant-percentage": false,
