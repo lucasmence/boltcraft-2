@@ -260,6 +260,7 @@
     "SCROLL-OF-FROST-RAY-CAPTION": "Pergaminho do Sopro de Fogo",
     "SCROLL-OF-FLAME-RAY-CAPTION": "Pergaminho de Sopro de Gelo",
     "SPELLBOOK-OF-SLEEP-CAPTION": "Livro de Feitiço de Sono",
+    "SPELLBOOK-OF-POLYMORPH-CAPTION": "Livro de Feitiço de Polimorfia",
 
     "BOW-CAPTION": "Arco",
     "DAGGER-CAPTION": "Adaga",
@@ -403,7 +404,8 @@
     "SCROLL-OF-WATER-GUN-DESCRIPTION": "\n{info}Dano:@ [<water-gun>damage] \n{info}Dano - respingo:@ [<water-gun><water-gun-blast>damage] \n{info}Tipo de dano:@ [<water-gun>damage-type] \n{info}Frequência:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s)",
     "SCROLL-OF-FROST-RAY-DESCRIPTION": "\n{info}Dano:@ [<frost-ray>damage] \n{info}Tipo de dano:@ [<frost-ray>damage-type] \n{info}Frequência:@ [ability-cast-loop] second(s) \n{info}Duração:@ [duration] second(s) \n{info}Frio - lentidão:@ [<frost-ray><frostbite>movement-speed]% \n{info}Frio - duração:@ [<frost-ray><frostbite>duration] segundo(s)",
     "SCROLL-OF-FLAME-RAY-DESCRIPTION": "\n{info}Dano:@ [<flame-ray>damage] \n{info}Tipo de dano:@ [<flame-ray>damage-type] \n{info}Frequência:@ [ability-cast-loop] second(s) \n{info}Duração:@ [duration] second(s) \n{info}Queimadura - dano:@ [<flame-ray><burning>damage] \n{info}Queimadura - duração:@ [<flame-ray><burning>duration] segundo(s) ",
-    "SPELLBOOK-OF-SLEEP-DESCRIPTION": "\n{info}Adormecimento - duração:@ [<sleep>duration] segundo(s)"  
+    "SPELLBOOK-OF-SLEEP-DESCRIPTION": "\n{info}Adormecimento - duração:@ [<sleep>duration] segundo(s)",
+    "SPELLBOOK-OF-POLYMORPH-DESCRIPTION": "\n{info}Polimorfia - duração:@ [<polimorph>duration] segundo(s)"    
   },
   "PASSIVES":
   {

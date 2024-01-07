@@ -1,0 +1,11 @@
+{
+    "caption": "SPELLBOOK-OF-POLYMORPH-CAPTION",
+    "description": "SPELLBOOK-OF-POLYMORPH-DESCRIPTION",
+    "name": "spellbook-of-polymorph",
+    "icon": "icon/item/spellbook",
+    "texture": "items/spellbook",
+    "level": 3,
+    "buy-value": 1600,
+    "sell-value": 800,
+    "ability": "items/spellbooks/spellbook-of-polymorph/polymorph-cast"
+}

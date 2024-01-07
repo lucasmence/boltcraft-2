@@ -16,6 +16,7 @@
                 {"value": "spellbooks/scroll-of-raise-dead", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-water-gun", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/spellbook-of-sleep", "minimum": 10, "maximum": 10},
+                {"value": "spellbooks/spellbook-of-polymorph", "minimum": 10, "maximum": 10},
                 {"value": "keys/silver-key", "minimum": 10, "maximum": 10},
                 {"value": "keys/golden-key", "minimum": 10, "maximum": 10},
                 {"value": "permanents/bone-helmet", "minimum": 10, "maximum": 10},

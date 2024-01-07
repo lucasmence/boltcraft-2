@@ -262,6 +262,7 @@
     "SCROLL-OF-FROST-RAY-CAPTION": "Scroll of Frost Ray",
     "SCROLL-OF-FLAME-RAY-CAPTION": "Scroll of Flame Ray",
     "SPELLBOOK-OF-SLEEP-CAPTION": "Spellbook of Sleep",
+    "SPELLBOOK-OF-POLYMORPH-CAPTION": "Spellbook of Polymorph",
 
     "BOW-CAPTION": "Bow",
     "DAGGER-CAPTION": "Dagger",
@@ -405,7 +406,8 @@
     "SCROLL-OF-WATER-GUN-DESCRIPTION": "\n{info}Damage:@ [<water-gun>damage] \n{info}Damage - splash:@ [<water-gun><water-gun-blast>damage] \n{info}Damage type:@ [<water-gun>damage-type] \n{info}Frequency:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s)",
     "SCROLL-OF-FROST-RAY-DESCRIPTION": "\n{info}Damage:@ [<frost-ray>damage] \n{info}Damage type:@ [<frost-ray>damage-type] \n{info}Frequency:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s) \n{info}Frostbite - slowness:@ [<frost-ray><frostbite>movement-speed]% \n{info}Frostbite - duration:@ [<frost-ray><frostbite>duration] second(s)",
     "SCROLL-OF-FLAME-RAY-DESCRIPTION": "\n{info}Damage:@ [<flame-ray>damage] \n{info}Damage type:@ [<flame-ray>damage-type] \n{info}Frequency:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s) \n{info}Burning - damage:@ [<flame-ray><burning>damage] \n{info}Burning - duration:@ [<flame-ray><burning>duration] second(s) ",
-    "SPELLBOOK-OF-SLEEP-DESCRIPTION": "\n{info}Sleep - duration:@ [<sleep>duration] second(s)"  
+    "SPELLBOOK-OF-SLEEP-DESCRIPTION": "\n{info}Sleep - duration:@ [<sleep>duration] second(s)",
+    "SPELLBOOK-OF-POLYMORPH-DESCRIPTION": "\n{info}Polymorph - duration:@ [<polymorph>duration] second(s)"    
   },
   "PASSIVES":
   {  
