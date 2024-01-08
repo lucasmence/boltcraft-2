@@ -167,6 +167,7 @@
     <ClCompile Include="source\game-core-system\passive\subclass\passiveAttributeBoost.cpp" />
     <ClCompile Include="source\game-core-system\passive\subclass\passiveChestAlarm.cpp" />
     <ClCompile Include="source\game-core-system\passive\subclass\passiveChestKey.cpp" />
+    <ClCompile Include="source\game-core-system\passive\subclass\passiveShrine.cpp" />
     <ClCompile Include="source\game-core-system\sfx\sight.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillAdaptiveCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillAnimateDead.cpp" />
@@ -382,6 +383,7 @@
     <ClInclude Include="source\game-core-system\passive\subclass\passiveChestKey.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveCooldownReduction.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveRecover.hpp" />
+    <ClInclude Include="source\game-core-system\passive\subclass\passiveShrine.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveSmartBag.hpp" />
     <ClInclude Include="source\game-core-system\player\message.hpp" />
     <ClInclude Include="source\game-core-system\player\player.hpp" />
