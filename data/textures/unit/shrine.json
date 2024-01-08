@@ -1,5 +1,9 @@
 {
     "texturename" : "units/shrine",
+    "light-color": {"red": 255, "green": 150, "blue": 150, "alpha": 100},
+    "light-range": 150,
+    "light-intensity": 0.4,
+    "shadow-scale": 1.00,
     "motion-trail-frequency": 0.02,
     "animation" :
     [
