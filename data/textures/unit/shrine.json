@@ -34,7 +34,7 @@
             "sprite-range" : 64,
             "animated" : true,
             "reverse-mode" : false,
-            "loop" : false,
+            "loop" : true,
             "side-flip" : false,
             "speed" : 0.30,
             "name" : "stand-activated"
