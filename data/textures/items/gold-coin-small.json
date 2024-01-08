@@ -1,8 +1,8 @@
 {
     "texturename" : "items/gold-coin-small",
-    "light-color": {"red": 200, "green": 200, "blue": 255, "alpha": 128},
+    "light-color": {"red": 200, "green": 200, "blue": 255, "alpha": 50},
     "light-range": 48,
-    "light-intensity": 0.2,
+    "light-intensity": 0.10,
     "motion-trail-frequency": 0.02,
     "animation" :
     [
