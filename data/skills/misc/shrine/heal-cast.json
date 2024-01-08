@@ -1,8 +1,8 @@
 {
     "type": "aoe-damage",
     "name": "group-heal",
-    "caption": "GROUP-HEAL-CAPTION",
-    "description": "GROUP-HEAL-DESCRIPTION",
+    "caption": "GROUP-CAST-CAPTION",
+    "description": "GROUP-CAST-DESCRIPTION",
     "icon": "icon/skill/attack",
     "scale": 1.00,
     "area": 256,
@@ -18,5 +18,5 @@
     "special-effect-texture": "",
     "sound-name": "special-effects/energy-restore",
     "animation": "",
-    "buff": [{"value" : "misc/shrine/heal-buff"}]
+    "buff": [{"value" : "misc/shrine/heal"}]
 }

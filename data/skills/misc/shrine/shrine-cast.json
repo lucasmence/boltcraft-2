@@ -14,6 +14,11 @@
     "camera-shake": 0.50,
     "abilities":
     [
-        {"value": "misc/shrine/heal-cast"}
+        {"value": "misc/shrine/heal-cast"},
+        {"value": "misc/shrine/mana-cast"},
+        {"value": "misc/shrine/haste-cast"},
+        {"value": "misc/shrine/health-regeneration-cast"},
+        {"value": "misc/shrine/invisibility-cast"},
+        {"value": "misc/shrine/shield-cast"}
     ]        
 }
