@@ -75,12 +75,18 @@
         "items-bounce": true,
         "level-cap": 10,
         "save-stages": false,
-        "minimap-check-interval": 0.15
+        "minimap-check-interval": 0.15,
+        "gold-drop": true
     },
     "GAME-MODE":
     [
         {"mode-name": "NORMAL", "keyword": ""},
         {"mode-name": "CHALLENGE", "keyword": "challenge"}
+    ],
+    "GOLD-COINS":
+    [
+        {"value": 50, "item": "power-ups/gold-coin-50"},
+        {"value": 5, "item": "power-ups/gold-coin-5"}
     ],
     "HUD":
     { 

@@ -1,0 +1,15 @@
+{
+    "caption": "GOLD-COIN-CAPTION",
+    "description": "",
+    "name": "gold-coin",
+    "icon": "icon/item/gold-coin",
+    "texture": "items/gold-coin-small",
+    "level": 1,
+    "buy-value": 0,
+    "sell-value": 0,
+    "type": "power-up",
+    "power-ups": 
+    [
+        {"type": "gold", "value": 5}
+    ]
+}
