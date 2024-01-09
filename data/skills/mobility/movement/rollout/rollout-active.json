@@ -11,6 +11,7 @@
     "energy-cost": 0,
     "cooldown": 0.35,
     "cast-time": 0.00,
+    "camera-shake": 0.15,
     "wall-collide": true,
     "motion-trail": false,
     "allow-collide": false,

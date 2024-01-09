@@ -12,6 +12,7 @@
     "damage-type": 0,
     "energy-cost": 0,
     "cooldown": 0.50,
+    "camera-shake": 0.20,
     "cast-time": 0.0,
     "allow-collide": false,
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150},

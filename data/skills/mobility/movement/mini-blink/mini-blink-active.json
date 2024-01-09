@@ -8,6 +8,7 @@
     "energy-cost": 0,
     "cooldown": 8.00,
     "cast-time": 0.00,
+    "camera-shake": 0.15,
     "stop-movement": false,
     "motion-trail": true,
     "force-cast": true,
