@@ -19,6 +19,8 @@
         {"value": "misc/shrine/haste-cast"},
         {"value": "misc/shrine/health-regeneration-cast"},
         {"value": "misc/shrine/invisibility-cast"},
-        {"value": "misc/shrine/shield-cast"}
+        {"value": "misc/shrine/shield-cast"},
+        {"value": "misc/shrine/summon-cast"},
+        {"value": "misc/shrine/boost-cast"}
     ]        
 }
