@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 400,
     "sell-value": 200,
-    "adrenaline-cost": 10,
+    "adrenaline-cost": 24,
     "ability": "weapons/bow/volley",
     "ability-weapon": "weapons/bow/bow",
     "active-tooltip": false,

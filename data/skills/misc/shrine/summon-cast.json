@@ -20,5 +20,9 @@
     "follower": false,
     "dies-with-summoner": false,
     "give-rewards": false,
-    "attribute-percent": 0.00
+    "attribute-percent": 0.00,
+    "buff":
+    [
+        {"value": "buff/mark-summon"}
+    ]
 }
