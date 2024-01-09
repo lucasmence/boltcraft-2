@@ -129,6 +129,13 @@
     [
         {"value": "special/silver-chest"}
     ],
+    "shrine-chance": 50,
+    "min-shrines-spawn": 0,
+    "max-shrines-spawn": 2,
+    "list-shrines-spawn":
+    [
+        {"value": "special/shrine"}
+    ],
     "quest-defeat-enemies": 7,
     "procedural": true,
     "procedural-list": "campaign/forest",
