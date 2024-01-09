@@ -141,6 +141,13 @@
     [
         {"value": "special/silver-chest"}
     ],
+    "shrine-chance": 50,
+    "min-shrines-spawn": 0,
+    "max-shrines-spawn": 2,
+    "list-shrines-spawn":
+    [
+        {"value": "special/shrine"}
+    ],
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
