@@ -5,7 +5,7 @@
     "description": "SPARKLING-GLOVES-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
-    "cooldown": 20.00,
+    "cooldown": 0.50,
     "cast-time": 0.15,
     "cast-time-show": true,
     "stop-movement": true,

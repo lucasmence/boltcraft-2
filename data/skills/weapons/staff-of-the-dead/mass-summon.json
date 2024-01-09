@@ -5,7 +5,7 @@
     "description": "MASS-SUMMON-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
-    "cooldown": 60.00,
+    "cooldown": 0.50,
     "cast-time": 0.00,
     "load-time": 3.00,
     "reset-attribute-time": 0.25,

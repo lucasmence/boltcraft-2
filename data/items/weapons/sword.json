@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 400,
     "sell-value": 200,
-    "adrenaline-cost": 30,
+    "adrenaline-cost": 64,
     "ability": "weapons/sword/cleave",
     "ability-weapon": "weapons/sword/sword",
     "active-tooltip": false,

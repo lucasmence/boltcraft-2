@@ -14,7 +14,7 @@
     "critical-chance": 0,
     "damage-type": 0,
     "energy-cost": 0,
-    "cooldown": 60.00,
+    "cooldown": 0.50,
     "cast-time": 0.00,
     "camera-shake-damage": 0.20,
     "stop-movement": false,
