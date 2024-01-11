@@ -117,7 +117,7 @@
         "quest": {"x": 20.0, "y": 700.0},
         "skillTreeInfo": {"x": 475.0, "y": 200.0},
         "adrenalineIcon": {"x": 630.0, "y": 700.0},
-        "adrenalineBar": {"x": 615.0, "y": 200.0},
+        "adrenalineBar": {"x": 615.0, "y": 150.0},
         "tooltip": {"visible": true, "unit": false}
     },
     "MENU-BUILD-LABELS": 
