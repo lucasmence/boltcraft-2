@@ -101,10 +101,10 @@
         "passiveTree": {"x": 1240.0, "y": 50.0, "visible": true, "scale": 1.0},
         "movement-ability": {"x": 1240.0, "y": 100.0, "visible": true, "scale": 1.0},
 
-        "healthBar": {"x": 430.0, "y": 80.0, "visible": true, "scale": 1.0},
-        "energyBar": {"x": 700.0, "y": 80.0, "visible": true, "scale": 1.0},
+        "healthBar": {"x": 440.0, "y": 80.0, "visible": true, "scale": 1.0},
+        "energyBar": {"x": 710.0, "y": 80.0, "visible": true, "scale": 1.0},
         "experienceBar": {"x": 615.0, "y": 120.0, "visible": true, "scale": 1.0},
-        "foodBar": {"x": 640.0, "y": 80.0, "visible": true, "scale": 1.0},
+        "foodBar": {"x": 650.0, "y": 80.0, "visible": true, "scale": 1.0},
         "status": {"x": 475.0, "y": 18.0, "visible": true, "scale": 0.50},
         
         "passive": {"x": 25.0, "y": 50.0, "visible": true, "scale": 1.0},
