@@ -44,6 +44,8 @@
     "control-help-joystick":"H",
     "control-weapon-primary":"Mouse-Left",
     "control-weapon-primary-joystick":"Mouse-Left",
+    "control-weapon-secondary":"Mouse-Middle",
+    "control-weapon-secondary-joystick":"Mouse-Middle",
     "control-weapon-swap":"Y",
     "control-weapon-swap-joystick":"Y",
     "control-weapon-special":"T",
