@@ -1,27 +1,42 @@
 {
-    "type": "adaptive-cast",
+    "type": "weapon",
     "name": "spear",
     "caption": "SPEAR-CAPTION",
     "description": "SPEAR-DESCRIPTION",
     "icon": "icon/skill/spear",
     "energy-cost": 0,
-    "cooldown": 5.00,
-    "cast-time": 0.00,
-    "range": 64,
-    "radius": 64,
-    "stop-movement": false,
-    "weapon-color-trigger": true,
-    "trigger-cast-event": false,
-    "sound-name": "",
+    "cooldown": 0.50,
+    "cast-time": 0.10,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
     "animation": "attack",
     "animation-weapon": "attack",
-    "abilities":
+    "duration": 0.20,
+    "camera-shake-damage": 0.10,
+    "buff": 
     [
-        {"value": "weapons/spear/spear-piercing"},
-        {"value": "weapons/spear/spear-missile"}
+        {"value": "weapons/spear/knockback"},  
+        {"value": "buff/adrenaline"}
     ],
-    "passives":
+    "abilities": 
     [
-        {"value": "abilities/spear/spear-melee-cooldown-reduction"}
-    ]            
+        {"value": "weapons/spear/charge"}
+    ],
+    "particles": {"red": 255, "green": 255, "blue": 255,  "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.25}
+            ]
+        }
+    ]
 }

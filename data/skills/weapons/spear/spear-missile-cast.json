@@ -1,0 +1,54 @@
+{
+    "type": "linear",
+    "name": "spear-missile",
+    "caption": "SPEAR-MISSILE-CAPTION",
+    "description": "SPEAR-MISSILE-DESCRIPTION",
+    "icon": "icon/skill/spear",  
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.20,
+    "cast-time-show":true,
+    "stop-movement": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff":
+    [
+        {"value": "weapons/spear/knockback-missile"}, 
+        {"value": "weapons/spear/slow-missile"}, 
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 300,
+        "range-pos-hit": 150,
+        "speed": 1200,
+        "camera-shake-damage": 0.10,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "death-effect": true,
+        "texture": "missile/spear",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.25,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00
+            }
+        ]
+    }
+}
