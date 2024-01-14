@@ -6,7 +6,9 @@
     "texture": "items/cheese",
     "ability": "items/foods/cheese/cheese",
     "level": 1,
-    "buy-value": 75,
-    "sell-value": 30,
+    "priority": 4,
+    "buy-value": 50,
+    "sell-value": 25,
+    "potion-type": "food",
     "consumible": true
 }

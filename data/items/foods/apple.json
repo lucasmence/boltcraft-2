@@ -6,7 +6,9 @@
     "texture": "items/apple",
     "ability": "items/foods/apple/apple",
     "level": 1,
-    "buy-value": 75,
-    "sell-value": 30,
+    "priority": 1,
+    "buy-value": 25,
+    "sell-value": 10,
+    "potion-type": "food",
     "consumible": true
 }

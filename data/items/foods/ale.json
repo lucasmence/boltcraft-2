@@ -6,7 +6,9 @@
     "texture": "items/ale",
     "ability": "items/foods/ale/ale",
     "level": 1,
-    "buy-value": 75,
+    "priority": 5,
+    "buy-value": 60,
     "sell-value": 30,
+    "potion-type": "food",
     "consumible": true
 }
