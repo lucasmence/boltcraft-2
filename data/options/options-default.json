@@ -36,6 +36,8 @@
     "control-rest-joystick":"Z",
     "control-storage":"G",
     "control-storage-joystick":"G",
+    "control-eat":"C",
+    "control-eat-joystick":"C",
     "control-skill-tree":"J",
     "control-passive-tree":"K",
     "control-skill-tree-joystick":"J",
