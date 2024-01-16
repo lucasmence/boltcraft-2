@@ -148,6 +148,7 @@
     [
         {"value": "special/shrine"}
     ],
+    "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255},
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",

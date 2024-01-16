@@ -22,5 +22,6 @@
                 {"value": "spellbooks/scroll-of-frost-ray"}
             ] 
         }  
-    ]
+    ],
+    "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255}
 }

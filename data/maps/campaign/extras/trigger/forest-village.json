@@ -93,6 +93,7 @@
         {"value": "foods/carrot"},
         {"value": "keys/silver-key"},
         {"value": "power-ups/gold-coin-level-1"}
-    ]
+    ],
+    "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255}
 
 }

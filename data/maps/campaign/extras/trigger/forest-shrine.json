@@ -68,6 +68,7 @@
     "list-chests-spawn":
     [
     ],
+    "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255},
     "procedural": false,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
