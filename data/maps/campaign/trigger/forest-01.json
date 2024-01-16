@@ -120,12 +120,13 @@
         {"value": "special/shrine"}
     ],
     "quest-defeat-enemies": 3,
+    "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255},
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
     "procedural-room-size": 5,
-    "prop-wall": "prop/forest-stone-wall",
-    "prop-wall-vertical": "prop/forest-stone-wall-vertical",
+    "prop-wall": "prop/shrub-wall",
+    "prop-wall-vertical": "prop/shrub-wall-vertical",
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 12,
     "unit-spawn":

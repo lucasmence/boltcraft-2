@@ -41,6 +41,7 @@
         
     ],
     "quest-defeat-enemies": 1,
+    "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255},
     "procedural": false,
     "procedural-list": "",
     "procedural-exit-door": "environment/ladder-down",

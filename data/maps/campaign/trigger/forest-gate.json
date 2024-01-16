@@ -67,6 +67,7 @@
     ],
     "min-items-spawn": 0,
     "max-items-spawn": 3,
+    "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255},
     "list-items-spawn":
     [
         {"value": "foods/apple"},
