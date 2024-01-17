@@ -17,8 +17,7 @@
     "hit-drop": true,
     "hit-variants-exception": 
     [
-        {"value": 5},
-        {"value": 6}
+        {"value": 5}
     ],
     "animation" :
     [
