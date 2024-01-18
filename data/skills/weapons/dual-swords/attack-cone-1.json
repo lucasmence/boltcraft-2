@@ -10,6 +10,7 @@
     "trigger-ability-on-cast": true,
     "cast-time-show": true,
     "stop-movement": true,
+    "collide-all": true,
     "sound-name": "special-effects/cleave",
     "animation": "attack",
     "animation-weapon": "attack",
