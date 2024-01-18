@@ -1,0 +1,26 @@
+{
+    "caption": "DUAL-SWORDS-CAPTION",
+    "description": "DUAL-SWORDS-DESCRIPTION",
+    "name": "dual-swords",
+    "icon": "icon/item/dual-swords",
+    "texture": "items/dual-swords",
+    "level": 1,
+    "buy-value": 600,
+    "sell-value": 300,
+    "adrenaline-cost": 80,
+    "ability": "weapons/sword/cleave",
+    "ability-weapon": "weapons/dual-swords/dual-swords",
+    "active-tooltip": false,
+
+    "weapon-sfx-angle": true,
+    "weapon-sfx": "weapons/sword",
+    "weapon-sfx-flip": {"x": false, "y": false},
+    "weapon-sfx-rotation-value": 20.0,
+    "weapon-sfx-scale": {"x": 1.0, "y": 1.0},
+
+    "weapon-secondary-sfx-angle": true,
+    "weapon-secondary-sfx": "weapons/sword",
+    "weapon-secondary-sfx-flip": {"x": false, "y": false},
+    "weapon-secondary-sfx-rotation-value": -20.0,
+    "weapon-secondary-sfx-scale": {"x": 1.0, "y": 1.0}
+}

@@ -1,0 +1,21 @@
+{
+    "type": "multi-skill",
+    "name": "sword",
+    "caption": "DUAL-SWORDS-CAPTION",
+    "description": "DUAL-SWORDS-DESCRIPTION",
+    "icon": "icon/skill/dual-swords",
+    "energy-cost": 0,
+    "duration": 1.00,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "is-combo": true,
+    "lock-casting": true,
+    "keyword": "dual-swords",
+    "abilities": [
+        {"value": "weapons/dual-swords/attack-cone-1"},
+        {"value": "weapons/dual-swords/attack-cone-2"},
+        {"value": "weapons/dual-swords/attack-cone-3"}
+    ],
+    "animation": "attack"
+}
