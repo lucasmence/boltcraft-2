@@ -1,0 +1,45 @@
+{
+    "type": "weapon",
+    "name": "slash-attack",
+    "caption": "DUAL-SWORDS-CAPTION",
+    "description": "DUAL-SWORDS-DESCRIPTION",
+    "icon": "icon/skill/dual-swords",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.05,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "animation-weapons": [{"value": "attack"}, {"value": "attack-2"}],
+    "weapon-trigger": [true, true],
+    "duration": 0.20,
+    "camera-shake-damage": 0.20,
+    "buff": 
+    [
+        {"value": "weapons/dual-swords/knockback"},  
+        {"value": "weapons/dual-swords/stun"} 
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/dual-swords/charge-slash"},
+        {"value": "weapons/dual-swords/mark-slash"}
+    ],
+    "particles": {"red": 255, "green": 50, "blue": 50, "alpha": 150, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.50}
+            ]
+        }
+    ]
+}
