@@ -25,6 +25,7 @@
     "target-ally": true,
     "target-enemy": true,
     "target-self": true,
+    "resetable": true,
     "special-effect-texture": "status/stun",
     "sound-name": "",
     "animation": "",
