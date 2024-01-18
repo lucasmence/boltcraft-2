@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 600,
     "sell-value": 300,
-    "adrenaline-cost": 2,
+    "adrenaline-cost": 80,
     "ability": "weapons/dual-swords/slash",
     "ability-weapon": "weapons/dual-swords/dual-swords",
     "active-tooltip": false,

@@ -30,7 +30,7 @@
     "particles": {"red": 255, "green": 50, "blue": 50, "alpha": 150, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
     "damage": 1,
     "damage-type": 0,
-    "lifesteal": 0,
+    "lifesteal": 0.50,
     "critical-chance": 1,
     "attributes":
     [
