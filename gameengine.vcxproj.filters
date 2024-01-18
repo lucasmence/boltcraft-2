@@ -477,6 +477,9 @@
     <ClCompile Include="source\game-core-system\passive\subclass\passiveShrine.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
+    <ClCompile Include="source\game-core-system\skill\subclass\skillConsecutiveCast.cpp">
+      <Filter>skill\subclass</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="source\game-core-system\manager.hpp">
@@ -961,6 +964,9 @@
     </ClInclude>
     <ClInclude Include="source\game-core-system\passive\subclass\passiveShrine.hpp">
       <Filter>passive\subclass</Filter>
+    </ClInclude>
+    <ClInclude Include="source\game-core-system\skill\subclass\skillConsecutiveCast.hpp">
+      <Filter>skill\subclass</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

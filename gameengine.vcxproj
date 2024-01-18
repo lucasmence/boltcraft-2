@@ -171,6 +171,7 @@
     <ClCompile Include="source\game-core-system\sfx\sight.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillAdaptiveCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillAnimateDead.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillConsecutiveCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillStackableCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillWeapon.cpp" />
@@ -409,6 +410,7 @@
     <ClInclude Include="source\game-core-system\skill\subclass\skillCharged.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillCircular.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillConeDamage.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillConsecutiveCast.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillCycle.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillDash.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillLinear.hpp" />
