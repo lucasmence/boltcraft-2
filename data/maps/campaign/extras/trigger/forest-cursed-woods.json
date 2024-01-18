@@ -40,13 +40,11 @@
                 {"value": "permanents/silver-ring"},
                 {"value": "permanents/silver-talisman"},
                 {"value": "permanents/wooden-mask"},
-                {"value": "weapons/bow"},
                 {"value": "weapons/dagger"},
                 {"value": "weapons/slingshot"},
                 {"value": "weapons/spear"},
-                {"value": "weapons/sword"},
                 {"value": "weapons/torch"},
-                {"value": "weapons/wand"},
+                {"value": "weapons/dual-swords"},
                 {"value": "weapons/staff-of-the-dead"},
                 {"value": "weapons/sparkling-gloves"}
             ]

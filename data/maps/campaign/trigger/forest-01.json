@@ -14,13 +14,11 @@
                 {"value": "power-ups/gold-coin-level-3"},
                 {"value": "spellbooks/scroll-of-fireball"},
                 {"value": "spellbooks/scroll-of-raise-dead"},
-                {"value": "weapons/bow"},
                 {"value": "weapons/dagger"},
                 {"value": "weapons/slingshot"},
                 {"value": "weapons/spear"},
-                {"value": "weapons/sword"},
                 {"value": "weapons/torch"},
-                {"value": "weapons/wand"},
+                {"value": "weapons/dual-swords"},
                 {"value": "weapons/staff-of-the-dead"},
                 {"value": "weapons/sparkling-gloves"}
             ]
