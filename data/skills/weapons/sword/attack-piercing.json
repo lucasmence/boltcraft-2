@@ -15,6 +15,7 @@
     "animation-weapon": "attack-3",
     "duration": 0.20,
     "camera-shake-damage": 0.10,
+    "clash": false,
     "buff": 
     [
         {"value": "weapons/sword/knockback"},  
