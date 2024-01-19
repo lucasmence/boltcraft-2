@@ -17,7 +17,7 @@
     "camera-shake-damage": 0.10,
     "clash": true,
     "particles-clash": {"red": 255, "green": 255, "blue": 50, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
-    "sound-name-cast": "special-effects/steel-clash-single",
+    "sound-name-clash": "special-effects/steel-clash-single",
     "buff-clash": 
     [
         {"value": "misc/clash/knockback"}
