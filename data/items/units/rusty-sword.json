@@ -1,0 +1,17 @@
+{
+    "caption": "SWORD-CAPTION",
+    "description": "SWORD-DESCRIPTION",
+    "name": "rusty-sword",
+    "icon": "icon/item/sword",
+    "texture": "items/sword",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 999,
+    "ability": "weapons/sword/cleave",
+    "ability-weapon": "units/enemies/skeleton-knight/sword",
+    "active-tooltip": false,
+    "weapon-sfx-angle": true,
+    "weapon-sfx": "weapons/rusty-sword",
+    "weapon-sfx-distance": 0.3
+}

@@ -13,9 +13,9 @@
     "movement-speed": 230,
     "wanderer": "wanderer-free",
     "texture": "unit/skeleton-knight",
+    "weapon": "mobility/punch/punch",
     "abilities":
     [
-        {"value": "units/enemies/skeleton-knight/smashing-strike"},
         {"value": "units/enemies/skeleton-knight/charge"}
     ],
     "mode-challenge":
@@ -27,6 +27,10 @@
         ]
 
     },
+    "items-starter":
+    [
+        {"value": "units/rusty-sword"}
+    ],
     "level": 9,
     "attributes":
     [
