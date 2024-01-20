@@ -196,7 +196,7 @@
   "HELP":
   {
     "CAPTION": "Help",
-    "DESCRIPTION": "{orange}Controls:@\nW, A, S and D -> {yellow}Move@\nLeft mouse button -> {yellow}Attack@\nRight mouse button -> {yellow}First Skill@\nE -> {yellow}Second Skill (if any)@\nR -> {yellow}Third Skill (if any)@\nT -> {yellow}Use weapon special ability@\nY -> {yellow}Swap weapons@\nG -> {yellow}Open backpack@\nJ -> {yellow}Open skill tree@\nK -> {yellow}Open passive effects tree@\nV -> {yellow}Interact with merchant@\n1..8 -> {yellow}Use active items.@\n\nH -> {cyan}Show this dialog again!@"
+    "DESCRIPTION": "{orange}Controls:@\nW, A, S and D -> {yellow}Move@\nSPACE -> {yellow}Movement Ability@\nLeft mouse button -> {yellow}Attack@\nMiddle mouse button -> {yellow}Secondary Attack (if any)@\nRight mouse button -> {yellow}First Skill@\nE -> {yellow}Second Skill (if any)@\nR -> {yellow}Third Skill (if any)@\nT -> {yellow}Use weapon special ability@\nY -> {yellow}Swap weapons@\nC -> {yellow}Eat@\nG -> {yellow}Open backpack@\nJ -> {yellow}Open skill tree@\nK -> {yellow}Open passive effects tree@\nV -> {yellow}Interact with merchant@\n1..8 -> {yellow}Use active items.@\n\nH -> {cyan}Show this dialog again!@"
   },
   "ATTRIBUTES" :
   {
