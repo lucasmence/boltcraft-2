@@ -101,7 +101,6 @@
         "bag": {"x": 1170.0, "y": 50.0, "visible": true, "scale": 1.0},
         "skillTree": {"x": 1205.0, "y": 50.0, "visible": true, "scale": 1.0},
         "passiveTree": {"x": 1240.0, "y": 50.0, "visible": true, "scale": 1.0},
-        "movement-ability": {"x": 1240.0, "y": 100.0, "visible": true, "scale": 1.0},
 
         "healthBar": {"x": 440.0, "y": 80.0, "visible": true, "scale": 1.0},
         "energyBar": {"x": 710.0, "y": 80.0, "visible": true, "scale": 1.0},
@@ -111,7 +110,8 @@
         
         "passive": {"x": 25.0, "y": 50.0, "visible": true, "scale": 1.0},
         "skill": {"x": 405.0, "y": 50.0, "visible": true, "scale": 1.0},
-        "item": {"x": 680.0, "y": 50.0, "visible": true, "scale": 1.0},
+        "movement-ability": {"x": 660.0, "y": 50.0, "visible": true, "scale": 1.0},
+        "item": {"x": 695.0, "y": 50.0, "visible": true, "scale": 1.0},
 
         "minimap": {"x": 10.0, "y": 680.0, "visible": true, "scale": 3.0},
   
