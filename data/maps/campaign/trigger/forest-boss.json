@@ -40,6 +40,16 @@
     [
         
     ],
+    "min-food-spawn": 2,
+    "max-food-spawn": 3,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"}
+    ],
     "quest-defeat-enemies": 1,
     "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255},
     "procedural": false,

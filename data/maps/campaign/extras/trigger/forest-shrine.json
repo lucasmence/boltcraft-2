@@ -63,6 +63,16 @@
             ] 
         }       
     ],
+    "min-food-spawn": 2,
+    "max-food-spawn": 3,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"}
+    ], 
     "min-chests-spawn": 0,
     "max-chests-spawn": 0,
     "list-chests-spawn":

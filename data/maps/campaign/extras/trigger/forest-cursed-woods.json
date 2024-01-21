@@ -78,17 +78,16 @@
     "max-items-spawn": 7,
     "list-items-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"},
         {"value": "consumibles/healing-potion"},
         {"value": "consumibles/mana-potion"},
-        {"value": "power-ups/gold-coin-level-1"}
+        {"value": "power-ups/gold-coin-level-1"},
+        {"value": "spellbooks/scroll-of-water-gun"},
+        {"value": "spellbooks/scroll-of-barricade"},
+        {"value": "spellbooks/scroll-of-flame-ray"},
+        {"value": "spellbooks/scroll-of-frost-ray"}
     ],
     "min-food-spawn": 3,
-    "max-food-spawn": 3,
+    "max-food-spawn": 5,
     "list-food-spawn":
     [
         {"value": "foods/apple"},

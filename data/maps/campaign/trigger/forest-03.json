@@ -63,11 +63,6 @@
     "max-items-spawn": 5,
     "list-items-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"},
         {"value": "consumibles/healing-potion"},
         {"value": "consumibles/mana-potion"},
         {"value": "power-ups/gold-coin-level-1"},
@@ -111,8 +106,8 @@
             ] 
         }  
     ],
-    "min-food-spawn": 1,
-    "max-food-spawn": 1,
+    "min-food-spawn": 2,
+    "max-food-spawn": 3,
     "list-food-spawn":
     [
         {"value": "foods/apple"},
