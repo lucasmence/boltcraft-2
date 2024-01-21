@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-forest-02-survival",
+    "models":
+    [
+        {"value": "unit/merchant"}
+    ],
+    "gold": {"minimum": 100, "maximum": 300},
+    "stock": {"minimum": 3, "maximum": 4},
+    "list": "list-forest-02-survival"
+    
+}
