@@ -28,9 +28,9 @@
     "sound-name": "",
     "animation": "",
     "position": "ground",
-    "particles": {"red": 100, "green": 200, "blue": 100, "alpha": 200},
+    "particles": {"red": 125, "green": 50, "blue": 255, "alpha": 200},
     "particles-frequency": 0.10,
-    "rgba": [{"red": 100}, {"green": 255}, {"blue": 100}, {"alpha": 255}],
+    "rgba": [{"red": 125}, {"green": 50}, {"blue": 255}, {"alpha": 255}],
     "attributes":
     [
         {

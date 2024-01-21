@@ -12,7 +12,7 @@
     "sfx-casting" : "",
     "sound-name": "special-effects/impulse",  
     "animation": "attack",
-    "particles": {"red": 100, "green": 255, "blue": 100, "alpha": 125, "duration": 2.00, "count": 24, "size": 40},
+    "particles": {"red": 125, "green": 50, "blue": 255, "alpha": 125, "duration": 2.00, "count": 24, "size": 40},
     "abilities": 
     [
         {"value": "units/enemies/beetle-bomber/poison-grenade-area"},
