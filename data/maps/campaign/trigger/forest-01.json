@@ -132,7 +132,7 @@
     "merchant-spawn-chance": 0.05,
     "merchant-spawn":
     [
-        {"value": "store-forest-01"} 
+        {"value": "store-forest-01-general"} 
     ],
     "exit": "campaign/forest-02",
     "special-exits-chance": 0.10,

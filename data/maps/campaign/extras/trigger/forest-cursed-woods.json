@@ -162,7 +162,7 @@
     "merchant-spawn-chance": 0.25,
     "merchant-spawn":
     [
-        {"value": "store-forest-01"} 
+        {"value": "store-forest-01-general"} 
     ],
     "exit": "",
     "special-exits-chance": 0.00
