@@ -31,6 +31,7 @@
     "target-self": false,
     "ignore-tenacity": true,
     "stackable": false,
+    "session-damage": true,
     "stack-limit": 0,
     "damage-type": 0,
     "particles": {"red": 100, "green": 25, "blue": 25, "alpha": 200},

@@ -24,6 +24,7 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "distance": 200,
+    "session-damage": true,
     "stop-movement": false,
     "target-ally": false,
     "target-enemy": true,
