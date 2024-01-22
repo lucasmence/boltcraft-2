@@ -106,7 +106,7 @@
         {"value": "spellbooks/scroll-of-flame-ray"},
         {"value": "spellbooks/scroll-of-frost-ray"}
     ],
-    "min-food-spawn": 2,
+    "min-food-spawn": 1,
     "max-food-spawn": 3,
     "list-food-spawn":
     [

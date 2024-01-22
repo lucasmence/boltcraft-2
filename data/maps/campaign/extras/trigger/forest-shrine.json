@@ -63,7 +63,7 @@
             ] 
         }       
     ],
-    "min-food-spawn": 2,
+    "min-food-spawn": 1,
     "max-food-spawn": 3,
     "list-food-spawn":
     [

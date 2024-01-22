@@ -106,8 +106,8 @@
             ] 
         }  
     ],
-    "min-food-spawn": 2,
-    "max-food-spawn": 3,
+    "min-food-spawn": 1,
+    "max-food-spawn": 2,
     "list-food-spawn":
     [
         {"value": "foods/apple"},
