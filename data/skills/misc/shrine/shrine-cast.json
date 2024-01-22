@@ -22,5 +22,16 @@
         {"value": "misc/shrine/shield-cast"},
         {"value": "misc/shrine/summon-cast"},
         {"value": "misc/shrine/boost-cast"}
+    ],
+    "labels":
+    [
+        {"value": "SHRINE-HEAL-CAPTION"},
+        {"value": "SHRINE-MANA-CAPTION"},
+        {"value": "SHRINE-HASTE-CAPTION"},
+        {"value": "SHRINE-HEALTH-REGENERATION-CAPTION"},
+        {"value": "SHRINE-INVISIBILITY-CAPTION"},
+        {"value": "SHRINE-SHIELD-CAPTION"},
+        {"value": "SHRINE-SUMMON-CAPTION"},
+        {"value": "SHRINE-BOOST-CAPTION"}      
     ]        
 }

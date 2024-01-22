@@ -292,6 +292,15 @@
   },
   "SKILLS" :
   {
+    "SHRINE-HEAL-CAPTION": "Healing!",
+    "SHRINE-MANA-CAPTION": "Mana!",
+    "SHRINE-HASTE-CAPTION": "Speed!",
+    "SHRINE-HEALTH-REGENERATION-CAPTION": "Regeneration!",
+    "SHRINE-INVISIBILITY-CAPTION": "Invisibility!",
+    "SHRINE-SHIELD-CAPTION": "Shield!",
+    "SHRINE-SUMMON-CAPTION": "Summon!",
+    "SHRINE-BOOST-CAPTION": "Power Boost!",
+
     "BOW-CAPTION": "Bow",
     "DAGGER-CAPTION": "Dagger",
     "SLINGSHOT-CAPTION": "Slingshot",
