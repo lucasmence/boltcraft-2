@@ -15,6 +15,7 @@
     "camera-shake": 0.20,
     "cast-time": 0.0,
     "allow-collide": false,
+    "auto-forward": true,
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150},
     "special-effect-texture": "",
     "buff": 

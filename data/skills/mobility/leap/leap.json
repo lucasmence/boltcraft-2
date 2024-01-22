@@ -17,6 +17,7 @@
     "allow-collide": false,
     "use-ability-on-cast": true,
     "stop-movement": true,
+    "auto-forward": true,
     "particles": {"red": 200, "green": 100, "blue": 0, "alpha": 150},
     "special-effect-texture": "",
     "special-effect-end-texture": "",
