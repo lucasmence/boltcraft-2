@@ -10,7 +10,7 @@
     "cast-time": 0.00,
     "camera-shake": 0.10,
     "particles": {"red": 255, "green": 255, "blue": 150, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
-    "movement-direction": true,
+    "auto-forward": true,
     "special-effect-texture": "",
     "sound-name": "special-effects/teleport",
     "animation": "",

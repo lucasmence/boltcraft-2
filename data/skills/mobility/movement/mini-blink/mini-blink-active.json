@@ -11,7 +11,7 @@
     "camera-shake": 0.15,
     "stop-movement": false,
     "motion-trail": true,
-    "movement-direction": true,
+    "auto-forward": true,
     "force-cast": true,
     "special-effect-texture": "",
     "sound-name": "special-effects/teleport",
