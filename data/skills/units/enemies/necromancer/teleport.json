@@ -6,7 +6,7 @@
     "icon": "icon/skill/blink",
     "distance": 1200,
     "energy-cost": 0,
-    "cooldown": 30.00,
+    "cooldown": 10.00,
     "cast-time": 0.00,
     "special-effect-texture": "",
     "sound-name": "special-effects/teleport",
