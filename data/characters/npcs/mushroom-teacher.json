@@ -1,0 +1,37 @@
+{
+    "caption": "TEACHER-CAPTION",
+    "name": "teacher",
+    "intelligence": "none",
+    "icon": "",
+    "health": 100,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "movement-speed": 0,
+    "rotation": 0,
+    "texture": "unit/mushroom-teacher",
+    "weapon": "mobility/punch/punch",
+    "items-starter":
+    [
+        {"value": "units/ruler"}
+    ],
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
