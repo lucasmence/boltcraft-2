@@ -1,0 +1,16 @@
+{
+    "caption": "RULER-CAPTION",
+    "description": "RULER-DESCRIPTION",
+    "name": "ruler",
+    "icon": "icon/item/wooden-sword",
+    "texture": "items/wooden-sword",
+    "level": 1,
+    "buy-value": 0,
+    "sell-value": 0,
+    "adrenaline-cost": 999,
+    "ability": "weapons/sword/cleave",
+    "ability-weapon": "weapons/wooden-sword/sword",
+    "active-tooltip": false,
+    "weapon-sfx-angle": true,
+    "weapon-sfx": "weapons/ruler"
+}

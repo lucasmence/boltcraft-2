@@ -1,0 +1,40 @@
+{
+    "texturename" : "weapons/ruler",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 832,
+            "sprite-range" : 64,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speeds" : 
+            [
+                {"value": 0.10},
+                {"value": 0.10},
+                {"value": 0.10},
+                {"value": 0.10},
+                {"value": 0.10},
+                {"value": 0.05},
+                {"value": 0.05},
+                {"value": 0.05},
+                {"value": 0.05},
+                {"value": 0.05},
+                {"value": 0.05},
+                {"value": 0.05},
+                {"value": 0.05},
+                {"value": 0.05}
+            ],
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}
