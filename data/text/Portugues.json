@@ -202,8 +202,25 @@
     "SIGN-TUTORIAL": "Tutorial",
     "BLACKBOARD-WSAD": "W, S, A e D",
     "BLACKBOARD-MOVE": "  Para mover",
+    "BLACKBOARD-FOOD": "Pegue a comida",
     "BLACKBOARD-FOOD-2": "Aperte\na tecla C",
-    "BLACKBOARD-FOOD-3": "Para comer"
+    "BLACKBOARD-FOOD-3": "Para comer",
+    "BLACKBOARD-ATTACK": "Botão\nesquerdo\ndo mouse",
+    "BLACKBOARD-ATTACK-2": "Para atacar",
+    "BLACKBOARD-CHEST": "Aproxime-se do Báu",
+    "BLACKBOARD-INTERACT": "Aperte\na tecla V",
+    "BLACKBOARD-INTERACT-2": "Para interagir",
+    "BLACKBOARD-ITEM": "Pegue\no item",
+    "BLACKBOARD-ITEM-2": "Aperte\na tecla 1",
+    "BLACKBOARD-ITEM-3": "Para usar",
+    "BLACKBOARD-KEY": "Pegue a chave!",
+    "BLACKBOARD-MOVEMENT": "Aperte\na tecla ESPAÇO",
+    "BLACKBOARD-MOVEMENT-2": "Para mobilidade",
+    "BLACKBOARD-SKILL": "Botão\ndireito\ndo mouse",
+    "BLACKBOARD-SKILL-2": "Para usar\nhabilidade",
+    "BLACKBOARD-WEAPON-SWAPPING": "Aperte\na tecla Y",
+    "BLACKBOARD-WEAPON-SWAPPING-2": "Para trocar\nde armas",
+    "BLACKBOARD-WEAPON": "Pegue a arma"
   },
   "ATTRIBUTES" :
   {

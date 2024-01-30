@@ -2,6 +2,7 @@
     "texturename" : "environments/tutorial/blackboard-item",
     "shadow": true,
     "shadow-scale": 0.50,
+    "sign": "BLACKBOARD-ITEM",
     "animation" :
     [
         {

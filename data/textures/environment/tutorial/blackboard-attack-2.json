@@ -2,6 +2,7 @@
     "texturename" : "environments/tutorial/blackboard-attack-2",
     "shadow": true,
     "shadow-scale": 0.50,
+    "sign": "BLACKBOARD-ATTACK-2",
     "animation" :
     [
         {

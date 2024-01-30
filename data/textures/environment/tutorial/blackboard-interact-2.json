@@ -2,6 +2,7 @@
     "texturename" : "environments/tutorial/blackboard-interact-2",
     "shadow": true,
     "shadow-scale": 0.50,
+    "sign": "BLACKBOARD-INTERACT-2",
     "animation" :
     [
         {

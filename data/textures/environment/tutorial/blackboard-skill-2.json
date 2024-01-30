@@ -2,6 +2,7 @@
     "texturename" : "environments/tutorial/blackboard-skill-2",
     "shadow": true,
     "shadow-scale": 0.50,
+    "sign": "BLACKBOARD-SKILL-2",
     "animation" :
     [
         {

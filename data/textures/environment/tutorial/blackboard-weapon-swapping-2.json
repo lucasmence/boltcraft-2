@@ -2,6 +2,7 @@
     "texturename" : "environments/tutorial/blackboard-weapon-swapping-2",
     "shadow": true,
     "shadow-scale": 0.50,
+    "sign": "BLACKBOARD-WEAPON-SWAPPING-2",
     "animation" :
     [
         {

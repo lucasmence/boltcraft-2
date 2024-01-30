@@ -2,6 +2,7 @@
     "texturename" : "environments/tutorial/blackboard-weapon",
     "shadow": true,
     "shadow-scale": 0.50,
+    "sign": "BLACKBOARD-WEAPON",
     "animation" :
     [
         {
