@@ -70,7 +70,8 @@ int main()
         "forest-village",
         "sandbox",
         "menu-1",
-        "menu-2" };
+        "menu-2",
+        "tutorial-chamber" };
 
     while (window->isOpen())
     {
