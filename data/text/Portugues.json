@@ -196,6 +196,15 @@
     "CAPTION": "Ajuda",
     "DESCRIPTION": "{orange}Controles:@\nW, A, S e D -> {yellow}Mover@\nESPAÇO -> {yellow}Habilidade de Movimento@\nBotão esquerdo do mouse -> {yellow}Atacar@\nBotão do meio do mouse -> {yellow}Ataque secundário da arma (Se houver)@\nBotão direito do mouse -> {yellow}Primeira habilidade@\nE -> {yellow}Segunda habilidade (se houver)@\nR -> {yellow}Terceira habilidade (se houver)@\nT -> {yellow}Utilizar habilidade especial da arma@\nC -> {yellow}Comer@\nY -> {yellow}Trocar de armas@\nG -> {yellow}Abrir mochila@\nJ -> {yellow}Abrir árvore de habilidades@\nK -> {yellow}Abrir árvore de efeitos passivos@\nV -> {yellow}Interagir com o mercador@\n1..8 -> {yellow}Usar itens ativos.@\n\nH -> {cyan}Mostrar esta janela novamente!@"
   },
+  "SIGNS":
+  {
+    "SIGN-EXIT": "Saida",
+    "SIGN-TUTORIAL": "Tutorial",
+    "BLACKBOARD-WSAD": "W, S, A e D",
+    "BLACKBOARD-MOVE": "  Para mover",
+    "BLACKBOARD-FOOD-2": "Aperte\na tecla C",
+    "BLACKBOARD-FOOD-3": "Para comer"
+  },
   "ATTRIBUTES" :
   {
     "PHYSICAL-POWER": "Poder Físico",
