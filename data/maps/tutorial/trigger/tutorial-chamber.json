@@ -1,0 +1,51 @@
+{
+    "trigger":
+    [
+        {      
+            "events":
+            [
+                {"event": "initialization"}
+            ], 
+            "then": 
+            [ 
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "enable-skill-tree", "booleans": [{"value": false}]},
+                {"action" : "clear-skill-tree"},
+                {"action" : "clear-passive-tree"},
+                {"action" : "set-food", "strings": [{"value" : "hero"}],  "integers": [{"value": 100}]},
+                {"action" : "move-all-items-region", "strings": [{"value" : "hero"}],  "floats": [{"value": 3300.0}, {"value": 225.0}]},
+                {"action" : "remove-skills-hotkey", "strings": [{"value" : "hero"}],  "integers": [{"value": 1}, {"value": 7}]}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+
+    ],
+    "item-drop-list":
+    [
+        
+    ],
+    "procedural": false,
+    "procedural-list": "",
+    "procedural-room-size": 10,
+    "procedural-exit-door": "environment/ladder-down",
+    "unit-spawn-range": 500,
+    "unit-spawn-limit": 10,
+    "unit-spawn":
+    [
+        
+    ],
+    "merchant-spawn-chance": 0.25,
+    "merchant-spawn":
+    [
+
+    ],
+    "exit": "",
+    "special-exits-chance": 0.25,
+    "special-exits":
+    [
+
+    ]
+
+}
