@@ -35,7 +35,7 @@
             "reverse-mode" : false,
             "side-flip" : false,
             "speed" : 0.10,
-            "loop" : true,
+            "loop" : false,
             "name" : "open"
         }
     ]
