@@ -1,0 +1,51 @@
+{
+    "type": "linear",
+    "name": "missile",
+    "caption": "BOW-CAPTION",
+    "description": "BOW-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/arrow",  
+    "energy-cost": 0,
+    "cooldown": 0.15,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "weapons/training-bow/knockback"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
+        "particles-count": 12,
+        "particles-duration": 1.5,
+        "particles-size": 35.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 50,
+        "speed": 1000,
+        "range-pos-hit": 50,
+        "camera-shake-damage": 0.10,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "death-effect": true,
+        "texture": "missile/turret-arrow",
+        "attributes":
+        [
+            {
+                "name": "CHARGED-POWER",
+                "damage": 0.14,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 3.00,
+                "scale": 0.00,
+                "attributes-use": true
+            }
+        ]
+    }
+}

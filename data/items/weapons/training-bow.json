@@ -1,0 +1,16 @@
+{
+    "caption": "BOW-CAPTION",
+    "description": "BOW-DESCRIPTION",
+    "name": "bow",
+    "icon": "icon/item/bow",
+    "texture": "items/bow",
+    "level": 1,
+    "buy-value": 0,
+    "sell-value": 0,
+    "adrenaline-cost": 999,
+    "ability": "weapons/bow/volley",
+    "ability-weapon": "weapons/training-bow/bow",
+    "active-tooltip": false,
+    "weapon-sfx-angle": true,
+    "weapon-sfx": "weapons/bow"
+}
