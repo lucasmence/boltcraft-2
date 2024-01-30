@@ -2,6 +2,7 @@
     "texturename" : "environments/tutorial/sign-tutorial",
     "shadow": true,
     "shadow-scale": 0.50,
+    "sign": "SIGN-TUTORIAL",
     "animation" :
     [
         {

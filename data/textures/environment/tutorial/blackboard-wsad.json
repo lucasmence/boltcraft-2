@@ -2,6 +2,7 @@
     "texturename" : "environments/tutorial/blackboard-wsad",
     "shadow": true,
     "shadow-scale": 0.50,
+    "sign": "BLACKBOARD-WSAD",
     "animation" :
     [
         {

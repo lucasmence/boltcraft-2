@@ -2,6 +2,7 @@
     "texturename" : "environments/tutorial/blackboard-food-3",
     "shadow": true,
     "shadow-scale": 0.50,
+    "sign": "BLACKBOARD-FOOD-3",
     "animation" :
     [
         {
