@@ -1,34 +1,6 @@
 {
     "trigger":
     [
-        {   
-            "events":
-            [
-                {"event": "initialization"}
-            ], 
-            "then": 
-            [ 
-                {"action" : "system-sleep", "floatValue": 0.5}, 
-                {"action" : "set-game-context", "strings": [{"value" : "show-help"}]},
-                {"action" : "call-event"}
-            ]
-        },
-        {   
-            "events":
-            [
-                {"event": "call-event"}
-            ], 
-            "conditions":
-            [
-                {"condition": "player-control-type", "integerValue": 1},
-                {"condition": "get-game-context", "strings": [{"value": "show-help"}]}
-            ],
-            "then": 
-            [ 
-                {"action" : "set-game-context", "strings": [{"value" : "none"}]},
-                {"action" : "show-help-tooltip"}
-            ]
-        }
     ],    
     "environments-drop": 
     [
