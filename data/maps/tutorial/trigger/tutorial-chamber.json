@@ -14,8 +14,69 @@
                 {"action" : "clear-passive-tree"},
                 {"action" : "set-food", "strings": [{"value" : "hero"}],  "integers": [{"value": 100}]},
                 {"action" : "move-all-items-region", "strings": [{"value" : "hero"}],  "floats": [{"value": 3300.0}, {"value": 225.0}]},
-                {"action" : "remove-skills-hotkey", "strings": [{"value" : "hero"}],  "integers": [{"value": 1}, {"value": 7}]}
+                {"action" : "remove-skills-hotkey", "strings": [{"value" : "hero"}],  "integers": [{"value": 1}, {"value": 7}]}, 
+                {"action" : "set-game-context", "strings": [{"value" : "start"}]}
             ]
+        },
+        {
+        
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 200, "unitName": "teacher-combat"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "get-game-context", "strings": [{"value": "start"}]}
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "set-game-context", "strings": [{"value" : "combat"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "spawn-item-region", "strings": [{"value" : "items/weapons/wooden-sword"}],  "integers": [{"value": 1}, {"value": 61}]},
+                {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-weapon"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 22}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]}
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "item-picked"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "unit-check-picked-item", "strings": [{"value": "wooden-sword"}]}
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "set-game-context", "strings": [{"value" : "combat"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 60}], "strings": [{"value" : "characters/special/dummy-tutorial"}, {"value": "enemy"}, {"value": "dummy-combat"}], "booleans": [{"value": false}]},
+                {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-attack"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 23}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
+                {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-attack-2"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 24}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]} 
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "dummy-combat"}
+            ], 
+            "conditions":
+            [
+                
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "item-remove", "strings": [{"value" : "wooden-sword"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "gate-combat"}, {"value" : "open"}]},
+                {"action" : "wall-remove", "integers": [{"value" : 30}]}
+            ]        
         }
     ],
     "item-drop":
