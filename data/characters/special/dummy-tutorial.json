@@ -1,0 +1,31 @@
+{
+    "caption": "DUMMY-CAPTION",
+    "name": "dummy",
+    "intelligence": "none",
+    "icon": "",
+    "health": 60,
+    "health-regeneration": 0.00,
+    "energy": 100,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 0,
+    "texture": "unit/dummy",
+    "tenacity": 0,
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
