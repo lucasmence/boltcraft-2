@@ -1,7 +1,7 @@
 {
     "caption": "BOW-CAPTION",
     "description": "BOW-DESCRIPTION",
-    "name": "bow",
+    "name": "training-bow",
     "icon": "icon/item/bow",
     "texture": "items/bow",
     "level": 1,
