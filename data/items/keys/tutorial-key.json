@@ -1,0 +1,10 @@
+{
+    "caption": "IRON-GATE-KEY-CAPTION",
+    "description": "IRON-GATE-KEY-DESCRIPTION",
+    "name": "tutorial-key",
+    "icon": "icon/item/silver-key",
+    "texture": "items/silver-key",
+    "level": 1,
+    "buy-value": 50,
+    "sell-value": 0
+}

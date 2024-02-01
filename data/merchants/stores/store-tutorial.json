@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-tutorial",
+    "models":
+    [
+        {"value": "unit/merchant"}
+    ],
+    "gold": {"minimum": 1000, "maximum": 1000},
+    "stock": {"minimum": 1, "maximum": 1},
+    "list": "list-tutorial"
+    
+}
