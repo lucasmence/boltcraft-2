@@ -6,5 +6,6 @@
     "texture": "items/silver-key",
     "level": 1,
     "buy-value": 50,
-    "sell-value": 0
+    "sell-value": 0,
+    "save-allowed": false
 }

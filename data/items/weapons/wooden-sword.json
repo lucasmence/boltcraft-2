@@ -1,6 +1,6 @@
 {
-    "caption": "WOODEN-SWORD-CAPTION",
-    "description": "WOODEN-SWORD-DESCRIPTION",
+    "caption": "SWORD-CAPTION",
+    "description": "SWORD-DESCRIPTION",
     "name": "wooden-sword",
     "icon": "icon/item/wooden-sword",
     "texture": "items/wooden-sword",
@@ -12,5 +12,6 @@
     "ability-weapon": "weapons/wooden-sword/sword",
     "active-tooltip": false,
     "weapon-sfx-angle": true,
-    "weapon-sfx": "weapons/wooden-sword"
+    "weapon-sfx": "weapons/wooden-sword",
+    "save-allowed": false
 }
