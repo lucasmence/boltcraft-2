@@ -8,7 +8,7 @@
             ], 
             "then": 
             [ 
-                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "system-sleep", "floatValue": 0.1}, 
                 {"action" : "enable-skill-tree", "booleans": [{"value": false}]},
                 {"action" : "clear-skill-tree"},
                 {"action" : "clear-passive-tree"},
@@ -76,6 +76,72 @@
                 {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
                 {"action" : "environment-play-animation", "strings": [{"value" : "gate-combat"}, {"value" : "open"}]},
                 {"action" : "wall-remove", "integers": [{"value" : 30}]}
+            ]        
+        },
+        {
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 200, "unitName": "teacher-movement"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "get-game-context", "strings": [{"value": "combat"}]}
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "set-game-context", "strings": [{"value" : "movement"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-movement"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 62}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
+                {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-movement-2"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 63}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
+                {"action" : "add-skill", "strings": [{"value" : "hero"}, {"value": "mobility/movement/dash/dash-active"}], "integers": [{"value": 7}]}, 
+                {"action" : "system-sleep", "floatValue": 0.15},
+                {"action" : "clear-skill-tree"},
+                {"action" : "clear-passive-tree"},
+                {"action" : "enable-skill-tree", "booleans": [{"value": false}]},
+                {"action" : "remove-skills-hotkey", "strings": [{"value" : "hero"}],  "integers": [{"value": 1}]}
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "unit-cast-ability"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "unit-check-casted-ability", "integers": [{"value": 7}]},
+                {"condition": "get-game-context", "strings": [{"value": "movement-2"}]}
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "set-game-context", "strings": [{"value" : "movement-final"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "remove-skills-hotkey", "strings": [{"value" : "hero"}],  "integers": [{"value": 7}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "gate-movement"}, {"value" : "open"}]},
+                {"action" : "wall-remove", "integers": [{"value" : 31}]}      
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "unit-cast-ability"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "unit-check-casted-ability", "integers": [{"value": 7}]},                
+                {"condition": "get-game-context", "strings": [{"value": "movement"}]}
+            ],
+            "then": 
+            [
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]}, 
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "set-game-context", "strings": [{"value" : "movement-2"}]}       
             ]        
         }
     ],
