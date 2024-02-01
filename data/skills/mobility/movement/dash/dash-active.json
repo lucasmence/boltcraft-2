@@ -2,7 +2,7 @@
     "type": "dash",
     "name": "charge",
     "caption": "DASH-CAPTION",
-    "description": "DASH-ACTIVE-DESCRIPTION",
+    "description": "DASH-DESCRIPTION",
     "icon": "icon/skill/movement-dash",
     "distance": 50,
     "speed": 1500,
