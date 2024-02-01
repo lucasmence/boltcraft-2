@@ -1,0 +1,14 @@
+{
+    "caption": "BREAD-CAPTION",
+    "description": "BREAD-DESCRIPTION",
+    "name": "bread-tutorial",
+    "icon": "icon/item/bread",
+    "texture": "items/bread",
+    "ability": "items/foods/bread/bread",
+    "level": 1,
+    "priority": 2,
+    "buy-value": 50,
+    "sell-value": 25,
+    "potion-type": "food",
+    "consumible": true
+}
