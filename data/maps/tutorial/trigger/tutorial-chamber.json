@@ -15,7 +15,8 @@
                 {"action" : "reset-unit", "strings": [{"value" : "hero"}]},
                 {"action" : "move-all-items-region", "strings": [{"value" : "hero"}],  "floats": [{"value": 3300.0}, {"value": 225.0}]},
                 {"action" : "remove-skills-hotkey", "strings": [{"value" : "hero"}],  "integers": [{"value": 1}, {"value": 7}]}, 
-                {"action" : "set-game-context", "strings": [{"value" : "start"}]}
+                {"action" : "set-game-context", "strings": [{"value" : "start"}]},
+                {"action" : "minimap-disable"}
             ]
         },
         {
@@ -33,7 +34,7 @@
             [
                 {"action" : "system-sleep", "floatValue": 0.5}, 
                 {"action" : "set-game-context", "strings": [{"value" : "combat"}]},
-                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-begin"}]},
                 {"action" : "spawn-item-region", "strings": [{"value" : "items/weapons/wooden-sword"}],  "integers": [{"value": 1}, {"value": 61}]},
                 {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-weapon"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 22}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]}
             ]        
@@ -93,7 +94,7 @@
             [
                 {"action" : "system-sleep", "floatValue": 0.5}, 
                 {"action" : "set-game-context", "strings": [{"value" : "movement"}]},
-                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-begin"}]},
                 {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-movement"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 62}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
                 {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-movement-2"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 63}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
                 {"action" : "add-skill", "strings": [{"value" : "hero"}, {"value": "mobility/movement/dash/dash-active"}], "integers": [{"value": 7}]}, 
@@ -158,7 +159,7 @@
             "then": 
             [
                 {"action" : "system-sleep", "floatValue": 0.5}, 
-                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-begin"}]},
                 {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-skill-3"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 64}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
                 {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-skill-4"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 65}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
                 {"action" : "enable-skill-tree", "booleans": [{"value": true}]},
@@ -207,7 +208,7 @@
             [
                 {"action" : "system-sleep", "floatValue": 0.5}, 
                 {"action" : "set-game-context", "strings": [{"value" : "food"}]},
-                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-begin"}]},
                 {"action" : "set-food", "strings": [{"value" : "hero"}],  "integers": [{"value": 10}]},
                 {"action" : "spawn-item-region", "strings": [{"value" : "items/foods/bread-tutorial"}],  "integers": [{"value": 3}, {"value": 68}]},
                 {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-food"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 69}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]}
@@ -271,7 +272,7 @@
             [
                 {"action" : "system-sleep", "floatValue": 0.5}, 
                 {"action" : "set-game-context", "strings": [{"value" : "items"}]},
-                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-begin"}]},
                 {"action" : "spawn-item-region", "strings": [{"value" : "items/consumibles/healing-potion-tutorial"}],  "integers": [{"value": 3}, {"value": 73}]},
                 {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-item"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 72}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
                 {"action" : "camera-shake", "floats": [{"value" : 2.0}]},
@@ -337,7 +338,7 @@
             [
                 {"action" : "system-sleep", "floatValue": 0.5}, 
                 {"action" : "set-game-context", "strings": [{"value" : "chest"}]},
-                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-begin"}]},
                 {"action" : "spawn-item-region", "strings": [{"value" : "items/keys/silver-key"}],  "integers": [{"value": 1}, {"value": 79}]},
                 {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-key"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 76}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]}
             ]        
@@ -378,6 +379,183 @@
                 {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
                 {"action" : "environment-play-animation", "strings": [{"value" : "gate-chest"}, {"value" : "open"}]},
                 {"action" : "wall-remove", "integers": [{"value" : 35}]}
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 200, "unitName": "teacher-swap"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "get-game-context", "strings": [{"value": "chest"}]}
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "set-game-context", "strings": [{"value" : "swap"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-begin"}]},
+                {"action" : "spawn-item-region", "strings": [{"value" : "items/weapons/wooden-sword"}],  "integers": [{"value": 1}, {"value": 52}]},
+                {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-weapon"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 51}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]}
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "item-picked"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "unit-check-picked-item", "strings": [{"value": "wooden-sword"}]},
+                {"condition": "get-game-context", "strings": [{"value": "swap"}]}
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 53}], "strings": [{"value" : "characters/special/dummy-tutorial"}, {"value": "enemy"}, {"value": "dummy-swapping-1"}], "booleans": [{"value": false}]} 
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "dummy-swapping-1"}
+            ], 
+            "conditions":
+            [
+                
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "spawn-item-region", "strings": [{"value" : "items/weapons/training-bow"}],  "integers": [{"value": 1}, {"value": 54}]}
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "item-picked"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "unit-check-picked-item", "strings": [{"value": "training-bow"}]},
+                {"condition": "get-game-context", "strings": [{"value": "swap"}]}
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 55}], "strings": [{"value" : "characters/special/dummy-tutorial"}, {"value": "enemy"}, {"value": "dummy-swapping-2"}], "booleans": [{"value": false}]},
+                {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-weapon-swapping"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 56}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
+                {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-weapon-swapping-2"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 57}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]} 
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "unit-kill", "unitName": "dummy-swapping-2"}
+            ], 
+            "conditions":
+            [
+                
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.3}, 
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "gate-swap"}, {"value" : "open"}]},
+                {"action" : "wall-remove", "integers": [{"value" : 36}]}, 
+                {"action" : "item-remove", "strings": [{"value" : "wooden-sword"}]}, 
+                {"action" : "item-remove", "strings": [{"value" : "training-bow"}]}
+            ]        
+        },
+        {
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 200, "unitName": "teacher-merchant"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "get-game-context", "strings": [{"value": "swap"}]}
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5}, 
+                {"action" : "set-game-context", "strings": [{"value" : "merchant"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-begin"}]},
+                {"action" : "add-gold-all-players", "integerValue": 50},
+                {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-interact"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 58}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
+                {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-interact-2"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 59}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]}
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "item-picked"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "unit-check-picked-item", "strings": [{"value": "tutorial-key"}]},
+                {"condition": "get-game-context", "strings": [{"value": "merchant"}]}
+            ],
+            "then": 
+            [
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "set-game-context", "strings": [{"value" : "merchant-got-key"}]}
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 50, "unitName" : "hero"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "merchant-got-key"}]}            
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.3},
+                {"action" : "set-game-context", "strings": [{"value" : "tutorial-completed"}]},   
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "gate-merchant-1"}, {"value" : "open"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "gate-merchant-2"}, {"value" : "open"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "gate-merchant-3"}, {"value" : "open"}]},
+                {"action" : "wall-remove", "integers": [{"value" : 37}]}, 
+                {"action" : "item-remove", "strings": [{"value" : "tutorial-key"}]}
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 30, "unitName" : "hero"}
+            ], 
+            "conditions":
+            [          
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.3}, 
+                {"action" : "clear-skill-tree"},
+                {"action" : "clear-passive-tree"},
+                {"action" : "enable-skill-tree", "booleans": [{"value": true}]},
+                {"action" : "reset-unit", "strings": [{"value" : "hero"}]},   
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "take-all-items-region", "strings": [{"value" : "hero"}],  "floats": [{"value": 3300.0}, {"value": 225.0}]} 
             ]        
         }
     ],
