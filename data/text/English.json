@@ -425,6 +425,7 @@
     "LEAP-DESCRIPTION": "Jump in the indicated direction. \n{info}Distance:@ [distance]",
     "PRESSURE-ARROW-DESCRIPTION": "Shoot an arrow and push yourself back. \n{info}Distance:@ [<dash>distance] \n{info}Damage:@ [<missile>damage] \n{info}Damage type:@ [<missile>damage-type]",
     "PUNCH-DESCRIPTION": "Deals damage in melee range. \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type]",
+    "DASH-DESCRIPTION": "Dashes forward!",
 
     "ARROW-TURRET-DESCRIPTION": "Summons a Turret that attacks nearby enemies. \n{info}Unit:@ [unit-name] \n{info}Duration:@ [duration] second(s)",
     "DUMMY-DESCRIPTION": "Summons a Dummy to taunt nearby enemies. \n{info}Unit:@ [unit-name] \n{info}Duration:@ [duration] second(s)",

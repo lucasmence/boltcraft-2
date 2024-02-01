@@ -369,6 +369,7 @@
     "LEAP-CAPTION": "Salto",
     "PRESSURE-ARROW-CAPTION": "Flecha de Pressão",
     "PUNCH-CAPTION": "Punho",
+    "DASH-CAPTION": "Investida",
 
     "ARROW-TURRET-CAPTION": "Torreta de Flechas",
     "DUMMY-CAPTION": "Saco de Pancadas",
@@ -423,6 +424,7 @@
     "LEAP-DESCRIPTION": "Salta na direção indicada. \n{info}Distância:@ [distance]",
     "PRESSURE-ARROW-DESCRIPTION": "Dispara uma flecha e o empurra para trás. \n{info}Distância:@ [<dash>distance] \n{info}Dano:@ [<missile>damage] \n{info}Tipo de dano:@ [<missile>damage-type]",
     "PUNCH-DESCRIPTION": "Causa dano em alcançe corpo-a-corpo. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type]",
+    "DASH-DESCRIPTION": "Move-se para frente!",
 
     "ARROW-TURRET-DESCRIPTION": "Invoca uma Torreta que ataca inimigos próximos. \n{info}Unidade:@ [unit-name] \n{info}Duração:@ [duration] segundo(s)",
     "DUMMY-DESCRIPTION": "Invoca um Dummy para provocar inimigos próximos. \n{info}Unidade:@ [unit-name] \n{info}Duração:@ [duration] segundo(s)",
