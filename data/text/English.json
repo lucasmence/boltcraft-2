@@ -112,7 +112,8 @@
     "FOREST-OASIS": "Forest Oasis",
     "FOREST-SHRINE": "Forest Shrine",
     "FOREST-VILLAGE": "Forest Village",
-    "SANDBOX": "Sandbox"
+    "SANDBOX": "Sandbox",
+    "TUTORIAL-CHAMBER": "Tutorial Chamber"
   },
   "LOADING" :
   {
@@ -303,6 +304,7 @@
     "STAFF-OF-THE-DEAD-CAPTION": "Staff of the Dead",
     "SPARKLING-GLOVES-CAPTION": "Sparkling Glove",
 
+    "KEY-CAPTION": "Key",
     "GOLDEN-KEY-CAPTION": "Golden Key",
     "SILVER-KEY-CAPTION": "Silver Key",
 

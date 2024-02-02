@@ -1,6 +1,6 @@
 {
-    "caption": "IRON-GATE-KEY-CAPTION",
-    "description": "IRON-GATE-KEY-DESCRIPTION",
+    "caption": "KEY-CAPTION",
+    "description": "KEY-DESCRIPTION",
     "name": "tutorial-key",
     "icon": "icon/item/silver-key",
     "texture": "items/silver-key",

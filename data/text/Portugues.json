@@ -112,7 +112,8 @@
     "FOREST-OASIS": "Oasis da Floresta",
     "FOREST-SHRINE": "Relicário da Floresta",
     "FOREST-VILLAGE": "Vilarejo da Floresta",
-    "SANDBOX": "Sandbox"
+    "SANDBOX": "Sandbox",
+    "TUTORIAL-CHAMBER": "Camara de Tutorial"
   },
   "LOADING" :
   {
@@ -301,6 +302,7 @@
     "STAFF-OF-THE-DEAD-CAPTION": "Cajado dos Mortos",
     "SPARKLING-GLOVES-CAPTION": "Luva Cintilante",
 
+    "KEY-CAPTION": "Chave",
     "GOLDEN-KEY-CAPTION": "Chave Dourada",
     "SILVER-KEY-CAPTION": "Chave Prateada",
 

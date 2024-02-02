@@ -10,8 +10,8 @@
             [ 
                 {"action" : "system-sleep", "floatValue": 0.1}, 
                 {"action" : "enable-skill-tree", "booleans": [{"value": false}]},
-                {"action" : "clear-skill-tree"},
-                {"action" : "clear-passive-tree"},
+                {"action" : "clear-skill-tree", "strings": [{"value" : "hero"}]},
+                {"action" : "clear-passive-tree", "strings": [{"value" : "hero"}]},
                 {"action" : "reset-unit", "strings": [{"value" : "hero"}]},
                 {"action" : "move-all-items-region", "strings": [{"value" : "hero"}],  "floats": [{"value": 3300.0}, {"value": 225.0}]},
                 {"action" : "remove-skills-hotkey", "strings": [{"value" : "hero"}],  "integers": [{"value": 1}, {"value": 7}]}, 
@@ -99,9 +99,9 @@
                 {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-movement-2"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 63}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]},
                 {"action" : "add-skill", "strings": [{"value" : "hero"}, {"value": "mobility/movement/dash/dash-active"}], "integers": [{"value": 7}]}, 
                 {"action" : "system-sleep", "floatValue": 0.15},
-                {"action" : "clear-skill-tree"},
-                {"action" : "clear-passive-tree"},
                 {"action" : "enable-skill-tree", "booleans": [{"value": false}]},
+                {"action" : "clear-skill-tree", "strings": [{"value" : "hero"}]},
+                {"action" : "clear-passive-tree", "strings": [{"value" : "hero"}]},
                 {"action" : "remove-skills-hotkey", "strings": [{"value" : "hero"}],  "integers": [{"value": 1}]}
             ]        
         },
@@ -188,8 +188,8 @@
                 {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
                 {"action" : "remove-skills-hotkey", "strings": [{"value" : "hero"}],  "integers": [{"value": 1}]},
                 {"action" : "environment-play-animation", "strings": [{"value" : "gate-skills"}, {"value" : "open"}]},
-                {"action" : "clear-skill-tree"},
-                {"action" : "clear-passive-tree"},
+                {"action" : "clear-skill-tree", "strings": [{"value" : "hero"}]},
+                {"action" : "clear-passive-tree", "strings": [{"value" : "hero"}]},
                 {"action" : "enable-skill-tree", "booleans": [{"value": false}]},
                 {"action" : "wall-remove", "integers": [{"value" : 32}]}       
             ]        
@@ -550,8 +550,9 @@
             "then": 
             [
                 {"action" : "system-sleep", "floatValue": 0.3}, 
-                {"action" : "clear-skill-tree"},
-                {"action" : "clear-passive-tree"},
+                {"action" : "clear-skill-tree", "strings": [{"value" : "hero"}]},
+                {"action" : "clear-passive-tree", "strings": [{"value" : "hero"}]},
+                {"action" : "remove-passive-all", "strings": [{"value" : "hero"}]},
                 {"action" : "enable-skill-tree", "booleans": [{"value": true}]},
                 {"action" : "reset-unit", "strings": [{"value" : "hero"}]},   
                 {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
