@@ -1,5 +1,8 @@
 {
     "texturename" : "status/shield",
+    "light-color": {"red": 194, "green": 251, "blue": 226, "alpha": 100},
+    "light-range": 128,
+    "light-intensity": 0.4,
     "auto-scale": false,
     "animation" :
     [
@@ -17,7 +20,7 @@
             "animated" : true,
             "reverse-mode" : false,
             "side-flip" : false,
-            "speed" : 0.10,
+            "speed" : 0.15,
             "loop" : true,
             "name" : "stand"   
         }
