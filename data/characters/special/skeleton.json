@@ -11,9 +11,10 @@
     "armor-magical": 0,
     "movement-speed": 280,
     "texture": "unit/summoned-skeleton",
-    "abilities":
+    "weapon": "mobility/punch/punch",
+    "items-starter":
     [
-        {"value": "units/enemies/skeleton/arrow-shot"}
+        {"value": "units/rusty-bow"}
     ],
     "level": 1,
     "attributes":

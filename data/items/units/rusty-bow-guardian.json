@@ -1,0 +1,17 @@
+{
+    "caption": "BOW-CAPTION",
+    "description": "BOW-DESCRIPTION",
+    "name": "rusty-bow",
+    "icon": "icon/item/bow",
+    "texture": "items/bow",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 999,
+    "ability": "weapons/bow/volley",
+    "ability-weapon": "units/enemies/skeleton-guardian/barrage",
+    "active-tooltip": false,
+    "weapon-sfx-angle": true,
+    "weapon-sfx": "weapons/rusty-bow",
+    "weapon-sfx-distance": 0.3
+}

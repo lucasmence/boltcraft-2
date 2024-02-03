@@ -12,21 +12,24 @@
     "movement-speed": 260,
     "wanderer": "",
     "texture": "unit/skeleton-guardian",
+    "weapon": "mobility/punch/punch",
     "elite": true,
     "abilities":
     [
-        {"value": "units/enemies/skeleton-guardian/barrage"},
         {"value": "units/enemies/skeleton-guardian/bounce-cast"}
     ],
     "mode-challenge":
     {
-        "abilities":
+        "intelligence": "skeleton-guardian-challenge",
+        "items-starter":
         [
-            {"value": "units/enemies/skeleton-guardian/barrage-faster"},
-            {"value": "units/enemies/skeleton-guardian/bounce-cast"}
-        ],
-        "intelligence": "skeleton-guardian-challenge"
+            {"value": "units/rusty-bow-guardian-faster"}
+        ]
     },
+    "items-starter":
+    [
+        {"value": "units/rusty-bow-guardian"}
+    ],
     "level": 10,
     "attributes":
     [

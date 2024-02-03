@@ -12,6 +12,7 @@
     "weapon": true,
     "sound-name": "special-effects/arrow-cast",    
     "animation": "attack",
+    "animation-weapon": "attack",
     "buff":
     [
         {"value": "units/enemies/skeleton/knockback"}
@@ -33,7 +34,7 @@
         "single-target": true,
         "wave": true,
         "center": true,
-        "texture": "missile/arrow",
+        "texture": "missile/rusty-arrow",
         "attributes":
         [
             {

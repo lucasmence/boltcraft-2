@@ -14,18 +14,19 @@
     "texture": "unit/spectral-skeleton",
     "motion-trail": true,
     "silent": true,
-    "abilities":
-    [
-        {"value": "units/enemies/skeleton/arrow-shot"}
-    ],
+    "weapon": "mobility/punch/punch",
     "mode-challenge":
     {
-        "abilities":
+        "intelligence": "skeleton-challenge",
+        "items-starter":
         [
-            {"value": "units/enemies/skeleton/arrow-shot-faster"}
-        ],
-        "intelligence": "skeleton-challenge"
+            {"value": "units/rusty-bow-faster"}
+        ]    
     },
+    "items-starter":
+    [
+        {"value": "units/rusty-bow"}
+    ],
     "level": 3,
     "attributes":
     [
