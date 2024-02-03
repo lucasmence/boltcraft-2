@@ -1,10 +1,14 @@
 {
-    "type": "linear",
+    "type": "cone-damage",
     "name": "flamethrower",
     "caption": "FLAMETHROWER-CAPTION",
     "description": "FLAMETHROWER-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
+    "missiles": 8,
+    "angle": 8,
+    "depth": 600,
+    "camera-shake": 0.10,
     "cooldown": 0.00,
     "cast-time": 0.00,
     "stop-movement": false,
@@ -14,7 +18,8 @@
     "buff": 
     [
         {"value": "weapons/torch/knockback-flamethrower"},
-        {"value": "weapons/torch/burning"}
+        {"value": "weapons/torch/burning"},
+        {"value": "weapons/torch/stun"}
     ],
     "abilities": 
     [
@@ -28,23 +33,23 @@
         "lifesteal": 0,
         "critical-chance": 0,
         "kill-energy-restore": 0,
-        "range": 200,
+        "range": 125,
         "speed": 1000,
         "scale": 1.00,
         "single-target": false,
         "death-effect": false,
         "wave": true,
         "center": true,
-        "motion-trail": true,
+        "motion-trail": false,
         "cast-ability-end": true,
         "camera-shake-damage": 0.10,
         "texture": "missile/fireball",
-        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
+        "rgba": [{"red": 255}, {"green": 175}, {"blue": 175}, {"alpha": 75}],
         "attributes":
         [
             {
                 "name": "MAGICAL-POWER",
-                "damage": 0.03,
+                "damage": 0.02,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
