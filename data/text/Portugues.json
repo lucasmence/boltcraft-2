@@ -286,8 +286,8 @@
     "SCROLL-OF-FIREBALL-CAPTION": "Pergaminho de Bola de Fogo",
     "SCROLL-OF-RAISE-DEAD-CAPTION": "Pergaminho de Levantar os Mortos",
     "SCROLL-OF-WATER-GUN-CAPTION": "Pergaminho de Arma d'Água",
-    "SCROLL-OF-FROST-RAY-CAPTION": "Pergaminho do Sopro de Fogo",
-    "SCROLL-OF-FLAME-RAY-CAPTION": "Pergaminho de Sopro de Gelo",
+    "SCROLL-OF-FROST-RAY-CAPTION": "Pergaminho do Sopro de Gelo",
+    "SCROLL-OF-FLAME-RAY-CAPTION": "Pergaminho de Sopro de Fogo",
     "SPELLBOOK-OF-SLEEP-CAPTION": "Livro de Feitiço de Sono",
     "SPELLBOOK-OF-POLYMORPH-CAPTION": "Livro de Feitiço de Polimorfia",
 
@@ -313,6 +313,7 @@
     "SLINGSHOT-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Muito Difícil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Muito Baixo \n{info}Frequência de ataque:@ Muito Rápido \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Nenhum.",
     "SPEAR-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Rápido \n{info}Investida:@ Sim \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Alta chance de acerto crítico. \n\n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Nenhum.",
     "SWORD-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {green}Fácil@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Baixo\n{info}Frequência de ataque:@ Rápido \n{info}Investida:@ Sim \n{info}Turnos:@ 3 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Nenhum.",
+    "DUAL-SWORDS-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Baixo\n{info}Frequência de ataque:@ Muito Rápido \n{info}Investida:@ Sim \n{info}Turnos:@ 3 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Nenhum.",
     "TORCH-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Baixo \n{info}Frequência de ataque:@ Médio \n{info}Investida:@ Sim \n{info}Turnos:@ 2 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Inflinge queimadura.",
     "WAND-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {green}Muito Fácil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Muito Rápido \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Nenhum.",
     "STAFF-OF-THE-DEAD-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Difícil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Muito Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Cajado de invocação.",
