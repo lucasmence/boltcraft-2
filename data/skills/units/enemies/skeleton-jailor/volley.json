@@ -6,10 +6,10 @@
     "icon": "icon/skill/volley",
     "energy-cost": 0,
     "missiles": 5,
-    "angle": 6.0,
+    "angle": 5.0,
     "depth": 600,
     "cooldown": 3.00,
-    "cast-time": 1.00,
+    "cast-time": 0.80,
     "cast-time-show": true,
     "stop-movement": true,
     "damage-once": true,
@@ -44,7 +44,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.30,
+                "damage": 0.25,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,

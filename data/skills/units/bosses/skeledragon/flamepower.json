@@ -17,6 +17,11 @@
     "sound-name": "",
     "animation": "attack",
     "animation-weapon": "attack",
+    "abilities-preview":
+    [
+        {"value": "units/bosses/skeledragon/flamestream-preview"},
+        {"value": "units/bosses/skeledragon/flamewave-preview"}
+    ],
     "abilities":
     [
         {"value": "units/bosses/skeledragon/flamestream"},

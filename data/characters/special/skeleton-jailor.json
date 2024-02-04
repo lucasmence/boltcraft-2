@@ -3,7 +3,7 @@
     "name": "skeleton-jailor",
     "intelligence": "skeleton-jailor",
     "icon": "",
-    "health": 300,
+    "health": 200,
     "health-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,
