@@ -6,7 +6,7 @@
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "expiration": 0.00,
-    "cooldown": 5.00,
+    "cooldown": 4.00,
     "cast-time": 0.00,
     "cast-time-show": false,
     "charges": 5,
