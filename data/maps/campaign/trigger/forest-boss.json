@@ -11,7 +11,7 @@
             ],
             "then": 
             [
-                {"action" : "system-sleep", "floatValue": 3.0},
+                {"action" : "system-sleep", "floatValue": 6.0},
                 {"action" : "game-event-change", "integerValue": 3},
                 {"action" : "system-sleep", "floatValue": 2.0},
                 {"action" : "menu-show", "strings": [{"value" : "credits"}], "booleans": [{"value": true}]}
@@ -60,7 +60,9 @@
             ],
             "then": 
             [
-                {"action" : "system-sleep", "floatValue": 3.5},
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "minimap-disable"},
+                {"action" : "system-sleep", "floatValue": 3.0},
                 {"action" : "unit-pause", "floats": [{"value": 600.00}], "strings": [{"value" : "boss"}]}
             ]
         }
