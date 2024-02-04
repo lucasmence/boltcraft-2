@@ -3,7 +3,7 @@
     "name": "skeledragon-spine",
     "intelligence": "none",
     "icon": "",
-    "health": 1000,
+    "health": 1200,
     "health-regeneration": 0.00,
     "energy": 100,
     "energy-regeneration": 0.00,

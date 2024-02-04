@@ -1,35 +1,15 @@
 {
-    "type": "dash",
-    "name": "dash",
-    "caption": "DASH-CAPTION",
-    "description": "DASH-DESCRIPTION",
+    "type": "charged",
+    "name": "charge",
+    "caption": "CHARGE-CAPTION",
+    "description": "CHARGE-DESCRIPTION",
     "icon": "icon/skill/attack",
-    "distance": 600,
-    "speed": 900,
-    "damage": 1,
-    "lifesteal": 0,
-    "critical-chance": 1,
-    "damage-type": 0,
     "energy-cost": 0,
+    "expiration": 0.00,
     "cooldown": 5.00,
-    "cast-time": 0.50,
-    "cast-time-show": true,
-    "allow-collide": false,
-    "special-effect-texture": "",
-    "sound-name": "special-effects/wind-3",
-    "animation": "attack",
-    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
-    "target-point": false,
-    "motion-trail": true,
-    "wall-collide": false,
-    "attributes":
-    [
-        {
-            "name": "PHYSICAL-POWER",
-            "fields":
-            [
-                {"key": "damage", "coefficient": 0.40}
-            ]
-        }
-    ]
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "charges": 3,
+    "ability": "units/bosses/skeledragon/charge-cast",
+    "animation": "attack"
 }

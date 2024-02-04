@@ -3,16 +3,17 @@
     "name": "skeledragon",
     "intelligence": "skeledragon",
     "icon": "",
-    "health": 1000,
+    "health": 1200,
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 5.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 400,
+    "movement-speed": 450,
     "movement-type": "",
     "movement-circular-radius": 120.0,
     "movement-circular-speed": 1.00,
+    "sight-radius": 2000.0,
     "tenacity": 100,
     "wanderer": "wanderer-free-random",
     "texture": "unit/skeledragon",
@@ -24,13 +25,16 @@
         "length": 16,
         "unit": "characters/bosses/skeledragon-spine",
         "damage-reduction": 0.05,
-        "distance": 5.0
+        "distance": 5.0,
+        "sequential-death-timer": 0.08
     },     
     "abilities":
     [
-        {"value": "units/bosses/skeledragon/flamestream"},
+        {"value": "units/bosses/skeledragon/flamepower"},
+        {"value": "units/bosses/skeledragon/charge"},
         {"value": "units/bosses/skeledragon/bone-spike-cast"},
-        {"value": "units/bosses/skeledragon/summon-skeletons"}              
+        {"value": "units/bosses/skeledragon/summon-jailors"},
+        {"value": "units/bosses/skeledragon/flame-grenade"}                
     ],
     "passives":
     [
@@ -41,12 +45,12 @@
     {
         "abilities":
         [
-            {"value": "units/bosses/skeledragon/flamestream"},
+            {"value": "units/bosses/skeledragon/flamepower"},
+            {"value": "units/bosses/skeledragon/charge-powered"},
             {"value": "units/bosses/skeledragon/bone-spike-cast"},
-            {"value": "units/bosses/skeledragon/charge"},
-            {"value": "units/bosses/skeledragon/summon-skeletons"}   
-        ],
-        "intelligence": "skeledragon-challenge"
+            {"value": "units/bosses/skeledragon/summon-jailors"},
+            {"value": "units/bosses/skeledragon/flame-grenade-faster"}  
+        ]
     },
     "level": 20,
     "attributes":

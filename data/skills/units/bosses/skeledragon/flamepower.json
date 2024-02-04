@@ -1,0 +1,25 @@
+{
+    "type": "adaptive-cast",
+    "name": "flamepower",
+    "caption": "FLAMEPOWER-CAPTION",
+    "description": "FLAMEPOWER-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 3.50,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "range": 0,
+    "radius": 0,
+    "health": 0.55,
+    "stop-movement": false,
+    "weapon-color-trigger": false,
+    "trigger-cast-event": false,
+    "sound-name": "",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "abilities":
+    [
+        {"value": "units/bosses/skeledragon/flamestream"},
+        {"value": "units/bosses/skeledragon/flamewave"}
+    ]           
+}

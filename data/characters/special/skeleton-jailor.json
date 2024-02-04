@@ -1,0 +1,41 @@
+{
+    "caption": "SKELETON-CAPTION",
+    "name": "skeleton-jailor",
+    "intelligence": "skeleton-jailor",
+    "icon": "",
+    "health": 300,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 0,
+    "tenacity": 100,
+    "sight-radius": 2000.0,
+    "texture": "unit/skeleton-jailor",
+    "weapon": "mobility/punch/punch",
+    "items-starter":
+    [
+        {"value": "units/rusty-bow-jailor"}
+    ],
+    "passives":
+    [
+        {"value": "units/skeleton-jailor/locking-aura"}
+    ],
+    "level": 3,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

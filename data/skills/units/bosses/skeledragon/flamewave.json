@@ -1,0 +1,54 @@
+{
+    "type": "cone-damage",
+    "name": "flamewave",
+    "caption": "FLAMESTREAM-CAPTION",
+    "description": "FLAMESTREAM-DESCRIPTION",
+    "icon": "icon/skill/flamestream",
+    "energy-cost": 0,
+    "missiles": 30,
+    "angle": 1.5,
+    "depth": 99999,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "damage-once": true,
+    "range": 0,
+    "sound-name": "special-effects/fire-3",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "units/bosses/skeledragon/knockback-flamestream"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 1000,
+        "speed": 100,
+        "speed-increase": 12,
+        "scale": 1.00,
+        "auto-rotate": false,
+        "single-target": false,
+        "self-angle": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "texture": "abilities/fire-blue",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 50}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.80,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

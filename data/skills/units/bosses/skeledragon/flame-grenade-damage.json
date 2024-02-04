@@ -1,0 +1,46 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "flamestream-damage",
+    "caption": "MARK-CAPTION",
+    "description": "MARK-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "caption-status": "DAMAGE-CAPTION",
+    "description-status": "DAMAGE-DESCRIPTION",
+    "duration": 1.00,
+    "damage-instant": 0,
+    "damage-type": 1,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "target-self": false,
+    "resetable": false,
+    "ignore-tenacity": true,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "position": "",
+    "particles": {"red": 0, "green": 200, "blue": 255, "alpha": 150},
+    "particles-frequency": 0.15,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage-instant", "coefficient": 0.50}
+            ]
+        }
+    ]
+}

@@ -5,9 +5,9 @@
     "description": "FLAMESTREAM-DESCRIPTION",
     "icon": "icon/skill/flamestream",
     "energy-cost": 0,
-    "cooldown": 2.50,
-    "cast-time": 0.20,
-    "cast-time-show": true,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
     "stop-movement": true,
     "sfx-casting" : "",
     "sound-name": "special-effects/flamestream",
@@ -15,7 +15,8 @@
     "animation-weapon": "attack",  
     "buff":
     [
-        {"value": "units/bosses/skeledragon/knockback-flamestream"}
+        {"value": "units/bosses/skeledragon/knockback-flamestream"},
+        {"value": "units/bosses/skeledragon/flamestream-damage"}
     ],
     "abilities": 
     [
@@ -30,11 +31,11 @@
         "particles-duration": 2.0,
         "particles-size": 25.0,
         "ability-recast-loop": 0.08,
-        "damage": 1,
+        "damage": 0,
         "damage-type": 1,
         "lifesteal": 0,
         "critical-chance": 1,
-        "range": 500,
+        "range": 1000,
         "speed": 1200,
 		"scale": 1.00,
         "single-target": false,
@@ -45,17 +46,6 @@
         "use-particles-center": false,
         "prop-collide": true,
         "texture": "abilities/fire-blue",
-        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
-        "attributes":
-        [
-            {
-                "name": "MAGICAL-POWER",
-                "damage": 0.60,
-                "critical-chance": 0.00,
-                "speed": 0.00,
-                "range": 0.00,
-                "scale": 0.0
-            }
-        ]
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}]
     }
 }
