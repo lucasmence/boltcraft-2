@@ -20,7 +20,7 @@
         {
             "events":
             [
-                {"event": "initialization"}
+                {"event": "region-entered", "integerValue": 20, "unitName" : "hero"}
             ],
             "conditions":
             [
@@ -28,7 +28,40 @@
             ],
             "then": 
             [  
-                {"action" : "music-change", "strings": [{"value" : "boss"}]}  
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "fog-toggle", "booleans": [{"value": false }]},
+                {"action" : "music-pause"}, 
+                {"action" : "camera-move-unit", "unitName": "boss", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "play-sound", "strings": [{"value" : "units/dragon-roar"}]},
+                {"action" : "camera-shake", "floats": [{"value" : 3.5}]}, 
+                {"action" : "system-sleep", "floatValue": 3.5},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "add-wall", "integers": [{"value": 25 }]},
+                {"action" : "environment-play-animation-region", "integers": [{"value": 25 }], "strings": [{"value" : "break"}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "unit-unpause", "strings": [{"value" : "boss"}]},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "fog-toggle", "booleans": [{"value": true }]},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "music-change", "strings": [{"value" : "boss"}]}
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 3.5},
+                {"action" : "unit-pause", "floats": [{"value": 600.00}], "strings": [{"value" : "boss"}]}
             ]
         }
     ],
