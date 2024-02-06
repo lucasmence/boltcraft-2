@@ -19,10 +19,7 @@
                 {"value": "foods/cheese"},
                 {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
-                {"value": "consumibles/mana-potion"},
-                {"value": "spellbooks/scroll-of-water-gun"},
-                {"value": "spellbooks/scroll-of-flame-ray"},
-                {"value": "spellbooks/scroll-of-frost-ray"}
+                {"value": "consumibles/mana-potion"}
             ] 
         }     
     ],

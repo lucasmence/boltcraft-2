@@ -12,8 +12,6 @@
             [
                 {"value": "power-ups/gold-coin-level-2"},
                 {"value": "power-ups/gold-coin-level-3"},
-                {"value": "spellbooks/scroll-of-fireball"},
-                {"value": "spellbooks/scroll-of-raise-dead"},
                 {"value": "weapons/dagger"},
                 {"value": "weapons/slingshot"},
                 {"value": "weapons/spear"},
@@ -62,10 +60,7 @@
                 {"value": "foods/cheese"},
                 {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
-                {"value": "consumibles/mana-potion"},
-                {"value": "spellbooks/scroll-of-water-gun"},
-                {"value": "spellbooks/scroll-of-flame-ray"},
-                {"value": "spellbooks/scroll-of-frost-ray"}
+                {"value": "consumibles/mana-potion"}
             ] 
         }     
     ],
@@ -86,10 +81,7 @@
     [
         {"value": "consumibles/healing-potion"},
         {"value": "consumibles/mana-potion"},
-        {"value": "power-ups/gold-coin-level-1"},
-        {"value": "spellbooks/scroll-of-water-gun"},
-        {"value": "spellbooks/scroll-of-flame-ray"},
-        {"value": "spellbooks/scroll-of-frost-ray"}
+        {"value": "power-ups/gold-coin-level-1"}
     ],
     "min-food-spawn": 1,
     "max-food-spawn": 2,
