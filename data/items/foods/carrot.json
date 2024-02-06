@@ -10,5 +10,6 @@
     "buy-value": 50,
     "sell-value": 25,
     "potion-type": "food",
-    "consumible": true
+    "consumible": true,
+    "inventory-allowed": false
 }
