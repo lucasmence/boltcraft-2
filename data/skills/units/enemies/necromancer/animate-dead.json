@@ -22,6 +22,7 @@
     "scale": 1,
     "sound-name": "special-effects/fire-impact",
     "animation": "attack",
+    "animation-weapon": "attack",
     "buff": 
     [
         {"value": "units/enemies/necromancer/animate-dead-mark"}

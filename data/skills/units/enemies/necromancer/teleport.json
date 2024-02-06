@@ -11,6 +11,7 @@
     "special-effect-texture": "",
     "sound-name": "special-effects/teleport",
     "animation": "attack",
+    "animation-weapon": "attack",
     "random" : true,
     "forget-target": true,
     "motion-trail": true

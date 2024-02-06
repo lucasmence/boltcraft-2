@@ -12,21 +12,24 @@
     "movement-speed": 240,
     "wanderer": "wanderer-free",
     "texture": "unit/necromancer",
+    "weapon": "mobility/punch/punch",
     "abilities":
     [
-        {"value": "units/enemies/necromancer/magic-missile"},
         {"value": "units/enemies/necromancer/animate-dead"}
     ],
     "mode-challenge":
     {
         "abilities":
         [
-            {"value": "units/enemies/necromancer/magic-missile"},
             {"value": "units/enemies/necromancer/animate-dead"},
             {"value": "units/enemies/necromancer/teleport"}
         ],
         "intelligence": "necromancer-challenge"
     },
+    "items-starter":
+    [
+        {"value": "units/necromancer-staff"}
+    ],
     "level": 9,
     "attributes":
     [

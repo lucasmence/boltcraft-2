@@ -6,11 +6,12 @@
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "cooldown": 1.50,
-    "cast-time": 0.60,
+    "cast-time": 0.40,
     "cast-time-show": true,
     "stop-movement": true,
     "weapon": true,
     "animation": "attack",
+    "animation-weapon": "attack",
     "sound-name": "special-effects/locking",  
     "buff":
     [
