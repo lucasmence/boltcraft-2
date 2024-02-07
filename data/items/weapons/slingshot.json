@@ -11,7 +11,13 @@
     "ability": "weapons/slingshot/mangonel",
     "ability-weapon": "weapons/slingshot/slingshot",
     "active-tooltip": false,
-    "weapon-sfx-angle": true,
-    "weapon-sfx-flip": {"x": false, "y": true},
-    "weapon-sfx": "weapons/slingshot"
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/slingshot"
+        }
+    ]
 }

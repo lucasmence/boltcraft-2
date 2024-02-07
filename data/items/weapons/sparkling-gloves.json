@@ -11,7 +11,14 @@
     "ability": "weapons/sparkling-gloves/zap-bolt",
     "ability-weapon": "weapons/sparkling-gloves/sparkling-gloves",
     "active-tooltip": false,
-    "weapon-sfx-angle": true,
-    "weapon-sfx-flip": {"x": true, "y": true},
-    "weapon-sfx": "weapons/sparkling-gloves"
+
+    "weapon-sfx":
+    [
+        {   
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/sparkling-gloves"
+        }
+    ]
+    
 }

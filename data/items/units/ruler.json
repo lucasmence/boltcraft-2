@@ -11,6 +11,12 @@
     "ability": "weapons/sword/cleave",
     "ability-weapon": "weapons/wooden-sword/sword",
     "active-tooltip": false,
-    "weapon-sfx-angle": true,
-    "weapon-sfx": "weapons/ruler"
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/ruler"
+        }
+    ]
+
 }

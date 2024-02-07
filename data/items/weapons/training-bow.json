@@ -11,7 +11,13 @@
     "ability": "weapons/bow/volley",
     "ability-weapon": "weapons/training-bow/bow",
     "active-tooltip": false,
-    "weapon-sfx-angle": true,
-    "weapon-sfx": "weapons/bow",
-    "save-allowed": false
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/bow",
+            "save-allowed": false
+        }
+    ]
 }

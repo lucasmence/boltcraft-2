@@ -11,7 +11,12 @@
     "ability": "weapons/bow/volley",
     "ability-weapon": "units/enemies/skeleton/arrow-shot",
     "active-tooltip": false,
-    "weapon-sfx-angle": true,
-    "weapon-sfx": "weapons/rusty-bow",
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/rusty-bow"
+        }
+    ],
     "weapon-sfx-distance": 0.3
 }

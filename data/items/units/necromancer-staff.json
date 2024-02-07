@@ -11,8 +11,13 @@
     "ability": "weapons/bow/volley",
     "ability-weapon": "units/enemies/necromancer/magic-missile",
     "active-tooltip": false,
-    "weapon-sfx-angle": true,
-    "weapon-sfx-flip": {"x": true, "y": true},
-    "weapon-sfx": "weapons/necromancer-staff",
-    "weapon-sfx-distance": 0.3
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/necromancer-staff",
+            "weapon-sfx-distance": 0.3
+        }
+    ]
 }

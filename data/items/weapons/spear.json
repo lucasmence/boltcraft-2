@@ -12,7 +12,13 @@
     "ability-weapon": "weapons/spear/spear",
     "ability-weapon-secondary": "weapons/spear/spear-missile",
     "active-tooltip": false,
-    "weapon-sfx-angle": true,
-    "weapon-sfx-flip": {"x": false, "y": true},
-    "weapon-sfx": "weapons/spear"
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/spear"
+        }
+    ]
 }

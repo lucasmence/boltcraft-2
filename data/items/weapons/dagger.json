@@ -11,6 +11,11 @@
     "ability": "weapons/dagger/throw",
     "ability-weapon": "weapons/dagger/dagger",
     "active-tooltip": false,
-    "weapon-sfx-angle": true,
-    "weapon-sfx": "weapons/dagger"
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/dagger"
+        }
+    ]
 }
