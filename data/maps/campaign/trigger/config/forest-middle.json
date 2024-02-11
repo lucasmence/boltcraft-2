@@ -1,0 +1,141 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "silver-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "consumibles/protection-potion"},
+                {"value": "consumibles/adrenaline-potion"},
+                {"value": "consumibles/speed-potion"},
+                {"value": "power-ups/gold-coin-level-2"},
+                {"value": "power-ups/gold-coin-level-3"},
+                {"value": "permanents/bone-helmet"},
+                {"value": "permanents/moonstone"},
+                {"value": "permanents/silver-necklace"},
+                {"value": "permanents/silver-ring"},
+                {"value": "permanents/silver-talisman"},
+                {"value": "permanents/wooden-mask"},
+                {"value": "weapons/dagger"},
+                {"value": "weapons/slingshot"},
+                {"value": "weapons/spear"},
+                {"value": "weapons/torch"},
+                {"value": "weapons/dual-swords"},
+                {"value": "weapons/staff-of-the-dead"},
+                {"value": "weapons/sparkling-gloves"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 5, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "foods/bread"},
+                {"value": "foods/carrot"},
+                {"value": "permanents/leather-helmet"},
+                {"value": "permanents/leather-boots"},
+                {"value": "permanents/leather-bracelet"},
+                {"value": "permanents/leather-cape"},
+                {"value": "permanents/leather-chestplate"},
+                {"value": "permanents/leather-hood"},
+                {"value": "power-ups/gold-coin-level-1"},
+                {"value": "keys/silver-key"}
+            ]
+        }    
+    ],
+    "min-items-spawn": 1,
+    "max-items-spawn": 4,
+    "list-items-spawn":
+    [
+        {"value": "consumibles/healing-potion"},
+        {"value": "consumibles/mana-potion"},
+        {"value": "power-ups/gold-coin-level-1"}
+    ],
+    "min-food-spawn": 1,
+    "max-food-spawn": 2,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"}
+    ],    
+    "environments-drop": 
+    [
+        {
+            "chance": 50, 
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-enviroment"}
+            ] 
+        },
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"}
+            ] 
+        }      
+    ],
+    "environments-drop-hit": 
+    [
+        {
+            "chance": 1, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "keys/silver-key"}
+            ] 
+        }    
+    ],
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 1,
+    "list-chests-spawn":
+    [
+        {"value": "special/silver-chest"}
+    ],
+    "shrine-chance": 40,
+    "min-shrines-spawn": 0,
+    "max-shrines-spawn": 1,
+    "list-shrines-spawn":
+    [
+        {"value": "special/shrine"}
+    ],
+    "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255},
+    "prop-wall": "prop/shrub-wall",
+    "prop-wall-vertical": "prop/shrub-wall-vertical",
+    "merchant-spawn-chance": 1.0,
+    "merchant-spawn":
+    [
+        {"value": "store-forest-01-general"} 
+    ],
+    "special-exits-chance": 0.30,
+    "special-exits":
+    [
+        {"value": "campaign/extras/forest-merchant"} 
+    ],
+    "musics": 
+    [
+        {"value": "woods"},
+        {"value": "woods-2"},
+        {"value": "woods-3"}
+    ]
+
+}
