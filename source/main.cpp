@@ -53,25 +53,7 @@ int main()
     Manager *manager = new Manager(settings);
     manager->window = window;
     manager->setView();
-    manager->mapsListAllowed = {
-        "forest-01",
-        "forest-02",
-        "forest-03",
-        "forest-04",
-        "forest-05",
-        "forest-06",
-        "forest-07",
-        "forest-boss",
-        "forest-gate",
-        "forest-cursed-woods",
-        "forest-merchant",
-        "forest-oasis",
-        "forest-shrine",
-        "forest-village",
-        "sandbox",
-        "menu-1",
-        "menu-2",
-        "tutorial-chamber" };
+    manager->mapsListAllowed = { };
 
     while (window->isOpen())
     {
