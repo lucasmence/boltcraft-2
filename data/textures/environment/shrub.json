@@ -1,7 +1,8 @@
 {
     "texturename" : "environments/shrub",
     "texture-original-chance": 20,
-    "camouflage": true,
+    "camouflage": true, 
+    "shadow": true,
     "animation" :
     [
         {
