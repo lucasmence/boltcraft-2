@@ -1,0 +1,22 @@
+{
+    "config":"campaign/trigger/config/forest-late",
+    "quest-defeat-enemies": 10,
+    "procedural": true,
+    "procedural-list": "campaign/forest",
+    "procedural-exit-door": "environment/portal",
+    "procedural-room-size": 9,
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 24,
+    "unit-spawn":
+    [
+        {"value": "enemies/zombie"},
+        {"value": "enemies/skeleton"},
+        {"value": "enemies/ghoul"},
+        {"value": "enemies/beetle-spitter"},
+        {"value": "enemies/beetle-bomber"},
+        {"value": "enemies/skeleton-knight"},
+        {"value": "enemies/necromancer"}          
+    ], 
+    "exit": "campaign/forest-boss"
+
+}
