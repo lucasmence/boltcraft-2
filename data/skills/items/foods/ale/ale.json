@@ -6,7 +6,7 @@
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "cooldown": 5.00,
-    "cast-time": 0.00,
+    "cast-time": 0.50,
     "cast-time-show": true,
     "stop-movement": false,
     "sound-name": "",

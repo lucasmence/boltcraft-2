@@ -20,7 +20,7 @@
     "lifesteal": 0,
     "energy-cost": 0,
     "cooldown": 5.0,
-    "cast-time": 0.00,
+    "cast-time": 0.20,
     "cast-time-show": true,
     "armor-physical": 0,
     "armor-magical": 0,
