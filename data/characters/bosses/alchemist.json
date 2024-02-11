@@ -1,0 +1,54 @@
+{
+    "caption": "ALCHEMIST-CAPTION",
+    "name": "alchemist",
+    "intelligence": "alchemist",
+    "icon": "",
+    "health": 800,
+    "health-regeneration": 1.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 300,
+    "sight-radius": 800.0,
+    "tenacity": 0,
+    "texture": "unit/alchemist",
+    "elite": true,   
+    "abilities":
+    [
+        {"value": "units/bosses/alchemist/potion-blast"},
+        {"value": "units/bosses/alchemist/bouncing-potion-blast"},
+        {"value": "units/bosses/alchemist/healing-potion"},
+        {"value": "units/bosses/alchemist/huge-potion-blast"},
+        {"value": "units/bosses/alchemist/radioactive-potion"}                    
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/bosses/alchemist/potion-blast"},
+            {"value": "units/bosses/alchemist/bouncing-potion-blast"},
+            {"value": "units/bosses/alchemist/healing-potion-greater"},
+            {"value": "units/bosses/alchemist/huge-potion-blast"},
+            {"value": "units/bosses/alchemist/radioactive-potion"},
+            {"value": "units/bosses/alchemist/potion-blast-extra"}                    
+        ],   
+        "intelligence": "alchemist-challenge"  
+    },
+    "level": 15,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "type": "linear",
+    "name": "potion-blast",
+    "caption": "POISON-GRENADE-CAPTION",
+    "description": "POISON-GRENADE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/throw",  
+    "animation": "attack",
+    "particles": {"red": 125, "green": 50, "blue": 255, "alpha": 125, "duration": 2.00, "count": 24, "size": 40},
+    "ability-preview": "units/bosses/alchemist/potion-blast-area-effect-preview",
+    "abilities": 
+    [
+        {"value": "units/bosses/alchemist/potion-blast-area"},
+        {"value": "units/bosses/alchemist/potion-blast-area-effect"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 600,
+        "speed": 1200,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "cast-ability-end": true,
+        "auto-rotate": false,
+        "self-angle": false,
+        "point-area": true,
+        "prop-collide": false,
+        "prop-collide-center": false,
+        "jump-speed": 0.0,
+        "jump-speed-scale": 0.30,
+        "texture": "missile/potion-blast"
+    }
+}

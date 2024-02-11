@@ -1,0 +1,48 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "radioactive-potion-damage",
+    "caption": "MARK-CAPTION",
+    "description": "MARK-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "caption-status": "DAMAGE-CAPTION",
+    "description-status": "DAMAGE-DESCRIPTION",
+    "duration": 10.00,
+    "damage": 1,
+    "damage-instant": 0,
+    "damage-type": 2,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "target-self": false,
+    "resetable": false,
+    "ignore-tenacity": true,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "position": "",
+    "particles": {"red": 120, "green": 200, "blue": 100, "alpha": 60},
+    "particles-frequency": 0.05,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage-instant", "coefficient": 0.50},
+                {"key": "damage", "coefficient": 0.14}
+            ]
+        }
+    ]
+}

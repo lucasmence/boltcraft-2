@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "huge-potion-blast",
+    "caption": "CLEAVE-CAPTION",
+    "description": "CLEAVE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 6.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/throw",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "units/bosses/alchemist/huge-potion-blast-area-effect"},
+        {"value": "units/bosses/alchemist/huge-potion-blast-area"}
+    ]        
+}
