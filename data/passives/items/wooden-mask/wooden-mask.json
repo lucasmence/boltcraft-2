@@ -19,6 +19,6 @@
     },
     "trigger-value":
     [
-        {"field": "damage-instant", "value": 0.05}
+        {"field": "damage-instant", "value": 0.03}
     ]
 }
