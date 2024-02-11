@@ -5,7 +5,7 @@
     "description": "FLAMEPOWER-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
-    "cooldown": 3.50,
+    "cooldown": 4.00,
     "cast-time": 0.50,
     "cast-time-show": true,
     "range": 0,

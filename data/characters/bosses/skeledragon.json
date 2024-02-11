@@ -3,7 +3,7 @@
     "name": "skeledragon",
     "intelligence": "skeledragon",
     "icon": "",
-    "health": 1200,
+    "health": 1000,
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 5.00,

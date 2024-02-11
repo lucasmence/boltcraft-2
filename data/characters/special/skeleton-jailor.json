@@ -3,7 +3,7 @@
     "name": "skeleton-jailor",
     "intelligence": "skeleton-jailor",
     "icon": "",
-    "health": 200,
+    "health": 150,
     "health-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -22,7 +22,7 @@
     [
         {"value": "units/skeleton-jailor/locking-aura"}
     ],
-    "level": 3,
+    "level": 1,
     "attributes":
     [
         {
