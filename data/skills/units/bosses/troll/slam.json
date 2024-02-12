@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "slam",
+    "caption": "SLAM-CAPTION",
+    "description": "SLAM-DESCRIPTION",
+    "icon": "icon/skill/slam",
+    "energy-cost": 0,
+    "cooldown": 20.00,
+    "cast-time": 2.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/explosion-1",
+    "animation": "attack",
+    "ability-preview": "units/bosses/troll/slam-preview",
+    "abilities":
+    [
+        {"value": "units/bosses/troll/slam-effect"}
+    ]        
+}

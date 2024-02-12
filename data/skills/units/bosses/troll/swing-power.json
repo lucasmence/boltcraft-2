@@ -1,0 +1,25 @@
+{
+    "type": "adaptive-cast",
+    "name": "swing-power",
+    "caption": "FLAMEPOWER-CAPTION",
+    "description": "FLAMEPOWER-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 2.40,
+    "cast-time": 0.40,
+    "cast-time-show": true,
+    "range": 0,
+    "radius": 0,
+    "health": 0.40,
+    "stop-movement": true,
+    "weapon-color-trigger": false,
+    "trigger-cast-event": false,
+    "sound-name": "",
+    "animation": "attack",
+    "animation-weapon": "attack-2",
+    "abilities":
+    [
+        {"value": "units/bosses/troll/swing"},
+        {"value": "units/bosses/troll/dual-swing"}
+    ]           
+}

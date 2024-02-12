@@ -1,0 +1,54 @@
+{
+    "caption": "TROLL-CAPTION",
+    "name": "troll",
+    "intelligence": "troll",
+    "icon": "",
+    "health": 1600,
+    "health-regeneration": 2.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 200,
+    "sight-radius": 800.0,
+    "tenacity": 0,
+    "texture": "unit/troll",
+    "weapon": "mobility/punch/punch",
+    "elite": true,   
+    "abilities":
+    [
+        {"value": "units/bosses/troll/boulder"},
+        {"value": "units/bosses/troll/shockwave"},
+        {"value": "units/bosses/troll/bounce"},
+        {"value": "units/bosses/troll/slam"},
+        {"value": "units/bosses/troll/boulder-extra"}              
+    ],
+    
+    "mode-challenge":
+    {
+        "passives":
+        [
+            {"value": "units/troll/troll-skin"}           
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/troll-wooden-club"}
+    ],
+    "level": 15,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

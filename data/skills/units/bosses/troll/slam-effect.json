@@ -1,0 +1,45 @@
+{
+    "type": "cone-damage",
+    "name": "slam-effect",
+    "caption": "POISON-GRENADE-CAPTION",
+    "description": "POISON-GRENADE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "missiles": 21,
+    "angle": 18.0,
+    "depth": 600,
+    "range": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "camera-shake": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "",
+    "animation": "",
+    "animation-weapon": "",
+    "abilities": 
+    [
+        {"value": "units/bosses/troll/slam-direction"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0.00,
+        "critical-chance": 1,
+        "range": 800,
+        "speed": 1600,
+        "scale": 1,
+        "damage-reduction": 0.00,
+        "auto-rotate": false,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": false,
+        "motion-trail": false,
+        "prop-destroy": false,
+        "cast-ability-end": true,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}]
+    }
+}

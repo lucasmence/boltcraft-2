@@ -1,0 +1,24 @@
+{
+    "type": "consecutive-cast",
+    "name": "triple-swing",
+    "caption": "SLASH-CAPTION",
+    "description": "SLASH-DESCRIPTION",
+    "icon": "icon/skill/dual-swords",
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "animation-weapon": "",
+    "consecutive-skills":
+    [
+        {"value": 0, "delay": 0.60},
+        {"value": 0, "delay": 0.00}
+    ],
+    "abilities": 
+    [
+        {"value": "units/bosses/troll/dual-swing-attack"}
+    ]
+}

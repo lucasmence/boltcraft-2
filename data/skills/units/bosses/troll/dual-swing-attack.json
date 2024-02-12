@@ -1,0 +1,47 @@
+{
+    "type": "weapon",
+    "name": "swing",
+    "caption": "SWORD-CAPTION",
+    "description": "SWORD-DESCRIPTION",
+    "icon": "icon/skill/sword",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": false,
+    "stop-movement": true,
+    "ignore-weapon-animation": true,
+    "animation-cast": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack-2",
+    "duration": 0.30,
+    "camera-shake-damage": 1.00,
+    "clash": false,
+    "sfx-clash": "",
+    "sound-name-clash": "",
+    "buff": 
+    [
+        {"value": "units/bosses/troll/knockback-swing"},
+        {"value": "units/bosses/troll/stun-swing"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/bosses/troll/charge-dual-swing"}
+    ],
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.99}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "caption": "WOODEN-CLUB-CAPTION",
+    "description": "WOODEN-CLUB-DESCRIPTION",
+    "name": "wooden-club",
+    "icon": "icon/item/sword",
+    "texture": "items/sword",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 999,
+    "ability": "weapons/sword/cleave",
+    "ability-weapon": "units/bosses/troll/swing-power",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/troll-wooden-club"
+        }
+    ],
+    "weapon-sfx-distance": 0.4
+}

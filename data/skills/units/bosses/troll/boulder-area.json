@@ -1,0 +1,67 @@
+{
+    "type": "cone-damage",
+    "name": "potion-blast-effect",
+    "caption": "POISON-GRENADE-CAPTION",
+    "description": "POISON-GRENADE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "missiles": 20,
+    "angle": 18.0,
+    "depth": 600,
+    "range": 99999,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "camera-shake": 1.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/starfall",
+    "animation": "",
+    "animation-weapon": "",
+    "buff": 
+    [
+        {"value": "units/bosses/troll/knockback-boulder"},
+        {"value": "units/bosses/troll/stun-boulder"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/bosses/troll/boulder-smoke"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 100}, {"green": 100}, {"blue": 0}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "ability-recast-loop": 0.06,
+        "caster-position-spawn": false,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0.00,
+        "critical-chance": 1,
+        "range": 180,
+        "speed": 240,
+        "scale": 1,
+        "damage-reduction": 0.00,
+        "auto-rotate": false,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": true,
+        "motion-trail": false,
+        "prop-destroy": false,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 1.29,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
