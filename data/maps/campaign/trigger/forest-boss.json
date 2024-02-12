@@ -95,7 +95,10 @@
     "unit-spawn-limit": 1,
     "unit-spawn":
     [
-        {"value": "bosses/skeledragon"}  
+        {"value": "bosses/skeledragon"},
+        {"value": "bosses/alchemist"},
+        {"value": "bosses/scarecrow"},
+        {"value": "bosses/troll"}  
     ],
     "merchant-spawn-chance": 0.0,
     "merchant-spawn":
