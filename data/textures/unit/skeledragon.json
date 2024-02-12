@@ -1,7 +1,9 @@
 {
     "texturename" : "units/skeledragon",
     "texture-blood": "status/bone-dust",
-
+    "light-color": {"red": 200, "green": 200, "blue": 200, "alpha": 100},
+    "light-range": 140,
+    "light-intensity": 0.3,
     "motion-trail-frequency": 0.02,
     "animation" :
     [
