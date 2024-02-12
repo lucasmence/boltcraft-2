@@ -24,17 +24,6 @@
             {"value": "units/enemies/zombie/bounce"}
         ]
     },
-    "item-drop":
-    [
-        {
-            "chance": 5,
-            "drops":
-            [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"}
-            ]
-        }
-    ],
     "level": 1,
     "attributes":
     [
