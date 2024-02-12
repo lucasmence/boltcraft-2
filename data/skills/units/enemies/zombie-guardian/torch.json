@@ -1,0 +1,21 @@
+{
+    "type": "multi-skill",
+    "name": "torch",
+    "caption": "TORCH-CAPTION",
+    "description": "TORCH-DESCRIPTION",
+    "icon": "icon/skill/torch",
+    "energy-cost": 0,
+    "duration": 1.00,
+    "cooldown": 0.00,
+    "cast-time": 0.20,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "is-combo": true,
+    "lock-casting": true,
+    "keyword": "torch",
+    "abilities": [
+        {"value": "units/enemies/zombie-guardian/attack-cone-1"},
+        {"value": "units/enemies/zombie-guardian/attack-cone-2"}
+    ],
+    "animation": "attack"
+}

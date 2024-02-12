@@ -1,0 +1,44 @@
+{
+    "type": "weapon",
+    "name": "torch-cone-second",
+    "caption": "TORCH-CAPTION",
+    "description": "TORCH-DESCRIPTION",
+    "icon": "icon/skill/torch",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.20,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/torch-swing",
+    "animation": "attack",
+    "animation-weapon": "attack-2",
+    "duration": 0.20,
+    "camera-shake-damage": 0.10,
+    "buff": 
+    [
+        {"value": "units/enemies/zombie-guardian/combo"},
+        {"value": "units/enemies/zombie-guardian/knockback"},   
+        {"value": "units/enemies/zombie-guardian/burning"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/enemies/zombie-guardian/charge"},
+        {"value": "units/enemies/zombie-guardian/attack-smoke"}
+    ],
+    "particles": {"red": 0, "green": 150, "blue": 255, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.40}
+            ]
+        }
+    ]
+}

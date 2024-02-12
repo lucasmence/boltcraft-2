@@ -1,0 +1,22 @@
+{
+    "type": "load-ability",
+    "name": "bounce",
+    "caption": "BOUNCE-CAPTION",
+    "description": "BOUNCE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 2.00,
+    "cast-time": 0.00,
+    "load-time": 0.15,
+    "reset-attribute-time": 0.20,
+    "duration": 0.15,
+    "disable-cancelling": true,
+    "stop-movement": false,
+    "key-pressing": false,
+    "silence": true,
+    "animation": "dash",
+    "attribute-load": "",
+    "sound-name": "",
+    "buff": [{"value": "units/enemies/zombie-guardian/slow-bounce-caster"}],
+    "abilities": [{"value": "units/enemies/zombie-guardian/bounce-active"}]
+}

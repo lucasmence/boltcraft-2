@@ -1,0 +1,58 @@
+{
+    "caption": "GUARDIAN-CAPTION",
+    "name": "zombie-guardian",
+    "intelligence": "zombie-guardian",
+    "icon": "",
+    "health": 700,
+    "health-regeneration": 1.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 280,
+    "texture": "unit/zombie-guardian",
+    "weapon": "mobility/punch/punch",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/enemies/zombie-guardian/flamethrower"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/zombie-guardian/flamethrower"},
+            {"value": "units/enemies/zombie-guardian/bounce"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/torch-blue"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 5,
+            "drops":
+            [
+                {"value": "weapons/torch"}
+            ]
+        }
+    ],
+    "level": 10,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
