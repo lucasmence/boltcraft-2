@@ -30,6 +30,16 @@
     [
         {"value": "units/rusty-bow-guardian"}
     ],
+    "item-drop":
+    [
+        {
+            "chance": 5,
+            "drops":
+            [
+                {"value": "weapons/bow"}
+            ]
+        }
+    ],
     "level": 10,
     "attributes":
     [
