@@ -86,7 +86,9 @@
     "unit-spawn-limit": 1,
     "unit-spawn":
     [
-        {"value": "enemies/skeleton-guardian"}     
+        {"value": "enemies/skeleton-guardian"},
+        {"value": "enemies/zombie-guardian"},
+        {"value": "enemies/ghoul-guardian"}     
     ]
 
 }
