@@ -1,0 +1,38 @@
+{
+    "type": "aoe-damage",
+    "name": "vortex-area",
+    "caption": "VORTEX-CAPTION",
+    "description": "VORTEX-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "level": 0,
+    "buy-value": 0,
+    "scale": 4.00,
+    "area": 150,
+    "range": 1000,
+    "range-minimum": 1000,
+    "range-random-angle": 360,
+    "range-random": true,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.30,
+    "stop-movement": false,
+    "delay-circle-model-size": [{"x": 20.0}, {"y": 0.0}],
+    "rgba-delay-circle-model": [{"red": 50}, {"green": 200}, {"blue": 200}, {"alpha": 50}],
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "abilities": 
+    [
+        {"value": "units/bosses/scarecrow/vortex-missile"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "vortex-missile"}
+    ]
+}

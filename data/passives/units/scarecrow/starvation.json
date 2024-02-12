@@ -1,0 +1,25 @@
+{
+    "type": "ability-cast",
+    "name": "starvation",
+    "caption": "STARVATION-CAPTION",
+    "description": "STARVATION-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 0.00,
+    "auto-cast-loop": 1.00,
+    "abilities": 
+    [
+        {"value" : "units/bosses/scarecrow/starvation"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

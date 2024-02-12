@@ -1,0 +1,65 @@
+{
+    "type": "linear",
+    "name": "vortex-missile",
+    "caption": "VORTEX-CAPTION",
+    "description": "VORTEX-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "",
+    "ability-preview": "units/bosses/scarecrow/rake-return-preview",
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 2.0, "max": 5.0},
+            "time": {"min": 2.0, "max": 3.0},
+            "color": {"min":{"red": 100, "green": 0, "blue": 0, "alpha": 50}, "max":{"red": 125, "green": 0, "blue": 0, "alpha": 100}},
+            "speed": {"min": 75.0, "max": 150.0},
+            "fade-time": {"min": 2.0, "max": 5.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.10
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 0}, {"blue": 0}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "caster-position-spawn": false,
+        "return-to-caster-instant": true,
+        "spawn-point": true,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 1.00,
+        "critical-chance": 1,
+        "distance": 99999,
+        "speed": 500,
+        "scale": 1.0,
+        "auto-rotate": false,
+        "single-target": false,
+        "wave": true,
+        "prop-collide": false,
+        "motion-trail": true,
+        "prop-destroy": false,
+        "environments-destroy": false,
+        "texture": "missile/scythe-red",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 125}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.05,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

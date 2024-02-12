@@ -1,0 +1,23 @@
+{
+    "caption": "SCYTHE-CAPTION",
+    "description": "SCYTHE-DESCRIPTION",
+    "name": "scarecrow-scythe",
+    "icon": "icon/item/sword",
+    "texture": "items/sword",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 999,
+    "ability": "weapons/sword/cleave",
+    "ability-weapon": "units/bosses/scarecrow/scythe-attack",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/scarecrow-scythe"
+        }
+    ],
+    "weapon-sfx-distance": 0.3
+}
