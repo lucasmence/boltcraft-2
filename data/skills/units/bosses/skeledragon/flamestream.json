@@ -9,6 +9,7 @@
     "cast-time": 0.00,
     "cast-time-show": false,
     "stop-movement": true,
+    "camera-shake": 0.20,
     "sfx-casting" : "",
     "sound-name": "special-effects/flamestream",
     "animation": "attack",  

@@ -10,6 +10,7 @@
     "depth": 99999,
     "cooldown": 0.00,
     "cast-time": 0.00,
+    "camera-shake": 0.30,
     "cast-time-show": false,
     "stop-movement": false,
     "damage-once": true,

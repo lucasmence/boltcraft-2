@@ -13,6 +13,7 @@
     "energy-cost": 0,
     "cooldown": 0.00,
     "cast-time": 0.50,
+    "camera-shake": 0.20,
     "cast-time-show": true,
     "allow-collide": false,
     "special-effect-texture": "",
