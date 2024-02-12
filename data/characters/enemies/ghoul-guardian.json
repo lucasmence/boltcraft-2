@@ -1,0 +1,48 @@
+{
+    "caption": "GUARDIAN-CAPTION",
+    "name": "ghoul-guardian",
+    "intelligence": "ghoul-guardian",
+    "icon": "",
+    "health": 600,
+    "health-regeneration": 0.50,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 310,
+    "texture": "unit/ghoul-guardian",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/enemies/ghoul-guardian/tackle"},
+        {"value": "units/enemies/ghoul-guardian/charge"},
+        {"value": "units/enemies/ghoul-guardian/mirror-image"}
+    ],
+    "passives":
+    [
+        {"value": "units/ghoul-guardian/blindness"}
+    ],
+    "mode-challenge":
+    {
+        "passives":
+        [
+            {"value": "units/ghoul-guardian/ghost"}
+        ]
+    },
+    "level": 10,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
