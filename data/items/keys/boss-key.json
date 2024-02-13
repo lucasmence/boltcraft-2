@@ -1,0 +1,11 @@
+{
+    "caption": "BOSS-KEY-CAPTION",
+    "description": "BOSS-KEY-DESCRIPTION",
+    "name": "boss-key",
+    "icon": "icon/item/boss-key",
+    "texture": "items/boss-key",
+    "level": 1,
+    "buy-value": 0,
+    "sell-value": 0,
+    "save-allowed": false
+}

@@ -246,6 +246,7 @@
     "NECROMANCER-CAPTION" : "Necromante",
     "ARROW-TURRET-CAPTION" : "Torreta de Flechas",
     "SILVER-CHEST-CAPTION" : "Baú Prateado",
+    "BOSS-CHEST-CAPTION" : "Baú de Chefe",
     "GOLDEN-CHEST-CAPTION": "Baú Dourado",
     "SKELEDRAGON-CAPTION" : "Dragão Esqueleto",
     "ALCHEMIST-CAPTION" : "Alquimista",
@@ -310,6 +311,7 @@
     "KEY-CAPTION": "Chave",
     "GOLDEN-KEY-CAPTION": "Chave Dourada",
     "SILVER-KEY-CAPTION": "Chave Prateada",
+    "BOSS-KEY-CAPTION": "Chave de Chefe",
 
     "GOLD-COIN-CAPTION": "Moeda de Ouro",
 

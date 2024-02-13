@@ -11,10 +11,29 @@
             ],
             "then": 
             [
-                {"action" : "system-sleep", "floatValue": 6.0},
+                {"action" : "music-pause"},
+                {"action" : "system-sleep", "floatValue": 5.0},
+                {"action" : "game-event-change", "integerValue": 3, "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 1.50},
+                {"action" : "camera-lock-hero", "activated": false},
                 {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 0.50},
+                {"action" : "camera-move-region", "integers": [{"value": 53}], "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.75},
+                {"action" : "play-sound", "strings": [{"value" : "special-effects/door-open"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "gate-1"}, {"value" : "open"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "gate-2"}, {"value" : "open"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "gate-3"}, {"value" : "open"}]},
                 {"action" : "system-sleep", "floatValue": 2.0},
-                {"action" : "menu-show", "strings": [{"value" : "credits"}], "booleans": [{"value": true}]}
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 23}], "strings": [{"value" : "characters/special/boss-chest"}, {"value": "enemy"}, {"value": "chest"}], "booleans": [{"value": false}]},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "wall-remove", "integers": [{"value" : 50}]} ,
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "music-change", "strings": [{"value" : "woods"}]}    
             ]
         },
         {
@@ -69,12 +88,27 @@
     ],
     "item-drop":
     [
-
+        {
+            "name": "chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-level-1"}
+            ]
+        }
     ],
     "item-drop-list":
     [
-        
-    ],
+        {
+            "chance": 100, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "keys/boss-key"}
+            ]
+        }    
+    ],  
     "min-food-spawn": 1,
     "max-food-spawn": 2,
     "list-food-spawn":
