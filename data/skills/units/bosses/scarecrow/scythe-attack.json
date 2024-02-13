@@ -8,7 +8,7 @@
     "missiles": 10,
     "angle": 36.0,
     "depth": 99999,
-    "cooldown": 5.50,
+    "cooldown": 6.50,
     "cast-time": 1.00,
     "cast-time-show": true,
     "stop-movement": true,

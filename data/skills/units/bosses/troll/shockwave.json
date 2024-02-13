@@ -11,7 +11,7 @@
     "stop-movement": true,
     "camera-shake": 1.00,
     "sfx-casting" : "",
-    "sound-name": "",
+    "sound-name": "special-effects/shield-bash",
     "animation": "attack",
     "animation-weapon": "attack",
     "ability-preview": "units/bosses/troll/shockwave-preview",
