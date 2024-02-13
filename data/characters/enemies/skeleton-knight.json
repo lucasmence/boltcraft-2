@@ -31,6 +31,16 @@
     [
         {"value": "units/rusty-sword"}
     ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/rusty-sword"}
+            ]
+        }
+    ],
     "level": 6,
     "attributes":
     [

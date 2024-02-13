@@ -31,6 +31,16 @@
         {"value": "units/necromancer-staff"}
     ],
     "level": 7,
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/necromancer-staff"}
+            ]
+        }
+    ],
     "attributes":
     [
         {

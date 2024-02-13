@@ -32,7 +32,7 @@
     "item-drop":
     [
         {
-            "chance": 5,
+            "chance": 2,
             "drops":
             [
                 {"value": "weapons/torch"}
