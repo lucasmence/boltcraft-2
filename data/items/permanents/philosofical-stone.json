@@ -1,0 +1,21 @@
+{
+    "caption": "PHILOSOFICAL-STONE-CAPTION",
+    "description": "PHILOSOFICAL-STONE-DESCRIPTION",
+    "name": "philosofical-stone",
+    "icon": "icon/item/philosofical-stone",
+    "texture": "items/philosofical-stone",
+    "level": 3,
+    "buy-value": 1200,
+    "sell-value": 600,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 10
+        }
+    ],
+    "passives":
+    [
+        {"value": "items/philosofical-stone/assimilate"}
+    ]
+}

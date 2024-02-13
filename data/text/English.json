@@ -558,6 +558,7 @@
     "VOLATILE-FIRE-DESCRIPTION": "Dealing damage periodically generates an explosion of fire around the target. \n{info}Damage:@ [<volatile-fire>damage] \n{info}Damage type:@ [<volatile-fire>damage-type]",
     "VOLATILE-FIRE-DEATH-DESCRIPTION": "{info}Triggers on enemy deaths as well.@",
 
+    "ASSIMILATE-DESCRIPTION": "{info}Damage dealt conversion:@ [trigger-value-shield-value]% \n{info}Shield - duration:@ [<assimilate>duration] second(s).",
     "BLOCK-DESCRIPTION": "{info}Damage absorbed:@ [trigger-value-damage-instant]%",
     "WEAKNESS-DESCRIPTION": "{info}[<weakness-ebony-gauntlet>PHYSICAL-POWER-CAPTION] reduction:@ [<weakness-ebony-gauntlet>PHYSICAL-POWER] \n{info}Duration:@ [<weakness-ebony-gauntlet>duration] second(s)",
     "GRIMOIRE-OF-SOULS-DESCRIPTION": "{info}Unit:@ [<grimoire-of-souls>unit-name] \n{info}Duration:@ [<grimoire-of-souls>duration] second(s)",

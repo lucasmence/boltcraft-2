@@ -557,6 +557,7 @@
     "VOLATILE-FIRE-DESCRIPTION": "Causar dano gera periodicamente uma explosão de fogo ao redor do alvo. \n{info}Dano:@ [<volatile-fire>damage] \n{info}Tipo de dano:@ [<volatile-fire>damage-type]",
     "VOLATILE-FIRE-DEATH-DESCRIPTION": "{info}Ativa na morte de inimigos também.@",
 
+    "ASSIMILATE-DESCRIPTION": "{info}Conversão de dano causado:@ [trigger-value-shield-value]% \n{info}Escudo - duração:@ [<assimilate>duration] segundo(s).",
     "BLOCK-DESCRIPTION": "{info}Dano absorvido:@ [trigger-value-damage-instant]%",
     "WEAKNESS-DESCRIPTION": "{info}Redução de [<weakness-ebony-gauntlet>PHYSICAL-POWER-CAPTION]:@ [<weakness-ebony-gauntlet>PHYSICAL-POWER] \n{info}Duração:@ [<weakness-ebony-gauntlet>duration] segundo(s)",
     "GRIMOIRE-OF-SOULS-DESCRIPTION": "{info}Unidade:@ [<grimoire-of-souls>unit-name] \n{info}Duração:@ [<grimoire-of-souls>duration] segundo(s)",
