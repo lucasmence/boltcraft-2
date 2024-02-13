@@ -289,7 +289,7 @@
     "WOODEN-MASK-CAPTION": "Máscara de Madeira",
 
     "PHILOSOFICAL-STONE-CAPTION": "Pedra Filosofal",
-    "ROARING-SKILL-CAPTION": "Caveira Berrante",
+    "ROARING-SKULL-CAPTION": "Caveira Berrante",
     "DREAD-ROBES-CAPTION": "Roupas do Medo",
 
     "SCROLL-OF-BARRICADE-CAPTION": "Pergaminho de Barricada",
@@ -557,6 +557,8 @@
     "VOLATILE-FIRE-DESCRIPTION": "Causar dano gera periodicamente uma explosão de fogo ao redor do alvo. \n{info}Dano:@ [<volatile-fire>damage] \n{info}Tipo de dano:@ [<volatile-fire>damage-type]",
     "VOLATILE-FIRE-DEATH-DESCRIPTION": "{info}Ativa na morte de inimigos também.@",
 
+    "ROARING-SKULL-DESCRIPTION": "Causar dano libera um crânio explosivo. \n{info}Contagem para gatilho:@ [trigger-count] \n{info}Dano:@ [<skull-blast><skull-blast-damage>damage] \n{info}Tipo de dano:@ [<skull-blast><skull-blast-damage>damage-type].",
+    "DREAD-ROBES-DESCRIPTION": "Ganha saturação ao receber dano. \n{info}Saturação - duração:@ [<dread-robes>duration] segundo(s).",
     "ASSIMILATE-DESCRIPTION": "{info}Conversão de dano causado:@ [trigger-value-shield-value]% \n{info}Escudo - duração:@ [<assimilate>duration] segundo(s).",
     "BLOCK-DESCRIPTION": "{info}Dano absorvido:@ [trigger-value-damage-instant]%",
     "WEAKNESS-DESCRIPTION": "{info}Redução de [<weakness-ebony-gauntlet>PHYSICAL-POWER-CAPTION]:@ [<weakness-ebony-gauntlet>PHYSICAL-POWER] \n{info}Duração:@ [<weakness-ebony-gauntlet>duration] segundo(s)",

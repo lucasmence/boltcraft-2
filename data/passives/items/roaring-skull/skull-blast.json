@@ -2,7 +2,7 @@
     "type": "ability-cast",
     "name": "skull-blast",
     "caption": "SKULL-BLAST-CAPTION",
-    "description": "SKULL-BLAST-DESCRIPTION",
+    "description": "ROARING-SKULL-DESCRIPTION",
     "icon": "icon/skill/attack",
     "cooldown": 0.50,
     "abilities": [{"value" : "items/roaring-skull/skull-blast"}],

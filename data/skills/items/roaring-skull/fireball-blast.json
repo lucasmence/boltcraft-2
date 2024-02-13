@@ -1,6 +1,6 @@
 {
     "type": "cone-damage",
-    "name": "fireball-blast",
+    "name": "skull-blast-damage",
     "caption": "FIREBALL-BLAST-CAPTION",
     "description": "FIREBALL-BLAST-DESCRIPTION",
     "icon": "icon/skill/attack",

@@ -291,7 +291,7 @@
     "WOODEN-MASK-CAPTION": "Wooden Mask",
 
     "PHILOSOFICAL-STONE-CAPTION": "Philosofical Stone",
-    "ROARING-SKILL-CAPTION": "Roaring Skull",
+    "ROARING-SKULL-CAPTION": "Roaring Skull",
     "DREAD-ROBES-CAPTION": "Dread Robes",
 
     "SCROLL-OF-BARRICADE-CAPTION": "Scroll of Barricade",
@@ -558,6 +558,8 @@
     "VOLATILE-FIRE-DESCRIPTION": "Dealing damage periodically generates an explosion of fire around the target. \n{info}Damage:@ [<volatile-fire>damage] \n{info}Damage type:@ [<volatile-fire>damage-type]",
     "VOLATILE-FIRE-DEATH-DESCRIPTION": "{info}Triggers on enemy deaths as well.@",
 
+    "ROARING-SKULL-DESCRIPTION": "Dealing damage fires an explosive skull. \n{info}Trigger count:@ [trigger-count] \n{info}Damage:@ [<skull-blast><skull-blast-damage>damage] \n{info}Damage type:@ [<skull-blast><skull-blast-damage>damage-type].",
+    "DREAD-ROBES-DESCRIPTION": "Grants saturation when taking damage. \n{info}Saturation - duration:@ [<dread-robes>duration] second(s).",
     "ASSIMILATE-DESCRIPTION": "{info}Damage dealt conversion:@ [trigger-value-shield-value]% \n{info}Shield - duration:@ [<assimilate>duration] second(s).",
     "BLOCK-DESCRIPTION": "{info}Damage absorbed:@ [trigger-value-damage-instant]%",
     "WEAKNESS-DESCRIPTION": "{info}[<weakness-ebony-gauntlet>PHYSICAL-POWER-CAPTION] reduction:@ [<weakness-ebony-gauntlet>PHYSICAL-POWER] \n{info}Duration:@ [<weakness-ebony-gauntlet>duration] second(s)",
