@@ -1,0 +1,63 @@
+{
+    "type": "linear",
+    "name": "magic-missile",
+    "caption": "NECROMANCER-STAFF-CAPTION",
+    "description": "NECROMANCER-STAFF-DESCRIPTION",
+    "icon": "icon/skill/necromancer-staff",
+    "energy-cost": 0,
+    "cooldown": 1.50,
+    "cast-time": 0.20,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "weapon": true,
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "sound-name": "special-effects/locking",  
+    "buff":
+    [
+        {"value": "weapons/necromancer-staff/knockback"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 3.0, "max": 6.0},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 150, "green": 200, "blue": 150, "alpha": 100}, "max":{"red": 150, "green": 255, "blue": 150, "alpha": 150}},
+            "speed": {"min": 200.0, "max": 200.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.03
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 400,
+        "range-pos-hit": 70,
+        "speed": 900,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "texture": "missile/vile-bolt",
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.40,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

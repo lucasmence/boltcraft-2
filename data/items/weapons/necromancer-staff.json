@@ -1,0 +1,23 @@
+{
+    "caption": "NECROMANCER-STAFF-CAPTION",
+    "description": "NECROMANCER-STAFF-DESCRIPTION",
+    "name": "necromancer-staff",
+    "icon": "icon/item/necromancer-staff",
+    "texture": "items/necromancer-staff",
+    "level": 1,
+    "buy-value": 450,
+    "sell-value": 225,
+    "adrenaline-cost": 16,
+    "ability": "weapons/necromancer-staff/animate-dead",
+    "ability-weapon": "weapons/necromancer-staff/necromancer-staff",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/necromancer-staff"
+        }
+    ]
+}

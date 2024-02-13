@@ -357,6 +357,7 @@
     "WAND-CAPTION": "Varinha",
     "STAFF-OF-THE-DEAD-CAPTION": "Cajado dos Mortos",
     "SPARKLING-GLOVES-CAPTION": "Luva Cintilante",
+    "NECROMANCER-STAFF-CAPTION": "Cajado do Necromante",
 
     "CAMPFIRE-CAPTION": "Fogueira",
     "CLEAVE-CAPTION": "Cutilada",
@@ -410,6 +411,7 @@
     "WAND-DESCRIPTION": "{info}Dano:@ [<wand-direction><wand-missile>damage] \n{info}Tipo de dano:@ [<wand-direction><wand-missile>damage-type] \n{info}Tempo de recarga por projétil:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s) ",
     "STAFF-OF-THE-DEAD-DESCRIPTION": "{info}Unidade:@ [unit-name] \n{info}Limite:@ [limit-cast] unidades(s)",
     "SPARKLING-GLOVES-DESCRIPTION": "{info}Dano:@ [<sparkling-gloves-blast>damage] \n{info}Tipo de dano:@ [<sparkling-gloves-blast>damage-type] \n{info}Armadilha - duração:@ [duration] segundo(s) \n{info}Atordoamento - duração:@ [<sparkling-gloves-blast><stun>duration] segundo(s)",
+    "NECROMANCER-STAFF-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type]",
     
     "CAMPFIRE-DESCRIPTION": "Aplica efeito de regeneração de vida no local indicado temporariamente. \n{info}Cura por segundo:@ [damage] \n{info}Duração:@ [duration] segundo(s) ",
     "CLEAVE-DESCRIPTION": "Cause dano ao redor do usuario. \n{info}Dano:@ [<cleave-damage>damage] \n{info}Tipo de dano:@ [<cleave-damage>damage-type] \n{info}Escala de roubo de vida:@ [<cleave-damage>lifesteal]x ",
