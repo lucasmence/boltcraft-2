@@ -40,6 +40,16 @@
     [
         {"value": "units/scarecrow-scythe"}
     ],
+    "item-drop":
+    [
+        {
+            "chance": 100,
+            "drops":
+            [
+                {"value": "permanents/dread-robes"}
+            ]
+        }
+    ],
     "level": 15,
     "attributes":
     [

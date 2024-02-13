@@ -35,6 +35,16 @@
         ],   
         "intelligence": "alchemist-challenge"  
     },
+    "item-drop":
+    [
+        {
+            "chance": 100,
+            "drops":
+            [
+                {"value": "permanents/philosofical-stone"}
+            ]
+        }
+    ],
     "level": 15,
     "attributes":
     [

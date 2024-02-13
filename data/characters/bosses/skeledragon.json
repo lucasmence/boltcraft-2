@@ -41,6 +41,16 @@
         {"value": "units/skeledragon/steamroller"},
         {"value": "units/skeledragon/blue-flame-sfx"}
     ],
+    "item-drop":
+    [
+        {
+            "chance": 100,
+            "drops":
+            [
+                {"value": "permanents/roaring-skull"}
+            ]
+        }
+    ],
     "mode-challenge":
     {
         "abilities":
