@@ -28,7 +28,7 @@
                 {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
                 {"action" : "system-sleep", "floatValue": 1.5},
                 {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
-                {"action" : "spawn-unit-region", "integers": [{"value": 23}], "strings": [{"value" : "characters/special/boss-chest"}, {"value": "enemy"}, {"value": "chest"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 23}], "strings": [{"value" : "characters/special/boss-chest"}, {"value": "enemy"}, {"value": "boss-chest"}], "booleans": [{"value": false}]},
                 {"action" : "camera-lock-hero", "activated": true},
                 {"action" : "game-event-change", "integerValue": 1},
                 {"action" : "wall-remove", "integers": [{"value" : 50}]} ,
@@ -97,11 +97,95 @@
     "item-drop":
     [
         {
-            "name": "chest",
+            "name": "boss-chest",
             "chance": 100,
             "drops":
             [
-                {"value": "power-ups/gold-coin-level-1"}
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "foods/bread"},
+                {"value": "foods/carrot"},
+                {"value": "permanents/leather-helmet"},
+                {"value": "permanents/leather-boots"},
+                {"value": "permanents/leather-bracelet"},
+                {"value": "permanents/leather-cape"},
+                {"value": "permanents/leather-chestplate"},
+                {"value": "permanents/leather-hood"},
+                {"value": "power-ups/gold-coin-level-1"},
+                {"value": "power-ups/gold-coin-level-0"},
+                {"value": "consumibles/protection-potion"},
+                {"value": "consumibles/adrenaline-potion"},
+                {"value": "consumibles/speed-potion"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "foods/bread"},
+                {"value": "foods/carrot"},
+                {"value": "permanents/leather-helmet"},
+                {"value": "permanents/leather-boots"},
+                {"value": "permanents/leather-bracelet"},
+                {"value": "permanents/leather-cape"},
+                {"value": "permanents/leather-chestplate"},
+                {"value": "permanents/leather-hood"},
+                {"value": "power-ups/gold-coin-level-1"},
+                {"value": "power-ups/gold-coin-level-0"},
+                {"value": "consumibles/protection-potion"},
+                {"value": "consumibles/adrenaline-potion"},
+                {"value": "consumibles/speed-potion"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "foods/bread"},
+                {"value": "foods/carrot"},
+                {"value": "power-ups/gold-coin-level-1"},
+                {"value": "power-ups/gold-coin-level-0"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-level-0"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-level-0"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-level-0"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-level-0"}
             ]
         }
     ],

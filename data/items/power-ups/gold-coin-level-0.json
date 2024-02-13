@@ -3,11 +3,12 @@
     "description": "",
     "name": "gold-coin",
     "icon": "icon/item/gold-coin",
-    "texture": "items/gold-coin",
+    "texture": "items/gold-coin-small",
     "level": 1,
     "buy-value": 0,
     "sell-value": 0,
     "type": "power-up",
+    "bounce-distance": 1.4,
     "power-ups": 
     [
         {"type": "gold", "value": 25}
