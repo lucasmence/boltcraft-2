@@ -1,0 +1,53 @@
+{
+    "type": "linear",
+    "name": "wind-blast",
+    "caption": "WIND-BLAST-CAPTION",
+    "description": "WIND-BLAST-DESCRIPTION",
+    "icon": "icon/skill/attack",  
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "camera-shake": 0.50,
+    "stop-movement": true,
+    "sound-name": "special-effects/wind-blast",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff":
+    [
+        {"value": "weapons/rusty-sword/knockback"}, 
+        {"value": "weapons/rusty-sword/stun"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 200}, {"blue": 100}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 600,
+        "speed": 1200,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "death-effect": false,
+        "texture": "missile/wind-blast",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 1.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0,
+                "attributes-value": 0.00
+            }
+        ]
+    }
+}
