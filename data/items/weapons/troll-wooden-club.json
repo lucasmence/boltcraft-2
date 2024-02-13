@@ -1,0 +1,22 @@
+{
+    "caption": "TROLL-WOODEN-CLUB-CAPTION",
+    "description": "TROLL-WOODEN-CLUB-DESCRIPTION",
+    "name": "troll-wooden-club",
+    "icon": "icon/item/troll-wooden-club",
+    "texture": "items/troll-wooden-club",
+    "level": 3,
+    "buy-value": 1200,
+    "sell-value": 600,
+    "adrenaline-cost": 12,
+    "ability": "weapons/troll-wooden-club/shockwave",
+    "ability-weapon": "weapons/troll-wooden-club/swing",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/troll-wooden-club"
+        }
+    ]
+}

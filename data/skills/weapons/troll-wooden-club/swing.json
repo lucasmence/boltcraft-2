@@ -1,0 +1,48 @@
+{
+    "type": "weapon",
+    "name": "swing",
+    "caption": "TROLL-WOODEN-CLUB-CAPTION",
+    "description": "SWORD-DESCRIPTION",
+    "icon": "icon/skill/troll-wooden-club",
+    "energy-cost": 0,
+    "cooldown": 2.2,
+    "cast-time": 0.7,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "ignore-weapon-animation": true,
+    "animation-cast": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack-2",
+    "duration": 0.30,
+    "camera-shake-damage": 1.00,
+    "clash": false,
+    "sfx-clash": "",
+    "sound-name-clash": "",
+    "buff": 
+    [
+        {"value": "weapons/troll-wooden-club/knockback-swing"},
+        {"value": "weapons/troll-wooden-club/stun-swing"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/troll-wooden-club/charge-swing"}
+    ],
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.99}
+            ]
+        }
+    ]
+}
