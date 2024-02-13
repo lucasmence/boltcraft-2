@@ -53,7 +53,7 @@
                 {"action" : "music-pause"}, 
                 {"action" : "camera-move-unit", "unitName": "boss", "floats": [{"value" : 2.0}]},
                 {"action" : "system-sleep", "floatValue": 2.5},
-                {"action" : "play-sound", "strings": [{"value" : "units/dragon-roar"}]},
+                {"action" : "play-intro-sound"},
                 {"action" : "camera-shake", "floats": [{"value" : 3.5}]}, 
                 {"action" : "system-sleep", "floatValue": 3.5},
                 {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
@@ -81,6 +81,14 @@
             [
                 {"action" : "system-sleep", "floatValue": 0.5},
                 {"action" : "minimap-disable"},
+                {"action" : "add-intro-sound", 
+                 "strings": 
+                [
+                    {"value" : "units/dragon-roar"},
+                    {"value" : "units/alchemist-laugh"},
+                    {"value" : "units/demon-laugh-2"},
+                    {"value" : "units/demon-laugh"}
+                ]},
                 {"action" : "system-sleep", "floatValue": 3.0},
                 {"action" : "unit-pause", "floats": [{"value": 600.00}], "strings": [{"value" : "boss"}]}
             ]
