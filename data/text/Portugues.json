@@ -288,6 +288,10 @@
     "SILVER-TALISMAN-CAPTION": "Talismã de PRata",
     "WOODEN-MASK-CAPTION": "Máscara de Madeira",
 
+    "PHILOSOFICAL-STONE-CAPTION": "Pedra Filosofal",
+    "ROARING-SKILL-CAPTION": "Caveira Berrante",
+    "DREAD-ROBES-CAPTION": "Roupas do Medo",
+
     "SCROLL-OF-BARRICADE-CAPTION": "Pergaminho de Barricada",
     "SCROLL-OF-FIREBALL-CAPTION": "Pergaminho de Bola de Fogo",
     "SCROLL-OF-RAISE-DEAD-CAPTION": "Pergaminho de Levantar os Mortos",
@@ -302,11 +306,14 @@
     "SLINGSHOT-CAPTION": "Estilingue",
     "SPEAR-CAPTION": "Lança",
     "SWORD-CAPTION": "Espada",
+    "RUSTY-SWORD-CAPTION": "Espada Enferrujada",
     "DUAL-SWORDS-CAPTION": "Espadas Duplas",
     "TORCH-CAPTION": "Tocha",
     "WAND-CAPTION": "Varinha",
     "STAFF-OF-THE-DEAD-CAPTION": "Cajado dos Mortos",
     "SPARKLING-GLOVES-CAPTION": "Luva Cintilante",
+    "NECROMANCER-STAFF-CAPTION": "Cajado do Necromante",
+    "TROLL-WOODEN-CLUB-CAPTION": "Porrete de Madeira do Troll",
 
     "KEY-CAPTION": "Chave",
     "GOLDEN-KEY-CAPTION": "Chave Dourada",
@@ -324,7 +331,9 @@
     "TORCH-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Baixo \n{info}Frequência de ataque:@ Médio \n{info}Investida:@ Sim \n{info}Turnos:@ 2 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Inflinge queimadura.",
     "WAND-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {green}Muito Fácil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Muito Rápido \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Nenhum.",
     "STAFF-OF-THE-DEAD-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Difícil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Muito Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Cajado de invocação.",
-    "SPARKLING-GLOVES-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Difícil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Nenhum."
+    "SPARKLING-GLOVES-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Difícil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Nenhum.",
+    "NECROMANCER-STAFF-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Baixo \n{info}Frequência de ataque:@ Médio \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Nenhum.",
+    "TROLL-WOODEN-CLUB-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Difícil@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Muito Alto\n{info}Frequência de ataque:@ Muito Lento \n{info}Investida:@ Sim \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Atordoamento."
   },
   "SKILLS" :
   {
