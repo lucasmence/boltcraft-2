@@ -1,0 +1,22 @@
+{
+    "caption": "ROARING-SKULL-CAPTION",
+    "description": "ROARING-SKULL-DESCRIPTION",
+    "name": "roaring-skull",
+    "icon": "icon/item/roaring-skull",
+    "texture": "items/roaring-skull",
+    "level": 3,
+    "buy-value": 1200,
+    "sell-value": 600,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 10
+        }
+    ],
+    "passives":
+    [
+        {"value": "items/roaring-skull/skull-blast"}
+    ],
+    "trigger-count": 5
+}

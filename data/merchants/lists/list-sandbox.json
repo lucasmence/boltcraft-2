@@ -38,6 +38,7 @@
                 {"value": "permanents/philosofical-stone", "minimum": 10, "maximum": 10},
                 {"value": "permanents/grimoire-of-souls", "minimum": 10, "maximum": 10},
                 {"value": "permanents/dread-robes", "minimum": 10, "maximum": 10},
+                {"value": "permanents/roaring-skull", "minimum": 10, "maximum": 10},
                 {"value": "weapons/bow", "minimum": 1, "maximum": 1},
                 {"value": "weapons/dagger", "minimum": 1, "maximum": 1},
                 {"value": "weapons/slingshot", "minimum": 1, "maximum": 1},
