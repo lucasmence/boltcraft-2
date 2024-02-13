@@ -1,0 +1,15 @@
+{
+    "caption": "DREAD-ROBES-CAPTION",
+    "description": "DREAD-ROBES-DESCRIPTION",
+    "name": "dread-robes",
+    "icon": "icon/item/dread-robes",
+    "texture": "items/dread-robes",
+    "level": 3,
+    "buy-value": 1200,
+    "sell-value": 600,
+    "armor-physical": 2,
+    "passives":
+    [
+        {"value": "items/dread-robes/dread-robes"}
+    ]
+}

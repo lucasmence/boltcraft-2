@@ -1,0 +1,19 @@
+{
+    "type": "ability-cast",
+    "name": "dread-robes",
+    "caption": "DREAD-ROBES-CAPTION",
+    "description": "DREAD-ROBES-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 0.00,
+    "abilities": [{"value" : "items/dread-robes/dread-robes"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}
