@@ -114,7 +114,7 @@
     [
         {"value": "special/silver-chest"}
     ],
-    "shrine-chance": 100,
+    "shrine-chance": 40,
     "min-shrines-spawn": 0,
     "max-shrines-spawn": 1,
     "list-shrines-spawn":
@@ -129,7 +129,7 @@
     [
         {"value": "store-forest-01-general"} 
     ],
-    "special-exits-chance": 0.30,
+    "special-exits-chance": 1.00,
     "special-exits":
     [
         {"value": "campaign/extras/forest-merchant"} 
