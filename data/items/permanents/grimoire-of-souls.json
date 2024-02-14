@@ -7,7 +7,7 @@
     "level": 2,
     "buy-value": 1200,
     "sell-value": 600,
-    "energy-regeneration": 0.10,
+    "energy-regeneration": 0.50,
     "attributes":
     [
         {
