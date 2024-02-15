@@ -6,7 +6,7 @@
     "texture": "items/protection-potion",
     "ability": "items/protection-potion/shield-protection-potion",
     "level": 2,
-    "buy-value": 150,
-    "sell-value": 75,
+    "buy-value": 120,
+    "sell-value": 60,
     "consumible": true
 }

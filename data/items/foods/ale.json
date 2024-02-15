@@ -7,8 +7,8 @@
     "ability": "items/foods/ale/ale",
     "level": 1,
     "priority": 5,
-    "buy-value": 60,
-    "sell-value": 30,
+    "buy-value": 50,
+    "sell-value": 25,
     "potion-type": "food",
     "consumible": true
 }

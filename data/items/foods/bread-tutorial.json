@@ -7,8 +7,8 @@
     "ability": "items/foods/bread/bread",
     "level": 1,
     "priority": 2,
-    "buy-value": 50,
-    "sell-value": 25,
+    "buy-value": 0,
+    "sell-value": 0,
     "potion-type": "food",
     "consumible": true,
     "save-allowed": false

@@ -6,7 +6,7 @@
     "texture": "items/speed-potion",
     "ability": "items/speed-potion/haste-speed-potion",
     "level": 2,
-    "buy-value": 180,
-    "sell-value": 90,
+    "buy-value": 130,
+    "sell-value": 65,
     "consumible": true
 }
