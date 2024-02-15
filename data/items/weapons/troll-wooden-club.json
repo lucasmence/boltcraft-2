@@ -7,7 +7,7 @@
     "level": 3,
     "buy-value": 1200,
     "sell-value": 600,
-    "adrenaline-cost": 12,
+    "adrenaline-cost": 8,
     "ability": "weapons/troll-wooden-club/shockwave",
     "ability-weapon": "weapons/troll-wooden-club/swing",
     "active-tooltip": false,
