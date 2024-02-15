@@ -78,6 +78,8 @@
         "level-cap": 30,
         "save-stages": false,
         "minimap-check-interval": 0.15,
+        "volume-music": 0.10,
+        "volume-general": 0.20,
         "gold-drop": true
     },
     "GAME-MODE":
