@@ -1,0 +1,32 @@
+{
+    "list":
+    [
+        {
+            "level-required": 1,
+            "skills":
+            [
+                {"value": "buff/stealth-mode/stealth-mode"},
+                {"value": "linear/grapple/grapple"},
+                {"value": "summon/dummy/dummy"}
+            ]
+        },
+        {
+            "level-required": 5,
+            "skills":
+            [
+                {"value": "cone/volley/volley"},
+                {"value": "load-ability/power-shot/power-shot"},
+                {"value": "linear/blast-grenade/blast-grenade"}
+            ]
+        },
+        {
+            "level-required": 10,
+            "skills":
+            [
+                {"value": "load-ability/barrage/barrage"},
+                {"value": "linear/chain-arrow/chain-arrow"},
+                {"value": "summon/arrow-turret/arrow-turret"}
+            ]
+        }
+    ]
+}
