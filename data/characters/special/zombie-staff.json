@@ -3,13 +3,14 @@
     "name": "zombie",
     "intelligence": "zombie",
     "icon": "",
-    "health": 120,
+    "health": 160,
     "health-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 280,
+    "tenacity": 50,
     "texture": "unit/summoned-zombie",
     "abilities":
     [

@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 400,
     "sell-value": 200,
-    "adrenaline-cost": 18,
+    "adrenaline-cost": 12,
     "ability": "weapons/torch/flamethrower",
     "ability-weapon": "weapons/torch/torch",
     "active-tooltip": false,

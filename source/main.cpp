@@ -21,8 +21,8 @@ extern "C" void __cdecl SteamAPIDebugTextHook(int nSeverity, const char* pchDebu
 int main()
 {
     GlobalSettings settings;
-    settings.caption = "boltcraft-2.37b-alpha";
-    settings.version = "2.37b-alpha";
+    settings.caption = "boltcraft-2.38-alpha";
+    settings.version = "2.38-alpha";
     settings.author = "Mence, 2024";
     settings.steam = false;
     settings.multiplayer = false;

@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 450,
     "sell-value": 225,
-    "adrenaline-cost": 128,
+    "adrenaline-cost": 32,
     "ability": "weapons/wand/pulse",
     "ability-weapon": "weapons/wand/wand",
     "active-tooltip": false,

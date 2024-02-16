@@ -1,0 +1,29 @@
+{
+    "type": "dash",
+    "name": "charge",
+    "caption": "DASH-CAPTION",
+    "description": "DASH-DESCRIPTION",
+    "icon": "icon/skill/movement-dash",
+    "distance": 50,
+    "speed": 1500,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "camera-shake": 0.20,
+    "cast-time": 0.0,
+    "allow-collide": false,
+    "auto-forward": true,
+    "motion-trail": false,
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150},
+    "special-effect-texture": "",
+    "buff": 
+    [
+        {"value": "mobility/movement/dash/knockback"},
+        {"value": "mobility/movement/dash/airborne"}
+    ],
+    "sound-name": "special-effects/wind-3",
+    "animation": "dash"
+}

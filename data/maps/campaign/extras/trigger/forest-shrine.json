@@ -31,7 +31,7 @@
     "environments-drop": 
     [
         {
-            "chance": 50, 
+            "chance": 100, 
             "drops":
             [
                 {"value": "power-ups/gold-coin-enviroment"}

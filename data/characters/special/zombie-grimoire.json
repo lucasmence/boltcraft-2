@@ -10,6 +10,7 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 280,
+    "tenacity": 50,
     "texture": "unit/summoned-zombie",
     "abilities":
     [
