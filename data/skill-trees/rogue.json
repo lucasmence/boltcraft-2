@@ -16,7 +16,7 @@
             [
                 {"value": "buff/shadow-walk/shadow-walk"},
                 {"value": "aoe/smokebomb/smokebomb"},
-                {"value": "linear/blast-grenade/blast-grenade"}
+                {"value": "mobility/rollout/rollout"}
             ]
         },
         {

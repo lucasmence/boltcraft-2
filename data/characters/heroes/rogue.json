@@ -21,7 +21,7 @@
     "passive-tree": "rogue",
     "texture": "unit/rogue", 
     "weapon": "mobility/punch/punch",
-    "movement-ability": "mobility/movement/rollout/rollout",
+    "movement-ability": "mobility/movement/leap/leap",
     "attributes":
     [
         {
