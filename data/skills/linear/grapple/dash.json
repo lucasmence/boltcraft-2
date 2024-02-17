@@ -17,6 +17,7 @@
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "dash",
+    "target-point": true,
     "target-prop": true,
     "target-unit": true,
     "motion-trail": false
