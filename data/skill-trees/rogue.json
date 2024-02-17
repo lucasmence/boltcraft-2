@@ -7,7 +7,7 @@
             [
                 {"value": "buff/stealth-mode/stealth-mode"},
                 {"value": "linear/grapple/grapple"},
-                {"value": "summon/dummy/dummy"}
+                {"value": "linear/shuriken/shuriken"}
             ]
         },
         {
