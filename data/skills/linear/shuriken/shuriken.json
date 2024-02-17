@@ -4,8 +4,8 @@
     "caption": "SHURIKEN-CAPTION",
     "description": "SHURIKEN-DESCRIPTION",
     "icon": "icon/skill/shuriken",
-    "energy-cost": 15,
-    "cooldown": 2.00,
+    "energy-cost": 10,
+    "cooldown": 1.00,
     "cast-time": 0.05,
     "stop-movement": false,
     "sound-name": "special-effects/shuriken",
@@ -20,7 +20,7 @@
         "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
         "particles-count": 12,
         "particles-duration": 2.0,
-        "particles-size": 25.0,
+        "particles-size": 40.0,
         "damage": 1,
         "bounce": true,
         "bounce-reduction-percent": 25,
@@ -50,7 +50,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.50,
+                "damage": 0.40,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
