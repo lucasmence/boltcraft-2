@@ -1,0 +1,56 @@
+{
+    "type": "linear",
+    "name": "dual-slice-magical",
+    "caption": "DUAL-SLICE-CAPTION",
+    "description": "DUAL-SLICE-DESCRIPTION",
+    "icon": "icon/skill/axe-throw",  
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "trigger-ability-on-cast": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "linear/dual-slice/knockback-final"}
+    ],
+    "abilities": 
+    [
+        {"value": "linear/dual-slice/charge"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 12,
+        "particles-duration": 2.0,
+        "particles-size": 40.0,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 120,
+        "speed": 1000,
+        "camera-shake-damage": 0.10,
+        "auto-rotate": true,
+        "self-angle": false,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "death-effect": false,
+        "texture": "abilities/dual-slice-magical",
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.60,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00
+            }
+        ]
+    }
+}
