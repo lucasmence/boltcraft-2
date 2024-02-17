@@ -14,8 +14,8 @@
             "level-required": 5,
             "skills":
             [
-                {"value": "cone/volley/volley"},
-                {"value": "load-ability/power-shot/power-shot"},
+                {"value": "buff/shadow-walk/shadow-walk"},
+                {"value": "aoe/smokebomb/smokebomb"},
                 {"value": "linear/blast-grenade/blast-grenade"}
             ]
         },
