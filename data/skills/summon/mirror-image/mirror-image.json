@@ -1,0 +1,47 @@
+{
+    "type": "summon",
+    "name": "mirror-image",
+    "caption": "MIRROR-IMAGE-CAPTION",
+    "description": "MIRROR-IMAGE-DESCRIPTION",
+    "icon": "icon/skill/mirror-image",
+    "unit": "",
+    "duration": 10.00,
+    "range": 32,
+    "energy-cost": 30,
+    "cooldown": 8.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": true,
+    "special-effect-texture": "",
+    "sfx-death": "",
+    "scale": 1,
+    "sound-name": "",
+    "animation": "",
+    "follower": false,
+    "give-rewards": false,
+    "decoy": true,
+    "decoy-copy-weapon": true,
+    "decoy-copy-abilities": false, 
+    "apply-passives": false,
+    "limit-cast": 1,
+    "total": 1,
+    "distance-spawn": 32.0,
+    "attribute-percent": 1.00,
+    "damage-percent": 0.25,
+    "armor-reduction": 0.0,
+    "ability-preview": "summon/mirror-image/blink",
+    "buff":
+    [
+        {"value": "buff/mark-decoy"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.05}
+            ]
+        }
+    ]
+}
