@@ -194,7 +194,10 @@
     "QUEST-ENEMIES-DEFEAT": "Defeat #/& enemies.",
     "QUEST-ACCOMPLISHED": "Quest completed!",
     "QUEST-REQUIRED": "Complete the quest!",
-    "SKILL-TREE-UNCHOOSE": "Press P to choose a skill/trait!"
+    "SKILL-TREE-UNCHOOSE": "Press P to choose a skill/trait!",
+    "LOCKPICKING-SUCCESS": "Success!",
+    "LOCKPICKING-NO-ENERGY": "Requires more mana!",
+    "LOCKPICKING-NO-CHEST": "Chest not found!"
   },
   "HELP":
   {

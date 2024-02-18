@@ -24,7 +24,7 @@
             "skills":
             [
                 {"value": "mobility/pounce/pounce"},
-                {"value": "linear/chain-arrow/chain-arrow"},
+                {"value": "misc/lockpicking/lockpicking"},
                 {"value": "summon/mirror-image/mirror-image"}
             ]
         }
