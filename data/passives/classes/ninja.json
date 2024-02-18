@@ -1,0 +1,24 @@
+{
+    "type": "attribute-boost",
+    "name": "ninja",
+    "caption": "NINJA-CAPTION",
+    "description": "NINJA-DESCRIPTION",
+    "icon": "icon/passive/ninja",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "stats":
+    {
+        "movement-speed": 20.00,
+        "sight-radius": 100.00
+    }
+}

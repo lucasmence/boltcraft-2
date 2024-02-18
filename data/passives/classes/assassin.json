@@ -1,0 +1,30 @@
+{
+    "type": "attribute-boost",
+    "name": "assassin",
+    "caption": "ASSASSIN-CAPTION",
+    "description": "ASSASSIN-DESCRIPTION",
+    "icon": "icon/passive/assassin",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "value": 5
+        }
+    ],
+    "stats":
+    {
+        "critical-chance": 5.00
+    }
+}

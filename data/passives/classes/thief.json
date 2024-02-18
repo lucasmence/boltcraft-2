@@ -1,0 +1,24 @@
+{
+    "type": "attribute-boost",
+    "name": "thief",
+    "caption": "THIEF-CAPTION",
+    "description": "THIEF-DESCRIPTION",
+    "icon": "icon/passive/thief",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "stats":
+    {
+        "armor-physical": 3,
+        "armor-magical": 3
+    }
+}

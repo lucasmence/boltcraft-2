@@ -31,9 +31,9 @@
             "level-required": 3,
             "passives":
             [
-                {"value": "classes/ranger"},
-                {"value": "classes/seeker"},
-                {"value": "classes/tinker"}
+                {"value": "classes/assassin"},
+                {"value": "classes/thief"},
+                {"value": "classes/ninja"}
             ]
         },
         {
