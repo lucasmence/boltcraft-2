@@ -23,7 +23,7 @@
             "level-required": 10,
             "skills":
             [
-                {"value": "load-ability/barrage/barrage"},
+                {"value": "mobility/pounce/pounce"},
                 {"value": "linear/chain-arrow/chain-arrow"},
                 {"value": "summon/mirror-image/mirror-image"}
             ]
