@@ -68,7 +68,7 @@
             [
                 {"value": "sharpness/sharpness"},
                 {"value": "collector/collector"},
-                {"value": "steam/steam"}
+                {"value": "windfoot/windfoot"}
             ]
         },
         {
@@ -101,9 +101,9 @@
             "level-required": 9,
             "passives":
             [
-                {"value": "extra-shot/extra-shot"},
-                {"value": "sharpeye/sharpeye"},
-                {"value": "ink-shot/ink-shot"}
+                {"value": "critical/mega-critical"},
+                {"value": "critical/critical-acclaim"},
+                {"value": "critical/critical-wounds"}
             ]
         },
         {
