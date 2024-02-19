@@ -9,6 +9,7 @@
     "cast-time": 0.15,
     "cast-time-show": true,
     "stop-movement": true,
+    "weapon-damage": true,
     "sfx-casting" : "",
     "sound-name": "special-effects/static",
     "animation": "attack",

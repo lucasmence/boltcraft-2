@@ -1,0 +1,19 @@
+{
+    "type": "lockpicking",
+    "name": "lockpicking",
+    "caption": "LOCKPICKING-CAPTION",
+    "description": "LOCKPICKING-DESCRIPTION",
+    "icon": "icon/skill/lockpicking", 
+    "energy-cost": 0,
+    "cooldown": 5.00,
+    "cast-time": 0.20,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "animation": "spell",
+    "sound-name": "special-effects/lockpicking",
+    "chests": 
+    [
+        {"name" : "silver-chest", "energy-cost": 20},
+        {"name" : "golden-chest", "energy-cost": 40}
+    ]
+}

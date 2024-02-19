@@ -1,0 +1,18 @@
+{
+    "type": "multicast",
+    "name": "smokebomb",
+    "caption": "SMOKEBOMB-CAPTION",
+    "description": "SMOKEBOMB-DESCRIPTION",
+    "icon": "icon/skill/smokebomb",
+    "energy-cost": 30,
+    "cooldown": 12.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "aoe/smokebomb/smokebomb-self"},
+        {"value": "aoe/smokebomb/smokebomb-enemy"}
+    ]        
+}

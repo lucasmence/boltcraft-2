@@ -1,0 +1,23 @@
+{
+    "type": "consecutive-cast",
+    "name": "dual-slice",
+    "caption": "DUAL-SLICE-CAPTION",
+    "description": "DUAL-SLICE-DESCRIPTION",
+    "icon": "icon/skill/dual-slice",
+    "energy-cost": 20,
+    "cooldown": 3.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sound-name": "",
+    "consecutive-skills":
+    [
+        {"value": 0, "delay": 0.10},
+        {"value": 1, "delay": 0.00}
+    ],
+    "abilities": 
+    [
+        {"value": "linear/dual-slice/dual-slice-physical"},
+        {"value": "linear/dual-slice/dual-slice-magical"}
+    ]
+}

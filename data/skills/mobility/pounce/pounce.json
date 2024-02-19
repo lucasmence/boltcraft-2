@@ -1,0 +1,41 @@
+{
+    "type": "dash",
+    "name": "pounce",
+    "caption": "POUNCE-CAPTION",
+    "description": "POUNCE-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/pounce",
+    "distance": 100,
+    "speed": 1500,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 20,
+    "camera-shake": 0.20,
+    "cooldown": 6.00,
+    "cast-time": 0.0,
+    "surprise-critical": true,
+    "allow-collide": false,
+    "motion-trail": true,
+    "special-effect-motion-trail": true,
+    "particles": {"red": 255, "green": 100, "blue": 100, "alpha": 150},
+    "ability-preview": "mobility/pounce/pounce-preview",
+    "special-effect-texture": "",
+    "buff": 
+    [
+        {"value": "mobility/pounce/knockback"},
+        {"value": "mobility/pounce/stun"}
+    ],
+    "sound-name": "special-effects/knife",
+    "animation": "dash",
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.50}
+            ]
+        }
+    ]
+}

@@ -24,6 +24,7 @@
     "target-ally": true,
     "target-enemy": true,
     "target-self": true,
+    "weapon-damage": true,
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "",

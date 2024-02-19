@@ -1,0 +1,123 @@
+{
+    "list":
+    [
+        {
+            "level-required": 1,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 2,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 3,
+            "passives":
+            [
+                {"value": "classes/assassin"},
+                {"value": "classes/thief"},
+                {"value": "classes/ninja"}
+            ]
+        },
+        {
+            "level-required": 4,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 5,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 6,
+            "passives":
+            [
+                {"value": "sharpness/sharpness"},
+                {"value": "piercing-strike/piercing-strike"},
+                {"value": "steam/steam"}
+            ]
+        },
+        {
+            "level-required": 7,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 8,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 9,
+            "passives":
+            [
+                {"value": "extra-shot/extra-shot"},
+                {"value": "sharpeye/sharpeye"},
+                {"value": "ink-shot/ink-shot"}
+            ]
+        },
+        {
+            "level-required": 10,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/physical-power"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        }
+    ]
+}

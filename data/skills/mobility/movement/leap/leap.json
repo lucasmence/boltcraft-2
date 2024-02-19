@@ -1,0 +1,16 @@
+{
+    "type": "charged",
+    "name": "leap",
+    "caption": "LEAP-CAPTION",
+    "description": "LEAP-DESCRIPTION",
+    "icon": "icon/skill/leap",
+    "energy-cost": 0,
+    "expiration": 0.00,
+    "cooldown": 0.00,
+    "cooldown-per-charge": 3.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "charges": 3,
+    "ability": "mobility/movement/leap/leap-active",
+    "animation": ""
+}

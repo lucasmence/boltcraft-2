@@ -9,6 +9,7 @@
     "cast-time": 0.10,
     "cast-time-show": true,
     "stop-movement": false,
+    "weapon-damage": true,
     "sound-name": "special-effects/shot-2",
     "animation": "attack",
     "animation-weapon": "attack",

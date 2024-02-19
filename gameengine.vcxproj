@@ -172,6 +172,7 @@
     <ClCompile Include="source\game-core-system\skill\subclass\skillAdaptiveCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillAnimateDead.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillConsecutiveCast.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillLockpicking.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillStackableCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillWeapon.cpp" />
@@ -416,6 +417,7 @@
     <ClInclude Include="source\game-core-system\skill\subclass\skillLinear.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillLinearBoomerang.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillLoadAbility.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillLockpicking.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillMagicWall.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillMerchantTravel.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillMetamorphosis.hpp" />

@@ -33,5 +33,5 @@
     "sound-name": "",
     "animation": "",
     "enchant-type": "",
-    "rgba": [{"red": 150}, {"green": 150}, {"blue": 255}, {"alpha": 255}]
+    "rgba": [{"red": 25}, {"green": 25}, {"blue": 255}, {"alpha": 255}]
 }

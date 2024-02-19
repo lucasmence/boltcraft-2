@@ -1,0 +1,32 @@
+{
+    "list":
+    [
+        {
+            "level-required": 1,
+            "skills":
+            [
+                {"value": "linear/dual-slice/dual-slice"},
+                {"value": "linear/grapple/grapple"},
+                {"value": "linear/shuriken/shuriken"}
+            ]
+        },
+        {
+            "level-required": 5,
+            "skills":
+            [
+                {"value": "buff/shadow-walk/shadow-walk"},
+                {"value": "aoe/smokebomb/smokebomb"},
+                {"value": "mobility/rollout/rollout"}
+            ]
+        },
+        {
+            "level-required": 10,
+            "skills":
+            [
+                {"value": "mobility/pounce/pounce"},
+                {"value": "misc/lockpicking/lockpicking"},
+                {"value": "summon/mirror-image/mirror-image"}
+            ]
+        }
+    ]
+}

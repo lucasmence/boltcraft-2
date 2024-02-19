@@ -13,6 +13,7 @@
     "cast-time": 0.00,
     "stop-movement": false,
     "sfx-casting" : "",
+    "weapon-damage": true,
     "sound-name": "special-effects/flame-burst",
     "animation": "attack",
     "buff": 

@@ -18,6 +18,7 @@
     "cast-time": 0.00,
     "camera-shake-damage": 0.20,
     "stop-movement": false,
+    "weapon-damage": true,
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150, "count": 14, "duration": 0.8, "size": 40.0, "speed": 8.0},
     "sound-name": "special-effects/cleave",
     "animation": "attack",

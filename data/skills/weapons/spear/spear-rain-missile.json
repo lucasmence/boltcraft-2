@@ -10,6 +10,7 @@
     "stop-movement": false,
     "sound-name": "special-effects/arrow-cast",
     "animation": "attack",
+    "weapon-damage": true,
     "buff":
     [
         {"value": "weapons/spear/knockback-spear-rain"},

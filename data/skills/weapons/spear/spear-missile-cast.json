@@ -12,6 +12,7 @@
     "sound-name": "special-effects/arrow-cast",
     "animation": "attack",
     "animation-weapon": "attack",
+    "weapon-damage": true,
     "buff":
     [
         {"value": "weapons/spear/knockback-missile"}, 

@@ -192,7 +192,10 @@
     "QUEST-ENEMIES-DEFEAT": "Derrote #/& inimigo(s).",
     "QUEST-ACCOMPLISHED": "Missão concluída!",
     "QUEST-REQUIRED": "Conclua a missão!",
-    "SKILL-TREE-UNCHOOSE": "Pressione P para escolher uma habilidade/talento!"
+    "SKILL-TREE-UNCHOOSE": "Pressione P para escolher uma habilidade/talento!",
+    "LOCKPICKING-SUCCESS": "Sucesso!",
+    "LOCKPICKING-NO-ENERGY": "Requer mais mana!",
+    "LOCKPICKING-NO-CHEST": "Baú não encontrado!"
   },
   "HELP":
   {

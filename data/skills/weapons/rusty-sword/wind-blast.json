@@ -9,6 +9,7 @@
     "cast-time": 0.00,
     "camera-shake": 0.50,
     "stop-movement": true,
+    "weapon-damage": true,
     "sound-name": "special-effects/wind-blast",
     "animation": "attack",
     "animation-weapon": "attack",
