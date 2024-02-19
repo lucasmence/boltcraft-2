@@ -3,7 +3,7 @@
     "name": "windfoot",
     "caption": "WINDFOOT-CAPTION",
     "description": "WINDFOOT-DESCRIPTION",
-    "icon": "icon/skill/windfoot",
+    "icon": "icon/passive/windfoot",
     "cooldown": 0.20,
     "buff": 
     [

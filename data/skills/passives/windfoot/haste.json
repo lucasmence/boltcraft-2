@@ -28,10 +28,10 @@
     "target-enemy": false,
     "target-self": true,
     "motion-trail": false,
-    "stack-limit": 10, 
+    "stack-limit": 1, 
     "particles": {"red": 150, "green": 0, "blue": 100, "alpha": 60},
     "particles-frequency": 0.15,
-    "stackable": true,
+    "stackable": false,
     "sound-name": "",
     "animation": ""
 }
