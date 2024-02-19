@@ -1,0 +1,23 @@
+{
+    "type": "attribute-boost",
+    "name": "collector",
+    "caption": "COLLECTOR-CAPTION",
+    "description": "COLLECTOR-DESCRIPTION",
+    "icon": "icon/passive/collector",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "stats":
+    {
+        "gold-gathering": 0.20
+    }
+}

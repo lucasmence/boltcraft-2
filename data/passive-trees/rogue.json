@@ -67,7 +67,7 @@
             "passives":
             [
                 {"value": "sharpness/sharpness"},
-                {"value": "piercing-strike/piercing-strike"},
+                {"value": "collector/collector"},
                 {"value": "steam/steam"}
             ]
         },
