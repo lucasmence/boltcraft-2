@@ -66,7 +66,7 @@
             "level-required": 6,
             "passives":
             [
-                {"value": "adrenaline/adrenaline"},
+                {"value": "sharpness/sharpness"},
                 {"value": "piercing-strike/piercing-strike"},
                 {"value": "steam/steam"}
             ]
