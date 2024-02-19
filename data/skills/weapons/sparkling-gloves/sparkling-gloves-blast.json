@@ -16,6 +16,7 @@
     "sound-name": "special-effects/zap-3",
     "animation": "attack",
     "animation-weapon": "",
+    "weapon-damage": true,
     "buff": 
     [
         {"value": "weapons/sparkling-gloves/stun"},

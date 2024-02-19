@@ -11,6 +11,7 @@
     "sound-name": "special-effects/banish",
     "animation": "attack",
     "animation-weapon": "attack",
+    "weapon-damage": true,
     "buff": 
     [
         {"value": "weapons/wand/knockback"},  

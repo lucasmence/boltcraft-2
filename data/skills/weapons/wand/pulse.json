@@ -12,6 +12,7 @@
     "cast-time": 0.05,
     "stop-movement": true,
     "damage-once": true,
+    "weapon-damage": true,
     "sound-name": "special-effects/banish",
     "animation": "attack",
     "animation-weapon": "attack",
