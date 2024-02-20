@@ -13,7 +13,7 @@
     "critical-chance": 0,
     "damage-type": 1,
     "energy-cost": 0,
-    "cooldown": 30.00,
+    "cooldown": 18.00,
     "cooldown-reduction": 0,
     "cast-time": 0.05,
     "cast-time-show": false,
@@ -45,7 +45,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.18}
+                {"key": "damage", "coefficient": 0.20}
             ]
         }
     ]
