@@ -2,7 +2,7 @@
     "type": "dash",
     "name": "pounce",
     "caption": "POUNCE-CAPTION",
-    "description": "POUNCE-ACTIVE-DESCRIPTION",
+    "description": "POUNCE-DESCRIPTION",
     "icon": "icon/skill/pounce",
     "distance": 100,
     "speed": 1500,
