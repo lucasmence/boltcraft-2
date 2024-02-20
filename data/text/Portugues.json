@@ -466,6 +466,17 @@
     "ARROW-TURRET-DESCRIPTION": "Invoca uma Torreta que ataca inimigos próximos. \n{info}Unidade:@ [unit-name] \n{info}Duração:@ [duration] segundo(s)",
     "DUMMY-DESCRIPTION": "Invoca um Dummy para provocar inimigos próximos. \n{info}Unidade:@ [unit-name] \n{info}Duração:@ [duration] segundo(s)",
 
+    "DUAL-SLICE-DESCRIPTION": "Causa dano duas vezes, tanto físico quanto mágico. \n{info}Dano:@ [<dual-slice-physical>damage] / [<dual-slice-magical>damage] \n{info}Tipo de dano:@ [<dual-slice-physical>damage-type] / [<dual-slice-magical>damage-type]",
+    "GRAPPLE-DESCRIPTION": "Dispara um gancho que puxa o usuário para uma parede ou unidade inimiga. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Atordoamento:@ [<stun>duration] segundo(s)",
+    "SHURIKEN-DESCRIPTION": "Dispara um projétil de shuriken saltitante. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type]",
+    "SMOKEBOMB-DESCRIPTION": "Torna o usuário invisível e cega os inimigos em uma pequena área. \n{info}Duração:@ [<smokebomb-self>duration] segundo(s)",
+    "SHADOW-WALK-DESCRIPTION": "Torna o usuário invisível e concede um pequeno aumento na velocidade de movimento. \n{info}Aceleração:@ [movement-speed]% \n{info}Duração - aceleração:@ [duration] segundo(s) \n{info}Duração - invisibilidade:@ [invisible] segundo(s)",
+    "ROLLOUT-DESCRIPTION": "Faz o usuário avançar e concede invulnerabilidade por um curto período de tempo. \n\n{info}Duração - invulnerabilidade:@ [<ethereal>duration] segundo(s)",
+    "POUNCE-DESCRIPTION": "Avança a curta distância, causando dano. {yellow}Sempre@ causa dano crítico e atordoamento se o alvo sofrer um {red}ataque surpresa@. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Duração - atordoamento (ataque surpresa):@ [<stun>duration] segundo(s)",
+    "LOCKPICKING-DESCRIPTION": "Desbloqueia qualquer baú que não pertença a chefes, o {purple}custo de mana@ depende da qualidade do baú.",
+    "MIRROR-IMAGE-DESCRIPTION": "Evoca clones que causam dano reduzido. \n{info}Dano original:@ [damage-percent] \n{info}Duração:@ [duration] segundo(s)",
+
+
     "ADRENALINE-POTION-DESCRIPTION": "\n{info}Disponibiliza o uso da habilidade especial da arma (não use enquanto a habilidade especial estiver em espera).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Queimadura - dano:@ [<burning>damage] \n{info}Queimadura - Tipo de dano:@ [<burning>damage-type] \n{info}Queimadura - duração:@ [<burning>duration] segundo(s) ",
     "FOOD-DESCRIPTION": "\n{info}Comida:@ [food-instant] ",
@@ -480,8 +491,8 @@
     "SCROLL-OF-FIREBALL-DESCRIPTION": "\n{info}Dano:@ [<fireball-blast>damage] \n{info}Tipo de dano:@ [<fireball-blast>damage-type] \n{info}AoE:@ [<fireball-blast>range]",
     "SCROLL-OF-RAISE-DEAD-DESCRIPTION": "\n{info}Unidade:@ [<raise-dead-area><raise-dead-minion>unit-name] \n{info}Duração:@ Até morrer.",
     "SCROLL-OF-WATER-GUN-DESCRIPTION": "\n{info}Dano:@ [<water-gun>damage] \n{info}Dano - respingo:@ [<water-gun><water-gun-blast>damage] \n{info}Tipo de dano:@ [<water-gun>damage-type] \n{info}Frequência:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s)",
-    "SCROLL-OF-FROST-RAY-DESCRIPTION": "\n{info}Dano:@ [<frost-ray>damage] \n{info}Tipo de dano:@ [<frost-ray>damage-type] \n{info}Frequência:@ [ability-cast-loop] second(s) \n{info}Duração:@ [duration] second(s) \n{info}Frio - lentidão:@ [<frost-ray><frostbite>movement-speed]% \n{info}Frio - duração:@ [<frost-ray><frostbite>duration] segundo(s)",
-    "SCROLL-OF-FLAME-RAY-DESCRIPTION": "\n{info}Dano:@ [<flame-ray>damage] \n{info}Tipo de dano:@ [<flame-ray>damage-type] \n{info}Frequência:@ [ability-cast-loop] second(s) \n{info}Duração:@ [duration] second(s) \n{info}Queimadura - dano:@ [<flame-ray><burning>damage] \n{info}Queimadura - duração:@ [<flame-ray><burning>duration] segundo(s) ",
+    "SCROLL-OF-FROST-RAY-DESCRIPTION": "\n{info}Dano:@ [<frost-ray>damage] \n{info}Tipo de dano:@ [<frost-ray>damage-type] \n{info}Frequência:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s) \n{info}Frio - lentidão:@ [<frost-ray><frostbite>movement-speed]% \n{info}Frio - duração:@ [<frost-ray><frostbite>duration] segundo(s)",
+    "SCROLL-OF-FLAME-RAY-DESCRIPTION": "\n{info}Dano:@ [<flame-ray>damage] \n{info}Tipo de dano:@ [<flame-ray>damage-type] \n{info}Frequência:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s) \n{info}Queimadura - dano:@ [<flame-ray><burning>damage] \n{info}Queimadura - duração:@ [<flame-ray><burning>duration] segundo(s) ",
     "SPELLBOOK-OF-SLEEP-DESCRIPTION": "\n{info}Adormecimento - duração:@ [<sleep>duration] segundo(s)",
     "SPELLBOOK-OF-POLYMORPH-DESCRIPTION": "\n{info}Polimorfia - duração:@ [<polimorph>duration] segundo(s) \n{info}Invocações são imunes:@ Sim"    
   },
@@ -556,6 +567,9 @@
     "SEEKER-DESCRIPTION": "{info}Bônus de Acerto Crítico:@ [critical-chance]%",
     "STORMBORN-DESCRIPTION": "{info}Bônus de Regeneração de Mana:@ [energy-regeneration]",
     "TINKER-DESCRIPTION": "{info}Bônus de Campo de Visão:@ [sight-radius]",
+    "ASSASSIN-DESCRIPTION": "{info}Bônus de Acerto Crítico:@ [critical-chance]% \n{info}Bônus de [PHYSICAL-POWER-CAPTION]:@ [PHYSICAL-POWER]",
+    "THIEF-DESCRIPTION": "{info}Bônus de Armadura Física:@ [armor-physical] \n{info}Bônus de Armadura Mágica:@ [armor-magical]",
+    "NINJA-DESCRIPTION": "{info}Bônus de Campo de Visão:@ [sight-radius] \n{info}Bônus de Velocidade de Movimento:@ [movement-speed]",
 
     "COUNTER-DESCRIPTION": "\n{info}Dano:@ [<counter-trigger>damage] \n{info}Tipo de dano:@ [<counter-trigger>damage-type] \n{info}Redução de Armadura Física:@ [<counter-trigger><armor-break>armor-physical] \n{info}Redução - duração:@ [<counter-trigger><armor-break>duration] segundo(s) \n{info}Disarmamento - duração:@ [<counter-trigger><disarm>duration] segundo(s)",
 
@@ -578,6 +592,13 @@
     "TOUGHNESS-DESCRIPTION": "{info}Bônus de Armadura Física:@ [armor-physical]",
     "VOLATILE-FIRE-DESCRIPTION": "Causar dano gera periodicamente uma explosão de fogo ao redor do alvo. \n{info}Dano:@ [<volatile-fire>damage] \n{info}Tipo de dano:@ [<volatile-fire>damage-type]",
     "VOLATILE-FIRE-DEATH-DESCRIPTION": "{info}Ativa na morte de inimigos também.@",
+    "SHARPNESS-DESCRIPTION": "Aumenta o dano da arma. \n{info}Valor:@ [weapon-damage]%",
+    "COLLECTOR-DESCRIPTION": "Recebe mais ouro de moedas. \n{info}Valor:@ [gold-gathering]%",
+    "WINDFOOT-DESCRIPTION": "Aumenta a velocidade de movimento do usuário enquanto há um inimigo próximo. \n{info}Aceleração:@ [<haste>movement-speed]%",
+    "MEGA-CRITICAL-DESCRIPTION": "Aumenta a chance crítica. \nCause dano extra ao acertar um crítico. \n{info}Bônus de acerto crítico:@ [<critical>critical-chance]% \n{info}Bônus de dano:@ [trigger-value-damage-instant]%",
+    "CRITICAL-ACCLAIM-DESCRIPTION": "Aumenta a chance crítica. \nRecebe ouro extra e restaura mana quando acerta um crítico. \n{info}Bônus de acerto crítico:@ [<critical>critical-chance]% \n{info}Restauração de mana:@ [<critical-acclaim>energy-restore-instant]%  \n{info}Ouro:@ [<critical-acclaim>gold-gain]",
+    "CRITICAL-WOUNDS-DESCRIPTION": "Aumenta a chance crítica. \nCausa dano extra com base na vida perdida do alvo ao acertar um crítico.\n{info}Bônus de acerto crítico:@ [<critical>critical-chance]% \n{info}Bônus de dano:@ [<damage-critical-wounds>damage-instant-percentage-missing-health]% of target's missing health",
+    "CRITICAL-DESCRIPTION": "{info}Bônus de acerto crítico:@ [critical-chance]%",
 
     "ROARING-SKULL-DESCRIPTION": "Causar dano libera um crânio explosivo. \n{info}Contagem para gatilho:@ [trigger-count] \n{info}Dano:@ [<skull-blast><skull-blast-damage>damage] \n{info}Tipo de dano:@ [<skull-blast><skull-blast-damage>damage-type].",
     "DREAD-ROBES-DESCRIPTION": "Ganha saturação ao receber dano. \n{info}Saturação - duração:@ [<dread-robes>duration] segundo(s).",
