@@ -45,6 +45,7 @@
         "bounce-wall-reset-range": true,
         "bounce-wall-limit": 12,
         "prop-collide-edge": false,
+        "max-targets": 5,
         "scale": 1.00,
         "sound-name-damage": "special-effects/sand",
         "texture": "missile/shuriken",
