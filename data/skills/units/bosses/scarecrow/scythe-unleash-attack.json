@@ -1,0 +1,67 @@
+{
+    "type": "circular",
+    "name": "scythe-unleash",
+    "caption": "SCYTHE-UNLEASH-CAPTION",
+    "description": "SCYTHE-UNLEASH-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "radius": 500,
+    "radius-speed": 500,
+    "duration": 1.00,
+    "missiles-count": 3,
+    "cooldown": 0.00, 
+    "cast-time": 1.00,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "sound-name": "special-effects/impulse",
+    "buff": 
+    [
+        {"value": "units/bosses/scarecrow/knockback"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 5.0, "max": 8.0},
+            "time": {"min": 2.0, "max": 3.0},
+            "color": {"min":{"red": 100, "green": 0, "blue": 0, "alpha": 100}, "max":{"red": 125, "green": 0, "blue": 0, "alpha": 150}},
+            "speed": {"min": 75.0, "max": 150.0},
+            "fade-time": {"min": 2.0, "max": 5.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.10
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 0}, {"blue": 0}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0.00,
+        "critical-chance": 1,
+        "speed": 200,
+        "scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "environments-destroy": false,
+        "prop-collide": false,
+        "motion-trail": true,
+        "texture": "missile/scythe-red",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 125}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.15,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

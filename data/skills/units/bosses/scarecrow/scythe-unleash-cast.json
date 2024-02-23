@@ -1,0 +1,21 @@
+{
+    "type": "multicast",
+    "name": "scythe-unleash-cast",
+    "caption": "CLEAVE-CAPTION",
+    "description": "CLEAVE-DESCRIPTION",
+    "icon": "icon/skill/cleave",
+    "level": 1,
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 1.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/impulse",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "abilities":
+    [
+        {"value": "units/bosses/scarecrow/scythe-unleash-attack"},
+        {"value": "units/bosses/scarecrow/scythe-unleash-preview"}
+    ]        
+}
