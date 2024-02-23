@@ -1,0 +1,34 @@
+{
+    "type": "circular",
+    "name": "scythe-unleash-preview",
+    "caption": "SCYTHE-UNLEASH-CAPTION",
+    "description": "SCYTHE-UNLEASH-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "radius": 500,
+    "radius-speed": 500,
+    "duration": 1.00,
+    "missiles-count": 3,
+    "cooldown": 0.00,
+    "castTime": 0.0,
+    "stop-movement": false,
+    "soundName": "",
+    "animation": "",
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "speed": 400,
+        "scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "environments-destroy": false,
+        "prop-collide": false,
+        "motion-trail": true,
+        "texture": "missile/preview-mark",
+        "immune": true
+    }
+}
