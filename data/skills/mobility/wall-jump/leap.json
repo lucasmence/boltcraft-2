@@ -1,0 +1,33 @@
+{
+    "type": "dash",
+    "name": "leap",
+    "caption": "LEAP-CAPTION",
+    "description": "LEAP-DESCRIPTION",
+    "icon": "icon/skill/leap",
+    "distance": 220,
+    "speed": 1400,
+    "damage": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "force-cast": true,
+    "wall-collide": false,
+    "motion-trail": true,
+    "allow-collide": false,
+    "use-ability-on-cast": true,
+    "stop-movement": false,
+    "cursor-direction": true,
+    "backward": true,
+    "particles": {"red": 200, "green": 100, "blue": 0, "alpha": 150},
+    "special-effect-texture": "",
+    "special-effect-end-texture": "",
+    "buff": 
+    [
+        {"value": "mobility/wall-jump/mark"},
+        {"value": "mobility/wall-jump/airborne"}
+    ],
+    "sound-name": "special-effects/jump",
+    "animation": "stand"
+}

@@ -409,6 +409,7 @@
     "POUNCE-CAPTION": "Dar o Bote",
     "LOCKPICKING-CAPTION": "Arrombamento",
     "MIRROR-IMAGE-CAPTION": "Imagem Espelhada",
+    "WALL-JUMP-CAPTION": "Pulo de Parede",
 
     "BOW-DESCRIPTION": "{info}Dano - Min.:@ [<missile>damage,empty] \n{info}Dano - Max.:@ [<missile>damage,full] \n{info}Tipo de dano:@ [<missile>damage-type] \n{info}Tempo de carregamento:@ [load-time] segundo(s) ",
     "BOW-ACTIVE-DESCRIPTION": "{info}Dano:@ [<missile>damage] \n{info}Tipo de dano:@ [<missile>damage-type]",
@@ -475,7 +476,7 @@
     "POUNCE-DESCRIPTION": "Avança a curta distância, causando dano. {yellow}Sempre@ causa dano crítico e atordoamento se o alvo sofrer um {red}ataque surpresa@. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Duração - atordoamento (ataque surpresa):@ [<stun>duration] segundo(s)",
     "LOCKPICKING-DESCRIPTION": "Desbloqueia qualquer baú que não pertença a chefes, o {purple}custo de mana@ depende da qualidade do baú.",
     "MIRROR-IMAGE-DESCRIPTION": "Evoca clones que causam dano reduzido. \n{info}Dano original:@ [damage-percent] \n{info}Duração:@ [duration] segundo(s)",
-
+    "WALL-JUMP-DESCRIPTION": "Se lança na direção oposta do cursor, se colidir com uma parede então salta na direção indicada. \n{info}Distância inicial:@ [distance] \n{info}Distância do pulo:@ [<leap>distance]",
 
     "ADRENALINE-POTION-DESCRIPTION": "\n{info}Disponibiliza o uso da habilidade especial da arma (não use enquanto a habilidade especial estiver em espera).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Queimadura - dano:@ [<burning>damage] \n{info}Queimadura - Tipo de dano:@ [<burning>damage-type] \n{info}Queimadura - duração:@ [<burning>duration] segundo(s) ",

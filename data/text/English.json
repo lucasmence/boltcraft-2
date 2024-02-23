@@ -410,6 +410,7 @@
     "POUNCE-CAPTION": "Pounce",
     "LOCKPICKING-CAPTION": "Lockpicking",
     "MIRROR-IMAGE-CAPTION": "Mirror Image",
+    "WALL-JUMP-CAPTION": "Wall Jump",
 
     "BOW-DESCRIPTION": "{info}Damage - Min.:@ [<missile>damage,empty] \n{info}Damage - Max.:@ [<missile>damage,full] \n{info}Damage type:@ [<missile>damage-type] \n{info}Charging time:@ [load-time] second(s) ",
     "BOW-ACTIVE-DESCRIPTION": "{info}Damage:@ [<missile>damage] \n{info}Damage type:@ [<missile>damage-type]",
@@ -476,6 +477,7 @@
     "POUNCE-DESCRIPTION": "Dashes at short range, dealing damage. {yellow}Always@ lands critical damage and stun if the target takes a {red}surprise attack@. \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Duration - stun (surprise attack):@ [<stun>duration] second(s)",
     "LOCKPICKING-DESCRIPTION": "Unlocks any non-boss chest, the {purple}mana cost@ depends on the chest tier.",
     "MIRROR-IMAGE-DESCRIPTION": "Summons clones that deal reduced damage. \n{info}Original damage:@ [damage-percent] \n{info}Duration:@ [duration] second(s)",
+    "WALL-JUMP-DESCRIPTION": "The user launches in the opposite direction of the cursor, if it collides with a wall then jumps in the indicated direction. \n{info}Distance - initial:@ [distance] \n{info}Distance - leap:@ [<leap>distance]",
 
     "ADRENALINE-POTION-DESCRIPTION": "\n{info}Makes the use of the weapon's special ability available (do not use while the special ability is on cooldown).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Burning - damage:@ [<burning>damage] \n{info}Burning - damage type:@ [<burning>damage-type] \n{info}Burning - duration:@ [<burning>duration] second(s) ",

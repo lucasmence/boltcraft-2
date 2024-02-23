@@ -15,8 +15,8 @@
             "skills":
             [
                 {"value": "buff/shadow-walk/shadow-walk"},
-                {"value": "aoe/smokebomb/smokebomb"},
-                {"value": "mobility/rollout/rollout"}
+                {"value": "mobility/wall-jump/wall-jump"},
+                {"value": "aoe/smokebomb/smokebomb"}
             ]
         },
         {

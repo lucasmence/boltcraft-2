@@ -1,0 +1,40 @@
+{
+    "type": "dash",
+    "name": "wall-jump",
+    "caption": "WALL-JUMP-CAPTION",
+    "description": "WALL-JUMP-DESCRIPTION",
+    "icon": "icon/skill/wall-jump",
+    "distance": 50,
+    "speed": 1500,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 8,
+    "cooldown": 1.00,
+    "cast-time": 0.0,
+    "allow-collide": false,
+    "backward": true,
+    "cast-ability-wall": true,
+    "wall-detection-end": true,
+    "motion-trail": true,
+    "cursor-direction": true,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "ability-preview": "mobility/wall-jump/mark",
+    "abilities": 
+    [
+        {"value": "mobility/wall-jump/leap"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "distance", "coefficient": 0.5}
+            ]
+        }
+    ]
+}
