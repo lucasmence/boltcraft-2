@@ -1,0 +1,15 @@
+{
+    "config":"campaign/trigger/config/ruins-early",
+    "procedural": true,
+    "procedural-list": "campaign/ruins",
+    "procedural-exit-door": "environment/portal",
+    "procedural-room-size": 5,
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 8,
+    "unit-spawn":
+    [
+        {"value": "enemies/zombie"},
+        {"value": "enemies/skeleton"}     
+    ],
+    "exit": "campaign/forest-02"
+}
