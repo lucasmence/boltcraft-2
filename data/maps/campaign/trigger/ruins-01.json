@@ -2,7 +2,7 @@
     "config":"campaign/trigger/config/ruins-early",
     "procedural": true,
     "procedural-list": "campaign/ruins",
-    "procedural-exit-door": "environment/portal",
+    "procedural-exit-door": "environment/castle-door",
     "procedural-room-size": 5,
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 8,

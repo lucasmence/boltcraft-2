@@ -1,0 +1,127 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "silver-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "consumibles/protection-potion"},
+                {"value": "consumibles/adrenaline-potion"},
+                {"value": "consumibles/speed-potion"},
+                {"value": "power-ups/gold-coin-level-2"},
+                {"value": "power-ups/gold-coin-level-3"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 5, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "foods/bread"},
+                {"value": "foods/carrot"},
+                {"value": "power-ups/gold-coin-level-1"},
+                {"value": "keys/silver-key"}
+            ]
+        }    
+    ],
+    "min-items-spawn": 1,
+    "max-items-spawn": 4,
+    "list-items-spawn":
+    [
+        {"value": "consumibles/healing-potion"},
+        {"value": "consumibles/mana-potion"},
+        {"value": "power-ups/gold-coin-level-1"},
+        {"value": "power-ups/gold-coin-level-0"},
+        {"value": "power-ups/gold-coin-level-0"},
+        {"value": "power-ups/gold-coin-level-0"}
+    ],
+    "min-food-spawn": 2,
+    "max-food-spawn": 3,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"}
+    ],    
+    "environments-drop": 
+    [
+        {
+            "chance": 100, 
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-enviroment"}
+            ] 
+        },
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/cheese"},
+                {"value": "foods/ale"},
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"}
+            ] 
+        }      
+    ],
+    "environments-drop-hit": 
+    [
+        {
+            "chance": 1, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "keys/silver-key"}
+            ] 
+        }    
+    ],
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 1,
+    "list-chests-spawn":
+    [
+        {"value": "special/silver-chest"}
+    ],
+    "shrine-chance": 40,
+    "min-shrines-spawn": 0,
+    "max-shrines-spawn": 1,
+    "list-shrines-spawn":
+    [
+        {"value": "special/shrine"}
+    ],
+    "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255},
+    "prop-wall": "prop/castle-brick",
+    "prop-wall-vertical": "prop/castle-brick",
+    "merchant-spawn-chance": 0.25,
+    "merchant-spawn":
+    [
+        {"value": "store-ruins-01-general"} 
+    ],
+    "special-exits-chance": 0.20,
+    "special-exits":
+    [
+        {"value": "campaign/extras/forest-merchant"},
+        {"value": "campaign/extras/forest-village"},
+        {"value": "campaign/extras/forest-shrine"},
+        {"value": "campaign/extras/forest-oasis"},
+        {"value": "campaign/extras/forest-cursed-woods"}   
+    ],
+    "musics": 
+    [
+        
+    ]
+
+}
