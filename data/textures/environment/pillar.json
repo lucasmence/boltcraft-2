@@ -1,0 +1,66 @@
+{
+    "texturename" : "environments/pillar",
+    "prop-generation": "prop/pillar",
+    "texture-original-chance": 20,
+    "shadow": true,
+    "shadow-scale": 0.40,
+    "shadow-position": {"x": 0.08, "y": 0.05},
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 128,
+            "sprite-direction-height" : 128, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.00,
+            "loop" : false,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 128,
+            "sprite-direction-width" : 128,
+            "sprite-direction-height" : 128, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.00,
+            "loop" : false,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 256,
+            "sprite-direction-width" : 128,
+            "sprite-direction-height" : 128, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.00,
+            "loop" : false,
+            "name" : "stand"
+        }
+    ]
+    
+}

@@ -1,5 +1,6 @@
 {
     "texturename" : "terrain/water",
+    "texture-repeat": false,
     "animation" :
     [
         {

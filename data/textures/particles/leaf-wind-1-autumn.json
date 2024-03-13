@@ -1,0 +1,62 @@
+{
+    "texturename" : "particles/leaf-wind-1-autumn",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 16,
+            "sprite-direction-height" : 16, 
+            "sprite-limit" : 144,
+            "sprite-range" : 16,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.15,
+            "loop" : true,
+            "name" : "stand"   
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 16,
+            "sprite-direction-width" : 16,
+            "sprite-direction-height" : 16, 
+            "sprite-limit" : 80,
+            "sprite-range" : 16,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.10,
+            "loop" : false,
+            "name" : "particle",
+            "frequency": 10.0        
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 32,
+            "sprite-direction-width" : 16,
+            "sprite-direction-height" : 16, 
+            "sprite-limit" : 64,
+            "sprite-range" : 16,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.15,
+            "loop" : false,
+            "name" : "death"
+        }
+    ]
+}
