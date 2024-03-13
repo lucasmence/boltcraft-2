@@ -1,0 +1,11 @@
+{
+    "caption": "IRON-KEY-CAPTION",
+    "description": "IRON-KEY-DESCRIPTION",
+    "name": "iron-key",
+    "icon": "icon/item/iron-key",
+    "texture": "items/iron-key",
+    "level": 1,
+    "buy-value": 0,
+    "sell-value": 0,
+    "type": "power-up"
+}

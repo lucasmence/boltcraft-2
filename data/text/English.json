@@ -192,6 +192,7 @@
     "INTERACT": "V to Interact",
     "SPECIAL-ABILITY-READY": "Special ability ready!",
     "QUEST-ENEMIES-DEFEAT": "Defeat #/& enemies.",
+    "QUEST-KEY-NAME": "Get the &!",
     "QUEST-ACCOMPLISHED": "Quest completed!",
     "QUEST-REQUIRED": "Complete the quest!",
     "SKILL-TREE-UNCHOOSE": "Press P to choose a skill/trait!",
@@ -324,6 +325,7 @@
     "GOLDEN-KEY-CAPTION": "Golden Key",
     "SILVER-KEY-CAPTION": "Silver Key",
     "BOSS-KEY-CAPTION": "Boss Key",
+    "IRON-KEY-CAPTION": "Iron Key",
 
     "GOLD-COIN-CAPTION": "Gold Coin",
 

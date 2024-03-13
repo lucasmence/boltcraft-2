@@ -1,5 +1,8 @@
 {
     "config":"campaign/trigger/config/ruins-early",
+    "quest-get-item": "iron-key",
+    "quest-item-caption": "IRON-KEY-CAPTION",
+    "quest-item-data": "keys/iron-key",
     "procedural": true,
     "procedural-list": "campaign/ruins",
     "procedural-exit-door": "environment/castle-door",
@@ -11,5 +14,5 @@
         {"value": "enemies/zombie"},
         {"value": "enemies/skeleton"}     
     ],
-    "exit": "campaign/forest-02"
+    "exit": "campaign/ruins-02"
 }
