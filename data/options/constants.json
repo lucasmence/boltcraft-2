@@ -34,12 +34,11 @@
     ],
     "MENU-MAP":
     [     
-        {"map": "maps/misc/menu-1", "x": 800, "y": 850, "x-max": 500, "y-max": 0, "duration": 30.00}             
+        {"map": "maps/misc/menu-2", "x": 200, "y": 600, "x-max": 1000, "y-max": 0, "duration": 30.00}               
     ],
     "MENU-MAP-UNUSED":
     [     
-        {"map": "maps/misc/menu-1", "x": 800, "y": 850, "x-max": 500, "y-max": 0, "duration": 30.00},
-        {"map": "maps/misc/menu-2", "x": 625, "y": 400, "x-max": 0, "y-max": 1000, "duration": 60.00}             
+        {"map": "maps/misc/menu-1", "x": 800, "y": 850, "x-max": 500, "y-max": 0, "duration": 30.00}            
     ],
     "MENU-MUSIC":
     [
