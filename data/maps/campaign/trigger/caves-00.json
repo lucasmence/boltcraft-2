@@ -1,0 +1,21 @@
+{
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "minimap-disable"}
+            ]
+        }
+    ],        
+    "slider-sfx": "status/minecart"
+}
