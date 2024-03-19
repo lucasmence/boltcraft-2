@@ -1,0 +1,25 @@
+{
+    "texturename" : "environments/shadow-fountain",
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 128,
+            "sprite-direction-height" : 128, 
+            "sprite-limit" : 768,
+            "sprite-range" : 128,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.10,
+            "name" : "stand"
+        }
+    ]      
+}

@@ -1,0 +1,43 @@
+{
+    "texturename" : "particles/dust-3",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 16,
+            "sprite-direction-height" : 16, 
+            "sprite-limit" : 0,
+            "sprite-range" : 16,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.25,
+            "loop" : true,
+            "name" : "stand"   
+        },
+
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 16,
+            "sprite-direction-height" : 16, 
+            "sprite-limit" : 128,
+            "sprite-range" : 16,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.15,
+            "loop" : false,
+            "name" : "death"
+        }
+    ]
+}
