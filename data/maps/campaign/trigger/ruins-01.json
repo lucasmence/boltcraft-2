@@ -3,6 +3,8 @@
     "quest-get-item": "iron-key",
     "quest-item-caption": "IRON-KEY-CAPTION",
     "quest-item-data": "keys/iron-key",
+    "quest-item-total": 1,
+    "quest-portal-animation": "open",
     "procedural": true,
     "procedural-list": "campaign/ruins",
     "procedural-exit-door": "environment/castle-door",
