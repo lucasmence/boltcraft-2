@@ -2,7 +2,7 @@
     "texturename" : "environments/waygate",
     "light-color": {"red": 50, "green": 180, "blue": 255, "alpha": 255},
     "light-range": 200,
-    "light-intensity": 0.3,
+    "light-intensity": 0.6,
 
     "animation" :
     [
