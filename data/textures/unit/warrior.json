@@ -1,5 +1,8 @@
 {
     "texturename" : "units/warrior",
+    "light-color": {"red": 100, "green": 100, "blue": 150, "alpha": 128},
+    "light-range": 80,
+    "light-intensity": 0.5,
 
     "dimension-width" : 64,
     "dimension-height" : 64,
