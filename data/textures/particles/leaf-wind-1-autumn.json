@@ -1,5 +1,8 @@
 {
     "texturename" : "particles/leaf-wind-1-autumn",
+    "light-color": {"red": 225, "green": 150, "blue": 50, "alpha": 80},
+    "light-range": 50,
+    "light-intensity": 0.2,
     "animation" :
     [
         {

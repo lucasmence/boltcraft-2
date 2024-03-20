@@ -1,5 +1,8 @@
 {
     "texturename" : "particles/dust-3",
+    "light-color": {"red": 150, "green": 150, "blue": 50, "alpha": 80},
+    "light-range": 30,
+    "light-intensity": 0.2,
     "animation" :
     [
         {
