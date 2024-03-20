@@ -1,0 +1,15 @@
+{
+    "config":"campaign/trigger/config/sanctuary-early",
+    "procedural": true,
+    "procedural-list": "campaign/sanctuary",
+    "procedural-exit-door": "environment/portal",
+    "procedural-room-size": 6,
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 8,
+    "unit-spawn":
+    [
+        {"value": "enemies/zombie"},
+        {"value": "enemies/skeleton"}     
+    ],
+    "exit": "campaign/sanctuary-02"
+}
