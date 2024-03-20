@@ -1,0 +1,13 @@
+{ 
+    "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255},
+    "prop-wall": "prop/cave-wall",
+    "prop-wall-vertical": "prop/cave-wall",
+    "musics": 
+    [
+        {"value": "caves"},
+        {"value": "caves-2"},
+        {"value": "caves-3"}
+    ],        
+    "slider-sfx": "status/minecart"
+
+}

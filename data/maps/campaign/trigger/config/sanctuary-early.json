@@ -1,0 +1,11 @@
+{ 
+    "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255},
+    "prop-wall": "prop/shadow-brick",
+    "prop-wall-vertical": "prop/shadow-brick",
+    "musics": 
+    [
+        {"value": "sanctuary"},
+        {"value": "sanctuary-2"},
+        {"value": "sanctuary-3"}
+    ]
+}
