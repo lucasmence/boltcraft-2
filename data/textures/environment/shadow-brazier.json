@@ -1,8 +1,8 @@
 {
     "texturename" : "environments/shadow-brazier",
-    "light-color": {"red": 200, "green": 0, "blue": 255, "alpha": 100},
-    "light-range": 125,
-    "light-intensity": 0.6,
+    "light-color": {"red": 200, "green": 0, "blue": 255, "alpha": 80},
+    "light-range": 100,
+    "light-intensity": 0.5,
 
     "animation" :
     [
