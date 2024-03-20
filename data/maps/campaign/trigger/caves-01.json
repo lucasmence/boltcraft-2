@@ -1,0 +1,15 @@
+{
+    "config":"campaign/trigger/config/caves-early",
+    "procedural": true,
+    "procedural-list": "campaign/caves",
+    "procedural-exit-door": "environment/trapdoor",
+    "procedural-room-size": 3,
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 8,
+    "unit-spawn":
+    [
+        {"value": "enemies/zombie"},
+        {"value": "enemies/skeleton"}     
+    ],
+    "exit": "campaign/caves-02"
+}
