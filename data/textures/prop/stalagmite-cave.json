@@ -1,7 +1,7 @@
 {
     "texturename" : "props/stalagmite-cave",
     "texture-original-chance": 20,
-    "edges": {"x": 48, "y": 108, "width": 32, "height": 20},
+    "edges": {"x": 10, "y": 32, "width": 44, "height": 32},
     "animation" :
     [
         {
