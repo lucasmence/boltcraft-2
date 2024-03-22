@@ -1,0 +1,60 @@
+{
+    "texturename" : "weapons/crossbow",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 32, 
+            "sprite-limit" : 128,
+            "sprite-range" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.15,
+            "loop" : true,
+            "name" : "stand"   
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 32,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 32, 
+            "sprite-limit" : 224,
+            "sprite-range" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.03,
+            "loop" : false,
+            "name" : "attack"      
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 32,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 32, 
+            "sprite-limit" : 224,
+            "sprite-range" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.15,
+            "loop" : false,
+            "name" : "attack-channel"      
+        }
+    ]
+}
