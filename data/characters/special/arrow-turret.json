@@ -3,15 +3,15 @@
     "name": "arrow-turret",
     "intelligence": "arrow-turret",
     "icon": "",
-    "health": 200,
+    "health": 300,
     "health-regeneration": 0.00,
     "energy": 100,
     "energy-regeneration": 0.00,
-    "armor-physical": 0,
-    "armor-magical": 0,
+    "armor-physical": 8,
+    "armor-magical": 8,
     "movement-speed": 0,
     "texture": "unit/turret",
-    "tenacity": 50,
+    "tenacity": 100,
     "abilities":
     [
         {"value": "units/special/arrow-turret/arrow-shot"}
