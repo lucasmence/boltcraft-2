@@ -84,9 +84,6 @@
                 {"action" : "add-intro-sound", 
                  "strings": 
                 [
-                    {"value" : "units/dragon-roar"},
-                    {"value" : "units/alchemist-laugh"},
-                    {"value" : "units/demon-laugh-2"},
                     {"value" : "units/demon-laugh"}
                 ]},
                 {"action" : "system-sleep", "floatValue": 3.0},
@@ -221,9 +218,6 @@
     "unit-spawn-limit": 1,
     "unit-spawn":
     [
-        {"value": "bosses/skeledragon"},
-        {"value": "bosses/alchemist"},
-        {"value": "bosses/scarecrow"},
         {"value": "bosses/troll"}  
     ],
     "merchant-spawn-chance": 0.0,

@@ -128,7 +128,7 @@
     [
         {"value": "store-forest-01-general"} 
     ],
-    "special-exits-chance": 0.20,
+    "special-exits-chance": 0.30,
     "special-exits":
     [
         {"value": "campaign/extras/forest-merchant"},
