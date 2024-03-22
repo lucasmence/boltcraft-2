@@ -3,8 +3,8 @@
     "name": "alchemist",
     "intelligence": "alchemist",
     "icon": "",
-    "health": 800,
-    "health-regeneration": 1.00,
+    "health": 2100,
+    "health-regeneration": 3.00,
     "energy": 100,
     "energy-regeneration": 5.00,
     "armor-physical": 0,
@@ -45,7 +45,7 @@
             ]
         }
     ],
-    "level": 15,
+    "level": 20,
     "attributes":
     [
         {
