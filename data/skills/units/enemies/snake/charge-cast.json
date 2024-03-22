@@ -1,0 +1,41 @@
+{
+    "type": "dash",
+    "name": "dash",
+    "caption": "DASH-CAPTION",
+    "description": "DASH-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "distance": 300,
+    "speed": 800,
+    "damage": 1,
+    "lifesteal": 1,
+    "critical-chance": 1,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.10,
+    "cast-time": 0.40,
+    "camera-shake": 0.00,
+    "cast-time-show": true,
+    "allow-collide": true,
+    "special-effect-texture": "",
+    "sound-name": "special-effects/snake-attack",
+    "animation": "attack",
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "target-point": false,
+    "motion-trail": true,
+    "wall-collide": true,
+    "buff": 
+    [
+        {"value": "units/enemies/snake/poison"},
+        {"value": "units/enemies/snake/bite"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.20}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "caption": "SNAKE-CAPTION",
+    "name": "snake",
+    "intelligence": "snake",
+    "icon": "",
+    "health": 400,
+    "health-regeneration": 2.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 6,
+    "movement-speed": 500,
+    "wanderer": "wanderer-free-random",
+    "texture": "unit/snake",
+    "terrain-immune": true,
+    "ethereal": true,
+    "abilities":
+    [
+        {"value": "units/enemies/snake/charge"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/snake/charge-powered"}
+        ]
+    },
+    "segments": 
+    {
+        "length": 8,
+        "unit": "characters/special/snake-body",
+        "damage-reduction": 0.15,
+        "distance": 10.0
+    },    
+    "level": 9,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
