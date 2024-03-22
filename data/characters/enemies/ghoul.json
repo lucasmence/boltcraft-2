@@ -3,7 +3,7 @@
     "name": "ghoul",
     "intelligence": "ghoul",
     "icon": "",
-    "health": 180,
+    "health": 140,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,

@@ -3,7 +3,7 @@
     "name": "necromancer",
     "intelligence": "necromancer",
     "icon": "",
-    "health": 250,
+    "health": 200,
     "health-regeneration": 0.50,
     "energy": 100,
     "energy-regeneration": 2.00,

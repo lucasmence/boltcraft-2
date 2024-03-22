@@ -3,7 +3,7 @@
     "name": "beetle-bomber",
     "intelligence": "beetle-bomber",
     "icon": "",
-    "health": 140,
+    "health": 120,
     "health-regeneration": 0.30,
     "energy": 0,
     "energy-regeneration": 0.00,
