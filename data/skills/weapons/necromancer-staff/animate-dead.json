@@ -25,7 +25,8 @@
     "animation-weapon": "attack",
     "buff": 
     [
-        {"value": "weapons/necromancer-staff/animate-dead-mark"}
+        {"value": "weapons/necromancer-staff/animate-dead-mark"},
+        {"value": "weapons/necromancer-staff/animate-dead-mark-segment"}
     ],
     "attribute-percent": 0.00,
     "particles": {"red": 100, "green": 120, "blue": 100, "alpha": 100, "duration": 2.00, "count": 24, "size": 40}
