@@ -23,7 +23,7 @@
     "segments": 
     {
         "length": 16,
-        "unit": "characters/bosses/skeledragon-spine",
+        "unit": "characters/special/skeledragon-spine",
         "damage-reduction": 0.05,
         "distance": 5.0,
         "sequential-death-timer": 0.08
@@ -62,7 +62,7 @@
             {"value": "units/bosses/skeledragon/flame-grenade-faster"}  
         ]
     },
-    "level": 15,
+    "level": 25,
     "attributes":
     [
         {
