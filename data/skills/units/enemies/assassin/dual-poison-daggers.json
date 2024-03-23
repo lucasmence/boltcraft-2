@@ -1,0 +1,25 @@
+{
+    "type": "consecutive-cast",
+    "name": "dual-poison-daggers",
+    "caption": "SLASH-CAPTION",
+    "description": "SLASH-DESCRIPTION",
+    "icon": "icon/skill/dual-swords",
+    "energy-cost": 0,
+    "cooldown": 1.0,
+    "cast-time": 0.1,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "silence": true,
+    "sound-name": "",
+    "animation": "attack",
+    "consecutive-skills":
+    [
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.00}
+    ],
+    "abilities": 
+    [
+        {"value": "units/enemies/assassin/attack-cone-1"},
+        {"value": "units/enemies/assassin/attack-cone-2"}
+    ]
+}

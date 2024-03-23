@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "stealth",
+    "caption": "STEALTH-CAPTION",
+    "description": "STEALTH-DESCRIPTION",
+    "icon": "icon/skill/stealth-mode",
+    "energy-cost": 0,
+    "cooldown": 10.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "units/enemies/assassin/stealth-confusion"},
+        {"value": "units/enemies/assassin/stealth-invisibility"},
+        {"value": "units/enemies/assassin/stealth-mark"}
+    ]        
+}

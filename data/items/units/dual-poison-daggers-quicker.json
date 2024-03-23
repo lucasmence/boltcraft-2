@@ -1,0 +1,33 @@
+{
+    "caption": "DUAL-DAGGERS-CAPTION",
+    "description": "DUAL-DAGGERS-DESCRIPTION",
+    "name": "dual-poison-daggers",
+    "icon": "icon/item/dual-swords",
+    "texture": "items/dual-swords",
+    "level": 1,
+    "buy-value": 600,
+    "sell-value": 300,
+    "adrenaline-cost": 999,
+    "ability": "weapons/dual-swords/slash",
+    "ability-weapon": "units/enemies/assassin/dual-poison-daggers-quicker",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/poison-dagger",
+            "weapon-sfx-flip": {"x": false, "y": false},
+            "weapon-sfx-rotation-value": 20.0,
+            "weapon-sfx-scale": {"x": 1.0, "y": 1.0}
+        },
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/poison-dagger",
+            "weapon-sfx-flip": {"x": false, "y": false},
+            "weapon-sfx-rotation-value": -20.0,
+            "weapon-sfx-scale": {"x": 1.0, "y": 1.0}
+        }
+    ]
+
+}
