@@ -1,0 +1,59 @@
+{
+    "caption": "ROYAL-GUARD-CAPTION",
+    "name": "royal-guard",
+    "intelligence": "royal-guard",
+    "icon": "",
+    "health": 500,
+    "health-regeneration": 1.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 6,
+    "armor-magical": 0,
+    "tenacity": 50,
+    "movement-speed": 250,
+    "wanderer": "wanderer-free-random",
+    "texture": "unit/royal-guard",
+    "weapon": "mobility/punch/punch",
+    "abilities":
+    [
+        {"value": "units/enemies/royal-guard/berserk"}
+    ],
+    "mode-challenge":
+    {
+        "intelligence": "royal-guard-challenge",
+        "passives":
+        [
+            {"value": "units/royal-guard/haste"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/rusty-axe"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/rusty-sword"}
+            ]
+        }
+    ],
+    "level": 11,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

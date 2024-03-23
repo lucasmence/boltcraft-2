@@ -1,0 +1,51 @@
+{
+    "type": "consecutive-cast",
+    "name": "berserker",
+    "caption": "SLASH-CAPTION",
+    "description": "SLASH-DESCRIPTION",
+    "icon": "icon/skill/dual-swords",
+    "energy-cost": 0,
+    "cooldown": 16.0,
+    "cast-time": 1.0,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "silence": true,
+    "sound-name": "",
+    "animation": "attack",
+    "consecutive-skills":
+    [
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.00}
+    ],
+    "abilities": 
+    [
+        {"value": "units/enemies/royal-guard/axe-swing"},
+        {"value": "units/enemies/royal-guard/axe-swing-2"}
+    ]
+}
