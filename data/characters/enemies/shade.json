@@ -1,0 +1,47 @@
+{
+    "caption": "SHADE-CAPTION",
+    "name": "shade",
+    "intelligence": "shade",
+    "icon": "",
+    "health": 380,
+    "health-regeneration": 2.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 10,
+    "armor-magical": 0,
+    "movement-speed": 340,
+    "wanderer": "wanderer-free-random",
+    "texture": "unit/shade",
+    "terrain-immune": true,
+    "ethereal": true,
+    "abilities":
+    [
+        {"value": "units/enemies/shade/spirits"},
+        {"value": "units/enemies/shade/flamestream"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/shade/spirits-faster"},
+            {"value": "units/enemies/shade/flamestream"}
+        ],
+        "intelligence": "beetle-bomber-challenge"
+    },
+    "level": 12,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
