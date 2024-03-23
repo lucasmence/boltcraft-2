@@ -1,0 +1,61 @@
+{
+    "caption": "WARLOCK-CAPTION",
+    "name": "warlock",
+    "intelligence": "warlock",
+    "icon": "",
+    "health": 480,
+    "health-regeneration": 1.00,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical": 5,
+    "movement-speed": 260,
+    "wanderer": "wanderer-free-random",
+    "texture": "unit/warlock",
+    "weapon": "mobility/punch/punch",
+    "terrain-immune": true,
+    "abilities":
+    [
+        {"value": "units/enemies/warlock/shield-aura"},
+        {"value": "units/enemies/warlock/hex"},
+        {"value": "units/enemies/warlock/hex-blast-melee"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/warlock/invulnerability-aura"},
+            {"value": "units/enemies/warlock/hex-blast-melee"}    
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/chaos-rod"}
+    ],
+    "level": 14,
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/necromancer-staff"}
+            ]
+        }
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
