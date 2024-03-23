@@ -3,7 +3,7 @@
     "name": "warlock",
     "intelligence": "warlock",
     "icon": "",
-    "health": 480,
+    "health": 400,
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 2.00,
