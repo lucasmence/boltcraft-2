@@ -1,4 +1,22 @@
 { 
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then":
+            [  
+                {"action" : "apply-map-fog", "integers": [{"value": 800}]},
+                {"action" : "trigger-reset"}  
+            ]
+        }
+    ],
     "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255},
     "prop-wall": "prop/cave-wall",
     "prop-wall-vertical": "prop/cave-wall",
