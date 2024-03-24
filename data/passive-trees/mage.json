@@ -118,6 +118,97 @@
                 {"value": "stats/critical-chance"},
                 {"value": "stats/movement-speed"}
             ]
+        },
+        {
+            "level-required": 11,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/mana-points-regeneration"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 13,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/mana-points-regeneration"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 14,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/mana-points-regeneration"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 16,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/mana-points-regeneration"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 17,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/mana-points-regeneration"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 19,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/mana-points-regeneration"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 20,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points"},
+                {"value": "stats/mana-points"},
+                {"value": "stats/mana-points-regeneration"},
+                {"value": "stats/magical-power"},
+                {"value": "stats/critical-chance"},
+                {"value": "stats/movement-speed"}
+            ]
         }
     ]
 }
