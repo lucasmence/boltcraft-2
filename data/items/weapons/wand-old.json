@@ -1,0 +1,23 @@
+{
+    "caption": "WAND-CAPTION",
+    "description": "WAND-OLD-DESCRIPTION",
+    "name": "wand",
+    "icon": "icon/item/wand",
+    "texture": "items/wand",
+    "level": 1,
+    "buy-value": 450,
+    "sell-value": 225,
+    "adrenaline-cost": 32,
+    "ability": "weapons/wand-old/pulse",
+    "ability-weapon": "weapons/wand-old/wand",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/wand"
+        }
+    ]
+}
