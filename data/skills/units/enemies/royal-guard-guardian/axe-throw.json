@@ -1,0 +1,71 @@
+{
+    "type": "linear",
+    "name": "axe-throw",
+    "caption": "AXE-THROW-CAPTION",
+    "description": "AXE-THROW-DESCRIPTION",
+    "icon": "icon/skill/axe-throw",  
+    "energy-cost": 0,
+    "cooldown": 4.50,
+    "cast-time": 0.30,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/axe",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff":
+    [
+        {"value": "units/enemies/royal-guard-guardian/knockback"}, 
+        {"value": "units/enemies/royal-guard-guardian/slow"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 3.0, "max": 6.0},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 200, "green": 200, "blue": 200, "alpha": 100}, "max":{"red": 255, "green": 255, "blue": 255, "alpha": 150}},
+            "speed": {"min": 200.0, "max": 200.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.03
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 12,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 1000,
+        "speed": 800,
+        "camera-shake-damage": 0.10,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "self-angle": false,
+        "motion-trail": true,
+        "death-effect": true,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": true,
+        "bounce-wall-reset-range": true,
+        "bounce-wall-limit": 8,
+        "prop-collide-edge": false,
+        "texture": "missile/axe-missile",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.35,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00
+            }
+        ]
+    }
+}

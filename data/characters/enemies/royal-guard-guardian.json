@@ -1,0 +1,59 @@
+{
+    "caption": "GUARDIAN-CAPTION",
+    "name": "royal-guard-guardian",
+    "intelligence": "royal-guard-guardian",
+    "icon": "",
+    "health": 1200,
+    "health-regeneration": 3.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 8,
+    "armor-magical": 3,
+    "tenacity": 100,
+    "movement-speed": 280,
+    "texture": "unit/royal-guard-guardian",
+    "weapon": "mobility/punch/punch",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/enemies/royal-guard/berserk"},
+        {"value": "units/enemies/royal-guard-guardian/axe-throw"}
+    ],
+    "mode-challenge":
+    {
+        "passives":
+        [
+            {"value": "units/royal-guard/haste"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/rusty-axe"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/rusty-sword"}
+            ]
+        }
+    ],
+    "level": 20,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
