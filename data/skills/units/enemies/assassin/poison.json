@@ -24,7 +24,7 @@
     "target-ally": false,
     "target-enemy": true,
     "target-self": false,
-    "stackable": false,
+    "stackable": true,
     "resetable": true,
     "motion-trail": true,
     "stack-limit": 10,
