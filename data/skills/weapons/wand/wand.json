@@ -1,29 +1,73 @@
 {
-    "type": "load-ability",
+    "type": "linear",
     "name": "wand",
     "caption": "WAND-CAPTION",
     "description": "WAND-DESCRIPTION",
     "icon": "icon/skill/magic-missile",
-    "level": 1,
-    "buy-value": 500,
     "energy-cost": 0,
-    "cooldown": 1.50,
-    "cast-time": 0.00,
-    "load-time": 0.14,
-    "reset-attribute-time": 0.50,
-    "duration": 0.14,
-    "ability-cast-loop": 0.02,
-    "stop-movement": true,
-    "key-pressing": false,
-    "silence": false,
-    "stop-movement-final": true,
-    "auto-angle": true,
-    "disable-cancelling": true,
-    "direction-locked": true,
+    "cooldown": 0.70,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "special-effects/faerie-wind",
     "animation": "attack",
-    "attribute-load": "",
-    "sound-name": "",
     "animation-weapon": "attack",
-    "buff": [{"value": "weapons/wand/snare"}],
-    "abilities": [{"value": "weapons/wand/wand-direction"}]
+    "weapon-damage": true,
+    "buff": 
+    [
+        {"value": "weapons/wand/knockback"},  
+        {"value": "weapons/wand/wand-extra-damage"}, 
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 0.5, "max": 1.5},
+            "time": {"min": 2.0, "max": 2.0},
+            "color": {"min":{"red": 200, "green": 0, "blue": 150, "alpha": 150}, "max":{"red": 255, "green": 0, "blue": 200, "alpha": 220}},
+            "speed": {"min": 75.0, "max": 150.0},
+            "fade-time": {"min": 0.2, "max": 0.2},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.05
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 0}, {"blue": 200}, {"alpha": 100}],
+        "particles-count": 12,
+        "particles-duration": 1.0,
+        "particles-size": 30.0,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 300,
+        "speed": 1000,
+        "scale": 1,
+        "range-pos-hit": 50,
+        "camera-shake-damage": 0.10,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": false,
+        "bounce-wall-reset-range": false,
+        "bounce-wall-limit": 4,
+        "prop-collide-edge": false,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "texture": "missile/arcane-missile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
 }

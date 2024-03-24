@@ -28,6 +28,6 @@
     "target-self": true,
     "snare": true,
     "special-effect-texture": "",
-    "sound-name": "",
+    "sound-name": "special-effects/magic-kick",
     "animation": ""
 }

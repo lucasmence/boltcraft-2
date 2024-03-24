@@ -27,6 +27,6 @@
     "target-enemy": true,
     "target-self": true,
     "special-effect-texture": "",
-    "sound-name": "",
+    "sound-name": "special-effects/magic-kick",
     "animation": ""
 }
