@@ -1,0 +1,62 @@
+{
+    "caption": "GUARDIAN-CAPTION",
+    "name": "huntsman-guardian",
+    "intelligence": "huntsman-guardian",
+    "icon": "",
+    "health": 900,
+    "health-regeneration": 1.50,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 320,
+    "texture": "unit/huntsman-guardian",
+    "weapon": "mobility/punch/punch",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/enemies/huntsman-guardian/grapple"}
+    ],
+    "passives":
+    [
+        {"value": "units/huntsman/invisibility"},
+        {"value": "units/huntsman/ghost"}
+    ],
+    "mode-challenge":
+    {
+        "items-starter":
+        [
+            {"value": "units/crossbow-guardian-faster"}
+        ]    
+    },
+    "items-starter":
+    [
+        {"value": "units/crossbow-guardian"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/bow"}
+            ]
+        }
+    ],
+    "level": 20,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

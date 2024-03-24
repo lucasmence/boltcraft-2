@@ -1,0 +1,22 @@
+{
+    "caption": "CROSSBOW-CAPTION",
+    "description": "CROSSBOW-DESCRIPTION",
+    "name": "crossbow",
+    "icon": "icon/item/bow",
+    "texture": "items/bow",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 999,
+    "ability": "weapons/bow/volley",
+    "ability-weapon": "units/enemies/huntsman-guardian/arrow-shot",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/crossbow"
+        }
+    ],
+    "weapon-sfx-distance": 0.3
+}

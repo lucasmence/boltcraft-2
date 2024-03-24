@@ -1,0 +1,64 @@
+{
+    "type": "linear",
+    "name": "arrowshot",
+    "caption": "ARROWSHOT-CAPTION",
+    "description": "ARROWSHOT-DESCRIPTION",
+    "icon": "icon/skill/arrow",
+    "energy-cost": 0,
+    "cooldown": 1.20,
+    "cast-time": 0.40,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "weapon": true,
+    "sound-name": "special-effects/arrow-cast",  
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff":
+    [
+        {"value": "units/enemies/huntsman-guardian/knockback"},
+        {"value": "units/enemies/huntsman-guardian/stun"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/enemies/huntsman-guardian/arrow-shot-circle"}
+    ],
+    "missile":
+    {
+        "cast-ability-end": true,
+        "cast-ability-end-successful": true,
+        "cast-ability-prop-only": true,
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 1500,
+        "speed": 1000,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "wave": true,
+        "center": true,
+        "texture": "missile/rusty-bolt",
+        "range-pos-hit": 50,
+        "single-target": false,
+        "prop-collide": true,
+        "prop-collide-edge": true,
+        "prop-collide-center": true,
+        "environments-destroy": false,
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.34,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
