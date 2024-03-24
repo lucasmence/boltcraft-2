@@ -8,7 +8,7 @@
     "caption-status": "KNOCKBACK-CAPTION",
     "description-status": "KNOCKBACK-DESCRIPTION",
     "duration": 0.10,
-    "knockback-speed": 700,
+    "knockback-speed": 1,
     "damage": 0,
     "damage-instant": 0,
     "damage-instant-percentage": false,
@@ -26,7 +26,18 @@
     "target-ally": true,
     "target-enemy": true,
     "target-self": true,
+    "stackable": true,
     "special-effect-texture": "",
     "sound-name": "special-effects/hit",
-    "animation": ""
+    "animation": "",
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "knockback-speed", "coefficient": 6.99}
+            ]
+        }
+    ]
 }
