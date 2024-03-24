@@ -25,6 +25,7 @@
         "abilities":
         [
             {"value": "units/enemies/warlock/invulnerability-aura"},
+            {"value": "units/enemies/warlock/hex"},
             {"value": "units/enemies/warlock/hex-blast-melee"}    
         ]
     },
