@@ -4,7 +4,7 @@
     "caption": "BLINK-CAPTION",
     "description": "BLINK-DESCRIPTION",
     "icon": "icon/skill/blink",
-    "distance": 32,
+    "distance": 60,
     "energy-cost": 0,
     "cooldown": 0.00,
     "cast-time": 0.00,
@@ -12,5 +12,6 @@
     "special-effect-texture": "",
     "sound-name": "special-effects/teleport",
     "animation": "",
-    "random" : true
+    "random" : true,
+    "force-cast": true
 }
