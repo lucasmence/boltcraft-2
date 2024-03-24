@@ -8,7 +8,6 @@
             ], 
             "then": 
             [
-                {"action" : "delete-save"},
                 {"action" : "set-global-variable", "strings": [{"value": "sandbox"}], "booleans": [{"value": true}]},
                 {"action" : "set-gold-all-players", "integerValue": 999999}
             ]
