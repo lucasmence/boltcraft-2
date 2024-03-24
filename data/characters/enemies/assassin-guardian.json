@@ -1,0 +1,62 @@
+{
+    "caption": "ASSASSIN-CAPTION",
+    "name": "assassin",
+    "intelligence": "assassin-guardian",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 2.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 310,
+    "texture": "unit/assassin-guardian",
+    "weapon": "mobility/punch/punch",
+    "terrain-immune": true,
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/enemies/assassin-guardian/mirror-image"}    
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/assassin-guardian/mirror-image-powered"}    
+        ],
+        "items-starter":
+        [
+            {"value": "units/dual-poison-daggers-quicker"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/dual-poison-daggers"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/dagger"}
+            ]
+        }
+    ],
+    "level": 20,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
