@@ -30,7 +30,7 @@
         "lifesteal": 0,
         "critical-chance": 1,
         "range": 1500,
-        "speed": 1200,
+        "speed": 1000,
         "auto-rotate": true,
         "rotate-once": true,
         "bounce-wall": true,
@@ -43,6 +43,7 @@
         "texture": "missile/rusty-bolt",
         "range-pos-hit": 50,
         "single-target": true,
+        "environments-destroy": false,
         "attributes":
         [
             {

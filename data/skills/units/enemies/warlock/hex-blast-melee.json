@@ -15,8 +15,8 @@
     "stop-movement": false,
     "damage-once": true,
     "sound-name": "special-effects/magic-bubbles",
-    "animation": "",
-    "animation-weapon": "",
+    "animation": "attack",
+    "animation-weapon": "attack",
     "buff": 
     [
         {"value": "units/enemies/warlock/polymorph"}
@@ -50,6 +50,7 @@
         "motion-trail": false,
         "prop-destroy": false,
         "texture": "abilities/soulfire",
+        "environments-destroy": false,
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 125}],
         "attributes":
         [

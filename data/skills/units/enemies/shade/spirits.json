@@ -43,6 +43,7 @@
         "homing-range-check": 5000.0,
         "homing-angle-speed": 6.20,
         "texture": "missile/shade",
+        "environments-destroy": false,
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
         "attributes":
         [

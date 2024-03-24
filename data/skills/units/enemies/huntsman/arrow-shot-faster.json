@@ -43,6 +43,7 @@
         "texture": "missile/rusty-bolt",
         "range-pos-hit": 50,
         "single-target": true,
+        "environments-destroy": false,
         "attributes":
         [
             {

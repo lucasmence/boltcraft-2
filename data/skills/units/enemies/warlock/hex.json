@@ -44,6 +44,7 @@
         "cast-ability-end": true,
         "motion-trail": true,
         "point-area": true,
+        "environments-destroy": false,
         "texture": "missile/blue-bolt"
     }
 }

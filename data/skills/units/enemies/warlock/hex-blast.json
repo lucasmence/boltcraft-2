@@ -49,6 +49,7 @@
         "prop-collide": true,
         "motion-trail": false,
         "prop-destroy": false,
+        "environments-destroy": false,
         "texture": "abilities/soulfire",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 125}],
         "attributes":
