@@ -8,7 +8,7 @@
     "caption-status": "DAMAGE-CAPTION",
     "description-status": "DAMAGE-DESCRIPTION",
     "duration": 0.40,
-    "damage-instant": 0,
+    "damage-instant": 1,
     "damage-type": 1,
     "movement-speed": 0,
     "attack-speed": 0,
@@ -39,7 +39,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "damage-instant", "coefficient": 0.80}
+                {"key": "damage-instant", "coefficient": 0.99}
             ]
         }
     ]

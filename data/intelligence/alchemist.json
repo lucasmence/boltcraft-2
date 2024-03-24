@@ -13,6 +13,7 @@
     [
         {"value": 800},
         {"value": 800, "health-lesser-than": 80},
+        {"value": 800, "health-lesser-than": 60},
         {"value": 9000, "health-lesser-than": 70},
         {"value": 200, "health-lesser-than": 90},
         {"value": 800, "health-lesser-than": 50}

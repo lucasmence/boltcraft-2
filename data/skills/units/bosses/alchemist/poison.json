@@ -1,0 +1,48 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "poison",
+    "caption": "POISON-CAPTION",
+    "description": "POISON-DESCRIPTION",
+    "icon": "icon/status/poison",
+    "caption-status": "POISON-CAPTION",
+    "description-status": "POISON-DESCRIPTION",
+    "duration": 15,
+    "damage": 1,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "target-self": false,
+    "stackable": false,
+    "resetable": true,
+    "motion-trail": false,
+    "stack-limit": 1,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "position": "ground",
+    "particles": {"red": 125, "green": 50, "blue": 255, "alpha": 200, "count": 5},
+    "particles-frequency": 0.30,
+    "rgba": [{"red": 125}, {"green": 50}, {"blue": 255}, {"alpha": 255}],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.09}
+            ]
+        }
+    ]
+}

@@ -18,6 +18,7 @@
     [
         {"value": "units/bosses/alchemist/potion-blast"},
         {"value": "units/bosses/alchemist/bouncing-potion-blast"},
+        {"value": "units/bosses/alchemist/omega-potion-blast"},
         {"value": "units/bosses/alchemist/healing-potion"},
         {"value": "units/bosses/alchemist/huge-potion-blast"},
         {"value": "units/bosses/alchemist/radioactive-potion"}                    
@@ -28,6 +29,7 @@
         [
             {"value": "units/bosses/alchemist/potion-blast"},
             {"value": "units/bosses/alchemist/bouncing-potion-blast"},
+            {"value": "units/bosses/alchemist/omega-potion-blast"},
             {"value": "units/bosses/alchemist/healing-potion-greater"},
             {"value": "units/bosses/alchemist/huge-potion-blast"},
             {"value": "units/bosses/alchemist/radioactive-potion"},

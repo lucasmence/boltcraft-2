@@ -20,7 +20,8 @@
     "buff": 
     [
         {"value": "units/bosses/alchemist/knockback"},
-        {"value": "units/bosses/alchemist/potion-blast-damage"}
+        {"value": "units/bosses/alchemist/potion-blast-damage"},
+        {"value": "units/bosses/alchemist/poison"}
     ],
     "abilities": 
     [
