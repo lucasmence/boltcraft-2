@@ -1,0 +1,21 @@
+{
+    "caption": "TROLL-TRIBALWEAR-CAPTION",
+    "description": "TROLL-TRIBALWEAR-DESCRIPTION",
+    "name": "troll-tribalwear",
+    "icon": "icon/item/troll-tribalwear",
+    "texture": "items/troll-tribalwear",
+    "level": 2,
+    "buy-value": 1200,
+    "sell-value": 600,
+    "health": 100,
+    "health-regeneration": 1.50,
+    "armor-physical": 3, 
+    "scale": 1.0,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 10
+        }
+    ]
+}
