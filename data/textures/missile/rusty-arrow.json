@@ -38,7 +38,7 @@
             "speed" : 0.16,
             "loop" : false,
             "name" : "particle",
-            "frequency": 10.0        
+            "frequency": 5.0        
         }
     ]
 }
