@@ -1,0 +1,23 @@
+{
+    "caption": "AXE-CAPTION",
+    "description": "AXE-DESCRIPTION",
+    "name": "golden-axe",
+    "icon": "icon/item/sword",
+    "texture": "items/sword",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 999,
+    "ability": "weapons/sword/cleave",
+    "ability-weapon": "units/enemies/royal-guard/axe",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/golden-axe"
+        }
+    ],
+    "weapon-sfx-distance": 1.0
+}
