@@ -1,0 +1,28 @@
+{
+    "texturename" : "items/vine-bow",
+    "light-color": {"red": 200, "green": 200, "blue": 255, "alpha": 128},
+    "light-range": 96,
+    "light-intensity": 0.3,
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 32, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "animated" : false,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.0,
+            "loop" : false,
+            "name" : "stand"            
+        }
+    ]   
+}
