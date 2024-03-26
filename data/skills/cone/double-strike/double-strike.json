@@ -55,6 +55,7 @@
         "center": true,
         "converge": true,
         "motion-trail": true,
+        "camera-shake-damage": 0.25,
         "texture": "missile/boomerang",
         "attributes":
         [
