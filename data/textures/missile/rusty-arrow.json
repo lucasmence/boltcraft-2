@@ -35,10 +35,10 @@
             "animated" : true,
             "reverse-mode" : false,
             "side-flip" : false,
-            "speed" : 0.16,
+            "speed" : 0.40,
             "loop" : false,
             "name" : "particle",
-            "frequency": 5.0        
+            "frequency": 2.0        
         }
     ]
 }
