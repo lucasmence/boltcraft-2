@@ -27,6 +27,15 @@
                 {"value": "beam/freezing-beam/freezing-beam"},
                 {"value": "linear/chain-lightning/chain-lightning"}
             ]
+        },
+        {
+            "level-required": 10,
+            "skills":
+            [
+                {"value": "aoe/scorched-land/scorched-land"},
+                {"value": "linear/frozen-wall/frozen-wall"},
+                {"value": "aoe/vortex/vortex"}
+            ]
         }
     ]
 }

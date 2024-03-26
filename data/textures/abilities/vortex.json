@@ -1,0 +1,46 @@
+{
+    "texturename" : "abilities/vortex",
+    "motion-trail-frequency": 0.30,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 0,
+            "sprite-range" : 0,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "angle-rotate": 32.00,
+            "speed" : 0.05,
+            "loop" : true,
+            "name" : "stand"   
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 64,
+            "sprite-direction-width" : 64,
+            "sprite-direction-height" : 64, 
+            "sprite-limit" : 256,
+            "sprite-range" : 64,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : false,
+            "angle-rotate": 32.00,
+            "speed" : 0.10,
+            "sound" : "",
+            "name" : "death"
+        }
+    ]
+}

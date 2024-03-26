@@ -1,0 +1,49 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "vortex-damage",
+    "caption": "MARK-CAPTION",
+    "description": "MARK-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "caption-status": "DAMAGE-CAPTION",
+    "description-status": "DAMAGE-DESCRIPTION",
+    "duration": 3.00,
+    "damage-instant": 0,
+    "damage": 1,
+    "damage-type": 1,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "target-self": false,
+    "resetable": false,
+    "stackable": false,
+    "ignore-tenacity": false,
+    "motion-trail": true,
+    "particles": {"red": 255, "green": 255, "blue": 0, "alpha": 100},
+    "particles-frequency": 0.10,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "position": "",
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.25}
+            ]
+        }
+    ]
+}
