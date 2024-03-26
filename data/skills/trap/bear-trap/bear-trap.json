@@ -1,0 +1,19 @@
+{
+    "type": "charged",
+    "name": "bear-trap",
+    "caption": "BEAR-TRAP-CAPTION",
+    "description": "BEAR-TRAP-DESCRIPTION",
+    "icon": "icon/skill/bear-trap",
+    "energy-cost": 15,
+    "expiration": 0.00,
+    "cooldown": 1.50,
+    "cooldown-per-charge": 10.00,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "charges": 5,
+    "initial-charges": 5,
+    "ability": "trap/bear-trap/bear-trap-active",
+    "animation": "",
+    "animation-weapon": ""
+}

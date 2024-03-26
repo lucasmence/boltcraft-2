@@ -27,6 +27,15 @@
                 {"value": "linear/chain-arrow/chain-arrow"},
                 {"value": "summon/arrow-turret/arrow-turret"}
             ]
+        },
+        {
+            "level-required": 15,
+            "skills":
+            [
+                {"value": "aoe/rain-of-arrows/rain-of-arrows"},
+                {"value": "cone/double-strike/double-strike"},
+                {"value": "trap/bear-trap/bear-trap"}
+            ]
         }
     ]
 }

@@ -1,0 +1,63 @@
+{
+    "type": "trap",
+    "name": "bear-trap",
+    "caption": "BEAR-TRAP-CAPTION",
+    "description": "BEAR-TRAP-DESCRIPTION",
+    "icon": "icon/skill/bear-trap",
+    "energy-cost": 0,
+    "delay": 0.25,
+    "duration": 36.00,
+    "cooldown": 1.50,
+    "cast-time": 1.00, 
+    "cast-time-show": true, 
+    "stop-movement": false,
+    "special-effect-texture": "abilities/none",
+    "particles": {"red": 255, "green": 255, "blue": 150, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "sound-name": "special-effects/fire-impact",
+    "special-effect-sound-name": "special-effects/steel-clash",
+    "animation": "attack",
+    "animation-weapon": "","buff":
+    [
+        {"value": "trap/bear-trap/snare"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 200}, {"blue": 200}, {"alpha": 150}],
+        "particles-count": 10,
+        "particles-duration": 2.0,
+        "particles-size": 80.0,
+        "caster-position-spawn": false,
+        "scale": 1.0,
+        "damage": 1,
+        "damage-type": 0,
+        "critical-chance": 1,
+        "range": 64,
+        "single-target": true,
+        "wave": false,
+        "center": false,
+        "auto-rotate": false,
+        "death-effect": true,
+        "environments-destroy": false,
+        "texture": "missile/bear-trap",
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.40,
+                "critical-chance": 0.50,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00
+            },
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.30,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00
+            }
+        ]
+    }
+}
