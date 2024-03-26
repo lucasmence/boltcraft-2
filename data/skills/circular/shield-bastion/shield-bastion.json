@@ -1,0 +1,36 @@
+{
+    "type": "circular",
+    "name": "shield-bastion",
+    "caption": "SHIELD-BASTION-CAPTION",
+    "description": "SHIELD-BASTION-DESCRIPTION",
+    "icon": "icon/skill/shield-bastion",
+    "energy-cost": 0,
+    "radius": 64,
+    "duration": 4.00,
+    "missiles-count": 5,
+    "cooldown": 15.00,
+    "cast-time": 0.0,
+    "stop-movement": false,
+    "sound-name": "special-effects/shield-hit",
+    "animation": "stand",
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "speed": 1000,
+        "scale": 1.00,
+        "auto-rotate": false,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "absorb": true,
+        "immune": true,
+        "texture": "missile/shield",
+        "environments-destroy": false,
+        "prop-collide": false,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}]
+    }
+}

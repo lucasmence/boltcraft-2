@@ -27,6 +27,15 @@
                 {"value": "aoe/counter/counter"},
                 {"value": "linear/shockwave/shockwave"}
             ]
+        },
+        {
+            "level-required": 15,
+            "skills":
+            [
+                {"value": "cone/howl-of-terror/howl-of-terror"},
+                {"value": "cone/scream/scream"},
+                {"value": "circular/shield-bastion/shield-bastion"}
+            ]
         }
     ]
 }
