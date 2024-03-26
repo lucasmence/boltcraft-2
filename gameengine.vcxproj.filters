@@ -483,6 +483,9 @@
     <ClCompile Include="source\game-core-system\skill\subclass\skillLockpicking.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
+    <ClCompile Include="source\game-core-system\skill\subclass\skillAmbush.cpp">
+      <Filter>skill\subclass</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="source\game-core-system\manager.hpp">
@@ -972,6 +975,9 @@
       <Filter>skill\subclass</Filter>
     </ClInclude>
     <ClInclude Include="source\game-core-system\skill\subclass\skillLockpicking.hpp">
+      <Filter>skill\subclass</Filter>
+    </ClInclude>
+    <ClInclude Include="source\game-core-system\skill\subclass\skillAmbush.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
   </ItemGroup>

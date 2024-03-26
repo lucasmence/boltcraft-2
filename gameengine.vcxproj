@@ -170,6 +170,7 @@
     <ClCompile Include="source\game-core-system\passive\subclass\passiveShrine.cpp" />
     <ClCompile Include="source\game-core-system\sfx\sight.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillAdaptiveCast.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillAmbush.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillAnimateDead.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillConsecutiveCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillLockpicking.cpp" />
@@ -402,6 +403,7 @@
     <ClInclude Include="source\game-core-system\skill\skillpath.hpp" />
     <ClInclude Include="source\game-core-system\skill\skillSelectUnit.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAdaptiveCast.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillAmbush.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAnimateDead.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAoeDamage.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillAoeDamageOverTime.hpp" />
