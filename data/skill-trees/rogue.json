@@ -27,6 +27,15 @@
                 {"value": "misc/lockpicking/lockpicking"},
                 {"value": "summon/mirror-image/mirror-image"}
             ]
+        },
+        {
+            "level-required": 15,
+            "skills":
+            [
+                {"value": "mobility/ambush/ambush"},
+                {"value": "misc/spell-steal/spell-steal"},
+                {"value": "mobility/substitution/substitution"}
+            ]
         }
     ]
 }

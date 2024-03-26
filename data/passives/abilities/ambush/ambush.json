@@ -1,0 +1,20 @@
+{
+    "type": "ability-cast",
+    "name": "ambush",
+    "caption": "AMBUSH-CAPTION",
+    "description": "AMBUSH-DESCRIPTION",
+    "icon": "icon/skill/ambush",
+    "cooldown": 0.00,
+    "buff": [{"value" : "mobility/ambush/mark"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true,
+        "deal-damage-session": false
+    }
+}

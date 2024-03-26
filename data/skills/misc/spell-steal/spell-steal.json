@@ -1,0 +1,41 @@
+{
+    "type": "spell-steal",
+    "name": "spell-steal",
+    "caption": "SPELL-STEAL-CAPTION",
+    "description": "SPELL-STEAL-DESCRIPTION",
+    "icon": "icon/skill/spell-steal",
+    "icon-active": "icon/skill/spell-steal-active",
+    "range": 500,
+    "energy-cost": 0,
+    "cooldown": 6.0,
+    "cast-time": 0.0,
+    "duration": 60.0,
+    "original-scale": 1.00,
+    "elite-original-reduction": 0.75,
+    "delay": 0.50,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "target-projectile": true,
+    "limit-cast": 1,
+    "sound-name": "special-effects/lighting-spell",
+    "animation": "attack",
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "original-scale", "coefficient": 0.002, "limit": 0.50},
+                {"key": "elite-scale-reduction", "coefficient": 0.002, "limit": 0.50}
+            ]
+        }
+    ],
+    "missile":
+    {
+        "speed": 1200,
+        "scale": 1.00,
+        "auto-rotate": false,
+        "motion-trail": true,
+        "texture": ""
+    }
+}

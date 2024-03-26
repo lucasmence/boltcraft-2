@@ -1,0 +1,38 @@
+{
+    "type": "ambush",
+    "name": "ambush",
+    "caption": "AMBUSH-CAPTION",
+    "description": "AMBUSH-DESCRIPTION",
+    "icon": "icon/skill/ambush",
+    "range": 500,
+    "energy-cost": 32,
+    "cooldown": 13.00,
+    "cast-time": 0.00,
+    "stop-movement": true,
+    "camera-shake": 0.25,
+    "particles": {"red": 200, "green": 200, "blue": 200, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "special-effect-texture": "",
+    "sound-name": "special-effects/teleport",
+    "animation": "",
+    "buff-name": "ambush-mark",
+    "passives":
+    [
+        {"value": "abilities/ambush/ambush"}
+    ],
+    "buff": 
+    [
+        {"value": "mobility/ambush/damage"},
+        {"value": "mobility/ambush/stun"},
+        {"value": "mobility/ambush/knockback"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "energy-cost", "coefficient": -0.05}
+            ]
+        }
+    ]
+}

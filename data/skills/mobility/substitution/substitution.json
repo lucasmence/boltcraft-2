@@ -1,0 +1,31 @@
+{
+    "type": "substitution",
+    "name": "substitution",
+    "caption": "SUBSTITUTION-CAPTION",
+    "description": "SUBSTITUTION-DESCRIPTION",
+    "icon": "icon/skill/substitution",
+    "range": 300,
+    "energy-cost": 20,
+    "cooldown": 8.00,
+    "cast-time": 0.00,
+    "stop-movement": true,
+    "camera-shake-trigger": 0.25,
+    "particles": {"red": 200, "green": 200, "blue": 200, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "special-effect-texture": "",
+    "sound-name": "special-effects/wind-2",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "mobility/substitution/stun"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "energy-cost", "coefficient": -0.03}
+            ]
+        }
+    ]
+}
