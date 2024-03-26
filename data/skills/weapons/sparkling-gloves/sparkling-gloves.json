@@ -11,7 +11,7 @@
     "cast-time": 0.15, 
     "cast-time-show": true, 
     "stop-movement": false,
-    "special-effect-texture": "abilities/mark",
+    "special-effect-texture": "abilities/none",
     "particles": {"red": 255, "green": 255, "blue": 150, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
     "sound-name": "special-effects/fire-impact",
     "special-effect-sound-name": "special-effects/sand",
