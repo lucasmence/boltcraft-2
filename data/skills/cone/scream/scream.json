@@ -17,7 +17,8 @@
     "animation": "attack",
     "buff": 
     [
-        {"value": "cone/scream/weakness"}
+        {"value": "cone/scream/weakness"},
+        {"value": "cone/scream/knockback"}
     ],
     "missile":
     {
