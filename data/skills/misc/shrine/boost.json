@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "boost-sshrine",
+    "name": "boost-shrine",
     "caption": "BOOST-CAPTION",
     "description": "BOOST-DESCRIPTION",
     "icon": "icon/status/adrenaline",

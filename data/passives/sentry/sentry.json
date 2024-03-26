@@ -1,0 +1,25 @@
+{
+    "type": "ability-cast",
+    "name": "sentry",
+    "caption": "SENTRY-CAPTION",
+    "description": "SENTRY-DESCRIPTION",
+    "icon": "icon/passive/sentry",
+    "cooldown": 0.00,
+    "buff": [{"value" : "passives/sentry/block"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "range-minimum": 300.0,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    },
+    "trigger-value":
+    [
+        {"field": "damage-instant", "value": 0.25}
+    ]
+}
