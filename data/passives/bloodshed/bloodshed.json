@@ -1,0 +1,14 @@
+{
+    "type": "ability-cast",
+    "name": "bloodshed",
+    "caption": "BLOODSHED-CAPTION",
+    "description": "BLOODSHED-DESCRIPTION",
+    "icon": "icon/passive/bloodshed",
+    "cooldown": 0.00,
+    "abilities": [{"value" : "passives/bloodshed/heal"}],
+    "events":
+    {
+        "kill-unit": true,
+        "kill-unit-summoned": true
+    }
+}

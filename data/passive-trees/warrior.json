@@ -133,6 +133,15 @@
             ]
         },
         {
+            "level-required": 12,
+            "passives":
+            [
+                {"value": "warcry/warcry"},
+                {"value": "rage/rage"},
+                {"value": "sentry/sentry"}
+            ]
+        },
+        {
             "level-required": 13,
             "visible": false,
             "passives":
@@ -156,6 +165,15 @@
                 {"value": "stats/physical-armor"},
                 {"value": "stats/magical-armor"},
                 {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 15,
+            "passives":
+            [
+                {"value": "counter-strike/counter-strike"},
+                {"value": "bloodshed/bloodshed"},
+                {"value": "rebuke/rebuke"}
             ]
         },
         {

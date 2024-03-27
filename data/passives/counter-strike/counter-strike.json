@@ -1,0 +1,28 @@
+{
+    "type": "ability-cast",
+    "name": "counter-strike",
+    "caption": "COUNTER-STRIKE-CAPTION",
+    "description": "COUNTER-STRIKE-DESCRIPTION",
+    "icon": "icon/passive/counter-strike",
+    "cooldown": 0.00,
+    "buff": 
+    [
+        {"value" : "passives/counter-strike/disarm"},
+        {"value" : "passives/counter-strike/seal"}
+    ],
+    "buffs-blacklist":
+    [
+        {"value": "seal-counter-strike"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}
