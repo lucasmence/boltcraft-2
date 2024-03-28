@@ -1,0 +1,22 @@
+{
+    "type": "ability-change",
+    "name": "fire-hands",
+    "caption": "FIRE-HANDS-CAPTION",
+    "description": "FIRE-HANDS-DESCRIPTION",
+    "icon": "icon/passive/fire-hands",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "ability-name": "linear/firebolt/firebolt",
+    "hotkey": 0,
+    "weapon": true
+}

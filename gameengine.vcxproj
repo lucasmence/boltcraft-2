@@ -164,6 +164,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="source\game-core-system\hud\minimap.cpp" />
+    <ClCompile Include="source\game-core-system\passive\subclass\passiveAbilityChange.cpp" />
     <ClCompile Include="source\game-core-system\passive\subclass\passiveAttributeBoost.cpp" />
     <ClCompile Include="source\game-core-system\passive\subclass\passiveChestAlarm.cpp" />
     <ClCompile Include="source\game-core-system\passive\subclass\passiveChestKey.cpp" />
@@ -381,6 +382,7 @@
     <ClInclude Include="source\game-core-system\passive\passivepack.hpp" />
     <ClInclude Include="source\game-core-system\passive\passivepath.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveAbilityCast.hpp" />
+    <ClInclude Include="source\game-core-system\passive\subclass\passiveAbilityChange.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveAttributeBoost.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveAttributeStack.hpp" />
     <ClInclude Include="source\game-core-system\passive\subclass\passiveChestAlarm.hpp" />
