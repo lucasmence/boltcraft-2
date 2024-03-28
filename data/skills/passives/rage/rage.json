@@ -29,7 +29,7 @@
     "stackable": true,
     "resetable": true,
     "stackable-sfx": false,
-    "stack-limit": 100,
+    "stack-limit": 50,
     "sound-name": "",
     "special-effect-texture": "",
     "animation": "",
@@ -39,7 +39,7 @@
     [
         {
             "name": "PHYSICAL-POWER",
-            "value": 1
+            "value": 2
         }
     ]
 }
