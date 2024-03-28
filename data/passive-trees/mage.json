@@ -171,7 +171,7 @@
             "level-required": 15,
             "passives":
             [
-                {"value": "fire-hands/fire-hands"},
+                {"value": "vaporize/vaporize"},
                 {"value": "fire-hands/fire-hands"},
                 {"value": "fire-hands/fire-hands"}
             ]
