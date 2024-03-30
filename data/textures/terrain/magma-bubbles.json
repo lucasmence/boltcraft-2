@@ -9,14 +9,26 @@
             "divided-y" : 0,
             "sprite-direction-left" : 0,
             "sprite-direction-top" : 0,
-            "sprite-direction-width" : 64,
-            "sprite-direction-height" : 64, 
-            "sprite-limit" : 256,
-            "sprite-range" : 64,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 32, 
+            "sprite-limit" : 288,
+            "sprite-range" : 32,
             "animated" : true,
             "reverse-mode" : false,
             "side-flip" : false,
-            "speed" : 0.35,
+            "speeds" :
+            [
+                {"value": 0.30},
+                {"value": 0.30},
+                {"value": 0.30},
+                {"value": 0.30},
+                {"value": 0.30},
+                {"value": 0.05},
+                {"value": 0.05},
+                {"value": 0.05},
+                {"value": 0.05},
+                {"value": 3.00}
+            ],
             "loop" : true,
             "name" : "stand"   
         }
