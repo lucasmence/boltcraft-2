@@ -32,6 +32,7 @@
     "stackable": true,
     "ignore-tenacity": true,
     "stackable-sfx": false,
+    "reset-when-stacks-full": true,
     "special-effect-texture": "status/arcane-lock-in",
     "sound-name": "",
     "animation": "",
