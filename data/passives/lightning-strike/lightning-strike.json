@@ -1,0 +1,20 @@
+{
+    "type": "ability-cast",
+    "name": "lightning-strike",
+    "caption": "LIGHTNING-STRIKE-CAPTION",
+    "description": "LIGHTNING-STRIKE-DESCRIPTION",
+    "icon": "icon/passive/lightning-strike",
+    "cooldown": 2.00,
+    "abilities": [{"value" : "passives/lightning-strike/lightning-strike"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true,
+        "deal-damage-session": false
+    }
+}

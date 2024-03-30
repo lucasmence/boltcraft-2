@@ -1,0 +1,41 @@
+{
+    "type": "aoe-damage",
+    "name": "lightning-strike-damage",
+    "caption": "CLEAVE-CAPTION",
+    "description": "CLEAVE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "scale": 1.00,
+    "area": 80,
+    "range": 99999,
+    "damage": 1,
+    "lifesteal": 0.00,
+    "critical-chance": 1,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.05,
+    "stop-movement": false,
+    "special-effect-texture": "abilities/lightning-strike",
+    "sound-name": "special-effects/thunder",
+    "sound-name-delay": "",
+    "animation": "",
+    "use-collide-model": false,
+    "camera-shake-damage": 0.10,
+    "particles": {"red": 255, "green": 255, "blue": 0, "alpha": 100},
+    "buff": 
+    [
+        {"value": "passives/lightning-strike/snare"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.50}
+            ]
+        }
+    ]
+}
