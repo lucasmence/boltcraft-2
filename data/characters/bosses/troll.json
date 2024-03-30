@@ -14,7 +14,8 @@
     "tenacity": 0,
     "texture": "unit/troll",
     "weapon": "mobility/punch/punch",
-    "elite": true,   
+    "elite": true,    
+    "silent": true,  
     "abilities":
     [
         {"value": "units/bosses/troll/boulder"},

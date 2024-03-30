@@ -14,6 +14,7 @@
     "tenacity": 0,
     "texture": "unit/alchemist",
     "elite": true,   
+    "silent": true,
     "abilities":
     [
         {"value": "units/bosses/alchemist/potion-blast"},

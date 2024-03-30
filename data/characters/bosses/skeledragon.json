@@ -19,7 +19,8 @@
     "texture": "unit/skeledragon",
     "terrain-immune": true,
     "ethereal": true,
-    "elite": true,
+    "elite": true,   
+    "silent": true,
     "segments": 
     {
         "length": 16,
