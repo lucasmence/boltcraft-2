@@ -13,6 +13,7 @@
     "energy-cost": 0,
     "cooldown": 1.00,
     "cast-time": 0.10,
+    "cast-time-show": true,
     "allow-collide": false,
     "wall-collide": false,
     "special-effect-texture": "",
