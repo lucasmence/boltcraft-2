@@ -172,8 +172,8 @@
             "passives":
             [
                 {"value": "vaporize/vaporize"},
-                {"value": "coldsteel/coldsteel"},
-                {"value": "magnetizer/magnetizer"}
+                {"value": "tundra-spirit/tundra-spirit"},
+                {"value": "lightning-strike/lightning-strike"}
             ]
         },
         {

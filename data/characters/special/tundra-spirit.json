@@ -1,0 +1,40 @@
+{
+    "caption": "SHADE-CAPTION",
+    "name": "tundra-spirit",
+    "intelligence": "tundra-spirit",
+    "icon": "",
+    "health": 100,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 400,
+    "ethereal": true,
+    "motion-trail": true,
+    "invincible": true,
+    "terrain-immune": true,
+    "silent": true,
+    "wanderer": "wanderer-follower",
+    "texture": "unit/tundra-spirit",
+    "abilities":
+    [
+        {"value": "units/special/tundra-spirit/charge"}
+    ],
+    "level": 3,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

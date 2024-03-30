@@ -1,0 +1,36 @@
+{
+    "type": "dash",
+    "name": "dash",
+    "caption": "DASH-CAPTION",
+    "description": "DASH-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "distance": 140,
+    "speed": 900,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 1.00,
+    "cast-time": 0.10,
+    "allow-collide": false,
+    "wall-collide": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "attack",
+    "buff": [{"value": "units/special/tundra-spirit/ghost"}],
+    "particles": {"red": 100, "green": 150, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "target-point": false,
+    "motion-trail": true,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.11}
+            ]
+        }
+    ]
+    
+}
