@@ -61,6 +61,7 @@
                 {"action" : "add-wall", "integers": [{"value": 25 }]},
                 {"action" : "environment-play-animation-region", "integers": [{"value": 25 }], "strings": [{"value" : "break"}]},
                 {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "boss", "floatValue": 5000.0},
                 {"action" : "unit-unpause", "strings": [{"value" : "boss"}]},
                 {"action" : "camera-lock-hero", "activated": true},
                 {"action" : "fog-toggle", "booleans": [{"value": true }]},
