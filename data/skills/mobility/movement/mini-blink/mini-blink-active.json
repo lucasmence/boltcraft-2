@@ -6,7 +6,7 @@
     "icon": "icon/skill/movement-blink",
     "distance": 75,
     "energy-cost": 0,
-    "cooldown": 8.00,
+    "cooldown": 1.00,
     "cast-time": 0.00,
     "camera-shake": 0.15,
     "stop-movement": false,
