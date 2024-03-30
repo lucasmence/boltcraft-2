@@ -133,6 +133,15 @@
             ]
         },
         {
+            "level-required": 12,
+            "passives":
+            [
+                {"value": "speedstealer/speedstealer"},
+                {"value": "first-strike/first-strike"},
+                {"value": "gunpowder/gunpowder"}
+            ]
+        },
+        {
             "level-required": 13,
             "visible": false,
             "passives":

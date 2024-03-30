@@ -1,0 +1,51 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "gunpowder-damage",
+    "caption": "MARK-CAPTION",
+    "description": "MARK-DESCRIPTION",
+    "icon": "icon/passive/gunpowder",
+    "caption-status": "DAMAGE-CAPTION",
+    "description-status": "DAMAGE-DESCRIPTION",
+    "duration": 6.00,
+    "damage-instant": 1,
+    "damage-instant-stack": 1,
+    "damage-type": 0,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stack-limit": 5,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "target-self": false,
+    "resetable": true,
+    "stackable": true,
+    "ignore-tenacity": true,
+    "stackable-sfx": false,
+    "reset-when-stacks-full": true,
+    "particles": {"red": 100, "green": 100, "blue": 100, "alpha": 125, "count": 2},
+    "particles-frequency": 0.40,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "position": "",
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage-instant-stack", "coefficient": 0.02}
+            ]
+        }
+    ]
+}
