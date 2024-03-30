@@ -23,6 +23,7 @@
     "passive-tree": "mage",
     "weapon": "mobility/punch/punch",
     "movement-ability": "mobility/movement/mini-blink/mini-blink",
+    "texture-dust": "particles/footprint",
     "attributes":
     [
         {

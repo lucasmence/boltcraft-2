@@ -23,6 +23,7 @@
     "texture": "unit/warrior",  
     "weapon": "mobility/punch/punch",
     "movement-ability": "mobility/movement/dash/dash",
+    "texture-dust": "particles/footprint",
     "level": 1,
     "attributes":
     [

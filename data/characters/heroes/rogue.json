@@ -22,6 +22,7 @@
     "texture": "unit/rogue", 
     "weapon": "mobility/punch/punch",
     "movement-ability": "mobility/movement/leap/leap",
+    "texture-dust": "particles/footprint",
     "attributes":
     [
         {

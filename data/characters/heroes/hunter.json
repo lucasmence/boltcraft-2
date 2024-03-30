@@ -22,6 +22,7 @@
     "texture": "unit/hunter", 
     "weapon": "mobility/punch/punch",
     "movement-ability": "mobility/movement/rollout/rollout",
+    "texture-dust": "particles/footprint",
     "attributes":
     [
         {
