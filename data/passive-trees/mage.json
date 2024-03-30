@@ -137,8 +137,8 @@
             "passives":
             [
                 {"value": "fire-hands/fire-hands"},
-                {"value": "fire-hands/fire-hands"},
-                {"value": "fire-hands/fire-hands"}
+                {"value": "coldsteel/coldsteel"},
+                {"value": "magnetizer/magnetizer"}
             ]
         },
         {
@@ -172,8 +172,8 @@
             "passives":
             [
                 {"value": "vaporize/vaporize"},
-                {"value": "fire-hands/fire-hands"},
-                {"value": "fire-hands/fire-hands"}
+                {"value": "coldsteel/coldsteel"},
+                {"value": "magnetizer/magnetizer"}
             ]
         },
         {
