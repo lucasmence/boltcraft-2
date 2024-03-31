@@ -1,0 +1,23 @@
+{
+    "type": "attribute-boost",
+    "name": "discount",
+    "caption": "DISCOUNT-CAPTION",
+    "description": "DISCOUNT-DESCRIPTION",
+    "icon": "icon/passive/discount",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "stats":
+    {
+        "merchant-discount": 0.15
+    }
+}

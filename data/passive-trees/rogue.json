@@ -171,9 +171,9 @@
             "level-required": 15,
             "passives":
             [
+                {"value": "terminator/terminator"},
                 {"value": "discount/discount"},
-                {"value": "discount/discount"},
-                {"value": "discount/discount"}
+                {"value": "stalker/stalker"}
             ]
         },
         {
