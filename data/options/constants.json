@@ -10,6 +10,8 @@
         {"key": "FONT-LITTLE", "value": "16"},
         {"key": "FONT-NORMAL", "value": "18"},
         {"key": "FONT-LARGE", "value": "20"},
+        {"key": "FONT-TEXT-NORMAL", "value": "22"},
+        {"key": "FONT-TEXT-LARGE", "value": "24"},
         {"key": "FONT-VERY-LARGE", "value": "22"},
         {"key": "FONT-MENU-VERY-SMALL", "value": "20"},
         {"key": "FONT-MENU-TINY", "value": "30"},
