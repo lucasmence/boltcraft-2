@@ -7,7 +7,7 @@
     "icon": "icon/passive/gunpowder",
     "caption-status": "DAMAGE-CAPTION",
     "description-status": "DAMAGE-DESCRIPTION",
-    "duration": 6.00,
+    "duration": 9.00,
     "damage-instant": 1,
     "damage-instant-stack": 1,
     "damage-type": 0,
@@ -44,7 +44,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "damage-instant-stack", "coefficient": 0.02}
+                {"key": "damage-instant-stack", "coefficient": 0.01}
             ]
         }
     ]
