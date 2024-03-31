@@ -133,6 +133,15 @@
             ]
         },
         {
+            "level-required": 12,
+            "passives":
+            [
+                {"value": "serial-killer/serial-killer"},
+                {"value": "burglary/burglary"},
+                {"value": "deceit/deceit"}
+            ]
+        },
+        {
             "level-required": 13,
             "visible": false,
             "passives":
@@ -156,6 +165,15 @@
                 {"value": "stats/magical-power"},
                 {"value": "stats/critical-chance"},
                 {"value": "stats/movement-speed"}
+            ]
+        },
+        {
+            "level-required": 15,
+            "passives":
+            [
+                {"value": "discount/discount"},
+                {"value": "discount/discount"},
+                {"value": "discount/discount"}
             ]
         },
         {

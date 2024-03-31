@@ -1,0 +1,24 @@
+{
+    "type": "ability-cast",
+    "name": "deceit",
+    "caption": "DECEIT-CAPTION",
+    "description": "DECEIT-DESCRIPTION",
+    "icon": "icon/passive/deceit",
+    "cooldown": 18.00,
+    "abilities": 
+    [
+        {"value" : "passives/deceit/invisibility"},
+        {"value" : "passives/deceit/decoy"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}

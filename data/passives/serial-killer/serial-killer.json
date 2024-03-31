@@ -1,0 +1,17 @@
+{
+    "type": "ability-cast",
+    "name": "serial-killer",
+    "caption": "SERIAL-KILLER-CAPTION",
+    "description": "SERIAL-KILLER-DESCRIPTION",
+    "icon": "icon/passive/serial-killer",
+    "cooldown": 0.00,
+    "buff": [{"value" : "passives/serial-killer/serial-killer"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "kill-unit": true,
+        "kill-unit-summoned": true
+    }
+}
