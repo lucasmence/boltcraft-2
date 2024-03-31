@@ -168,6 +168,15 @@
             ]
         },
         {
+            "level-required": 15,
+            "passives":
+            [
+                {"value": "dispel/dispel"},
+                {"value": "giant-killer/giant-killer"},
+                {"value": "shattershield/shattershield"}
+            ]
+        },
+        {
             "level-required": 16,
             "visible": false,
             "passives":
