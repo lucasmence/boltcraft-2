@@ -1,0 +1,76 @@
+{
+    "type": "steelstorm",
+    "name": "flail",
+    "caption": "FLAIL-CAPTION",
+    "description": "FLAIL-DESCRIPTION",
+    "icon": "icon/skill/flail",
+    "caption-second": "FLAIL-CAPTION",
+    "description-second": "FLAIL-ACTIVATED-DESCRIPTION",
+    "icon-second": "icon/skill/flail-activated",
+    "damage-first-time": 1,
+    "damage-second-time": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "energy-cost-first-time": 0,
+    "energy-cost-second-time": 0,
+    "radius": 96,
+    "missile-speed-circular": 1600,
+    "duration": 4.00,
+    "missiles-count": 1,
+    "cooldown-first-time": 1.5,
+    "cooldown-second-time": 1.00,
+    "cast-time-first-time": 0.0,
+    "cast-time-second-time": 0,
+    "stop-movement": false,
+    "sound-name-first-time": "special-effects/shuriken",
+    "sound-name-second-time":"special-effects/shuriken",
+    "animation-first-time": "attack",
+    "animation-second-time": "attack",
+    "animation-weapon": "attack",
+    "circle-reset-targets": true,
+    "passives":
+    [
+        {"value": "abilities/flail/flail"}
+    ],
+    "buff": 
+    [
+        {"value": "weapons/flail/mark"},
+        {"value": "weapons/flail/knockback"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 150}, {"green": 150}, {"blue": 150}, {"alpha": 100}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 0,
+        "lifesteal": 0,
+        "damage-type": 0,
+        "critical-chance": 5,
+        "range": 400,
+        "speed": 1200,
+        "single-target": false,
+        "wave": true,
+        "texture": "missile/flail-ball",
+        "duration-beam": 0.10,
+        "beam-bind-limit": -1,
+        "prop-collide": false,
+        "prop-destroy": true,
+        "texture-chain-repeat": true,
+        "immune": true,
+        "texture-chain": "missile/chain-flail"
+    },
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage-first-time", "coefficient": 0.08},
+                {"key": "damage-second-time", "coefficient": 0.24}
+            ]
+        }
+    ]
+}

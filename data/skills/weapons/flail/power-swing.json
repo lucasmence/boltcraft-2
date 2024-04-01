@@ -1,0 +1,62 @@
+{
+    "type": "circular",
+    "name": "power-swing",
+    "caption": "POWER-SWING-CAPTION",
+    "description": "POWER-SWING-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "radius": 200,
+    "radius-speed": 100,
+    "duration": 3.00,
+    "missiles-count": 1,
+    "cooldown": 0.00,
+    "cast-Time": 0.0,
+    "stop-movement": false,
+    "soundName": "special-effects/shuriken",
+    "animation": "attack",
+    "animation-weapon": "attack",    
+    "circle-reset-targets": true,
+    "ability-preview": "weapons/flail/disarm",
+    "buff": 
+    [
+        {"value": "weapons/flail/knockback"},
+        {"value": "weapons/flail/stun"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 150}, {"green": 150}, {"blue": 150}, {"alpha": 100}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0.0,
+        "critical-chance": 1,
+        "speed": 1200,
+        "scale": 1.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "texture": "missile/flail-ball-powered",
+        "texture-chain": "missile/chain-flail",
+        "duration-beam": 0.10,
+        "beam-bind-limit": -1,
+        "prop-collide": false,
+        "prop-destroy": true,
+        "texture-chain-repeat": true,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.30,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
