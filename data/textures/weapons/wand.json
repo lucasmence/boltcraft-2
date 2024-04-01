@@ -1,5 +1,9 @@
 {
     "texturename" : "weapons/wand",
+    "light-color": {"red": 255, "green": 0, "blue": 255, "alpha": 80},
+    "light-range": 32,
+    "light-distance": 40,
+    "light-intensity": 0.5,
     "animation" :
     [
         {
