@@ -7,8 +7,8 @@
     "level": 1,
     "buy-value": 450,
     "sell-value": 225,
-    "adrenaline-cost": 16,
-    "ability": "weapons/wand/pulse",
+    "adrenaline-cost": 10,
+    "ability": "weapons/fire-staff/cinderstorm",
     "ability-weapon": "weapons/fire-staff/fire-staff",
     "active-tooltip": false,
 

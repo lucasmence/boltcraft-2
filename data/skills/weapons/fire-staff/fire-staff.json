@@ -11,11 +11,13 @@
     "stop-movement": false,
     "sound-name": "special-effects/fireball",
     "animation": "attack",
+    "animation-weapon": "attack",
     "weapon-damage": true,
     "buff": 
     [
         {"value": "weapons/fire-staff/knockback"},
-        {"value": "weapons/fire-staff/burn"}
+        {"value": "weapons/fire-staff/burn"}, 
+        {"value": "buff/adrenaline"}
     ],
     "missile":
     {
