@@ -7,7 +7,7 @@
     "level": 3,
     "buy-value": 400,
     "sell-value": 200,
-    "adrenaline-cost": 6,
+    "adrenaline-cost": 42,
     "ability": "weapons/flail/power-swing",
     "ability-weapon": "weapons/flail/flail",
     "active-tooltip": false,
