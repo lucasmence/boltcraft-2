@@ -60,7 +60,7 @@
         "bounce-wall-reset-range": false,
         "bounce-wall-limit": 12,
         "prop-collide-edge": false,
-        "rgba": [{"red": 200}, {"green": 200}, {"blue": 0}, {"alpha": 255}],
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
         "texture": "missile/boomerang",
         "attributes":
         [
