@@ -1,0 +1,23 @@
+{
+    "caption": "KATANA-CAPTION",
+    "description": "KATANA-DESCRIPTION",
+    "name": "katana",
+    "icon": "icon/item/katana",
+    "texture": "items/katana",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 36,
+    "ability": "weapons/katana/final-slash",
+    "ability-weapon": "weapons/katana/katana",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/katana"
+        }
+    ]
+}
