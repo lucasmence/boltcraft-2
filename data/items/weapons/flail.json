@@ -1,0 +1,23 @@
+{
+    "caption": "FLAIL-CAPTION",
+    "description": "FLAIL-DESCRIPTION",
+    "name": "flail",
+    "icon": "icon/item/flail",
+    "texture": "items/flail",
+    "level": 3,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 6,
+    "ability": "weapons/flail/power-swing",
+    "ability-weapon": "weapons/flail/flail",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/flail" 
+        }
+    ]
+}

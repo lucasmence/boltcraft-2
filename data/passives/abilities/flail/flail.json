@@ -10,11 +10,13 @@
     "buffs-stack": 3,
     "buff": 
     [
-        {"value" : "weapons/flail/stun"}
+        {"value" : "weapons/flail/stun"},
+        {"value" : "weapons/flail/mark-seal"}
     ],
     "buffs-blacklist":
     [
-        {"value": "stun"}
+        {"value": "stun"},
+        {"value": "seal-mark-flail"}
     ],
     "buffs-whitelist":
     [

@@ -1,0 +1,66 @@
+{
+    "type": "circular",
+    "name": "flail",
+    "caption": "FLAIL-CAPTION",
+    "description": "FLAIL-DESCRIPTION",
+    "icon": "icon/skill/flail",
+    "energy-cost": 0,
+    "radius": 96,
+    "radius-speed": 96,
+    "duration": 5.00,
+    "missiles-count": 1,
+    "cooldown": 1.50,
+    "cast-Time": 0.0,
+    "stop-movement": false,
+    "soundName": "special-effects/shuriken",
+    "animation": "attack",
+    "animation-weapon": "attack",    
+    "circle-reset-targets": true,
+    "passives":
+    [
+        {"value": "abilities/flail/flail"}
+    ],
+    "buff": 
+    [
+        {"value": "weapons/flail/mark"},
+        {"value": "weapons/flail/knockback"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 200}, {"blue": 200}, {"alpha": 100}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0.0,
+        "critical-chance": 1,
+        "speed": 1200,
+        "scale": 1.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "texture": "missile/flail-ball",
+        "texture-chain": "missile/chain-flail",
+        "duration-beam": 0.10,
+        "beam-bind-limit": -1,
+        "prop-collide": false,
+        "motion-trail": true,
+        "prop-destroy": true,
+        "texture-chain-repeat": true,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.12,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
