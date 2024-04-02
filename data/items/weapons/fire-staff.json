@@ -1,0 +1,23 @@
+{
+    "caption": "FIRE-STAFF-CAPTION",
+    "description": "FIRE-STAFF-DESCRIPTION",
+    "name": "fire-staff",
+    "icon": "icon/item/fire-staff",
+    "texture": "items/fire-staff",
+    "level": 1,
+    "buy-value": 450,
+    "sell-value": 225,
+    "adrenaline-cost": 16,
+    "ability": "weapons/wand/pulse",
+    "ability-weapon": "weapons/fire-staff/fire-staff",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/fire-staff"
+        }
+    ]
+}

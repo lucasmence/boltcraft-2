@@ -1,0 +1,23 @@
+{
+    "caption": "FROST-STAFF-CAPTION",
+    "description": "FROST-STAFF-DESCRIPTION",
+    "name": "frost-staff",
+    "icon": "icon/item/frost-staff",
+    "texture": "items/frost-staff",
+    "level": 1,
+    "buy-value": 450,
+    "sell-value": 225,
+    "adrenaline-cost": 16,
+    "ability": "weapons/wand/pulse",
+    "ability-weapon": "weapons/frost-staff/frost-staff",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/frost-staff"
+        }
+    ]
+}
