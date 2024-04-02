@@ -1,0 +1,17 @@
+{
+    "type": "charged",
+    "name": "pistol",
+    "caption": "PISTOL-CAPTION",
+    "description": "PISTOL-DESCRIPTION",
+    "icon": "icon/skill/pistol",
+    "energy-cost": 0,
+    "expiration": 0.00,
+    "cooldown": 1.00,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "charges": 6,
+    "ability": "weapons/pistol/pistol-cast",
+    "animation": "",
+    "animation-weapon": ""
+}

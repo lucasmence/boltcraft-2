@@ -1,0 +1,23 @@
+{
+    "caption": "PISTOL-CAPTION",
+    "description": "PISTOL-DESCRIPTION",
+    "name": "pistol",
+    "icon": "icon/item/pistol",
+    "texture": "items/pistol",
+    "level": 1,
+    "buy-value": 450,
+    "sell-value": 225,
+    "adrenaline-cost": 12,
+    "ability": "weapons/pistol/showdown",
+    "ability-weapon": "weapons/pistol/pistol",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/pistol"
+        }
+    ]
+}
