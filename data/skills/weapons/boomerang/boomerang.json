@@ -1,0 +1,78 @@
+{
+    "type": "linear-boomerang",
+    "name": "boomerang",
+    "caption": "BOOMERANG-CAPTION",
+    "description": "BOOMERANG-DESCRIPTION",
+    "icon": "icon/skill/boomerang",
+    "energy-cost": 0,
+    "cooldown": 1.00,
+    "cast-time": 0.00,
+    "stop-movement": false, 
+    "sound-name": "special-effects/impact",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff": 
+    [
+        {"value": "weapons/boomerang/knockback"}, 
+        {"value": "buff/adrenaline"}
+    ],
+    "debuff-second": 
+    [
+        {"value": "weapons/boomerang/knockback"}, 
+        {"value": "weapons/boomerang/slow"}, 
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 3.0, "max": 6.0},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 200, "green": 100, "blue": 40, "alpha": 100}, "max":{"red": 255, "green": 127, "blue": 80, "alpha": 150}},
+            "speed": {"min": 200.0, "max": 200.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.03
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 127}, {"blue": 80}, {"alpha": 150}],
+        "particles-count": 12,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-boomerang": 1,
+        "damage-type": 0,
+        "delay-boomerang": 0.0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 350,
+        "speed": 1200,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "smooth": true,
+        "motion-trail": true,
+        "auto-rotate": true,
+        "self-angle": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": true,
+        "bounce-wall-reset-range": false,
+        "bounce-wall-limit": 12,
+        "prop-collide-edge": false,
+        "rgba": [{"red": 200}, {"green": 200}, {"blue": 0}, {"alpha": 255}],
+        "texture": "missile/boomerang",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.12,
+                "damage-boomerang": 0.14,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 1.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
