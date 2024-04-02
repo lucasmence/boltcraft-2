@@ -1,0 +1,67 @@
+{
+    "type": "circular",
+    "name": "typhoon-cast",
+    "caption": "TYPHOON-CAST-CAPTION",
+    "description": "TYPHOON-CAST-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "radius": 450,
+    "radius-speed": 150,
+    "duration": 3.00,
+    "missiles-count": 3,
+    "cooldown": 0.00,
+    "cast-Time": 0.0,
+    "stop-movement": false,
+    "soundName": "special-effects/shuriken",
+    "animation": "attack",
+    "animation-weapon": "",    
+    "circle-reset-targets": true,
+    "buff": 
+    [
+        {"value": "weapons/boomerang/knockback"},
+        {"value": "weapons/boomerang/slow"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 3.0, "max": 6.0},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 200, "green": 100, "blue": 40, "alpha": 100}, "max":{"red": 255, "green": 127, "blue": 80, "alpha": 150}},
+            "speed": {"min": 200.0, "max": 200.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.03
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 150}, {"blue": 0}, {"alpha": 100}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0.0,
+        "critical-chance": 1,
+        "speed": 600,
+        "scale": 1.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "texture": "missile/boomerang",
+        "prop-collide": false,
+        "motion-trail": true,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

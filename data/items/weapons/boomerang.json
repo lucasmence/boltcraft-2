@@ -1,0 +1,23 @@
+{
+    "caption": "BOOMERANG-CAPTION",
+    "description": "BOOMERANG-DESCRIPTION",
+    "name": "boomerang",
+    "icon": "icon/item/boomerang",
+    "texture": "items/boomerang",
+    "level": 2,
+    "buy-value": 1300,
+    "sell-value": 650,
+    "adrenaline-cost": 30,
+    "ability": "weapons/boomerang/typhoon",
+    "ability-weapon": "weapons/boomerang/boomerang",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/boomerang"
+        }
+    ]
+}

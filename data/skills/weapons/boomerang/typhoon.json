@@ -1,0 +1,25 @@
+{
+    "type": "consecutive-cast",
+    "name": "typhoon",
+    "caption": "TYPHOON-CAPTION",
+    "description": "TYPHOON-DESCRIPTION",
+    "icon": "icon/skill/boomerang",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.05,
+    "cast-time-show": false,
+    "stop-movement": true,
+    "sound-name": "",
+    "consecutive-skills":
+    [
+        {"value": 0, "delay": 0.75},
+        {"value": 1, "delay": 0.75},
+        {"value": 2, "delay": 0.00}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/boomerang/typhoon-cast"},
+        {"value": "weapons/boomerang/typhoon-cast-second"},
+        {"value": "weapons/boomerang/typhoon-cast-third"}
+    ]
+}
