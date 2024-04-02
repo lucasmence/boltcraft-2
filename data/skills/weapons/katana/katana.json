@@ -1,0 +1,25 @@
+{
+    "type": "multi-skill",
+    "name": "katana",
+    "caption": "KATANA-CAPTION",
+    "description": "KATANA-DESCRIPTION",
+    "icon": "icon/skill/katana",
+    "energy-cost": 0,
+    "duration": 1.00,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "is-combo": true,
+    "lock-casting": true,
+    "keyword": "katana",
+    "passives":
+    [
+        {"value": "abilities/katana/katana"}
+    ],
+    "abilities": [
+        {"value": "weapons/katana/attack-cone-1"},
+        {"value": "weapons/katana/attack-cone-2"},
+        {"value": "weapons/katana/attack-piercing"}
+    ],
+    "animation": "attack"
+}

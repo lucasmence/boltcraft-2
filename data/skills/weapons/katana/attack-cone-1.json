@@ -1,0 +1,51 @@
+{
+    "type": "weapon",
+    "name": "katana-cone",
+    "caption": "KATANA-CAPTION",
+    "description": "KATANA-DESCRIPTION",
+    "icon": "icon/skill/katana",
+    "energy-cost": 0,
+    "cooldown": 0.30,
+    "cast-time": 0.05,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "duration": 0.20,
+    "camera-shake-damage": 0.10,
+    "clash": true,
+    "sfx-clash": "abilities/clash",
+    "sound-name-clash": "special-effects/steel-clash-single",
+    "buff-clash": 
+    [
+        {"value": "misc/clash/knockback"}
+    ],
+    "buff": 
+    [
+        {"value": "weapons/katana/combo"},
+        {"value": "weapons/katana/knockback"},  
+        {"value": "weapons/katana/mark"},
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/katana/charge"}
+    ],
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.25}
+            ]
+        }
+    ]
+}

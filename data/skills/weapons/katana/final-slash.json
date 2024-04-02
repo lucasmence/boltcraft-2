@@ -1,0 +1,33 @@
+{
+    "type": "dash",
+    "name": "final-slash",
+    "caption": "FINAL-SLASH-CAPTION",
+    "description": "FINAL-SLASH-DESCRIPTION",
+    "icon": "icon/skill/katana",
+    "distance": 350,
+    "speed": 1500,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "allow-collide": false,
+    "wall-collide": true,
+    "special-effect-texture": "",
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack-3",
+    "buff": 
+    [
+        {"value": "weapons/katana/final-slash-damage"},
+        {"value": "weapons/katana/stun"},
+        {"value": "weapons/katana/ghost"}
+    ],
+    "particles": {"red": 150, "green": 0, "blue": 0, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "target-point": false,
+    "motion-trail": true
+    
+}
