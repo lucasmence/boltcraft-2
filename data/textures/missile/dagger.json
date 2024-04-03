@@ -1,5 +1,6 @@
 {
     "texturename" : "missiles/dagger",
+    "motion-trail-frequency": 0.02,
     "animation" :
     [
         {

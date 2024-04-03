@@ -45,15 +45,12 @@
         "critical-chance": 5,
         "range": 250,
         "range-pos-hit": 70,
-        "speed": 1000,
+        "speed": 1500,
         "camera-shake-damage": 0.30,
         "single-target": true,
         "wave": true,
         "center": true,
-        "auto-rotate": true,
-        "self-angle": true,
         "motion-trail": true,
-        "death-effect": true,
         "texture": "missile/dagger",
         "attributes":
         [
