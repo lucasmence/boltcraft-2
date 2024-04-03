@@ -1,0 +1,51 @@
+{
+    "type": "consecutive-cast",
+    "name": "berserk",
+    "caption": "BERSERK-CAPTION",
+    "description": "BERSERK-DESCRIPTION",
+    "icon": "icon/skill/axe",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 1.0,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "silence": true,
+    "sound-name": "",
+    "animation": "walk",
+    "consecutive-skills":
+    [
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.25},
+        {"value": 0, "delay": 0.25},
+        {"value": 1, "delay": 0.00}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/golden-axe/axe-swing"},
+        {"value": "weapons/golden-axe/axe-swing-2"}
+    ]
+}
