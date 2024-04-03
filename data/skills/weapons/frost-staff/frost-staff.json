@@ -11,11 +11,13 @@
     "stop-movement": false,
     "sound-name": "special-effects/fireball",
     "animation": "attack",
+    "animation-weapon": "attack",
     "weapon-damage": true,
     "buff": 
     [
         {"value": "weapons/frost-staff/knockback"},
-        {"value": "weapons/frost-staff/frostbite"}
+        {"value": "weapons/frost-staff/frostbite"}, 
+        {"value": "buff/adrenaline"}
     ],
     "missile":
     {
