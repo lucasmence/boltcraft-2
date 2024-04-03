@@ -1,0 +1,21 @@
+{
+    "caption": "CROSSBOW-CAPTION",
+    "description": "CROSSBOW-DESCRIPTION",
+    "name": "crossbow",
+    "icon": "icon/item/crossbow",
+    "texture": "items/crossbow",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 12,
+    "ability": "weapons/crossbow/super-bolt",
+    "ability-weapon": "weapons/crossbow/crossbow",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/crossbow"
+        }
+    ]
+}

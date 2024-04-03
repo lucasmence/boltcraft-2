@@ -1,0 +1,60 @@
+{
+    "type": "linear",
+    "name": "crossbow",
+    "caption": "CROSSBOW-CAPTION",
+    "description": "CROSSBOW-DESCRIPTION",
+    "icon": "icon/skill/crossbow",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "weapon": true,
+    "sound-name": "special-effects/crossbow-shot",  
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff":
+    [
+        {"value": "weapons/crossbow/knockback"},
+        {"value": "weapons/crossbow/stun"},
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 500,
+        "speed": 1500,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "bounce-wall": false,
+        "bounce-wall-reset": false,
+        "bounce-wall-reset-range": false,
+        "bounce-wall-limit": 0,
+        "prop-collide-edge": true,
+        "wave": true,
+        "center": true,
+        "texture": "missile/rusty-bolt",
+        "range-pos-hit": 50,
+        "single-target": true,
+        "environments-destroy": true,
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.80,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

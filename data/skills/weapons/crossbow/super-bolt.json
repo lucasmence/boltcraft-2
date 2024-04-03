@@ -1,0 +1,70 @@
+{
+    "type": "linear",
+    "name": "super-bolt",
+    "caption": "SUPER-BOLT-CAPTION",
+    "description": "SUPER-BOLT-DESCRIPTION",
+    "icon": "icon/skill/crossbow",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.25,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "weapon": true,
+    "sound-name": "special-effects/crossbow-shot",  
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff":
+    [
+        {"value": "weapons/crossbow/knockback"},
+        {"value": "weapons/crossbow/stun"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 3.0, "max": 6.0},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 100, "green": 50, "blue": 0, "alpha": 100}, "max":{"red": 200, "green": 100, "blue": 0, "alpha": 150}},
+            "speed": {"min": 200.0, "max": 200.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.03
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 6000,
+        "speed": 1500,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": true,
+        "bounce-wall-reset-range": false,
+        "bounce-wall-limit": 12,
+        "prop-collide-edge": true,
+        "wave": true,
+        "center": true,
+        "texture": "missile/rusty-bolt",
+        "single-target": false,
+        "environments-destroy": true,
+        "rgba": [{"red": 255}, {"green": 0}, {"blue": 0}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.80,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

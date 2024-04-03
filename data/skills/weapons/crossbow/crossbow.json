@@ -1,0 +1,19 @@
+{
+    "type": "multi-skill",
+    "name": "crossbow",
+    "caption": "CROSSBOW-CAPTION",
+    "description": "CROSSBOW-DESCRIPTION",
+    "icon": "icon/skill/crossbow",
+    "energy-cost": 0,
+    "duration": 0.00,
+    "cooldown": 1.00,
+    "cast-time": 0.50,
+    "stop-movement": true,
+    "lock-casting": true,
+    "cast-time-show": true,
+    "abilities": [
+        {"value": "weapons/crossbow/crossbow-load"},
+        {"value": "weapons/crossbow/crossbow-shot"}
+    ],
+    "animation": "attack"
+}

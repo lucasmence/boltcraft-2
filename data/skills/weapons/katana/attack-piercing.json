@@ -24,7 +24,7 @@
     ],
     "abilities": 
     [
-        {"value": "weapons/katana/charge"}
+        {"value": "weapons/katana/charge-piercing"}
     ],
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
     "damage": 1,
