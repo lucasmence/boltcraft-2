@@ -1,0 +1,20 @@
+{
+    "type": "multi-skill",
+    "name": "axe",
+    "caption": "AXE-CAPTION",
+    "description": "AXE-DESCRIPTION",
+    "icon": "icon/skill/axe",
+    "energy-cost": 0,
+    "duration": 2.00,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "is-combo": true,
+    "lock-casting": true,
+    "keyword": "axe",
+    "abilities": [
+        {"value": "weapons/axe/attack-cone-1"},
+        {"value": "weapons/axe/attack-cone-2"}
+    ],
+    "animation": "attack"
+}

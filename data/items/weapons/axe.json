@@ -1,0 +1,23 @@
+{
+    "caption": "AXE-CAPTION",
+    "description": "AXE-DESCRIPTION",
+    "name": "axe",
+    "icon": "icon/item/axe",
+    "texture": "items/axe",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 40,
+    "ability": "weapons/axe/berserk",
+    "ability-weapon": "weapons/axe/axe",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/axe"
+        }
+    ],
+    "weapon-sfx-distance": 1.0
+}

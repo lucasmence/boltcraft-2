@@ -1,0 +1,51 @@
+{
+    "type": "weapon",
+    "name": "axe-swing",
+    "caption": "AXE-CAPTION",
+    "description": "AXE-DESCRIPTION",
+    "icon": "icon/skill/sword",
+    "energy-cost": 0,
+    "cooldown": 0.20,
+    "cast-time": 0.00,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "ignore-weapon-animation": true,
+    "animation-cast": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "walk",
+    "animation-weapon": "attack",
+    "duration": 0.20,
+    "camera-shake-damage": 0.30,
+    "clash": true,
+    "sfx-clash": "",
+    "sound-name-clash": "",
+    "buff-clash": 
+    [
+        {"value": "misc/clash/knockback"}
+    ],
+    "buff": 
+    [
+        {"value": "weapons/axe/armor-break"},
+        {"value": "weapons/axe/knockback-swing"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/axe/haste-berserk"}
+    ],
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0.30,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.15}
+            ]
+        }
+    ]
+}

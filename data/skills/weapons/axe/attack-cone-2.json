@@ -1,0 +1,51 @@
+{
+    "type": "weapon",
+    "name": "axe-cone-second",
+    "caption": "AXE-CAPTION",
+    "description": "AXE-DESCRIPTION",
+    "icon": "icon/skill/axe",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.10,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack-2",
+    "duration": 0.20,
+    "camera-shake-damage": 0.10,
+    "clash": true,
+    "sfx-clash": "abilities/clash",
+    "sound-name-clash": "special-effects/steel-clash-single",
+    "buff-clash": 
+    [
+        {"value": "misc/clash/knockback"}
+    ],
+    "buff": 
+    [
+        {"value": "weapons/axe/armor-break"},
+        {"value": "weapons/axe/combo"},
+        {"value": "weapons/axe/knockback"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/axe/charge"}
+    ],
+    "particles": {"red": 200, "green": 100, "blue": 100, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.40}
+            ]
+        }
+    ]
+}
