@@ -14,7 +14,7 @@
     "weapon-damage": true,
     "buff": 
     [
-        {"value": "weapons/fire-staff/knockback"},
+        {"value": "weapons/fire-staff/knockback-lesser"},
         {"value": "weapons/fire-staff/burn"}
     ],
     "missile":
