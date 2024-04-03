@@ -1,0 +1,63 @@
+{
+    "type": "linear",
+    "name": "missile",
+    "caption": "VINE-BOW-CAPTION",
+    "description": "VINE-BOW-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/vine-bow",  
+    "energy-cost": 0,
+    "cooldown": 0.15,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "weapon-damage": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "weapons/vine-bow/knockback"}, 
+        {"value": "weapons/vine-bow/poison"}, 
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
+        "particles-count": 12,
+        "particles-duration": 1.5,
+        "particles-size": 35.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 350,
+        "speed": 1200,
+        "range-pos-hit": 50,
+        "camera-shake-damage": 0.10,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "death-effect": true,
+        "texture": "missile/poison-arrow",
+        "attributes":
+        [
+            {
+                "name": "CHARGED-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00,
+                "attributes-use": true
+            },
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.0,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00,
+                "attributes-value": 3.0
+            }
+        ]
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "caption": "VINE-BOW-CAPTION",
+    "description": "VINE-BOW-DESCRIPTION",
+    "name": "vine-bow",
+    "icon": "icon/item/vine-bow",
+    "texture": "items/vine-bow",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 14,
+    "ability": "weapons/vine-bow/gas-shot",
+    "ability-weapon": "weapons/vine-bow/vine-bow",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/vine-bow"
+        }
+    ]
+}
