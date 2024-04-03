@@ -1,0 +1,52 @@
+{
+    "type": "weapon",
+    "name": "dual-poison-daggers-first",
+    "caption": "DUAL-POISON-DAGGERS-CAPTION",
+    "description": "DUAL-POISON-DAGGERS-DESCRIPTION",
+    "icon": "icon/skill/dual-poison-daggers",
+    "energy-cost": 0,
+    "cooldown": 0.15,
+    "cast-time": 0.05,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "collide-all": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "weapon-trigger": [true, false],
+    "duration": 0.15,
+    "camera-shake-damage": 0.00,
+    "clash": true,
+    "sfx-clash": "abilities/clash",
+    "sound-name-clash": "special-effects/steel-clash-single",
+    "buff-clash": 
+    [
+        {"value": "misc/clash/knockback"}
+    ],
+    "buff": 
+    [
+        {"value": "weapons/dual-poison-daggers/knockback"},
+        {"value": "weapons/dual-poison-daggers/poison"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/dual-poison-daggers/charge"}
+    ],
+    "particles": {"red": 0, "green": 255, "blue": 200, "alpha": 100, "count": 4, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.26}
+            ]
+        }
+    ]
+}

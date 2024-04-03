@@ -1,0 +1,33 @@
+{
+    "caption": "DUAL-POISON-DAGGERS-CAPTION",
+    "description": "DUAL-POISON-DAGGERS-DESCRIPTION",
+    "name": "dual-poison-daggers",
+    "icon": "icon/item/dual-poison-daggers",
+    "texture": "items/dual-poison-daggers",
+    "level": 1,
+    "buy-value": 600,
+    "sell-value": 300,
+    "adrenaline-cost": 18,
+    "ability": "weapons/dual-poison-daggers/dual-throw",
+    "ability-weapon": "weapons/dual-poison-daggers/dual-poison-daggers",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/poison-dagger",
+            "weapon-sfx-flip": {"x": false, "y": false},
+            "weapon-sfx-rotation-value": 20.0,
+            "weapon-sfx-scale": {"x": 1.0, "y": 1.0}
+        },
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/poison-dagger",
+            "weapon-sfx-flip": {"x": false, "y": false},
+            "weapon-sfx-rotation-value": -20.0,
+            "weapon-sfx-scale": {"x": 1.0, "y": 1.0}
+        }
+    ]
+
+}

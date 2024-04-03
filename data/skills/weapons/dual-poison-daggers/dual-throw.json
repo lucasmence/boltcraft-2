@@ -1,0 +1,24 @@
+{
+    "type": "consecutive-cast",
+    "name": "dual-throw",
+    "caption": "DUAL-POISON-DAGGERS-CAPTION",
+    "description": "DUAL-POISON-DAGGERS-DESCRIPTION",
+    "icon": "icon/skill/dual-poison-daggers",
+    "energy-cost": 0,
+    "cooldown": 0.5,
+    "cast-time": 0.1,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "silence": true,
+    "sound-name": "",
+    "animation": "attack",
+    "consecutive-skills":
+    [
+        {"value": 0, "delay": 0.25},
+        {"value": 0, "delay": 0.00}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/dual-poison-daggers/dual-throw-missile"}
+    ]
+}

@@ -1,0 +1,67 @@
+{
+    "type": "linear",
+    "name": "dagger-throw",
+    "caption": "DAGGER-THROW-CAPTION",
+    "description": "DAGGER-WEAPON-DESCRIPTION",
+    "icon": "icon/skill/dagger",  
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "weapon-damage": true,
+    "stop-movement": false,
+    "trigger-ability-on-cast": true,
+    "sound-name": "special-effects/shuriken",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "weapons/dual-poison-daggers/knockback"}, 
+        {"value": "weapons/dual-poison-daggers/poison"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/dual-poison-daggers/dual-throw-charge"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 3.0, "max": 6.0},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 0, "green": 150, "blue": 100, "alpha": 100}, "max":{"red": 50, "green": 200, "blue": 150, "alpha": 150}},
+            "speed": {"min": 200.0, "max": 200.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.03
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 0}, {"green": 255}, {"blue": 150}, {"alpha": 150}],
+        "particles-count": 12,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 300,
+        "range-pos-hit": 70,
+        "speed": 1500,
+        "camera-shake-damage": 0.30,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "texture": "missile/poison-dagger",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.60,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00
+            }
+        ]
+    }
+}
