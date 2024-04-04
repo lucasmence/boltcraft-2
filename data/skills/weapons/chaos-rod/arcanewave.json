@@ -1,0 +1,76 @@
+{
+    "type": "cone-damage",
+    "name": "arcanewave",
+    "caption": "ARCANEWAVE-CAPTION",
+    "description": "ARCANEWAVE-DESCRIPTION",
+    "icon": "icon/skill/chaos-rod",
+    "energy-cost": 0,
+    "missiles": 10,
+    "angle": 3.0,
+    "depth": 99999,
+    "cooldown": 0.50,
+    "cast-time": 0.50,
+    "camera-shake": 0.00,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "damage-once": true,
+    "range": 0,
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "sound-name": "special-effects/locking",  
+    "buff":
+    [
+        {"value": "weapons/chaos-rod/knockback"},
+        {"value": "weapons/chaos-rod/polymorph"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 3.0, "max": 6.0},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 150, "green": 200, "blue": 150, "alpha": 100}, "max":{"red": 150, "green": 255, "blue": 150, "alpha": 150}},
+            "speed": {"min": 200.0, "max": 200.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.12
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 600,
+        "speed": 300,
+        "speed-increase": 12,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "motion-trail": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": false,
+        "bounce-wall-reset-range": false,
+        "prop-collide-edge": false,
+        "bounce-wall-limit": 4,
+        "texture": "missile/vile-bolt",
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 1.50,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

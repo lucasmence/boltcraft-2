@@ -1,0 +1,23 @@
+{
+    "caption": "CHAOS-ROD-CAPTION",
+    "description": "CHAOS-ROD-DESCRIPTION",
+    "name": "chaos-rod",
+    "icon": "icon/item/chaos-rod",
+    "texture": "items/chaos-rod",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 100,
+    "ability": "weapons/chaos-rod/arcanewave",
+    "ability-weapon": "weapons/chaos-rod/chaos-rod",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/chaos-rod",
+            "weapon-sfx-distance": 0.3
+        }
+    ]
+}
