@@ -264,7 +264,12 @@
     "BEETLE-SPITTER-CAPTION" : "Beetle Spitter",
     "GHOUL-CAPTION" : "Ghoul",
     "GUARDIAN-CAPTION" : "Guardian",
-    "FOUNTAIN-OF-POWER-CAPTION" : "Fountain of Power"
+    "FOUNTAIN-OF-POWER-CAPTION" : "Fountain of Power",
+    "HUNTSMAN-CAPTION" : "Huntsman",
+    "SNAKE-CAPTION" : "Snake",
+    "SHADE-CAPTION" : "Shade",
+    "ASSASSIN-CAPTION" : "Assassin",
+    "WARLOCK-CAPTION" : "Warlock"
   },
   "ITEMS" :
   {
@@ -297,6 +302,21 @@
     "WOODEN-MASK-CAPTION": "Wooden Mask",
     "RUSTIC-TALISMAN-CAPTION": "Rustic Talisman",
     "TROLL-TRIBALWEAR-CAPTION": "Troll Tribalwear",
+    "EMERALD-GEM-CAPTION": "Emerald Gem",
+    "VIOLET-AMULET-CAPTION": "Violet Amulet",
+    "SPIKED-HELMET-CAPTION": "Spiked Helmet",
+    "ALCHEMIST-ROBES-CAPTION": "Alchemist Robes",
+    "ALCHEMIST-BELT-CAPTION": "Alchemist Belt",
+    "RING-OF-AGILITY-CAPTION": "Ring of Agility",
+    "RING-OF-WISDOM-CAPTION": "Ring of Wisdom",
+    "RING-OF-HEALTH-CAPTION": "Ring of Health",
+    "RING-OF-MANA-CAPTION": "Ring of Mana",
+    "RING-OF-RESISTANCE-CAPTION": "Ring of Resistance",
+    "RING-OF-GUARDIAN-CAPTION": "Ring of Guardian",
+    "RING-OF-ANTIDOTE-CAPTION": "Ring of Immunity",
+    "RING-OF-STARVATION-CAPTION": "Ring of Saturation",
+    "NOVICE-ROBES-CAPTION": "Novice Robes",
+    "GOLDEN-RING-CAPTION": "Golden Ring",
 
     "PHILOSOFICAL-STONE-CAPTION": "Philosofical Stone",
     "ROARING-SKULL-CAPTION": "Roaring Skull",
