@@ -1,0 +1,11 @@
+{
+    "caption": "RING-OF-MANA-CAPTION",
+    "description": "RING-OF-MANA-DESCRIPTION",
+    "name": "ring-of-mana",
+    "icon": "icon/item/ring-of-mana",
+    "texture": "items/ring-of-mana",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "energy": 100
+}

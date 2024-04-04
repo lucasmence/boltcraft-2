@@ -1,0 +1,23 @@
+{
+    "type": "attribute-boost",
+    "name": "ring-of-agility",
+    "caption": "SHARPNESS-CAPTION",
+    "description": "SHARPNESS-DESCRIPTION",
+    "icon": "icon/passive/sharpness",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "stats":
+    {
+        "weapon-damage": 0.05
+    }
+}

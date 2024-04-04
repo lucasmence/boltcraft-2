@@ -1,0 +1,10 @@
+{
+    "caption": "RING-OF-STARVATION-CAPTION",
+    "description": "RING-OF-STARVATION-DESCRIPTION",
+    "name": "ring-of-starvation",
+    "icon": "icon/item/ring-of-starvation",
+    "texture": "items/ring-of-starvation",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250
+}

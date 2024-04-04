@@ -1,0 +1,15 @@
+{
+    "caption": "SPIKED-HELMET-CAPTION",
+    "description": "SPIKED-HELMET-DESCRIPTION",
+    "name": "spiked-helmet",
+    "icon": "icon/item/spiked-helmet",
+    "texture": "items/spiked-helmet",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "armor-physical": 2,
+    "passives":
+    [
+        {"value": "items/spiked-helmet/spiked-helmet"}
+    ]
+}

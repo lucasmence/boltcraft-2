@@ -1,0 +1,12 @@
+{
+    "caption": "RING-OF-RESISTANCE-CAPTION",
+    "description": "RING-OF-RESISTANCE-DESCRIPTION",
+    "name": "ring-of-resistance",
+    "icon": "icon/item/ring-of-resistance",
+    "texture": "items/ring-of-resistance",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "armor-physical": 3,
+    "armor-magical": 3
+}

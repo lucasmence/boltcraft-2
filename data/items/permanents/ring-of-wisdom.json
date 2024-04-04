@@ -1,0 +1,18 @@
+{
+    "caption": "RING-OF-WISDOM-CAPTION",
+    "description": "RING-OF-WISDOM-DESCRIPTION",
+    "name": "ring-of-wisdom",
+    "icon": "icon/item/ring-of-wisdom",
+    "texture": "items/ring-of-wisdom",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "energy-regeneration": 0.50,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 10
+        }
+    ]
+}

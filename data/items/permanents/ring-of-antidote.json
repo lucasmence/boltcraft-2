@@ -1,0 +1,10 @@
+{
+    "caption": "RING-OF-ANTIDOTE-CAPTION",
+    "description": "RING-OF-ANTIDOTE-DESCRIPTION",
+    "name": "ring-of-antidote",
+    "icon": "icon/item/ring-of-antidote",
+    "texture": "items/ring-of-antidote",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250
+}

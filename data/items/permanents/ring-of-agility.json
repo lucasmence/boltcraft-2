@@ -1,0 +1,21 @@
+{
+    "caption": "RING-OF-AGILITY-CAPTION",
+    "description": "RING-OF-AGILITY-DESCRIPTION",
+    "name": "ring-of-agility",
+    "icon": "icon/item/ring-of-agility",
+    "texture": "items/ring-of-agility",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,    
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "value": 10
+        }
+    ],
+    "passives":
+    [
+        {"value": "items/ring-of-agility/ring-of-agility"}
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "caption": "RING-OF-GUARDIAN-CAPTION",
+    "description": "RING-OF-GUARDIAN-DESCRIPTION",
+    "name": "ring-of-guardian",
+    "icon": "icon/item/ring-of-guardian",
+    "texture": "items/ring-of-guardian",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250
+}

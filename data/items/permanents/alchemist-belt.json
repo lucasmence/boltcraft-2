@@ -1,0 +1,13 @@
+{
+    "caption": "ALCHEMIST-BELT-CAPTION",
+    "description": "ALCHEMIST-BELT-DESCRIPTION",
+    "name": "alchemist-belt",
+    "icon": "icon/item/alchemist-belt",
+    "texture": "items/alchemist-belt",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "movement-speed": 30,
+    "health": 150,
+    "armor-physical": 3
+}

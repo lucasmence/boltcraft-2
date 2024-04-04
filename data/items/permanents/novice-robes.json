@@ -1,0 +1,11 @@
+{
+    "caption": "NOVICE-ROBES-CAPTION",
+    "description": "NOVICE-ROBES-DESCRIPTION",
+    "name": "novice-robes",
+    "icon": "icon/item/novice-robes",
+    "texture": "items/novice-robes",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "energy-regeneration": 1.00
+}

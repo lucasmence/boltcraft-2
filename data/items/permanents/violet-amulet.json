@@ -1,0 +1,17 @@
+{
+    "caption": "VIOLET-AMULET-CAPTION",
+    "description": "VIOLET-AMULET-DESCRIPTION",
+    "name": "violet-amulet",
+    "icon": "icon/item/violet-amulet",
+    "texture": "items/violet-amulet",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 20
+        }
+    ]
+}

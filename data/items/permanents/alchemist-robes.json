@@ -1,0 +1,20 @@
+{
+    "caption": "ALCHEMIST-ROBES-CAPTION",
+    "description": "ALCHEMIST-ROBES-DESCRIPTION",
+    "name": "alchemist-robes",
+    "icon": "icon/item/alchemist-robes",
+    "texture": "items/alchemist-robes",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250,
+    "health": 75,
+    "energy": 100,
+    "energy-regeneration": 1.00,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 15
+        }
+    ]
+}

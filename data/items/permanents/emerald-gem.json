@@ -1,0 +1,10 @@
+{
+    "caption": "EMERALD-GEM-CAPTION",
+    "description": "EMERALD-GEM-DESCRIPTION",
+    "name": "emerald-gem",
+    "icon": "icon/item/emerald-gem",
+    "texture": "items/emerald-gem",
+    "level": 1,
+    "buy-value": 500,
+    "sell-value": 250
+}
