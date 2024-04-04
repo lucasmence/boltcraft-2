@@ -1,0 +1,63 @@
+{
+    "type": "cone-damage",
+    "name": "arrow-shot-circle",
+    "caption": "ARROW-SHOT-CAPTION",
+    "description": "ARROW-SHOT-DESCRIPTION",
+    "icon": "icon/skill/blast-grenade",
+    "energy-cost": 0,
+    "missiles": 10,
+    "angle": 36.0,
+    "depth": 600,
+    "range": 99999,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "camera-shake": 0.20,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "",
+    "animation-weapon": "",
+    "buff":
+    [
+        {"value": "weapons/rusty-bow/knockback"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 800,
+        "speed": 1200,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": true,
+        "bounce-wall-reset-range": true,
+        "bounce-wall-limit": 8,
+        "prop-collide-edge": false,
+        "wave": true,
+        "center": true,
+        "texture": "missile/rusty-arrow",
+        "range-pos-hit": 50,
+        "single-target": false,
+        "environments-destroy": false,
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.50,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

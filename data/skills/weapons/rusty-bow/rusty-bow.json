@@ -1,0 +1,22 @@
+{
+    "type": "load-ability",
+    "name": "rusty-bow",
+    "caption": "RUSTY-BOW-CAPTION",
+    "description": "RUSTY-BOW-DESCRIPTION",
+    "icon": "icon/skill/arrow",
+    "energy-cost": 0,
+    "cooldown": 0.30,
+    "cast-time": 0.00,
+    "load-time": 0.30,
+    "reset-attribute-time": 0.30,
+    "duration": 20.00,
+    "stop-movement": false,
+    "key-pressing": true,
+    "silence": true,
+    "animation": "attack-channel",
+    "animation-weapon": "attack-channel",
+    "attribute-load": "CHARGED-POWER",
+    "sound-name": "",
+    "buff": [{"value": "weapons/rusty-bow/slow"}],
+    "abilities": [{"value": "weapons/rusty-bow/missile"}]
+}

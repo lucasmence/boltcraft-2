@@ -1,0 +1,61 @@
+{
+    "type": "cone-damage",
+    "name": "flamethrower",
+    "caption": "FLAMETHROWER-CAPTION",
+    "description": "FLAMETHROWER-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "missiles": 8,
+    "angle": 8,
+    "depth": 600,
+    "camera-shake": 0.10,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "weapon-damage": true,
+    "sound-name": "special-effects/flame-burst",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "weapons/torch-blue/knockback-flamethrower"},
+        {"value": "weapons/torch-blue/burning"},
+        {"value": "weapons/torch-blue/stun"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/torch-blue/flamethrower-smoke"},
+        {"value": "weapons/torch-blue/flamethrower-smoke-melee"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "kill-energy-restore": 0,
+        "range": 125,
+        "speed": 1000,
+        "scale": 1.00,
+        "single-target": false,
+        "death-effect": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "cast-ability-end": true,
+        "camera-shake-damage": 0.10,
+        "texture": "missile/fireball-blue",
+        "rgba": [{"red": 175}, {"green": 175}, {"blue": 255}, {"alpha": 75}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.03,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "caption": "RUSTY-BOW-CAPTION",
+    "description": "RUSTY-BOW-DESCRIPTION",
+    "name": "rusty-bow",
+    "icon": "icon/item/rusty-bow",
+    "texture": "items/rusty-bow",
+    "level": 1,
+    "buy-value": 350,
+    "sell-value": 175,
+    "adrenaline-cost": 12,
+    "ability": "weapons/rusty-bow/shattering-arrow",
+    "ability-weapon": "weapons/rusty-bow/rusty-bow",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/rusty-bow"
+        }
+    ]    
+}

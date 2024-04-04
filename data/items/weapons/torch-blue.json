@@ -1,0 +1,24 @@
+{
+    "caption": "TORCH-BLUE-CAPTION",
+    "description": "TORCH-BLUE-DESCRIPTION",
+    "name": "torch-blue",
+    "icon": "icon/item/torch-blue",
+    "texture": "items/torch-blue",
+    "level": 2,
+    "buy-value": 800,
+    "sell-value": 400,
+    "adrenaline-cost": 12,
+    "ability": "weapons/torch-blue/flamethrower",
+    "ability-weapon": "weapons/torch-blue/torch",
+    "active-tooltip": false,
+    "sight-radius": 100,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/torch-blue" 
+        }
+    ]
+}
