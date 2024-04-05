@@ -6,5 +6,9 @@
     "texture": "items/ring-of-starvation",
     "level": 1,
     "buy-value": 500,
-    "sell-value": 250
+    "sell-value": 250,
+    "passives":
+    [
+        {"value": "items/ring-of-starvation/ring-of-starvation"}
+    ]
 }

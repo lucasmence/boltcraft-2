@@ -1,0 +1,29 @@
+{
+    "type": "aoe-damage",
+    "name": "reveal",
+    "caption": "REVEAL-CAPTION",
+    "description": "REVEAL-DESCRIPTION",
+    "icon": "icon/passive/rebuke",
+    "scale": 1.00,
+    "area": 400,
+    "range": 0,
+    "damage": 0,
+    "lifesteal": 0.00,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "delay": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "sound-name-delay": "",
+    "animation": "",
+    "use-collide-model": false,
+    "buff": 
+    [
+        {"value": "items/emerald-gem/reveal-effect"}
+    ]
+}
