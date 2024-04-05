@@ -32,6 +32,7 @@
     "sound-name": "",
     "animation": "",
     "position": "ground",
+    "keyword-session": "poison",
     "particles": {"red": 125, "green": 50, "blue": 255, "alpha": 200, "count": 5},
     "particles-frequency": 0.30,
     "rgba": [{"red": 125}, {"green": 50}, {"blue": 255}, {"alpha": 255}],
