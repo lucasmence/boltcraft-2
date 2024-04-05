@@ -197,7 +197,9 @@
     "SKILL-TREE-UNCHOOSE": "Pressione P para escolher uma habilidade/talento!",
     "LOCKPICKING-SUCCESS": "Sucesso!",
     "LOCKPICKING-NO-ENERGY": "Requer mais mana!",
-    "LOCKPICKING-NO-CHEST": "Baú não encontrado!"
+    "LOCKPICKING-NO-CHEST": "Baú não encontrado!",
+    "NONE": "Nenhum",
+    "SPELL-STEAL-FAILED": "Falhou!"
   },
   "HELP":
   {
@@ -276,12 +278,18 @@
     "MANA-POTION-CAPTION": "Poção de Mana",
     "PROTECTION-POTION-CAPTION": "Poção de Proteção",
     "SPEED-POTION-CAPTION": "Poção de Velocidade",
+    "REFRESH-POTION-CAPTION": "Poção Purificante",
+    "RESTORATION-POTION-CAPTION": "Poção de Restauração",
+    "INVISIBILITY-POTION-CAPTION": "Poção de Invisibilidade",
 
     "ALE-CAPTION": "Cerveja",
     "APPLE-CAPTION": "Maçã",
     "BREAD-CAPTION": "Pão",
     "CARROT-CAPTION": "Cenoura",
     "CHEESE-CAPTION": "Queijo",
+    "ROTTEN-FLESH-CAPTION": "Carne Apodrecida",
+    "COOKIE-CAPTION": "Bolacha",
+    "MEAT-CAPTION": "Carne",
 
     "BONE-HELMET-CAPTION": "Capacete de Osso",
     "DRACONOMICON-CAPTION": "Draconomicon",
@@ -342,6 +350,18 @@
     "SPARKLING-GLOVES-CAPTION": "Luva Cintilante",
     "NECROMANCER-STAFF-CAPTION": "Cajado do Necromante",
     "TROLL-WOODEN-CLUB-CAPTION": "Porrete de Madeira do Troll",
+    "RUSTY-BOW-CAPTION": "Arco Antigo",
+    "BOOMERANG-CAPTION": "Bumerangue",
+    "KATANA-CAPTION": "Katana",
+    "FLAIL-CAPTION": "Mangual",
+    "FIRE-STAFF-CAPTION": "Cajado de Fogo",
+    "FROST-STAFF-CAPTION": "Cajado de Gelo",
+    "PISTOL-CAPTION": "Pistola",
+    "VINE-BOW-CAPTION": "Arco de Vinhas",
+    "AXE-CAPTION": "Machado",
+    "GOLDEN-AXE-CAPTION": "Machado Dourado",
+    "DUAL-POISON-DAGGERS-CAPTION": "Adagas Venenosas Duplas",
+    "CHAOS-ROD-CAPTION": "Vara do Caos",
 
     "KEY-CAPTION": "Chave",
     "GOLDEN-KEY-CAPTION": "Chave Dourada",
@@ -437,6 +457,7 @@
     "LOCKPICKING-CAPTION": "Arrombamento",
     "MIRROR-IMAGE-CAPTION": "Imagem Espelhada",
     "WALL-JUMP-CAPTION": "Pulo de Parede",
+    "SPELL-STEAL-CAPTION": "Roubo de Feitiço",
 
     "BOW-DESCRIPTION": "{info}Dano - Min.:@ [<missile>damage,empty] \n{info}Dano - Max.:@ [<missile>damage,full] \n{info}Tipo de dano:@ [<missile>damage-type] \n{info}Tempo de carregamento:@ [load-time] segundo(s) ",
     "BOW-ACTIVE-DESCRIPTION": "{info}Dano:@ [<missile>damage] \n{info}Tipo de dano:@ [<missile>damage-type]",
@@ -505,6 +526,7 @@
     "LOCKPICKING-DESCRIPTION": "Desbloqueia qualquer baú que não pertença a chefes, o {purple}custo de mana@ depende da qualidade do baú.",
     "MIRROR-IMAGE-DESCRIPTION": "Evoca clones que causam dano reduzido. \n{info}Dano original:@ [damage-percent] \n{info}Duração:@ [duration] segundo(s)",
     "WALL-JUMP-DESCRIPTION": "Se lança na direção oposta do cursor, se colidir com uma parede então salta na direção indicada. \n{info}Distância inicial:@ [distance] \n{info}Distância do pulo:@ [<leap>distance]",
+    "SPELL-STEAL-DESCRIPTION": "Copia a última habilidade {red}que não seja de armas@ do inimigo alvejado. \n{info}Alvo atual:@ {green}[target-name]@",
 
     "ADRENALINE-POTION-DESCRIPTION": "\n{info}Disponibiliza o uso da habilidade especial da arma (não use enquanto a habilidade especial estiver em espera).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Queimadura - dano:@ [<burning>damage] \n{info}Queimadura - Tipo de dano:@ [<burning>damage-type] \n{info}Queimadura - duração:@ [<burning>duration] segundo(s) ",

@@ -199,7 +199,9 @@
     "SKILL-TREE-UNCHOOSE": "Press P to choose a skill/trait!",
     "LOCKPICKING-SUCCESS": "Success!",
     "LOCKPICKING-NO-ENERGY": "Requires more mana!",
-    "LOCKPICKING-NO-CHEST": "Chest not found!"
+    "LOCKPICKING-NO-CHEST": "Chest not found!",
+    "NONE": "None",
+    "SPELL-STEAL-FAILED": "Failed!"
   },
   "HELP":
   {
@@ -278,12 +280,18 @@
     "MANA-POTION-CAPTION": "Mana Potion",
     "PROTECTION-POTION-CAPTION": "Protection Potion",
     "SPEED-POTION-CAPTION": "Speed Potion",
+    "REFRESH-POTION-CAPTION": "Refresh Potion",
+    "RESTORATION-POTION-CAPTION": "Restoration Potion",
+    "INVISIBILITY-POTION-CAPTION": "Invisibility Potion",
 
     "ALE-CAPTION": "Ale",
     "APPLE-CAPTION": "Apple",
     "BREAD-CAPTION": "Bread",
     "CARROT-CAPTION": "Carrot",
     "CHEESE-CAPTION": "Cheese",
+    "ROTTEN-FLESH-CAPTION": "Rotten Flesh",
+    "COOKIE-CAPTION": "Cookie",
+    "MEAT-CAPTION": "Meat",
 
     "BONE-HELMET-CAPTION": "Bone Helmet",
     "DRACONOMICON-CAPTION": "Draconomicon",
@@ -317,7 +325,7 @@
     "RING-OF-STARVATION-CAPTION": "Ring of Saturation",
     "NOVICE-ROBES-CAPTION": "Novice Robes",
     "GOLDEN-RING-CAPTION": "Golden Ring",
-
+  
     "PHILOSOFICAL-STONE-CAPTION": "Philosofical Stone",
     "ROARING-SKULL-CAPTION": "Roaring Skull",
     "DREAD-ROBES-CAPTION": "Dread Robes",
@@ -344,12 +352,25 @@
     "SPARKLING-GLOVES-CAPTION": "Sparkling Glove",
     "NECROMANCER-STAFF-CAPTION": "Necromancer Staff",
     "TROLL-WOODEN-CLUB-CAPTION": "Troll Wooden Club",
+    "RUSTY-BOW-CAPTION": "Vintage Bow",
+    "BOOMERANG-CAPTION": "Boomerang",
+    "KATANA-CAPTION": "Katana",
+    "FLAIL-CAPTION": "Flail",
+    "FIRE-STAFF-CAPTION": "Fire-Staff",
+    "FROST-STAFF-CAPTION": "Frost Staff",
+    "PISTOL-CAPTION": "Pistol",
+    "VINE-BOW-CAPTION": "Vine Bow",
+    "AXE-CAPTION": "Axe",
+    "GOLDEN-AXE-CAPTION": "Golden Axe",
+    "DUAL-POISON-DAGGERS-CAPTION": "Dual Poison Daggers",
+    "CHAOS-ROD-CAPTION": "Chaos Rod",
 
     "KEY-CAPTION": "Key",
     "GOLDEN-KEY-CAPTION": "Golden Key",
     "SILVER-KEY-CAPTION": "Silver Key",
     "BOSS-KEY-CAPTION": "Boss Key",
     "IRON-KEY-CAPTION": "Iron Key",
+    "SHINY-KEY-CAPTION": "Shiny Key",
 
     "GOLD-COIN-CAPTION": "Gold Coin",
 
@@ -438,6 +459,7 @@
     "LOCKPICKING-CAPTION": "Lockpicking",
     "MIRROR-IMAGE-CAPTION": "Mirror Image",
     "WALL-JUMP-CAPTION": "Wall Jump",
+    "SPELL-STEAL-CAPTION": "Spell Steal",
 
     "BOW-DESCRIPTION": "{info}Damage - Min.:@ [<missile>damage,empty] \n{info}Damage - Max.:@ [<missile>damage,full] \n{info}Damage type:@ [<missile>damage-type] \n{info}Charging time:@ [load-time] second(s) ",
     "BOW-ACTIVE-DESCRIPTION": "{info}Damage:@ [<missile>damage] \n{info}Damage type:@ [<missile>damage-type]",
@@ -506,6 +528,7 @@
     "LOCKPICKING-DESCRIPTION": "Unlocks any non-boss chest, the {purple}mana cost@ depends on the chest tier.",
     "MIRROR-IMAGE-DESCRIPTION": "Summons clones that deal reduced damage. \n{info}Original damage:@ [damage-percent] \n{info}Duration:@ [duration] second(s)",
     "WALL-JUMP-DESCRIPTION": "The user launches in the opposite direction of the cursor, if it collides with a wall then jumps in the indicated direction. \n{info}Distance - initial:@ [distance] \n{info}Distance - leap:@ [<leap>distance]",
+    "SPELL-STEAL-DESCRIPTION": "Copies the last {red}no-weapon@ casted ability from selected enemy. \n{info}Current target:@ {green}[target-name]@",
 
     "ADRENALINE-POTION-DESCRIPTION": "\n{info}Makes the use of the weapon's special ability available (do not use while the special ability is on cooldown).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Burning - damage:@ [<burning>damage] \n{info}Burning - damage type:@ [<burning>damage-type] \n{info}Burning - duration:@ [<burning>duration] second(s) ",
