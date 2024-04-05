@@ -81,7 +81,8 @@
         "minimap-check-interval": 0.15,
         "volume-music": 10.00,
         "volume-general": 20.00,
-        "gold-drop": true
+        "gold-drop": true,
+        "hud-status": false
     },
     "GAME-MODE":
     [
