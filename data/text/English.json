@@ -271,7 +271,8 @@
     "SNAKE-CAPTION" : "Snake",
     "SHADE-CAPTION" : "Shade",
     "ASSASSIN-CAPTION" : "Assassin",
-    "WARLOCK-CAPTION" : "Warlock"
+    "WARLOCK-CAPTION" : "Warlock",
+    "TREE-OF-VALOR-CAPTION" : "Tree of Valor"
   },
   "ITEMS" :
   {

@@ -269,7 +269,8 @@
     "SNAKE-CAPTION" : "Cobra",
     "SHADE-CAPTION" : "Sombra",
     "ASSASSIN-CAPTION" : "Assassino",
-    "WARLOCK-CAPTION" : "Bruxo"
+    "WARLOCK-CAPTION" : "Bruxo",
+    "TREE-OF-VALOR-CAPTION" : "Árvore do Valor"
   },
   "ITEMS" :
   {
