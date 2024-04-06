@@ -1,0 +1,46 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "tree-of-valor",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "weapons/katana"},
+                {"value": "weapons/pistol"},
+                {"value": "weapons/boomerang"},
+                {"value": "weapons/fire-staff"},
+                {"value": "weapons/frost-staff"},
+                {"value": "weapons/flail"}
+            ]
+        }
+    ],  
+    "environments-drop-hit": 
+    [
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/apple"}
+            ] 
+        }       
+    ],
+    "min-food-spawn": 4,
+    "max-food-spawn": 8,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"}
+    ], 
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 0,
+    "list-chests-spawn":
+    [
+
+    ],
+    "procedural": false
+
+}
