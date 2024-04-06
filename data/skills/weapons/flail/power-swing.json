@@ -12,7 +12,7 @@
     "cooldown": 0.00,
     "cast-Time": 0.0,
     "stop-movement": false,
-    "soundName": "special-effects/shuriken",
+    "sound-name": "special-effects/shuriken",
     "animation": "attack",
     "animation-weapon": "attack",    
     "circle-reset-targets": true,

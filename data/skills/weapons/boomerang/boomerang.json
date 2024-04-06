@@ -18,7 +18,7 @@
     ],
     "debuff-second": 
     [
-        {"value": "weapons/boomerang/knockback"}, 
+        {"value": "weapons/boomerang/pullback"}, 
         {"value": "weapons/boomerang/slow"}, 
         {"value": "buff/adrenaline"}
     ],
@@ -66,8 +66,17 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.12,
-                "damage-boomerang": 0.14,
+                "damage": 0.10,
+                "damage-boomerang": 0.12,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            },
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.0,
+                "damage-boomerang": 0.0,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 1.00,

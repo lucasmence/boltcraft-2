@@ -13,7 +13,7 @@
     "cooldown": 0.00,
     "castTime": 0.0,
     "stop-movement": false,
-    "soundName": "",
+    "sound-name": "",
     "animation": "stand",
     "missile":
     {
