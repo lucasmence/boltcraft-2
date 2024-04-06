@@ -1,0 +1,26 @@
+{
+    "type": "shrine",
+    "name": "shrine",
+    "caption": "SHRINE-CAPTION",
+    "description": "SHRINE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "range": 150,
+    "time-check": 1.0,
+    "animation-triggered": "stand-activated",  
+    "abilities": 
+    [
+        {"value" : "misc/shrine/shrine-museum-cast"}
+    ],
+    "random": true,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": true
+    }
+}

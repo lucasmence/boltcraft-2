@@ -1,0 +1,38 @@
+{
+    "caption": "SHRINE-CAPTION",
+    "name": "shrine",
+    "intelligence": "none",
+    "icon": "",
+    "health": 200,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 0,
+    "texture": "unit/shrine",
+    "tenacity": 100,
+    "invincible": true,
+    "ethereal": true,
+    "give-rewards": false,
+    "level": 0,
+    "passives":
+    [
+        {"value": "units/misc/shrine-museum"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "type": "random-cast",
+    "name": "shrine-cast",
+    "caption": "SHRINE-CAPTION",
+    "description": "SHRINE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "sfx-casting" : "",
+    "animation": "",
+    "camera-shake": 0.50,
+    "abilities":
+    [
+        {"value": "misc/shrine/heal-cast"},
+        {"value": "misc/shrine/mana-cast"},
+        {"value": "misc/shrine/health-regeneration-cast"},
+        {"value": "misc/shrine/summon-guardian-cast"}
+    ],
+    "labels":
+    [
+        {"value": "SHRINE-HEAL-CAPTION"},
+        {"value": "SHRINE-MANA-CAPTION"},
+        {"value": "SHRINE-HEALTH-REGENERATION-CAPTION"},
+        {"value": "SHRINE-SUMMON-CAPTION"}    
+    ]        
+}
