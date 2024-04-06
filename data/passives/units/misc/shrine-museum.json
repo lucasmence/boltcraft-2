@@ -4,7 +4,7 @@
     "caption": "SHRINE-CAPTION",
     "description": "SHRINE-DESCRIPTION",
     "icon": "icon/skill/attack",
-    "range": 150,
+    "range": 96,
     "time-check": 1.0,
     "animation-triggered": "stand-activated",  
     "abilities": 
