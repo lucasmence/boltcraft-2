@@ -1,0 +1,89 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "golden-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "permanents/emerald-gem"},
+                {"value": "permanents/ring-of-starvation"},
+                {"value": "permanents/ring-of-guardian"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 100, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "keys/golden-key"}
+            ]
+        }    
+    ],    
+    "environments-drop": 
+    [
+        {
+            "chance": 100, 
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-enviroment"}
+            ] 
+        },
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/rotten-flesh"},
+                {"value": "foods/ale"},
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"}
+            ] 
+        }       
+    ],
+    "environments-drop-hit": 
+    [
+        {
+            "chance": 1, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "keys/ruined-key"}
+            ] 
+        }       
+    ],
+    "min-food-spawn": 1,
+    "max-food-spawn": 3,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/rotten-flesh"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"}
+    ], 
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 0,
+    "list-chests-spawn":
+    [
+
+    ],
+    "procedural": false,
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 1,
+    "unit-spawn":
+    [
+        {"value": "enemies/huntsman-guardian"},
+        {"value": "enemies/royal-guard-guardian"},
+        {"value": "enemies/assassin-guardian"}     
+    ]
+
+}
