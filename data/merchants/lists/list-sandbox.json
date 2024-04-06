@@ -11,6 +11,9 @@
                 {"value": "consumibles/adrenaline-potion", "minimum": 10, "maximum": 10},
                 {"value": "consumibles/protection-potion", "minimum": 10, "maximum": 10},
                 {"value": "consumibles/speed-potion", "minimum": 10, "maximum": 10},
+                {"value": "consumibles/refresh-potion", "minimum": 10, "maximum": 10},
+                {"value": "consumibles/restoration-potion", "minimum": 10, "maximum": 10},
+                {"value": "consumibles/invisibility-potion", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-barricade", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-fireball", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-raise-dead", "minimum": 10, "maximum": 10},
@@ -87,7 +90,10 @@
                 {"value": "foods/apple", "minimum": 10, "maximum": 10},
                 {"value": "foods/bread", "minimum": 10, "maximum": 10},
                 {"value": "foods/carrot", "minimum": 10, "maximum": 10},
-                {"value": "foods/cheese", "minimum": 10, "maximum": 10}
+                {"value": "foods/cheese", "minimum": 10, "maximum": 10},
+                {"value": "foods/cookie", "minimum": 10, "maximum": 10},
+                {"value": "foods/rotten-flesh", "minimum": 10, "maximum": 10},
+                {"value": "foods/meat", "minimum": 10, "maximum": 10}
             ]
         }
     ]
