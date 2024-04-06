@@ -11,7 +11,7 @@
     "damage": 0,
     "damage-instant": 0,
     "damage-instant-percentage": false,
-    "energy-restore-instant": 15,
+    "energy-restore-instant": 10,
     "energy-restore": 0,
     "energy-restore-percentage": true,
     "movement-speed": 0,
