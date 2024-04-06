@@ -1,0 +1,24 @@
+{
+    "texturename" : "particles/wind-leaf-autumn",
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 128,
+            "sprite-direction-height" : 16, 
+            "sprite-limit" : 1152,
+            "sprite-range" : 16,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.10,
+            "loop" : false,
+            "name" : "stand"   
+        }
+    ]
+}

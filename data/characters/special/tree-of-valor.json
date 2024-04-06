@@ -15,7 +15,8 @@
     "elite": true,
     "passives":
     [
-        {"value": "units/misc/tree-of-valor"}
+        {"value": "units/misc/tree-of-valor"},
+        {"value": "units/misc/tree-of-valor-sfx"}
     ],
     "level": 0,
     "attributes":

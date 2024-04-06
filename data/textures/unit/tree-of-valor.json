@@ -1,5 +1,8 @@
 {
     "texturename" : "units/tree-of-valor",
+    "light-color": {"red": 255, "green": 225, "blue": 150, "alpha": 128},
+    "light-range": 256,
+    "light-intensity": 0.4,
     "motion-trail-frequency": 0.02,
     "animation" :
     [
