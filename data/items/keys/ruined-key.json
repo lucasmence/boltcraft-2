@@ -1,0 +1,10 @@
+{
+    "caption": "RUINED-KEY-CAPTION",
+    "description": "RUINED-KEY-DESCRIPTION",
+    "name": "ruined-key",
+    "icon": "icon/item/ruined-key",
+    "texture": "items/ruined-key",
+    "level": 2,
+    "buy-value": 300,
+    "sell-value": 150
+}
