@@ -6,7 +6,7 @@
     "icon": "icon/skill/dummy",
     "unit": "characters/enemies/deadeye-of-valor",
     "duration": 0.00,
-    "range": 150,
+    "range": 100,
     "energy-cost": 0,
     "cooldown": 0.00,
     "cast-time": 0.00,
@@ -20,7 +20,7 @@
     "follower": false,
     "give-rewards": false,
     "random": true, 
-    "distance-spawn": 150.0,
+    "distance-spawn": 100.0,
     "limit-cast": 0,
     "attribute-percent": 0.0
 }
