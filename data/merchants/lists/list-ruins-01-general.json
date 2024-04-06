@@ -10,13 +10,23 @@
                 {"value": "consumibles/healing-potion", "minimum": 1, "maximum": 2},
                 {"value": "consumibles/adrenaline-potion", "minimum": 1, "maximum": 1},
                 {"value": "consumibles/protection-potion", "minimum": 1, "maximum": 1},
-                {"value": "consumibles/speed-potion", "minimum": 1, "maximum": 1},
-                {"value": "keys/silver-key", "minimum": 1, "maximum": 3},
-                {"value": "foods/ale", "minimum": 1, "maximum": 2},
+                {"value": "keys/ruined-key", "minimum": 1, "maximum": 3},
+                {"value": "permanents/leather-bracelet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/leather-chestplate", "minimum": 1, "maximum": 1},
+                {"value": "permanents/leather-helmet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/leather-hood", "minimum": 1, "maximum": 1},
+                {"value": "permanents/wooden-mask", "minimum": 1, "maximum": 1},
+                {"value": "permanents/novice-robes", "minimum": 1, "maximum": 1},
+                {"value": "permanents/violet-amulet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/spiked-amulet", "minimum": 1, "maximum": 1},
+                {"value": "weapons/boomerang", "minimum": 1, "maximum": 1},
+                {"value": "weapons/flail", "minimum": 1, "maximum": 1},
+                {"value": "weapons/fire-stall", "minimum": 1, "maximum": 1},
+                {"value": "weapons/frost-staff", "minimum": 1, "maximum": 1},
                 {"value": "foods/apple", "minimum": 2, "maximum": 5},
                 {"value": "foods/bread", "minimum": 1, "maximum": 2},
                 {"value": "foods/carrot", "minimum": 1, "maximum": 2},
-                {"value": "foods/cheese", "minimum": 1, "maximum": 2}
+                {"value": "foods/cookie", "minimum": 1, "maximum": 2}
             ]
         }
     ]

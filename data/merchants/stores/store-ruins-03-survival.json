@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-ruins-03-survival",
+    "models":
+    [
+        {"value": "unit/merchant"}
+    ],
+    "gold": {"minimum": 500, "maximum": 2000},
+    "stock": {"minimum": 4, "maximum": 12},
+    "list": "list-ruins-03-survival"
+    
+}

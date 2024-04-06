@@ -1,0 +1,22 @@
+{
+    "type": "item",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "permanents/ring-of-agility", "minimum": 1, "maximum": 1},
+                {"value": "permanents/ring-of-health", "minimum": 1, "maximum": 1},
+                {"value": "permanents/ring-of-wisdom", "minimum": 1, "maximum": 1},
+                {"value": "permanents/ring-of-mana", "minimum": 1, "maximum": 1},
+                {"value": "permanents/ring-of-resistance", "minimum": 1, "maximum": 1},
+                {"value": "permanents/ring-of-regeneration", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/speed-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/refresh-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/invisibility-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/restoration-potion", "minimum": 1, "maximum": 2}
+            ]
+        }
+    ]
+}
