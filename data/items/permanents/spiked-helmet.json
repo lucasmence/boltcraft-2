@@ -4,9 +4,9 @@
     "name": "spiked-helmet",
     "icon": "icon/item/spiked-helmet",
     "texture": "items/spiked-helmet",
-    "level": 1,
-    "buy-value": 500,
-    "sell-value": 250,
+    "level": 2,
+    "buy-value": 1400,
+    "sell-value": 700,
     "armor-physical": 2,
     "passives":
     [

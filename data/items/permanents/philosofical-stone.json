@@ -4,9 +4,9 @@
     "name": "philosofical-stone",
     "icon": "icon/item/philosofical-stone",
     "texture": "items/philosofical-stone",
-    "level": 3,
-    "buy-value": 1200,
-    "sell-value": 600,
+    "level": 4,
+    "buy-value": 3200,
+    "sell-value": 1600,
     "attributes":
     [
         {

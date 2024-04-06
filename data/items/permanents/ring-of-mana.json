@@ -4,8 +4,8 @@
     "name": "ring-of-mana",
     "icon": "icon/item/ring-of-mana",
     "texture": "items/ring-of-mana",
-    "level": 1,
-    "buy-value": 500,
-    "sell-value": 250,
+    "level": 2,
+    "buy-value": 1650,
+    "sell-value": 825,
     "energy": 100
 }

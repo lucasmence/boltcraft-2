@@ -4,9 +4,9 @@
     "name": "ring-of-guardian",
     "icon": "icon/item/ring-of-guardian",
     "texture": "items/ring-of-guardian",
-    "level": 1,
-    "buy-value": 500,
-    "sell-value": 250,
+    "level": 3,
+    "buy-value": 2000,
+    "sell-value": 1000,
     "passives":
     [
         {"value": "items/ring-of-guardian/ring-of-guardian"}

@@ -4,9 +4,9 @@
     "name": "ring-of-wisdom",
     "icon": "icon/item/ring-of-wisdom",
     "texture": "items/ring-of-wisdom",
-    "level": 1,
-    "buy-value": 500,
-    "sell-value": 250,
+    "level": 3,
+    "buy-value": 1900,
+    "sell-value": 950,
     "energy-regeneration": 0.50,
     "attributes":
     [

@@ -4,9 +4,9 @@
     "name": "violet-amulet",
     "icon": "icon/item/violet-amulet",
     "texture": "items/violet-amulet",
-    "level": 1,
-    "buy-value": 500,
-    "sell-value": 250,
+    "level": 3,
+    "buy-value": 2000,
+    "sell-value": 1000,
     "attributes":
     [
         {

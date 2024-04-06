@@ -4,9 +4,9 @@
     "name": "emerald-gem",
     "icon": "icon/item/emerald-gem",
     "texture": "items/emerald-gem",
-    "level": 1,
-    "buy-value": 500,
-    "sell-value": 250,
+    "level": 3,
+    "buy-value": 2600,
+    "sell-value": 1300,
     "passives":
     [
         {"value": "items/emerald-gem/emerald-gem"}

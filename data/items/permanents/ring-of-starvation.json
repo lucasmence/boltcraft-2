@@ -4,9 +4,9 @@
     "name": "ring-of-starvation",
     "icon": "icon/item/ring-of-starvation",
     "texture": "items/ring-of-starvation",
-    "level": 1,
-    "buy-value": 500,
-    "sell-value": 250,
+    "level": 3,
+    "buy-value": 2400,
+    "sell-value": 1200,
     "passives":
     [
         {"value": "items/ring-of-starvation/ring-of-starvation"}

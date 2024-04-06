@@ -4,8 +4,8 @@
     "name": "ring-of-health",
     "icon": "icon/item/ring-of-health",
     "texture": "items/ring-of-health",
-    "level": 1,
-    "buy-value": 500,
-    "sell-value": 250,
+    "level": 2,
+    "buy-value": 1500,
+    "sell-value": 750,
     "health": 120
 }
