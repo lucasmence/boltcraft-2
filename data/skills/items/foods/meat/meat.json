@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "meat",
+    "caption": "MEAT-CAPTION",
+    "description": "MEAT-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 5.00,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "",
+    "abilities":
+    [
+        {"value": "items/foods/meat/food"},
+        {"value": "items/foods/meat/heal"}
+    ]        
+}

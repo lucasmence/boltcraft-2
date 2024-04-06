@@ -1,0 +1,14 @@
+{
+    "caption": "MEAT-CAPTION",
+    "description": "MEAT-DESCRIPTION",
+    "name": "meat",
+    "icon": "icon/item/meat",
+    "texture": "items/meat",
+    "ability": "items/foods/meat/meat",
+    "level": 1,
+    "priority": 4,
+    "buy-value": 100,
+    "sell-value": 50,
+    "potion-type": "food",
+    "consumible": true
+}

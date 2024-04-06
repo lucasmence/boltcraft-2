@@ -1,0 +1,14 @@
+{
+    "caption": "COOKIE-CAPTION",
+    "description": "COOKIE-DESCRIPTION",
+    "name": "cookie",
+    "icon": "icon/item/cookie",
+    "texture": "items/cookie",
+    "ability": "items/foods/cookie/cookie",
+    "level": 1,
+    "priority": 3,
+    "buy-value": 80,
+    "sell-value": 40,
+    "potion-type": "food",
+    "consumible": true
+}
