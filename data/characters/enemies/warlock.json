@@ -40,7 +40,7 @@
             "chance": 2,
             "drops":
             [
-                {"value": "weapons/necromancer-staff"}
+                {"value": "weapons/chaos-rod"}
             ]
         }
     ],

@@ -39,7 +39,7 @@
             "chance": 2,
             "drops":
             [
-                {"value": "weapons/dagger"}
+                {"value": "weapons/dual-poison-daggers"}
             ]
         }
     ],

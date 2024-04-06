@@ -30,7 +30,7 @@
             "chance": 2,
             "drops":
             [
-                {"value": "weapons/bow"}
+                {"value": "weapons/vine-bow"}
             ]
         }
     ],

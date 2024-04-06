@@ -33,7 +33,7 @@
             "chance": 2,
             "drops":
             [
-                {"value": "weapons/bow"}
+                {"value": "weapons/rusty-bow"}
             ]
         }
     ],
