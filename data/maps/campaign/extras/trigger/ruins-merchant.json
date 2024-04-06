@@ -1,0 +1,28 @@
+{  
+    "environments-drop": 
+    [
+        {
+            "chance": 50, 
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-enviroment"}
+            ] 
+        },
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/rotten-flesh"},
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"}
+            ] 
+        }     
+    ],
+    "min-food-spawn": 1,
+    "max-food-spawn": 2,
+    "list-food-spawn":
+    [
+        {"value": "foods/rotten-flesh"}
+    ], 
+    "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255}
+}

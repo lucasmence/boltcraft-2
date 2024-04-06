@@ -1,0 +1,98 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "ruined-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "consumibles/refresh-potion"},
+                {"value": "consumibles/restoration-potion"},
+                {"value": "consumibles/invisibility-potion"},
+                {"value": "power-ups/gold-coin-level-4"},
+                {"value": "power-ups/gold-coin-level-5"},
+                {"value": "permanents/golden-ring"},
+                {"value": "permanents/spiked-helmet"},
+                {"value": "permanents/violet-amulet"},
+                {"value": "foods/meat"},
+                {"value": "permanents/leather-chestplate"},
+                {"value": "weapons/katana"},
+                {"value": "weapons/pistol"},
+                {"value": "weapons/boomerang"},
+                {"value": "weapons/fire-staff"},
+                {"value": "weapons/frost-staff"},
+                {"value": "weapons/flail"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        
+    ],    
+    "environments-drop": 
+    [
+        {
+            "chance": 100, 
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-enviroment"}
+            ] 
+        },
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/rotten-flesh"},
+                {"value": "foods/ale"},
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"}
+            ] 
+        }  
+    ],
+    "environments-drop-hit": 
+    [
+        {
+            "chance": 2, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "keys/ruined-key"}
+            ] 
+        }       
+    ],
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 2,
+    "list-chests-spawn":
+    [
+        {"value": "special/ruined-chest"}
+    ],
+    "min-items-spawn": 6,
+    "max-items-spawn": 8,
+    "list-items-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/rotten-flesh"},
+        {"value": "foods/rotten-flesh"},
+        {"value": "foods/rotten-flesh"},
+        {"value": "keys/ruined-key"},
+        {"value": "power-ups/gold-coin-level-1"}
+    ],
+    "min-food-spawn": 1,
+    "max-food-spawn": 2,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/cheese"},
+        {"value": "foods/ale"},
+        {"value": "foods/bread"},
+        {"value": "foods/rotten-flesh"}
+    ]
+
+}
