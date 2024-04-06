@@ -1,0 +1,12 @@
+{
+    "caption": "INVISIBILITY-POTION-CAPTION",
+    "description": "INVISIBILITY-POTION-DESCRIPTION",
+    "name": "invisibility-potion",
+    "icon": "icon/item/invisibility-potion",
+    "texture": "items/invisibility-potion",
+    "ability": "items/invisibility-potion/invisibility",
+    "level": 2,
+    "buy-value": 250,
+    "sell-value": 125,
+    "consumible": true
+}

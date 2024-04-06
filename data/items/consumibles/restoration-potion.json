@@ -1,0 +1,13 @@
+{
+    "caption": "RESTORATION-POTION-CAPTION",
+    "description": "RESTORATION-POTION-DESCRIPTION",
+    "name": "restoration-potion",
+    "icon": "icon/item/restoration-potion",
+    "texture": "items/restoration-potion",
+    "ability": "items/restoration-potion/heal-restoration-potion",
+    "level": 3,
+    "buy-value": 300,
+    "sell-value": 150,
+    "potion-type": "health",
+    "consumible": true
+}

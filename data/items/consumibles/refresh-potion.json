@@ -1,0 +1,12 @@
+{
+    "caption": "REFRESH-POTION-CAPTION",
+    "description": "REFRESH-POTION-DESCRIPTION",
+    "name": "refresh-potion",
+    "icon": "icon/item/refresh-potion",
+    "texture": "items/refresh-potion",
+    "ability": "items/refresh-potion/refresh-potion",
+    "level": 2,
+    "buy-value": 200,
+    "sell-value": 100,
+    "consumible": true
+}
