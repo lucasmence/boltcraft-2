@@ -1,0 +1,20 @@
+{
+    "type": "ability-cast",
+    "name": "tree-of-valor",
+    "caption": "TREE-OF-VALOR-CAPTION",
+    "description": "TREE-OF-VALOR-DESCRIPTION",
+    "icon": "icon/passive/shattershield",
+    "cooldown": 1.00,
+    "abilities": [{"value" : "passives/units/tree-of-valor/tree-of-valor"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}

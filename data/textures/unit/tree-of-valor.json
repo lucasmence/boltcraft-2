@@ -1,0 +1,63 @@
+{
+    "texturename" : "units/tree-of-valor",
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 256,
+            "sprite-direction-height" : 256, 
+            "sprite-limit" : 4352,
+            "sprite-range" : 256,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : true,
+            "side-flip" : true,
+            "speed" : 0.25,
+            "name" : "stand"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 256,
+            "sprite-direction-width" : 256,
+            "sprite-direction-height" : 256, 
+            "sprite-limit" : 1792,
+            "sprite-range" : 256,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : true,
+            "speed" : 0.06,
+            "name" : "hit",
+            "sound" : "special-effects/tree-hit"
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 256,
+            "sprite-direction-height" : 256, 
+            "sprite-limit" : 0,
+            "sprite-range" : 256,
+            "animated" : true,
+            "reverse-mode" : false,
+            "loop" : false,
+            "side-flip" : false,
+            "speed" : 2.0,
+            "name" : "death", 
+            "sound" : "special-effects/treefall"
+        }
+    ]      
+}

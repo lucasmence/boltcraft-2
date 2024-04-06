@@ -1,0 +1,24 @@
+{
+    "type": "random-cast",
+    "name": "tree-of-valor",
+    "caption": "TREE-OF-VALOR-CAPTION",
+    "description": "TREE-OF-VALOR-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "sfx-casting" : "",
+    "animation": "",
+    "abilities":
+    [
+        {"value": "passives/units/tree-of-valor/abilities/splash"},
+        {"value": "passives/units/tree-of-valor/abilities/splash-second"},
+        {"value": "passives/units/tree-of-valor/abilities/splash-third"},
+        {"value": "passives/units/tree-of-valor/abilities/heal"},
+        {"value": "passives/units/tree-of-valor/abilities/mana-restore"},
+        {"value": "passives/units/tree-of-valor/abilities/food-restore"},
+        {"value": "passives/units/tree-of-valor/abilities/summon-guardian"}
+    ]        
+}

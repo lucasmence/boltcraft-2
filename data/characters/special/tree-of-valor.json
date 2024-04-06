@@ -1,0 +1,36 @@
+{
+    "caption": "TREE-OF-VALOR-CAPTION",
+    "name": "tree-of-valor",
+    "intelligence": "none",
+    "icon": "",
+    "health": 3000,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 0,
+    "texture": "unit/tree-of-valor",
+    "tenacity": 100,
+    "elite": true,
+    "passives":
+    [
+        {"value": "units/misc/tree-of-valor"}
+    ],
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

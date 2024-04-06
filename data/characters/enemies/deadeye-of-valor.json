@@ -1,0 +1,44 @@
+{
+    "caption": "DEADEYE-CAPTION",
+    "name": "deadeye",
+    "intelligence": "deadeye",
+    "icon": "",
+    "health": 300,
+    "health-regeneration": 3.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 310,
+    "motion-trail": true,
+    "wanderer": "wanderer-free",
+    "texture": "unit/deadeye-of-valor",
+    "weapon": "mobility/punch/punch",
+    "mode-challenge":
+    {
+        "items-starter":
+        [
+            {"value": "units/vine-bow-gas"}
+        ]    
+    },
+    "items-starter":
+    [
+        {"value": "units/vine-bow"}
+    ],
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 130
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 130
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
