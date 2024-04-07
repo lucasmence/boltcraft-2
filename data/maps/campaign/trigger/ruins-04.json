@@ -1,0 +1,23 @@
+{
+    "config":"campaign/trigger/config/ruins-mid",
+    "quest-get-item": "iron-key",
+    "quest-item-caption": "IRON-KEY-CAPTION",
+    "quest-item-data": "keys/iron-key",
+    "quest-item-total": 1,
+    "quest-portal-animation": "open",
+    "procedural": true,
+    "procedural-list": "campaign/ruins",
+    "procedural-exit-door": "environment/castle-door",
+    "procedural-room-size": 5,
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 11,
+    "unit-spawn":
+    [
+        {"value": "enemies/huntsman"},
+        {"value": "enemies/snake"},
+        {"value": "enemies/deadeye"},
+        {"value": "enemies/shade"},
+        {"value": "enemies/royal-guard"}     
+    ],
+    "exit": "campaign/ruins-05"
+}

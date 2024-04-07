@@ -6,15 +6,26 @@
     "item-drop":
     [
         {
-            "name": "silver-chest",
+            "name": "ruined-chest",
             "chance": 100,
             "drops":
             [
-                {"value": "consumibles/protection-potion"},
-                {"value": "consumibles/adrenaline-potion"},
-                {"value": "consumibles/speed-potion"},
-                {"value": "power-ups/gold-coin-level-2"},
-                {"value": "power-ups/gold-coin-level-3"}
+                {"value": "consumibles/refresh-potion"},
+                {"value": "consumibles/restoration-potion"},
+                {"value": "consumibles/invisibility-potion"},
+                {"value": "power-ups/gold-coin-level-4"},
+                {"value": "power-ups/gold-coin-level-5"},
+                {"value": "permanents/golden-ring"},
+                {"value": "permanents/spiked-helmet"},
+                {"value": "permanents/violet-amulet"},
+                {"value": "foods/meat"},
+                {"value": "permanents/leather-chestplate"},
+                {"value": "weapons/katana"},
+                {"value": "weapons/pistol"},
+                {"value": "weapons/boomerang"},
+                {"value": "weapons/fire-staff"},
+                {"value": "weapons/frost-staff"},
+                {"value": "weapons/flail"}
             ]
         }
     ],
@@ -27,22 +38,23 @@
             "drops": 
             [
                 {"value": "foods/apple"},
-                {"value": "foods/cheese"},
+                {"value": "foods/rotten-flesh"},
                 {"value": "foods/ale"},
                 {"value": "foods/bread"},
-                {"value": "foods/carrot"},
                 {"value": "power-ups/gold-coin-level-1"},
-                {"value": "keys/silver-key"}
+                {"value": "keys/ruined-key"}
             ]
         }    
     ],
-    "min-items-spawn": 1,
-    "max-items-spawn": 4,
+    "min-items-spawn": 2,
+    "max-items-spawn": 6,
     "list-items-spawn":
     [
         {"value": "consumibles/healing-potion"},
         {"value": "consumibles/mana-potion"},
         {"value": "power-ups/gold-coin-level-1"},
+        {"value": "power-ups/gold-coin-level-0"},
+        {"value": "power-ups/gold-coin-level-0"},
         {"value": "power-ups/gold-coin-level-0"},
         {"value": "power-ups/gold-coin-level-0"},
         {"value": "power-ups/gold-coin-level-0"}
@@ -52,10 +64,8 @@
     "list-food-spawn":
     [
         {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"}
+        {"value": "foods/rotten-flesh"},
+        {"value": "foods/ale"}
     ],    
     "environments-drop": 
     [
@@ -70,11 +80,12 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"},
+                {"value": "foods/rotten-flesh"},
+                {"value": "foods/bread"},
                 {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
-                {"value": "consumibles/mana-potion"}
+                {"value": "consumibles/mana-potion"},
+                {"value": "permanents/golden-ring"}
             ] 
         }      
     ],
@@ -85,7 +96,7 @@
             "drops":
             [
                 {"value": "foods/apple"},
-                {"value": "keys/silver-key"}
+                {"value": "keys/ruined-key"}
             ] 
         }    
     ],
@@ -93,31 +104,31 @@
     "max-chests-spawn": 1,
     "list-chests-spawn":
     [
-        {"value": "special/silver-chest"}
+        {"value": "special/ruined-chest"}
     ],
     "shrine-chance": 40,
     "min-shrines-spawn": 0,
-    "max-shrines-spawn": 1,
+    "max-shrines-spawn": 2,
     "list-shrines-spawn":
     [
-        {"value": "special/shrine"}
+        {"value": "special/shrine-deluxe"}
     ],
     "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255},
     "prop-wall": "prop/castle-brick",
     "prop-wall-vertical": "prop/castle-brick",
-    "merchant-spawn-chance": 0.25,
+    "merchant-spawn-chance": 0.35,
     "merchant-spawn":
     [
         {"value": "store-ruins-01-general"} 
     ],
-    "special-exits-chance": 0.20,
+    "special-exits-chance": 0.30,
     "special-exits":
     [
-        {"value": "campaign/extras/forest-merchant"},
-        {"value": "campaign/extras/forest-village"},
-        {"value": "campaign/extras/forest-shrine"},
-        {"value": "campaign/extras/forest-oasis"},
-        {"value": "campaign/extras/forest-cursed-woods"}   
+        {"value": "campaign/extras/ruins-merchant"},
+        {"value": "campaign/extras/ruins-village"},
+        {"value": "campaign/extras/ruins-shrine"},
+        {"value": "campaign/extras/ruins-museum"},
+        {"value": "campaign/extras/ruins-tree-of-valor"}   
     ],
     "musics": 
     [

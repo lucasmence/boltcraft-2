@@ -8,13 +8,16 @@
     "procedural": true,
     "procedural-list": "campaign/ruins",
     "procedural-exit-door": "environment/castle-door",
-    "procedural-room-size": 5,
+    "procedural-room-size": 4,
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 8,
     "unit-spawn":
     [
-        {"value": "enemies/zombie"},
-        {"value": "enemies/skeleton"}     
+        {"value": "enemies/beetle-bomber-autumn"}, 
+        {"value": "enemies/skeleton-knight"}, 
+        {"value": "enemies/necromancer"}, 
+        {"value": "enemies/huntsman"},
+        {"value": "enemies/snake"}     
     ],
     "exit": "campaign/ruins-02"
 }

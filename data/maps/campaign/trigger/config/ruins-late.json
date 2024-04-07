@@ -1,0 +1,140 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "ruined-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "consumibles/refresh-potion"},
+                {"value": "consumibles/restoration-potion"},
+                {"value": "consumibles/invisibility-potion"},
+                {"value": "power-ups/gold-coin-level-4"},
+                {"value": "power-ups/gold-coin-level-5"},
+                {"value": "permanents/golden-ring"},
+                {"value": "permanents/spiked-helmet"},
+                {"value": "permanents/violet-amulet"},
+                {"value": "foods/meat"},
+                {"value": "permanents/leather-chestplate"},
+                {"value": "weapons/katana"},
+                {"value": "weapons/pistol"},
+                {"value": "weapons/boomerang"},
+                {"value": "weapons/fire-staff"},
+                {"value": "weapons/frost-staff"},
+                {"value": "weapons/flail"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 5, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "foods/apple"},
+                {"value": "foods/rotten-flesh"},
+                {"value": "foods/ale"},
+                {"value": "foods/bread"},
+                {"value": "power-ups/gold-coin-level-1"},
+                {"value": "keys/ruined-key"},
+                {"value": "permanents/golden-ring"}
+            ]
+        }    
+    ],
+    "min-items-spawn": 3,
+    "max-items-spawn": 6,
+    "list-items-spawn":
+    [
+        {"value": "consumibles/healing-potion"},
+        {"value": "consumibles/mana-potion"},
+        {"value": "power-ups/gold-coin-level-1"},
+        {"value": "power-ups/gold-coin-level-0"},
+        {"value": "power-ups/gold-coin-level-0"},
+        {"value": "power-ups/gold-coin-level-0"},
+        {"value": "power-ups/gold-coin-level-0"},
+        {"value": "power-ups/gold-coin-level-0"}
+    ],
+    "min-food-spawn": 3,
+    "max-food-spawn": 5,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/rotten-flesh"},
+        {"value": "foods/ale"}
+    ],    
+    "environments-drop": 
+    [
+        {
+            "chance": 100, 
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-enviroment"}
+            ] 
+        },
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/rotten-flesh"},
+                {"value": "foods/bread"},
+                {"value": "foods/ale"},
+                {"value": "consumibles/restoration-potion"},
+                {"value": "permanents/golden-ring"}
+            ] 
+        }    
+    ],
+    "environments-drop-hit": 
+    [
+        {
+            "chance": 1, 
+            "drops":
+            [
+                {"value": "foods/apple"},
+                {"value": "keys/ruined-key"}
+            ] 
+        }    
+    ],
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 3,
+    "list-chests-spawn":
+    [
+        {"value": "special/ruined-chest"}
+    ],
+    "shrine-chance": 50,
+    "min-shrines-spawn": 0,
+    "max-shrines-spawn": 3,
+    "list-shrines-spawn":
+    [
+        {"value": "special/shrine-deluxe"}
+    ],
+    "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255},
+    "prop-wall": "prop/castle-brick",
+    "prop-wall-vertical": "prop/castle-brick",
+    "merchant-spawn-chance": 0.50,
+    "merchant-spawn":
+    [
+        {"value": "store-ruins-01-general"} 
+    ],
+    "special-exits-chance": 0.40,
+    "special-exits":
+    [
+        {"value": "campaign/extras/ruins-merchant"},
+        {"value": "campaign/extras/ruins-village"},
+        {"value": "campaign/extras/ruins-shrine"},
+        {"value": "campaign/extras/ruins-museum"},
+        {"value": "campaign/extras/ruins-tree-of-valor"}   
+    ],
+    "musics": 
+    [
+        {"value": "ruins"},
+        {"value": "ruins-2"},
+        {"value": "ruins-3"}
+    ]
+
+}
