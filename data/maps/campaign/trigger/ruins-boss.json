@@ -1,0 +1,214 @@
+{
+    "trigger":
+    [
+        {"events":
+            [
+                {"event": "unit-kill", "unitName": "boss"}
+            ], 
+            "conditions":
+            [ 
+
+            ],
+            "then": 
+            [
+                {"action" : "music-pause"},
+                {"action" : "system-sleep", "floatValue": 5.0},
+                {"action" : "game-event-change", "integerValue": 3, "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 1.50},
+                {"action" : "camera-lock-hero", "activated": false},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 0.50},
+                {"action" : "camera-move-region", "integers": [{"value": 50}], "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.75},
+                {"action" : "play-sound", "strings": [{"value" : "special-effects/wood-break"}]},
+                {"action" : "environment-play-animation-region", "integers": [{"value": 50 }], "strings": [{"value" : "break"}]},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 23}], "strings": [{"value" : "characters/special/boss-chest"}, {"value": "enemy"}, {"value": "boss-chest"}], "booleans": [{"value": false}]},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "wall-remove", "integers": [{"value" : 50}]} ,
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "music-change", "strings": [{"value" : "ruins-3"}]}    
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 2, "unitName" : "hero"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [  
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "fog-toggle", "booleans": [{"value": false }]},
+                {"action" : "music-pause"}, 
+                {"action" : "camera-move-unit", "unitName": "boss", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "play-intro-sound"},
+                {"action" : "camera-shake", "floats": [{"value" : 3.5}]}, 
+                {"action" : "system-sleep", "floatValue": 3.5},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "boss", "floatValue": 5000.0},
+                {"action" : "unit-unpause", "strings": [{"value" : "boss"}]},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "fog-toggle", "booleans": [{"value": true }]},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "music-change", "strings": [{"value" : "boss"}]}
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "minimap-disable"},
+                {"action" : "add-intro-sound", 
+                 "strings": 
+                [
+                    {"value" : "units/alchemist-laugh"}
+                ]},
+                {"action" : "system-sleep", "floatValue": 3.0},
+                {"action" : "unit-pause", "floats": [{"value": 600.00}], "strings": [{"value" : "boss"}]}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "foods/meat"},
+                {"value": "foods/ale"},
+                {"value": "permanents/ring-of-health"},
+                {"value": "permanents/ring-of-agility"},
+                {"value": "permanents/leather-bracelet"},
+                {"value": "permanents/violet-amulet"},
+                {"value": "permanents/leather-chestplate"},
+                {"value": "power-ups/gold-coin-level-2"},
+                {"value": "power-ups/gold-coin-level-3"},
+                {"value": "consumibles/restoration-potion"},
+                {"value": "consumibles/speed-potion"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "foods/meat"},
+                {"value": "foods/ale"},
+                {"value": "permanents/ring-of-health"},
+                {"value": "permanents/ring-of-agility"},
+                {"value": "permanents/leather-bracelet"},
+                {"value": "permanents/violet-amulet"},
+                {"value": "permanents/leather-chestplate"},
+                {"value": "power-ups/gold-coin-level-2"},
+                {"value": "power-ups/gold-coin-level-3"},
+                {"value": "consumibles/restoration-potion"},
+                {"value": "consumibles/speed-potion"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-level-2"},
+                {"value": "power-ups/gold-coin-level-3"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-level-1"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-level-0"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-level-1"}
+            ]
+        },
+        {
+            "name": "boss-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-level-0"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 100, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "keys/boss-key"}
+            ]
+        }    
+    ],  
+    "min-food-spawn": 1,
+    "max-food-spawn": 2,
+    "list-food-spawn":
+    [
+        {"value": "foods/apple"},
+        {"value": "foods/ale"},
+        {"value": "foods/cookie"},
+        {"value": "foods/rotten-flesh"}
+    ],
+    "quest-defeat-enemies": 1,
+    "procedural": false,
+    "procedural-list": "",
+    "procedural-exit-door": "environment/ladder-down",
+    "procedural-room-size": 0,
+    "unit-spawn-range": 200,
+    "unit-spawn-limit": 1,
+    "unit-spawn":
+    [
+        {"value": "bosses/alchemist"}  
+    ],
+    "merchant-spawn-chance": 0.0,
+    "merchant-spawn":
+    [
+
+    ],
+    "exit": "",
+    "special-exits-chance": 0.0,
+    "special-exits":
+    [
+
+    ]
+
+}
