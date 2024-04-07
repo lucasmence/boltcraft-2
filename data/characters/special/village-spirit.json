@@ -1,0 +1,35 @@
+{
+    "caption": "SHADE-CAPTION",
+    "name": "village-spirit",
+    "intelligence": "none",
+    "icon": "",
+    "health": 100,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 400,
+    "ethereal": true,
+    "invincible": true,
+    "terrain-immune": true,
+    "silent": true,
+    "wanderer": "wanderer",
+    "texture": "unit/tundra-spirit",
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
