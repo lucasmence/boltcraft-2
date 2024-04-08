@@ -5,14 +5,14 @@
     "icon": "icon/item/ebony-gauntlet",
     "texture": "items/ebony-gauntlet",
     "level": 3,
-    "buy-value": 1200,
-    "sell-value": 600,
+    "buy-value": 1600,
+    "sell-value": 800,
     "armor-physical": 1,    
     "attributes":
     [
         {
             "name": "PHYSICAL-POWER",
-            "value": 8
+            "value": 10
         }
     ],
     "passives":
