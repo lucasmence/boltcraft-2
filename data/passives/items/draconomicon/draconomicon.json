@@ -1,0 +1,21 @@
+{
+    "type": "ability-cast",
+    "name": "draconomicon",
+    "caption": "DRACONOMICON-CAPTION",
+    "description": "DRACONOMICON-DESCRIPTION",
+    "icon": "icon/passive/shattershield",
+    "cooldown": 16.00,
+    "abilities": [{"value" : "items/draconomicon/cone-of-fire"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true,
+        "deal-damage-session": false,
+        "range-check-enemy": 150
+    }
+}
