@@ -25,7 +25,7 @@
             "size": {"min": 1.0, "max": 2.0},
             "time": {"min": 1.0, "max": 2.0},
             "color": {"min":{"red": 50, "green": 50, "blue": 50, "alpha": 100}, "max":{"red": 100, "green": 100, "blue": 100, "alpha": 150}},
-            "speed": {"min": 200.0, "max": 200.0},
+            "speed": {"min": 100.0, "max": 200.0},
             "fade-time": {"min": 1.0, "max": 3.0},
             "radius": {"min": 16.0, "max": 32.0},
             "frequency": 0.05
