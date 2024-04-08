@@ -3,7 +3,7 @@
     "name": "punch",
     "caption": "PUNCH-CAPTION",
     "description": "PUNCH-DESCRIPTION",
-    "icon": "icon/skill/attack",
+    "icon": "icon/skill/punch",
     "distance": 50,
     "speed": 1000,
     "damage": 1,
@@ -29,7 +29,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.18}
+                {"key": "damage", "coefficient": 0.135}
             ]
         }
     ]
