@@ -7,5 +7,6 @@
     "level": 1,
     "buy-value": 0,
     "sell-value": 0,
-    "save-allowed": false
+    "save-allowed": false,
+    "inventory-allowed": false
 }
