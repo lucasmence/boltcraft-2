@@ -6,5 +6,6 @@
     "texture": "items/golden-ring",
     "level": 3,
     "buy-value": 3000,
-    "sell-value": 1500
+    "sell-value": 1500,
+    "inventory-allowed": false
 }
