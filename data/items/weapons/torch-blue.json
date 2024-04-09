@@ -1,6 +1,6 @@
 {
-    "caption": "TORCH-BLUE-CAPTION",
-    "description": "TORCH-BLUE-DESCRIPTION",
+    "caption": "TORCH-CAPTION",
+    "description": "TORCH-DESCRIPTION",
     "name": "torch-blue",
     "icon": "icon/item/torch-blue",
     "texture": "items/torch-blue",

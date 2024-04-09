@@ -378,7 +378,7 @@
     "BOOMERANG-CAPTION": "Boomerang",
     "KATANA-CAPTION": "Katana",
     "FLAIL-CAPTION": "Flail",
-    "FIRE-STAFF-CAPTION": "Fire-Staff",
+    "FIRE-STAFF-CAPTION": "Fire Staff",
     "FROST-STAFF-CAPTION": "Frost Staff",
     "PISTOL-CAPTION": "Pistol",
     "VINE-BOW-CAPTION": "Vine Bow",
@@ -408,7 +408,17 @@
     "STAFF-OF-THE-DEAD-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {red}Hard@ \n{info}Type:@ Ranged \n{info}Damage:@ Medium \n{info}Attack rate:@ Very Slow \n{info}Dash:@ False \n{info}Turns:@ 1 \n{info}Damage type:@ Physical \n{info}Scale:@ Magical Power \n{info}Special effects:@ Summoning staff.",
     "SPARKLING-GLOVES-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {red}Hard@ \n{info}Type:@ Ranged \n{info}Damage:@ Medium \n{info}Attack rate:@ Slow \n{info}Dash:@ False \n{info}Turns:@ 1 \n{info}Damage type:@ Magical \n{info}Scale:@ Magical Power \n{info}Special effects:@ None.",
     "NECROMANCER-STAFF-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Ranged \n{info}Damage:@ Low \n{info}Attack rate:@ Medium \n{info}Dash:@ False \n{info}Turns:@ 1 \n{info}Damage type:@ Magical \n{info}Scale:@ Magical Power \n{info}Special effects:@ None.",
-    "TROLL-WOODEN-CLUB-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {red}Hard@ \n{info}Type:@ Melee \n{info}Damage:@ Very High\n{info}Attack rate:@ Very Slow \n{info}Dash:@ True \n{info}Turns:@ 1 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n{info}Special effects:@ Stun."
+    "TROLL-WOODEN-CLUB-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {red}Hard@ \n{info}Type:@ Melee \n{info}Damage:@ Very High\n{info}Attack rate:@ Very Slow \n{info}Dash:@ True \n{info}Turns:@ 1 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n{info}Special effects:@ Stun.",
+    "BOOMERANG-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {red}Easy@ \n{info}Type:@ Ranged ",
+    "KATANA-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {red}Hard@ \n{info}Type:@ Melee ",
+    "FLAIL-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Ranged ",
+    "FIRE-STAFF-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Ranged ",
+    "FROST-STAFF-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Ranged ",
+    "PISTOL-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {red}Hard@ \n{info}Type:@ Ranged ",
+    "VINE-BOW-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Ranged ",
+    "AXE-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Melee ",
+    "DUAL-POISON-DAGGERS-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {red}Hard@ \n{info}Type:@ Melee ",
+    "CHAOS-ROD-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {red}Hard@ \n{info}Type:@ Ranged "
   },
   "SKILLS" :
   {
