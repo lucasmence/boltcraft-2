@@ -11,6 +11,7 @@
     "stop-movement": false,
     "sound-name": "",
     "animation": "attack",
+    "ability-preview": "units/enemies/beetle-spitter/poisonstream-double-preview",
     "abilities":
     [
         {"value": "units/enemies/beetle-spitter/poisonstream-double-effect"},

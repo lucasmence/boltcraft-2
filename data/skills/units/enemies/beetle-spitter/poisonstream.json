@@ -13,6 +13,7 @@
     "sound-name": "special-effects/locking",
     "animation": "attack",  
     "animation-weapon": "attack",  
+    "ability-preview": "units/enemies/beetle-spitter/poisonstream-preview",
     "buff":
     [
         {"value": "units/enemies/beetle-spitter/knockback"},
@@ -35,7 +36,7 @@
         "lifesteal": 0,
         "critical-chance": 1,
         "range": 250,
-        "speed": 1200,
+        "speed": 900,
 		"scale": 1.00,
         "single-target": false,
         "wave": true,

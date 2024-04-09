@@ -1,0 +1,33 @@
+{
+    "type": "linear",
+    "name": "poisonstream-preview",
+    "caption": "FLAMESTREAM-CAPTION",
+    "description": "FLAMESTREAM-DESCRIPTION",
+    "icon": "icon/skill/flamestream",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": true,
+    "sfx-casting" : "",
+    "sound-name": "",
+    "animation": "",  
+    "animation-weapon": "",  
+    "missile":
+    {
+        "death-effect": true,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 250,
+        "speed": 1500,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "texture": "missile/preview-mark",
+        "immune": true
+    }
+}
