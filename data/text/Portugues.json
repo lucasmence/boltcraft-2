@@ -185,6 +185,7 @@
     "ACTIVATE": "Ativar",
     "PASSIVE": "Passiva",
     "GOLD-MERCHANT": "Ouro do Mercado",
+    "PLAYER-MERCHANT": "Seu Ouro",
     "GOLD": "de ouro",
     "GOLD-HOTKEY": "$",
     "MERCHANT-TITLE": "Mercado",
@@ -216,7 +217,9 @@
     "LOCKPICKING-NO-ENERGY": "Requer mais mana!",
     "LOCKPICKING-NO-CHEST": "Baú não encontrado!",
     "NONE": "Nenhum",
-    "SPELL-STEAL-FAILED": "Falhou!"
+    "SPELL-STEAL-FAILED": "Falhou!",
+    "NOT-ENOUGH-GOLD" : "Ouro insuficiente!",
+    "MERCHANT-NO-GOLD" : "O comerciante\nnão tem ouro para isso!"
   },
   "HELP":
   {

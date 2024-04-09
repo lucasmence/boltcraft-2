@@ -185,6 +185,7 @@
     "ACTIVATE": "Activate",
     "PASSIVE": "Passive",
     "GOLD-MERCHANT": "Merchant Gold",
+    "PLAYER-MERCHANT": "Your Gold",
     "GOLD": "gold",
     "GOLD-HOTKEY": "$",
     "MERCHANT-TITLE": "Merchant",
@@ -218,7 +219,9 @@
     "LOCKPICKING-NO-ENERGY": "Requires more mana!",
     "LOCKPICKING-NO-CHEST": "Chest not found!",
     "NONE": "None",
-    "SPELL-STEAL-FAILED": "Failed!"
+    "SPELL-STEAL-FAILED": "Failed!",
+    "NOT-ENOUGH-GOLD" : "Not enough gold!",
+    "MERCHANT-NO-GOLD" : "The merchant doesn't\nhave the gold for that!"
   },
   "HELP":
   {
