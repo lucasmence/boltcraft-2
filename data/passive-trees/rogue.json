@@ -220,12 +220,12 @@
             "visible": false,
             "passives":
             [
-                {"value": "stats/health-points"},
-                {"value": "stats/mana-points"},
-                {"value": "stats/physical-power"},
-                {"value": "stats/magical-power"},
-                {"value": "stats/critical-chance"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/health-points-super"},
+                {"value": "stats/mana-points-super"},
+                {"value": "stats/physical-power-super"},
+                {"value": "stats/magical-power-super"},
+                {"value": "stats/critical-chance-super"},
+                {"value": "stats/movement-speed-super"}
             ]
         }
     ]

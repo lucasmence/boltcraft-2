@@ -220,12 +220,12 @@
             "visible": false,
             "passives":
             [
-                {"value": "stats/health-points"},
-                {"value": "stats/health-points-regeneration"},
-                {"value": "stats/physical-power"},
-                {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/health-points-super"},
+                {"value": "stats/health-points-regeneration-super"},
+                {"value": "stats/physical-power-super"},
+                {"value": "stats/physical-armor-super"},
+                {"value": "stats/magical-armor-super"},
+                {"value": "stats/movement-speed-super"}
             ]
         }
     ]
