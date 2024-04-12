@@ -116,7 +116,7 @@
         "skill": {"x": 405.0, "y": 50.0, "visible": true, "scale": 1.0},
         "movement-ability": {"x": 660.0, "y": 50.0, "visible": true, "scale": 1.0},
         "item": {"x": 695.0, "y": 50.0, "visible": true, "scale": 1.0},
-        "weapon-swap": {"x": 15.0, "y": 715.0, "visible": true, "scale": 1.0},
+        "weapon-swap": {"x": 15.0, "y": 650.0, "visible": true, "scale": 1.0},
 
         "minimap": {"x": 10.0, "y": 680.0, "visible": true, "scale": 3.0},
   
