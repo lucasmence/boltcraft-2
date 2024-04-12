@@ -3,7 +3,7 @@
     "name": "movement-speed",
     "caption": "MOVEMENT-SPEED-CAPTION",
     "description": "MOVEMENT-SPEED-DESCRIPTION",
-    "icon": "icon/passive/stats-movement-speed",
+    "icon": "icon/passive/super-stats-movement-speed",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,

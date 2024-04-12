@@ -3,7 +3,7 @@
     "name": "health-points-regeneration",
     "caption": "HEALTH-POINTS-REGENERATION-CAPTION",
     "description": "HEALTH-POINTS-REGENERATION-DESCRIPTION",
-    "icon": "icon/passive/stats-health-points-regeneration",
+    "icon": "icon/passive/super-stats-health-points-regeneration",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,

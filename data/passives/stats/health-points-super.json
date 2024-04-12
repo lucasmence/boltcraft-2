@@ -3,7 +3,7 @@
     "name": "health-points",
     "caption": "HEALTH-POINTS-CAPTION",
     "description": "HEALTH-POINTS-DESCRIPTION",
-    "icon": "icon/passive/stats-health-points",
+    "icon": "icon/passive/super-stats-health-points",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,

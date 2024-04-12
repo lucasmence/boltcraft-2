@@ -3,7 +3,7 @@
     "name": "physical-power",
     "caption": "PHYSICAL-POWER-CAPTION",
     "description": "PHYSICAL-POWER-DESCRIPTION",
-    "icon": "icon/passive/stats-physical-power",
+    "icon": "icon/passive/super-stats-physical-power",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,

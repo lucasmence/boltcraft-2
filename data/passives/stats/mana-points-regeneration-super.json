@@ -3,7 +3,7 @@
     "name": "mana-points-regeneration",
     "caption": "MANA-POINTS-REGENERATION-CAPTION",
     "description": "MANA-POINTS-REGENERATION-DESCRIPTION",
-    "icon": "icon/passive/stats-mana-points-regeneration",
+    "icon": "icon/passive/super-stats-mana-points-regeneration",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,

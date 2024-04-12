@@ -3,7 +3,7 @@
     "name": "mana-points",
     "caption": "MANA-POINTS-CAPTION",
     "description": "MANA-POINTS-DESCRIPTION",
-    "icon": "icon/passive/stats-mana-points",
+    "icon": "icon/passive/super-stats-mana-points",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,

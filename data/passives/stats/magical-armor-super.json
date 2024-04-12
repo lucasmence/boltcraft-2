@@ -3,7 +3,7 @@
     "name": "magical-armor",
     "caption": "MAGICAL-ARMOR-CAPTION",
     "description": "MAGICAL-ARMOR-DESCRIPTION",
-    "icon": "icon/passive/stats-magical-armor",
+    "icon": "icon/passive/super-stats-magical-armor",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,

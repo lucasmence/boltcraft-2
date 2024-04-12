@@ -3,7 +3,7 @@
     "name": "physical-armor",
     "caption": "PHYSICAL-ARMOR-CAPTION",
     "description": "PHYSICAL-ARMOR-DESCRIPTION",
-    "icon": "icon/passive/stats-physical-armor",
+    "icon": "icon/passive/super-stats-physical-armor",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,

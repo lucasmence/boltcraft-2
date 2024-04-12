@@ -3,7 +3,7 @@
     "name": "magical-power",
     "caption": "MAGICAL-POWER-CAPTION",
     "description": "MAGICAL-POWER-DESCRIPTION",
-    "icon": "icon/passive/stats-magical-power",
+    "icon": "icon/passive/super-stats-magical-power",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,

@@ -3,7 +3,7 @@
     "name": "critical-chance",
     "caption": "CRITICAL-CHANCE-CAPTION",
     "description": "CRITICAL-CHANCE-DESCRIPTION",
-    "icon": "icon/passive/stats-critical-chance",
+    "icon": "icon/passive/super-stats-critical-chance",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,
