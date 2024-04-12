@@ -1,0 +1,27 @@
+{
+    "texturename" : "hud/interfaces/hud-flash",
+    "light-color": {"red": 225, "green": 200, "blue": 120, "alpha": 80},
+    "light-range": 64,
+    "light-intensity": 0.5,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 32, 
+            "sprite-limit" : 160,
+            "sprite-range" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.05,
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}
