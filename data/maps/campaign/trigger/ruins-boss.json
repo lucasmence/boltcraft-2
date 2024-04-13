@@ -18,7 +18,7 @@
                 {"action" : "camera-lock-hero", "activated": false},
                 {"action" : "game-event-change", "integerValue": 3},
                 {"action" : "system-sleep", "floatValue": 0.50},
-                {"action" : "camera-move-region", "integers": [{"value": 50}], "floats": [{"value" : 1.0}]},
+                {"action" : "camera-move-region", "integers": [{"value": 51}], "floats": [{"value" : 1.0}]},
                 {"action" : "system-sleep", "floatValue": 1.75},
                 {"action" : "play-sound", "strings": [{"value" : "special-effects/wood-break"}]},
                 {"action" : "environment-play-animation-region", "integers": [{"value": 50 }], "strings": [{"value" : "break"}]},
