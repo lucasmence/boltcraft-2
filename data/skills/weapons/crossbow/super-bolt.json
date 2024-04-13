@@ -15,7 +15,7 @@
     "animation-weapon": "attack",
     "buff":
     [
-        {"value": "weapons/crossbow/knockback"},
+        {"value": "weapons/crossbow/knockback-super-bolt"},
         {"value": "weapons/crossbow/stun"}
     ],
     "missile":
@@ -40,18 +40,18 @@
         "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 1,
-        "range": 6000,
-        "speed": 1500,
+        "range": 2000,
+        "speed": 1000,
         "auto-rotate": true,
         "rotate-once": true,
-        "bounce-wall": true,
-        "bounce-wall-reset": true,
-        "bounce-wall-reset-range": false,
-        "bounce-wall-limit": 12,
-        "prop-collide-edge": true,
+        "bounce": true,
+        "bounce-repeat-targets": true,
+        "bounce-on-user": true,
+        "bounce-targets": 50,
+        "bounce-range": 500,
         "wave": true,
         "center": true,
-        "texture": "missile/rusty-bolt",
+        "texture": "missile/super-bolt",
         "single-target": false,
         "environments-destroy": true,
         "rgba": [{"red": 255}, {"green": 0}, {"blue": 0}, {"alpha": 255}],
@@ -59,7 +59,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.80,
+                "damage": 0.10,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
