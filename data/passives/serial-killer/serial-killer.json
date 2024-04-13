@@ -5,7 +5,11 @@
     "description": "SERIAL-KILLER-DESCRIPTION",
     "icon": "icon/passive/serial-killer",
     "cooldown": 0.00,
-    "buff": [{"value" : "passives/serial-killer/serial-killer"}],
+    "buff": 
+    [
+        {"value" : "passives/serial-killer/serial-killer"},
+        {"value" : "passives/serial-killer/invisibility"}
+    ],
     "target-self": false,
     "target-ally": false,
     "target-enemy": true,
