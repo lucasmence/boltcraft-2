@@ -1,8 +1,8 @@
 {
     "type": "ability-cast",
     "name": "giant-killer",
-    "caption": "GIANT-KILLER-CAPTION",
-    "description": "GIANT-KILLER-DESCRIPTION",
+    "caption": "GIANTKILLER-CAPTION",
+    "description": "GIANTKILLER-DESCRIPTION",
     "icon": "icon/passive/giantkiller",
     "cooldown": 0.00,
     "buff": [{"value" : "passives/giant-killer/giant-killer"}],

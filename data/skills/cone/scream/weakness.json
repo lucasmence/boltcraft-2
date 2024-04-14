@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "debuff",
-    "name": "weakness-scream",
+    "name": "weakness",
     "caption": "WEAKNESS-CAPTION",
     "description": "WEAKNESS-DESCRIPTION",
     "icon": "icon/status/weakness",

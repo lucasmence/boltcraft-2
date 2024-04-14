@@ -2,7 +2,7 @@
     "type": "ability-cast",
     "name": "dispel",
     "caption": "DISPEL-CAPTION",
-    "description": "dispel-DESCRIPTION",
+    "description": "DISPEL-DESCRIPTION",
     "icon": "icon/passive/dispel",
     "cooldown": 0.00,
     "buff": [{"value" : "passives/dispel/dispel"}],
