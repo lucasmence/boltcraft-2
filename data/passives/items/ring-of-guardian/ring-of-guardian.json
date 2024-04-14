@@ -1,8 +1,8 @@
 {
     "type": "ability-cast",
     "name": "ring-of-antidote",
-    "caption": "RING-OF-ANTIDOTE-CAPTION",
-    "description": "RING-OF-ANTIDOTE-DESCRIPTION",
+    "caption": "RING-OF-GUARDIAN-CAPTION",
+    "description": "RING-OF-GUARDIAN-DESCRIPTION",
     "icon": "icon/skill/attack",
     "cooldown": 0.00,
     "auto-cast-loop": 1.00,

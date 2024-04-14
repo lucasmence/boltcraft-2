@@ -2,7 +2,7 @@
     "type": "ability-cast",
     "name": "ring-of-guardian",
     "caption": "RING-OF-GUARDIAN-CAPTION",
-    "description": "RING-OF-GUARDIAN-DESCRIPTION",
+    "description": "",
     "icon": "icon/skill/attack",
     "cooldown": 0.00,
     "auto-cast-loop": 1.00,

@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "debuff",
-    "name": "burning",
+    "name": "burn-draconomicon",
     "caption": "BURN-CAPTION",
     "description": "BURN-DESCRIPTION",
     "icon": "icon/skill/fireball",

@@ -1,8 +1,8 @@
 {
     "type": "cone-damage",
-    "name": "flamestream-cone",
-    "caption": "FLAMESTREAM-CAPTION",
-    "description": "FLAMESTREAM-DESCRIPTION",
+    "name": "draconomicon-fire",
+    "caption": "DRACONOMICON-CAPTION",
+    "description": "DRACONOMICON-DESCRIPTION",
     "icon": "icon/skill/flamestream",
     "energy-cost": 0,
     "missiles": 8,

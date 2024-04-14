@@ -1,8 +1,8 @@
 {
     "type": "cone-damage",
-    "name": "cone-of-fire",
-    "caption": "CONE-OF-FIRE-CAPTION",
-    "description": "CONE-OF-FIRE-DESCRIPTION",
+    "name": "draconomicon",
+    "caption": "DRACONOMICON-CAPTION",
+    "description": "DRACONOMICON-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
     "missiles": 6,
