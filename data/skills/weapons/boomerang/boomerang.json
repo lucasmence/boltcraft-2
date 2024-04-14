@@ -19,7 +19,6 @@
     "debuff-second": 
     [
         {"value": "weapons/boomerang/pullback"}, 
-        {"value": "weapons/boomerang/slow"}, 
         {"value": "buff/adrenaline"}
     ],
     "missile":

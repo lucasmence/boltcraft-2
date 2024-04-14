@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "debuff",
-    "name": "poison-vine-bow",
+    "name": "poison",
     "caption": "POISON-CAPTION",
     "description": "POISON-DESCRIPTION",
     "icon": "icon/status/poison",

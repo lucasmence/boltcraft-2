@@ -2,7 +2,7 @@
     "type": "aoe-damage",
     "name": "crossbow-load",
     "caption": "CROSSBOW-CAPTION",
-    "description": "CROSSBOW-DESCRIPTION",
+    "description": "CROSSBOW-LOAD-DESCRIPTION",
     "icon": "icon/skill/crossbow",
     "heal": true,
     "scale": 1.00,

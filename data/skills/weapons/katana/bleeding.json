@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "debuff",
-    "name": "bleeding-katana",
+    "name": "bleeding",
     "caption": "DECIMATE-CAPTION",
     "description": "DECIMATE-DESCRIPTION",
     "icon": "icon/skill/katana",

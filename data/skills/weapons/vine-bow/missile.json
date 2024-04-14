@@ -2,7 +2,7 @@
     "type": "linear",
     "name": "missile",
     "caption": "VINE-BOW-CAPTION",
-    "description": "VINE-BOW-ACTIVE-DESCRIPTION",
+    "description": "BOW-ACTIVE-DESCRIPTION",
     "icon": "icon/skill/vine-bow",  
     "energy-cost": 0,
     "cooldown": 0.15,

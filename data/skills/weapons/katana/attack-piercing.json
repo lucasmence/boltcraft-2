@@ -2,7 +2,7 @@
     "type": "weapon",
     "name": "katana-piercing",
     "caption": "KATANA-CAPTION",
-    "description": "KATANA-PIERCING-DESCRIPTION",
+    "description": "KATANA-DESCRIPTION",
     "icon": "icon/skill/katana",
     "energy-cost": 0,
     "cooldown": 0.30,

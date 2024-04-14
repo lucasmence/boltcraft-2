@@ -1,8 +1,8 @@
 {
     "type": "linear",
-    "name": "crossbow",
+    "name": "crossbow-shot",
     "caption": "CROSSBOW-CAPTION",
-    "description": "CROSSBOW-DESCRIPTION",
+    "description": "CROSSBOW-SHOT-DESCRIPTION",
     "icon": "icon/skill/crossbow",
     "energy-cost": 0,
     "cooldown": 0.50,

@@ -1,8 +1,8 @@
 {
     "type": "load-ability",
     "name": "rusty-bow",
-    "caption": "RUSTY-BOW-CAPTION",
-    "description": "RUSTY-BOW-DESCRIPTION",
+    "caption": "BOW-CAPTION",
+    "description": "BOW-DESCRIPTION",
     "icon": "icon/skill/arrow",
     "energy-cost": 0,
     "cooldown": 0.30,

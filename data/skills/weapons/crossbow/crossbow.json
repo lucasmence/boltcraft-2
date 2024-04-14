@@ -2,7 +2,7 @@
     "type": "multi-skill",
     "name": "crossbow",
     "caption": "CROSSBOW-CAPTION",
-    "description": "CROSSBOW-DESCRIPTION",
+    "description": "CROSSBOW-SHOT-DESCRIPTION",
     "icon": "icon/skill/crossbow",
     "energy-cost": 0,
     "duration": 0.00,

@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "debuff",
-    "name": "slow",
+    "name": "slow-boomerang",
     "caption": "SLOW-CAPTION",
     "description": "SLOW-DESCRIPTION",
     "icon": "icon/status/slow",
