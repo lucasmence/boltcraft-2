@@ -5,8 +5,8 @@
     "icon": "icon/item/wooden-mask",
     "texture": "items/wooden-mask",
     "level": 1,
-    "buy-value": 650,
-    "sell-value": 325,
+    "buy-value": 700,
+    "sell-value": 350,
     "attributes":
     [
         {

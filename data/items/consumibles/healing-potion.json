@@ -6,8 +6,8 @@
     "texture": "items/healing-potion",
     "ability": "items/healing-potion/heal-healing-potion",
     "level": 1,
-    "buy-value": 100,
-    "sell-value": 50,
+    "buy-value": 200,
+    "sell-value": 100,
     "potion-type": "health",
     "consumible": true
 }

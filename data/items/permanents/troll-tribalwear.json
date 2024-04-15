@@ -5,16 +5,16 @@
     "icon": "icon/item/troll-tribalwear",
     "texture": "items/troll-tribalwear",
     "level": 2,
-    "buy-value": 1200,
-    "sell-value": 600,
-    "health": 100,
-    "health-regeneration": 1.50,
+    "buy-value": 1500,
+    "sell-value": 750,
+    "health": 80,
+    "health-regeneration": 1.00,
     "armor-physical": 3, 
     "scale": 1.0,
     "attributes":
     [
         {
-            "name": "MAGICAL-POWER",
+            "name": "PHYSICAL-POWER",
             "value": 10
         }
     ]

@@ -10,6 +10,6 @@
     "type": "power-up",
     "power-ups": 
     [
-        {"type": "gold", "value": 800}
+        {"type": "gold", "value": 600}
     ]
 }

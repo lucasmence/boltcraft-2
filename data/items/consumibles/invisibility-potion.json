@@ -6,7 +6,7 @@
     "texture": "items/invisibility-potion",
     "ability": "items/invisibility-potion/invisibility",
     "level": 2,
-    "buy-value": 250,
-    "sell-value": 125,
+    "buy-value": 400,
+    "sell-value": 200,
     "consumible": true
 }

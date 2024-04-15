@@ -4,9 +4,9 @@
     "name": "alchemist-belt",
     "icon": "icon/item/alchemist-belt",
     "texture": "items/alchemist-belt",
-    "level": 3,
-    "buy-value": 2000,
-    "sell-value": 1000,
+    "level": 4,
+    "buy-value": 4000,
+    "sell-value": 2000,
     "movement-speed": 30,
     "health": 150,
     "armor-physical": 3

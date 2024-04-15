@@ -6,7 +6,7 @@
     "texture": "items/adrenaline-potion",
     "ability": "items/adrenaline-potion/boost-adrenaline-potion",
     "level": 1,
-    "buy-value": 100,
-    "sell-value": 50,
+    "buy-value": 200,
+    "sell-value": 100,
     "consumible": true
 }

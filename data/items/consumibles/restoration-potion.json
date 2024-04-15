@@ -6,8 +6,8 @@
     "texture": "items/restoration-potion",
     "ability": "items/restoration-potion/heal-restoration-potion",
     "level": 3,
-    "buy-value": 300,
-    "sell-value": 150,
+    "buy-value": 500,
+    "sell-value": 250,
     "potion-type": "health",
     "consumible": true
 }

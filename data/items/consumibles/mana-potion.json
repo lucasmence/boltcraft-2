@@ -6,8 +6,8 @@
     "texture": "items/mana-potion",
     "ability": "items/mana-potion/mana-restore-mana-potion",
     "level": 1,
-    "buy-value": 100,
-    "sell-value": 50,
+    "buy-value": 200,
+    "sell-value": 100,
     "potion-type": "energy",
     "consumible": true
 }

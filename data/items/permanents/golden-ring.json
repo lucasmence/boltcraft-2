@@ -4,8 +4,8 @@
     "name": "golden-ring",
     "icon": "icon/item/golden-ring",
     "texture": "items/golden-ring",
-    "level": 3,
-    "buy-value": 3000,
-    "sell-value": 1500,
+    "level": 0,
+    "buy-value": 1800,
+    "sell-value": 900,
     "inventory-allowed": false
 }

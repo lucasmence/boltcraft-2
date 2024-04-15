@@ -5,8 +5,8 @@
     "icon": "icon/item/ring-of-resistance",
     "texture": "items/ring-of-resistance",
     "level": 2,
-    "buy-value": 1500,
-    "sell-value": 750,
-    "armor-physical": 3,
-    "armor-magical": 3
+    "buy-value": 2400,
+    "sell-value": 1200,
+    "armor-physical": 5,
+    "armor-magical": 5
 }

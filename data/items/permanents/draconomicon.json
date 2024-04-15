@@ -4,9 +4,9 @@
     "name": "draconomicon",
     "icon": "icon/item/draconomicon",
     "texture": "items/draconomicon",
-    "level": 3,
-    "buy-value": 1800,
-    "sell-value": 900,
+    "level": 2,
+    "buy-value": 1200,
+    "sell-value": 600,
     "passives":
     [
         {"value": "items/draconomicon/draconomicon"}
