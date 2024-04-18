@@ -8,9 +8,9 @@
     "procedural": true,
     "procedural-list": "campaign/ruins",
     "procedural-exit-door": "environment/castle-door",
-    "procedural-room-size": 6,
+    "procedural-room-size": 5,
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 15,
+    "unit-spawn-limit": 13,
     "unit-spawn":
     [
         {"value": "enemies/huntsman"},
