@@ -4,7 +4,7 @@
     "caption": "LIGHTNING-ORB-CAPTION",
     "description": "LIGHTNING-ORB-DESCRIPTION",
     "icon": "icon/skill/lightning-orb",
-    "energy-cost": 25,
+    "energy-cost": 30,
     "cooldown": 3.50,
     "cast-time": 0.00,
     "camera-shake": 0.10,
