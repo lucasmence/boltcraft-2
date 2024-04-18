@@ -37,7 +37,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.25}
+                {"key": "damage", "coefficient": 0.30}
             ]
         }
     ]
