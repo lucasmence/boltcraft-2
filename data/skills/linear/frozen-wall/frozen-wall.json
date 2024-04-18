@@ -4,7 +4,7 @@
     "caption": "FROZEN-WALL-CAPTION",
     "description": "FROZEN-WALL-DESCRIPTION",
     "icon": "icon/skill/frozen-wall",
-    "energy-cost": 40,
+    "energy-cost": 50,
     "cooldown": 12.00,
     "cast-time": 0.50,
     "camera-shake": 0.30,
