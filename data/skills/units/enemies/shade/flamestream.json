@@ -5,8 +5,8 @@
     "description": "FLAMESTREAM-DESCRIPTION",
     "icon": "icon/skill/flamestream",
     "energy-cost": 0,
-    "cooldown": 4.00,
-    "cast-time": 0.50,
+    "cooldown": 3.00,
+    "cast-time": 0.30,
     "camera-shake": 0.00,
     "cast-time-show": true,
     "stop-movement": true,
@@ -16,8 +16,7 @@
     "animation-weapon": "attack",  
     "buff":
     [
-        {"value": "units/enemies/shade/knockback"},
-        {"value": "units/enemies/shade/fear"}
+        {"value": "units/enemies/shade/knockback"}
     ],
     "abilities": 
     [
