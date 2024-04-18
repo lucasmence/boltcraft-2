@@ -12,7 +12,7 @@
     "damage-type": 0,
     "energy-cost": 0,
     "cooldown": 1.00,
-    "cast-time": 0.20,
+    "cast-time": 0.30,
     "cast-time-show": true,
     "allow-collide": false,
     "auto-return": true,
@@ -29,7 +29,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.45}
+                {"key": "damage", "coefficient": 0.30}
             ]
         }
     ]
