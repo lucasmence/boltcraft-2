@@ -29,7 +29,7 @@
             ]
         },
         {
-            "level-required": 10,
+            "level-required": 15,
             "skills":
             [
                 {"value": "aoe/scorched-land/scorched-land"},
