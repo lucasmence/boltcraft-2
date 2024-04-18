@@ -762,7 +762,6 @@
     "THUNDER-EYE-DESCRIPTION": "Após lançar um feitiço, gera um campo de projéteis ao redor do usuário. \n{info}Dano:@ [<thunder-eye>damage] \n{info}Tipo de dano:@ [<thunder-eye>damage-type] \n{info}Escala de roubo de vida:@ [<thunder-eye>lifesteal]x \n{info}Total de projéteis:@ [<thunder-eye>missiles-count] \n{info}Duração:@ [<thunder-eye>duration] segundo(s)",
     "TOUGHNESS-DESCRIPTION": "{info}Bônus de Armadura Física:@ [armor-physical]",
     "VOLATILE-FIRE-DESCRIPTION": "Causar dano gera periodicamente uma explosão de fogo ao redor do alvo. \n{info}Dano:@ [<volatile-fire>damage] \n{info}Tipo de dano:@ [<volatile-fire>damage-type]",
-    "VOLATILE-FIRE-DEATH-DESCRIPTION": "{info}Ativa na morte de inimigos também.@",
     "SHARPNESS-DESCRIPTION": "Aumenta o dano da arma. \n{info}Valor:@ [weapon-damage]%",
     "COLLECTOR-DESCRIPTION": "Recebe mais ouro de moedas. \n{info}Valor:@ [gold-gathering]%",
     "WINDFOOT-DESCRIPTION": "Aumenta a velocidade de movimento do usuário enquanto há um inimigo próximo. \n{info}Aceleração:@ [<haste>movement-speed]%",

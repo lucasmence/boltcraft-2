@@ -755,7 +755,6 @@
     "THUNDER-EYE-DESCRIPTION": "After casting a spell, it generates a field of projectiles around the user. \n{info}Damage:@ [<thunder-eye>damage] \n{info}Damage type:@ [<thunder-eye>damage-type] \n{info}Lifesteal scale:@ [<thunder-eye>lifesteal]x \n{info}Total missiles:@ [<thunder-eye>missiles-count] \n{info}Duration:@ [<thunder-eye>duration] second(s)",
     "TOUGHNESS-DESCRIPTION": "{info}Physical Armor bonus:@ [armor-physical]",
     "VOLATILE-FIRE-DESCRIPTION": "Dealing damage periodically generates an explosion of fire around the target. \n{info}Damage:@ [<volatile-fire>damage] \n{info}Damage type:@ [<volatile-fire>damage-type]",
-    "VOLATILE-FIRE-DEATH-DESCRIPTION": "{info}Triggers on enemy deaths as well.@",
     "SHARPNESS-DESCRIPTION": "Increases weapon damage. \n{info}Value:@ [weapon-damage]%",
     "COLLECTOR-DESCRIPTION": "Receives more gold from coins. \n{info}Value:@ [gold-gathering]%",
     "WINDFOOT-DESCRIPTION": "Increases user movement speed while there's an enemy nearby. \n{info}Haste:@ [<haste>movement-speed]%",

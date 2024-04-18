@@ -4,11 +4,7 @@
     "caption": "VOLATILE-FIRE-CAPTION",
     "description": "VOLATILE-FIRE-DESCRIPTION",
     "icon": "icon/passive/volatile-fire",
-    "passives": 
-    [
-        {"value" : "volatile-fire/volatile-fire-death"}
-    ],
-    "cooldown": 12.00,
+    "cooldown": 8.00,
     "abilities": [{"value" : "passives/volatile-fire/volatile-fire"}],
     "target-self": false,
     "target-ally": false,
