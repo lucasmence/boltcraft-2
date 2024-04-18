@@ -5,7 +5,7 @@
     "description": "HEX-DESCRIPTION",
     "icon": "icon/skill/fireball",
     "energy-cost": 0,
-    "cooldown": 5.00,
+    "cooldown": 7.00,
     "cast-time": 0.20,
     "camera-shake": 0.10,
     "stop-movement": true,

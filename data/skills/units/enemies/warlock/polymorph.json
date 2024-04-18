@@ -50,7 +50,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "duration", "coefficient": 0.02}
+                {"key": "duration", "coefficient": 0.01}
             ]
         }
     ]

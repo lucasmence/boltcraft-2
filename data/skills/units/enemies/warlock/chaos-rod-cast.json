@@ -1,0 +1,70 @@
+{
+    "type": "linear",
+    "name": "chaos-rod-missile",
+    "caption": "CHAOS-ROD-CAPTION",
+    "description": "CHAOS-ROD-DESCRIPTION",
+    "icon": "icon/skill/chaos-rod",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "weapon": true,
+    "weapon-damage": true,
+    "animation": "attack-channel",
+    "animation-weapon": "attack-channel",
+    "sound-name": "special-effects/locking",  
+    "buff":
+    [
+        {"value": "units/enemies/warlock/knockback"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 3.0, "max": 6.0},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 150, "green": 200, "blue": 150, "alpha": 100}, "max":{"red": 150, "green": 255, "blue": 150, "alpha": 150}},
+            "speed": {"min": 200.0, "max": 200.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.03
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 600,
+        "range-pos-hit": 70,
+        "speed": 900,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "motion-trail": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": false,
+        "bounce-wall-reset-range": false,
+        "prop-collide-edge": false,
+        "bounce-wall-limit": 4,
+        "texture": "missile/vile-bolt",
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.08,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

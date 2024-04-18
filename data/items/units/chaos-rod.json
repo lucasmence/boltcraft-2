@@ -9,7 +9,7 @@
     "sell-value": 200,
     "adrenaline-cost": 999,
     "ability": "weapons/bow/volley",
-    "ability-weapon": "units/enemies/warlock/arcanewave",
+    "ability-weapon": "units/enemies/warlock/chaos-rod",
     "active-tooltip": false,
     "weapon-sfx":
     [
