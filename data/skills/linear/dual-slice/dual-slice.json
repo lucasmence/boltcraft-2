@@ -4,7 +4,7 @@
     "caption": "DUAL-SLICE-CAPTION",
     "description": "DUAL-SLICE-DESCRIPTION",
     "icon": "icon/skill/dual-slice",
-    "energy-cost": 20,
+    "energy-cost": 25,
     "cooldown": 4.50,
     "cast-time": 0.00,
     "cast-time-show": false,
