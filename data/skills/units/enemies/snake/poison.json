@@ -12,7 +12,7 @@
     "movement-speed": 0,
     "attack-speed": 0,
     "attack-damage": 0,
-    "lifesteal": 2,
+    "lifesteal": 0,
     "energy-cost": 0,
     "cooldown": 0.0,
     "cast-time": 0.0,
