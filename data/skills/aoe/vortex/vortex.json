@@ -11,7 +11,7 @@
     "lifesteal": 0.00,
     "critical-chance": 0,
     "damage-type": 0,
-    "energy-cost": 40,
+    "energy-cost": 60,
     "cooldown": 10.00,
     "cooldown-reduction": 0,
     "cast-time": 0.25,
