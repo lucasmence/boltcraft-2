@@ -11,14 +11,14 @@
     "lifesteal": 0,
     "critical-chance": 5,
     "damage-type": 0,
-    "energy-cost": 70,
-    "cooldown": 6.00,
+    "energy-cost": 60,
+    "cooldown": 8.00,
     "cooldown-reduction": 0,
     "cast-time": 0.50,
     "cast-time-show": true,
     "delay": 0.10,
     "continuous": true,
-    "duration": 4.00,
+    "duration": 3.00,
     "interval-damage": 0.25,
     "special-effect-texture": "",
     "special-effect-texture-delay": "",
@@ -51,7 +51,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "duration", "coefficient": 0.03}
+                {"key": "duration", "coefficient": 0.02}
             ]
         }
     ]
