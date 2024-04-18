@@ -17,7 +17,14 @@
             "animated" : true,
             "reverse-mode" : false,
             "side-flip" : false,
-            "speed" : 0.08,
+            "speeds" : 
+            [
+                {"value": 0.08},
+                {"value": 0.08},
+                {"value": 0.08},
+                {"value": 0.08},
+                {"value": 1.50}
+            ],
             "loop" : false,
             "name" : "stand"           
         }
