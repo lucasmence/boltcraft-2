@@ -22,7 +22,7 @@
     "buff": 
     [
         {"value": "mobility/ambush/damage"},
-        {"value": "mobility/ambush/stun"},
+        {"value": "mobility/ambush/silence"},
         {"value": "mobility/ambush/knockback"}
     ],
     "attributes":

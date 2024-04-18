@@ -593,12 +593,12 @@
     "DUMMY-DESCRIPTION": "Invoca um Dummy para provocar inimigos próximos. \n{info}Unidade:@ [unit-name] \n{info}Duração:@ [duration] segundo(s)",
 
     "DUAL-SLICE-DESCRIPTION": "Causa dano duas vezes, tanto físico quanto mágico. \n{info}Dano:@ [<dual-slice-physical>damage] / [<dual-slice-magical>damage] \n{info}Tipo de dano:@ [<dual-slice-physical>damage-type] / [<dual-slice-magical>damage-type]",
-    "GRAPPLE-DESCRIPTION": "Dispara um gancho que puxa o usuário para uma parede ou unidade inimiga. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Atordoamento:@ [<stun>duration] segundo(s)",
+    "GRAPPLE-DESCRIPTION": "Dispara um gancho que puxa o usuário para uma parede ou unidade inimiga. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Enraizamento:@ [<snare>duration] segundo(s)",
     "SHURIKEN-DESCRIPTION": "Dispara um projétil de shuriken saltitante. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type]",
     "SMOKEBOMB-DESCRIPTION": "Torna o usuário invisível e cega os inimigos em uma pequena área. \n{info}Duração:@ [<smokebomb-self>duration] segundo(s)",
     "SHADOW-WALK-DESCRIPTION": "Torna o usuário invisível e concede um pequeno aumento na velocidade de movimento. \n{info}Aceleração:@ [movement-speed]% \n{info}Duração - aceleração:@ [duration] segundo(s) \n{info}Duração - invisibilidade:@ [invisible] segundo(s)",
     "ROLLOUT-DESCRIPTION": "Faz o usuário avançar e concede invulnerabilidade por um curto período de tempo. \n{info}Duração - invulnerabilidade:@ [<ethereal>duration] segundo(s)",
-    "POUNCE-DESCRIPTION": "Avança a curta distância, causando dano. {yellow}Sempre@ causa dano crítico e atordoamento se o alvo sofrer um {red}ataque surpresa@. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Duração - atordoamento (ataque surpresa):@ [<stun>duration] segundo(s)",
+    "POUNCE-DESCRIPTION": "Avança a curta distância, causando dano. {yellow}Sempre@ causa dano crítico e desarma se o alvo sofrer um {red}ataque surpresa@. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Duração - desarmar (ataque surpresa):@ [<disarm>duration] segundo(s)",
     "LOCKPICKING-DESCRIPTION": "Desbloqueia qualquer baú que não pertença a chefes, o {purple}custo de mana@ depende da qualidade do baú.",
     "MIRROR-IMAGE-DESCRIPTION": "Evoca clones que causam dano reduzido. \n{info}Dano original:@ [damage-percent] \n{info}Duração:@ [duration] segundo(s)",
     "WALL-JUMP-DESCRIPTION": "Se lança na direção oposta do cursor, se colidir com uma parede então salta na direção indicada. \n{info}Distância inicial:@ [distance] \n{info}Distância do pulo:@ [<leap>distance]",
@@ -613,7 +613,7 @@
     "RAIN-OF-ARROWS-DESCRIPTION": "Causa dano por segundo e lentidão em inimigos em uma pequena área. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Intervalo:@ [interval-damage] segundo(s). \n{info}Lentidão:@ [<slow>movement-speed]%  \n{info}Duração:@ [duration] segundo(s).",
     "DOUBLE-STRIKE-DESCRIPTION": "Causa dano e atordoamento em área. \n{info}Dano por bumerangue:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Atordoamento:@ [<stun>duration] segundo(s)",
     "BEAR-TRAP-DESCRIPTION": "Deixa uma armadilha no chão que causa dano e prende o alvo inimigo no chão. \n{info}Dano:@ [<bear-trap>damage] \n{info}Tipo de dano:@ [<bear-trap>damage-type] \n{info}Enraizamento:@ [<bear-trap><snare>duration] segundo(s)",
-    "AMBUSH-DESCRIPTION": "Teleporta no inimigo mais distânte que foi atacado recentemente, causando dano e atordoamento. \n{info}Dano:@ [<ambush-damage>damage-instant] \n{info}Tipo de dano:@ [<ambush-damage>damage-type] \n{info}Atordoamento:@ [<stun>duration] segundo(s)",
+    "AMBUSH-DESCRIPTION": "Teleporta no inimigo mais distânte que foi atacado recentemente, causando dano e silenciamento. \n{info}Dano:@ [<ambush-damage>damage-instant] \n{info}Tipo de dano:@ [<ambush-damage>damage-type] \n{info}Silenciamento:@ [<silence>duration] segundo(s)",
     "SUBSTITUTION-DESCRIPTION": "Troca de lugar com o alvo, se for inimigo causa atordoamento no alvo. \n{info}Atordoamento:@ [<stun>duration] segundo(s)",
     "FIREBOLT-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type]",
 

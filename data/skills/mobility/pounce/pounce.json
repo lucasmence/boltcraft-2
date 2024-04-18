@@ -24,7 +24,7 @@
     "buff": 
     [
         {"value": "mobility/pounce/knockback"},
-        {"value": "mobility/pounce/stun"}
+        {"value": "mobility/pounce/disarm"}
     ],
     "sound-name": "special-effects/knife",
     "animation": "dash",
