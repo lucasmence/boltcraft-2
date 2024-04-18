@@ -23,7 +23,7 @@
     "stun": 0,
     "armor-physical": 0,
     "armor-magical": 0,
-    "distance": 99999,
+    "distance": 150,
     "delay": 0.0,
     "stop-movement": false,
     "target-ally": false,
