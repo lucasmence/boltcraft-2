@@ -4,7 +4,7 @@
     "caption": "SCORCHED-LAND-CAPTION",
     "description": "SCORCHED-LAND-DESCRIPTION",
     "icon": "icon/skill/scorched-land",
-    "energy-cost": 25,
+    "energy-cost": 65,
     "missiles": 20,
     "angle": 18.0,
     "depth": 600,
