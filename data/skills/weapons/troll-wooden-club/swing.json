@@ -23,7 +23,6 @@
     "buff": 
     [
         {"value": "weapons/troll-wooden-club/knockback-swing"},
-        {"value": "weapons/troll-wooden-club/stun-swing"},  
         {"value": "buff/adrenaline"}
     ],
     "abilities": 
