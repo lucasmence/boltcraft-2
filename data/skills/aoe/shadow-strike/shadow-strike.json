@@ -1,0 +1,52 @@
+{
+    "type": "aoe-damage",
+    "name": "shadow-strike",
+    "caption": "SHADOW-STRIKE-CAPTION",
+    "description": "SHADOW-STRIKE-DESCRIPTION",
+    "icon": "icon/skill/shadow-strike",
+    "scale": 1.00,
+    "area": 200,
+    "range": 100,
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0.00,
+    "critical-chance": 1,
+    "energy-cost": 50,
+    "cooldown": 16.00,
+    "cast-time": 0.00,
+    "delay": 0.15,
+    "continuous": true,
+    "duration": 3.00,
+    "interval-damage": 0.10,
+    "stop-movement": true,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "sound-name-delay": "",
+    "animation": "",
+    "use-collide-model": false,
+    "single-target": true,
+    "camera-shake-damage": 0.10,
+    "particles": {"red": 150, "green": 50, "blue": 255, "alpha": 200},
+    "ability-preview": "aoe/shadow-strike/banish",
+    "buff": 
+    [
+        {"value": "aoe/shadow-strike/mark"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.15}
+            ]
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.02}
+            ]
+        }
+    ]
+}

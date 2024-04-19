@@ -36,6 +36,15 @@
                 {"value": "misc/spell-steal/spell-steal"},
                 {"value": "mobility/substitution/substitution"}
             ]
+        },
+        {
+            "level-required": 20,
+            "skills":
+            [
+                {"value": "aoe/shadow-strike/shadow-strike"},
+                {"value": "aoe/shadow-strike/shadow-strike"},
+                {"value": "aoe/shadow-strike/shadow-strike"}
+            ]
         }
     ]
 }

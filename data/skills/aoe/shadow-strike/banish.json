@@ -1,0 +1,47 @@
+{
+    "type": "buff",
+    "buff-type": "buff",
+    "name": "banish",
+    "caption": "BANISH-CAPTION",
+    "description": "BANISH-DESCRIPTION",
+    "icon": "icon/skill/shadow-strike",
+    "caption-status": "BANISH-CAPTION",
+    "description-status": "BANISH-DESCRIPTION",
+    "duration": 3.0,
+    "damage": 0,
+    "damage-instant": 0,
+    "damage-type": 0,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 0,
+    "delay": 0.20,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "target-self": true,
+    "banish": true,
+    "resetable": false,
+    "stackable": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "position": "",
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.02}
+            ]
+        }
+    ]
+}
