@@ -22,6 +22,7 @@
     "sound-name-clash": "",
     "buff": 
     [
+        {"value": "weapons/troll-wooden-club/stun-swing"},
         {"value": "weapons/troll-wooden-club/knockback-swing"},
         {"value": "buff/adrenaline"}
     ],
