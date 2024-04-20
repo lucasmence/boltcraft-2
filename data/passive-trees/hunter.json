@@ -203,6 +203,15 @@
             ]
         },
         {
+            "level-required": 18,
+            "passives":
+            [
+                {"value": "dispel/dispel"},
+                {"value": "dispel/dispel"},
+                {"value": "dispel/dispel"}
+            ]
+        },
+        {
             "level-required": 19,
             "visible": false,
             "passives":
@@ -226,6 +235,15 @@
                 {"value": "stats/magical-power-super"},
                 {"value": "stats/critical-chance-super"},
                 {"value": "stats/movement-speed-super"}
+            ]
+        },
+        {
+            "level-required": 21,
+            "passives":
+            [
+                {"value": "dispel/dispel"},
+                {"value": "dispel/dispel"},
+                {"value": "dispel/dispel"}
             ]
         }
     ]
