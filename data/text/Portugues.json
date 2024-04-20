@@ -290,7 +290,18 @@
     "SHADE-CAPTION" : "Sombra",
     "ASSASSIN-CAPTION" : "Assassino",
     "WARLOCK-CAPTION" : "Bruxo",
-    "TREE-OF-VALOR-CAPTION" : "Árvore do Valor"
+    "TREE-OF-VALOR-CAPTION" : "Árvore do Valor",
+    "MINER-CAPTION" : "Minerador",
+    "TASKMASTER-CAPTION" : "Carrasco",
+    "BURNING-ARCHER-CAPTION" : "Arqueiro Flamejante",
+    "PYROMANCER-CAPTION" : "Piromante",
+    "DEMOLISHER-CAPTION" : "Demolidor",
+    "GEOMANCER-CAPTION" : "Geomante",
+    "ZOMBIE-TROLL-CAPTION" : "Troll Zumbi",
+    "DAPA-CAPTION" : "Dapa",
+    "FROST-GOLEM-CAPTION" : "Golem de Gelo",
+    "MECH-SPIDER-CAPTION" : "Meca-Aranha",
+    "ROCK-GOLEM-CAPTION" : "Golem de Pedra"
   },
   "ITEMS" :
   {
@@ -302,6 +313,10 @@
     "REFRESH-POTION-CAPTION": "Poção Purificante",
     "RESTORATION-POTION-CAPTION": "Poção de Restauração",
     "INVISIBILITY-POTION-CAPTION": "Poção de Invisibilidade",
+    
+    "ROYAL-BLOOD-POTION-CAPTION": "Poção de Sangue Real",
+    "SIREN-TEARS-POTION-CAPTION": "Poção de Lágrimas de Sereia",
+    "PHASE-POTION-CAPTION": "Poção Fásica",
 
     "ALE-CAPTION": "Cerveja",
     "APPLE-CAPTION": "Maçã",
@@ -311,6 +326,10 @@
     "ROTTEN-FLESH-CAPTION": "Carne Apodrecida",
     "COOKIE-CAPTION": "Bolacha",
     "MEAT-CAPTION": "Carne",
+    
+    "BANANA-CAPTION": "Banana",
+    "CABBAGE-CAPTION": "Repolho",
+    "CREAM-PIE-CAPTION": "Torta",
 
     "BONE-HELMET-CAPTION": "Capacete de Osso",
     "DRACONOMICON-CAPTION": "Draconomicon",
@@ -345,6 +364,28 @@
     "RING-OF-STARVATION-CAPTION": "Anel da Saturação",
     "NOVICE-ROBES-CAPTION": "Vestes do Novato",
     "GOLDEN-RING-CAPTION": "Anel Dourado",
+    
+    "FLAME-CLOAK-CAPTION": "Casaco de Chamas",
+    "WIZARD-ROBES-CAPTION": "Vestes do Feitiçeiro",
+    "WIZARD-HAT-CAPTION": "Chapéu do Feitiçeiro",
+    "IRON-CHESTPLATE-CAPTION": "Peitoral de Ferro",
+    "IRON-HELMET-CAPTION": "Elmo de Ferro",
+    "THIEF-CLOAK-CAPTION": "Casaco do Ladrão",
+    "THIEF-BOOTS-CAPTION": "Botas do Ladrão",
+    "RANGER-HOOD-CAPTION": "Capuz do Patrulheiro",
+    "RANGER-BRACELET-CAPTION": "Bracelete do Patrulheiro",
+    "ANSKA-HELMET-CAPTION": "Elmo de Anska",
+    "GLASSES-CAPTION": "Óculos",
+    "JADE-NECKLACE-CAPTION": "Colar de Jade",
+    "BOOK-OF-DOOM-CAPTION": "Livro da Ruína",
+    "BLINDFOLD-OF-POWER-CAPTION": "Venda do Poder",
+    "BLINDFOLD-OF-FOCUS-CAPTION": "Venda do Foco",
+    "ORB-OF-POWER-CAPTION": "Orbe do Poder",
+    "ORB-OF-MIGHTY-CAPTION": "Orbe da Força",
+    "NECKLACE-OF-GLORY-CAPTION": "Colar da Glória",
+    "SOULCATCHER-CAPTION": "Coletor de Almas",
+    "ORB-OF-BLOOD-CAPTION": "Orbe de Sangue",
+    "ORB-OF-MANA-CAPTION": "Orbe de Mana",
 
     "PHILOSOFICAL-STONE-CAPTION": "Pedra Filosofal",
     "ROARING-SKULL-CAPTION": "Caveira Berrante",
@@ -385,6 +426,18 @@
     "DUAL-POISON-DAGGERS-CAPTION": "Adagas Venenosas Duplas",
     "CHAOS-ROD-CAPTION": "Vara do Caos",
     "CROSSBOW-CAPTION": "Besta",
+    "PICKAXE-CAPTION": "Picareta",
+    "FLAME-BOW-CAPTION": "Arco Flamejante",
+    "WHIP-CAPTION": "Chicote",
+    "DYNAMITE-CAPTION": "Dinamite",
+    "HEAT-ROD-CAPTION": "Vara do Calor",
+    "POWER-POLE-CAPTION": "Bastão do Poder",
+    "BATTLEHAMMER-CAPTION": "Martelo de Guerra",
+    "TRIDENT-CAPTION": "Tridente",
+    "ARBALEST-CAPTION": "Balestra",
+    "GREATSWORD-CAPTION": "Espada Longa",
+    "ARCANE-GREATSTAFF-CAPTION": "Grão-Cajado Arcano",
+    "STAFF-OF-THE-STORMLANDS-CAPTION": "Cajado das Terras Tempestuosas",
 
     "KEY-CAPTION": "Chave",
     "GOLDEN-KEY-CAPTION": "Chave Dourada",
@@ -392,6 +445,7 @@
     "BOSS-KEY-CAPTION": "Chave de Chefe",
     "IRON-KEY-CAPTION": "Chave de Ferro",
     "RUINED-KEY-CAPTION": "Chave Antiga",
+    "EMERALD-KEY-CAPTION": "Chave Esmeralda",
 
     "GOLD-COIN-CAPTION": "Moeda de Ouro",
 
@@ -422,7 +476,19 @@
     "AXE-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Type:@ Corpo-a-corpo \n{info}Dano:@ Alto\n{info}Frequência de ataque:@ Baixo \n{info}Investida:@ Sim \n{info}Turnos:@ 2 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Reduz a armadura física dos alvos.",
     "DUAL-POISON-DAGGERS-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Difícil@ \n{info}Type:@ Corpo-a-corpo \n{info}Dano:@ Baixo \n{info}Frequência de ataque:@ Muito Rápido \n{info}Investida:@ Sim \n{info}Turnos:@ 2 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Alta chance de acerto crítico e aplica envenenamento ao causar dano.",
     "CHAOS-ROD-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Difícil@ \n{info}Type:@ Longo-alcançe \n{info}Dano:@ Alto\n{info}Frequência de ataque:@ Baixo \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Nenhum.",
-    "CROSSBOW-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Alto@ \n{info}Type:@ Longo-alcançe \n{info}Dano:@ Muito Alto\n{info}Frequência de ataque:@ Muito Baixo \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Necessário carregar no primeiro lancamento."
+    "CROSSBOW-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Alto@ \n{info}Type:@ Longo-alcançe \n{info}Dano:@ Muito Alto\n{info}Frequência de ataque:@ Muito Baixo \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Necessário carregar no primeiro lançamento.",
+    "PICKAXE-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Baixo\n{info}Frequência de ataque:@ Médio \n{info}Investida:@ Sim \n{info}Turnos:@ 3 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Nenhum.",
+    "FLAME-BOW-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Causa incineração.",
+    "WHIP-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Difícil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Rápido \n{info}Investida:@ Sim \n{info}Turnos:@ 3 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Disarma inimigo ocasionalmente.",
+    "DYNAMITE-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Difícil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Alto \n{info}Frequência de ataque:@ Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Projétil arremessável. Causa atordoamento nos imimigos atingidos.",
+    "HEAT-ROD-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Baixo \n{info}Frequência de ataque:@ Muito rápido \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Causa incineração.",
+    "POWER-POLE-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Causa atordoamento no alvo atingido.",
+    "BATTLEHAMMER-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Fácil@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Baixo\n{info}Frequência de ataque:@ Rápido \n{info}Investida:@ Sim \n{info}Turnos:@ 3 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Nenhum.",
+    "TRIDENT-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Médio \n{info}Investida:@ Sim \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Alta chance de acerto crítico. \n\n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Alto \n{info}Frequência de ataque:@ Muito Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Nenhum.",
+    "ARBALEST-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Muito Difícil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Muito Alto \n{info}Frequência de ataque:@ Muito Lento \n{info}Investida:@ Sim \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Necessário carregar no primeiro lançamento. Empurra o usuário para trás ao atirar.",
+    "GREATSWORD-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Baixo\n{info}Frequência de ataque:@ Médio \n{info}Investida:@ Sim \n{info}Turnos:@ 3 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ É uma espada... grande.",
+    "ARCANE-GREATSTAFF-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Alto \n{info}Frequência de ataque:@ Médio \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Dispara um feixe de laser em linha reta.",
+    "STAFF-OF-THE-STORMLANDS-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Causa lentidão nos inimigos antigidos."
   },
   "SKILLS" :
   {
