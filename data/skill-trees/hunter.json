@@ -36,6 +36,15 @@
                 {"value": "cone/double-strike/double-strike"},
                 {"value": "trap/bear-trap/bear-trap"}
             ]
+        },
+        {
+            "level-required": 20,
+            "skills":
+            [
+                {"value": "cone/volley/volley"},
+                {"value": "cone/volley/volley"},
+                {"value": "cone/volley/volley"}
+            ]
         }
     ]
 }

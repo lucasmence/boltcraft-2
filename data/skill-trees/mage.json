@@ -36,6 +36,15 @@
                 {"value": "linear/frozen-wall/frozen-wall"},
                 {"value": "aoe/vortex/vortex"}
             ]
+        },
+        {
+            "level-required": 20,
+            "skills":
+            [
+                {"value": "cone/volley/volley"},
+                {"value": "cone/volley/volley"},
+                {"value": "cone/volley/volley"}
+            ]
         }
     ]
 }
