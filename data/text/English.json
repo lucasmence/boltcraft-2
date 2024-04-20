@@ -515,6 +515,7 @@
     "AMBUSH-CAPTION": "Ambush",
     "SUBSTITUTION-CAPTION": "Substitution",
     "FIREBOLT-CAPTION": "Firebolt",
+    "SHADOW-STRIKE-CAPTION": "Shadow Strike",
 
     "BOW-DESCRIPTION": "{info}Damage - Min.:@ [<missile>damage,empty] \n{info}Damage - Max.:@ [<missile>damage,full] \n{info}Damage type:@ [<missile>damage-type] \n{info}Charging time:@ [load-time] second(s) ",
     "BOW-ACTIVE-DESCRIPTION": "{info}Damage:@ [<missile>damage] \n{info}Damage type:@ [<missile>damage-type]",
@@ -609,6 +610,7 @@
     "AMBUSH-DESCRIPTION": "Teleports to the furthest enemy that was recently attacked, dealing damage and silence. \n{info}Damage:@ [<ambush-damage>damage-instant] \n{info}Damage type:@ [<ambush-damage>damage-type] \n{info}Silence:@ [<silence>duration] second(s)",
     "SUBSTITUTION-DESCRIPTION": "Swaps places with the target, if it is an enemy it causes the target to be stunned. \n{info}Stun:@ [<stun>duration] second(s)",
     "FIREBOLT-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage Type:@ [damage-type]",
+    "SHADOW-STRIKE-DESCRIPTION": "Deals continuous damage to a random enemy inside the area. \n{info}Damage:@ [damage] \n{info}Damage Type:@ [damage-type] \n{info}Interval:@ [interval-damage] second(s) \n{info}Duration:@ [duration] second(s)",
 
     "ADRENALINE-POTION-DESCRIPTION": "\n{info}Makes the use of the weapon's special ability available (do not use while the special ability is on cooldown).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Burning - damage:@ [<burning>damage] \n{info}Burning - damage type:@ [<burning>damage-type] \n{info}Burning - duration:@ [<burning>duration] second(s) ",
