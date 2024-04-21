@@ -1,0 +1,35 @@
+{
+    "type": "dash",
+    "name": "hop-recast",
+    "caption": "HOP-CAPTION",
+    "description": "HOP-DESCRIPTION",
+    "icon": "icon/skill/hop",
+    "distance": 150,
+    "speed": 800,
+    "damage": 0,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "wall-collide": false,
+    "motion-trail": false,
+    "allow-collide": false,
+    "use-ability-on-cast": false,
+    "only-buffs-on-cast": true,
+    "stop-movement": true,
+    "auto-forward": true,
+    "particles": {"red": 200, "green": 100, "blue": 0, "alpha": 150},
+    "special-effect-texture": "",
+    "special-effect-end-texture": "",
+    "buff": 
+    [
+        {"value": "mobility/hop/airborne"}
+    ],
+    "abilities": 
+    [
+        {"value": "mobility/hop/hop-damage-recast"}
+    ],
+    "sound-name": "special-effects/jump",
+    "animation": "stand"
+}

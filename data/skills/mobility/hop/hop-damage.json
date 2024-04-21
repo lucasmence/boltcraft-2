@@ -1,0 +1,50 @@
+{
+    "type": "aoe-damage",
+    "name": "hop-damage",
+    "caption": "HOP-CAPTION",
+    "description": "HOP-DESCRIPTION",
+    "icon": "icon/skill/hop",
+    "scale": 1.00,
+    "area": 64,
+    "range": 0,
+    "damage": 1,
+    "lifesteal": 0.00,
+    "critical-chance": 5,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.03,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "sound-name-delay": "",
+    "animation": "",
+    "use-collide-model": false,
+    "camera-shake": 0.25,
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 200},
+    "ability-cast-damage-only": true,
+    "buff": 
+    [
+        {"value": "mobility/hop/stun"}
+    ],
+    "abilities": 
+    [
+        {"value": "mobility/hop/hop-recast"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "hop-recast"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.50}
+            ]
+        }
+    ]
+}

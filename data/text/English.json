@@ -711,7 +711,7 @@
     "POISON-SHOT-DESCRIPTION": "When activated, your next attacks will cause {purple}Poison@ to enemies.",
     "MECH-SPIDER-DESCRIPTION": "Summons a cunning robotic spider to fight for you.",
     "FAKE-BUSH-DESCRIPTION": "Creates a fake bush that grants invisibility and persists until destroyed.",
-    "HOP-DESCRIPTION": "Jump in the indicated direction, if you hit an enemy when landing, it causes damage and stun and repeats this effect one more time.",
+    "HOP-DESCRIPTION": "Jump in the indicated direction, if you hit an enemy when landing, it causes damage and stun and repeats this effect one more time always landing {red}critical@ at second time. \n{info}Damage:@ [<hop-damage>damage] \n{info}Damage Type:@ [<hop-damage>damage-type] \n{info}Stun:@ [<hop-damage><stun>duration] second(s).",
 
     "ADRENALINE-POTION-DESCRIPTION": "\n{info}Makes the use of the weapon's special ability available (do not use while the special ability is on cooldown).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Burning - damage:@ [<burning>damage] \n{info}Burning - damage type:@ [<burning>damage-type] \n{info}Burning - duration:@ [<burning>duration] second(s) ",
