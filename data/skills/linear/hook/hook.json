@@ -1,0 +1,60 @@
+{
+    "type": "linear",
+    "name": "hook",
+    "caption": "HOOK-CAPTION",
+    "description": "HOOK-DESCRIPTION",
+    "icon": "icon/skill/hook",
+    "energy-cost": 0,
+    "cooldown": 9.00,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "special-effects/grappling-hook",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "linear/hook/stun"},
+        {"value": "linear/hook/pullback"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "bounce": false,
+        "bounce-reduction-percent": 0,
+        "bounce-reduction-max": 0,
+        "bounce-targets": 0,
+        "bounce-range": 0,
+        "bounce-single-target-energy-reduction": 0,
+        "return-to-caster": false,
+        "return-lifesteal-damage-dealt": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 350,
+        "speed": 1200,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "scale": 1.0,
+        "duration-beam": 0.75,
+        "prop-collide": true,
+        "beam-bind-limit": 2,
+        "prop-collide-edge": true,
+        "prop-collide-center": true,
+        "texture-chain-repeat": true,
+        "texture": "missile/grapple",
+        "texture-chain": "missile/chain",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.60,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

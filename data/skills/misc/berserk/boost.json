@@ -1,0 +1,47 @@
+{
+    "type": "buff",
+    "buff-type": "buff",
+    "name": "boost-berserk",
+    "caption": "BOOST-CAPTION",
+    "description": "BOOST-DESCRIPTION",
+    "icon": "icon/status/adrenaline",
+    "caption-status": "BOOST-CAPTION",
+    "description-status": "BOOST-DESCRIPTION",
+    "duration": 1.25,
+    "damage": 0,
+    "damage-instant": 0,
+    "damage-instant-percentage": false,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0,
+    "cast-time": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "distance": 0,
+    "resetable": true,
+    "stop-movement": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "target-self": true,
+    "stackable": false,
+    "stack-limit": 1,
+    "sound-name": "",
+    "special-effect-texture": "",
+    "animation": "",
+    "motion-trail": true,
+    "particles": {"red": 200, "green": 50, "blue": 50, "alpha": 100},
+    "rgba": [{"red": 200}, {"green": 50}, {"blue": 50}, {"alpha": 100}],
+    "particles-frequency": 1.00,
+    "bleeding-cycle": 0.25,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "value": 60
+        }
+    ]
+}

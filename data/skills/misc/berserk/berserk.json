@@ -1,0 +1,25 @@
+{
+    "type": "cycle",
+    "name": "berserk",
+    "caption": "BERSERK-CAPTION",
+    "description": "BERSERK-DESCRIPTION",
+    "caption-off": "BERSERK-CAPTION",
+    "description-off": "BERSERK-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/berserk",
+    "icon-off": "icon/skill/berserk-active",
+    "energy-cost": 0,
+    "energy-cost-second": 0,
+    "cooldown": 2.00,
+    "cooldown-off": 2.00,
+    "cast-time": 0.00,
+    "interval-time-max": 1.00,
+    "special-effect-texture": "",
+    "scale": 1.0,
+    "sound-name": "special-effects/cry",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "misc/berserk/boost"},
+        {"value": "misc/berserk/damage"}
+    ]
+}
