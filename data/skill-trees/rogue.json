@@ -41,8 +41,8 @@
             "level-required": 20,
             "skills":
             [
-                {"value": "aoe/shadow-strike/shadow-strike"},
-                {"value": "aoe/shadow-strike/shadow-strike"},
+                {"value": "summon/fake-bush/fake-bush"},
+                {"value": "mobility/hop/hop"},
                 {"value": "aoe/shadow-strike/shadow-strike"}
             ]
         }
