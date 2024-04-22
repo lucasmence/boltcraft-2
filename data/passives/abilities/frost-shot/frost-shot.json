@@ -1,0 +1,26 @@
+{
+    "type": "ability-cast",
+    "name": "frost-shot",
+    "caption": "FROST-SHOT-CAPTION",
+    "description": "FROST-SHOT-DESCRIPTION",
+    "icon": "icon/skill/frost-shot",
+    "level": 1,
+    "buy-value": 0,
+    "cooldown": 0.00,
+    "buff": 
+    [
+        {"value" : "misc/frost-shot/frostbite"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "sfx-missiles" : "particles/snowflake",
+    "sfx" : "cast/frost-shot",
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    }
+}

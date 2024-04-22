@@ -1,0 +1,26 @@
+{
+    "type": "ability-cast",
+    "name": "poison-shot",
+    "caption": "POISON-SHOT-CAPTION",
+    "description": "POISON-SHOT-DESCRIPTION",
+    "icon": "icon/skill/poison-shot",
+    "level": 1,
+    "buy-value": 0,
+    "cooldown": 0.00,
+    "buff": 
+    [
+        {"value" : "misc/poison-shot/poison"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "sfx-missiles" : "particles/poison",
+    "sfx" : "cast/poison-shot",
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    }
+}

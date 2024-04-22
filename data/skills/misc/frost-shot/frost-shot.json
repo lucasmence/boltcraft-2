@@ -1,0 +1,30 @@
+{
+    "type": "passive",
+    "name": "frost-shot",
+    "caption": "FROST-SHOT-CAPTION",
+    "description": "FROST-SHOT-DESCRIPTION",
+    "icon": "icon/skill/frost-shot",
+    "energy-cost": 65,
+    "cooldown": 45.00,
+    "cast-time": 0.25,
+    "duration": 15.00,
+    "stop-movement": true,
+    "hud-passive-after": true,
+    "sound-name": "special-effects/glass-breaking",
+    "animation": "spell",
+    "passives":
+    [
+        {"value": "abilities/frost-shot/frost-shot"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.04}
+            ]
+        }
+    ]
+        
+}

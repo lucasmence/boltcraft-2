@@ -41,8 +41,8 @@
             "level-required": 20,
             "skills":
             [
-                {"value": "cone/volley/volley"},
-                {"value": "cone/volley/volley"},
+                {"value": "misc/frost-shot/frost-shot"},
+                {"value": "misc/poison-shot/poison-shot"},
                 {"value": "cone/volley/volley"}
             ]
         }

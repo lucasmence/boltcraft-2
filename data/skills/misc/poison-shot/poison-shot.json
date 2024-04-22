@@ -1,0 +1,30 @@
+{
+    "type": "passive",
+    "name": "poison-shot",
+    "caption": "POISON-SHOT-CAPTION",
+    "description": "POISON-SHOT-DESCRIPTION",
+    "icon": "icon/skill/poison-shot",
+    "energy-cost": 65,
+    "cooldown": 45.00,
+    "cast-time": 0.25,
+    "duration": 7.00,
+    "stop-movement": true,
+    "hud-passive-after": true,
+    "sound-name": "special-effects/reverse",
+    "animation": "spell",
+    "passives":
+    [
+        {"value": "abilities/poison-shot/poison-shot"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "duration", "coefficient": 0.02}
+            ]
+        }
+    ]
+        
+}
