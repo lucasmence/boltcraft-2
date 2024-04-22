@@ -704,7 +704,7 @@
     "BERSERK-DESCRIPTION": "Activate to gain physical power but takes damage per second. \nReactivate this ability to interrupt the effect. \n{info}Damage per second:@ [<damage-berserk>damage-instant]% - [<damage-berserk>damage-type] \n{info}Boost:@ [<boost-berserk>PHYSICAL-POWER] - {orange}[<boost-berserk>PHYSICAL-POWER-CAPTION]@",
     "BERSERK-ACTIVE-DESCRIPTION": "Reactivate this ability to interrupt the effect.",
     "HOOK-DESCRIPTION": "Fires a hook in a straight line that pulls a single enemy unit. \n{info}Damage:@ [damage] \n{info}Damage Type:@ [damage-type] \n{info}Stun:@ [<stun>duration] second(s).",
-    "METEOR-DESCRIPTION": "After a short delay, causes damage and stun at the indicated location.",
+    "METEOR-DESCRIPTION": "After a short delay, causes damage and stun at the indicated location. \n{info}Damage:@ [<meteor-wave>damage] \n{info}Damage Type:@ [<meteor-wave>damage-type] \n{info}Stun:@ [<meteor-wave><stun>duration] second(s).",
     "FROST-GOLEM-DESCRIPTION": "Summons a powerful Frost Golem to fight for you.",
     "PLASMA-BEAM-DESCRIPTION": "Shoots an electric beam in the indicated direction, causing damage, slowing and reducing the magical armor of enemies.",
     "FROST-SHOT-DESCRIPTION": "When activated, your next attacks will cause {cyan}Frostbite@ to enemies. \n{info}Duration:@ [duration] second(s).",
