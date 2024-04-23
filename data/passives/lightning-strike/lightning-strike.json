@@ -4,7 +4,7 @@
     "caption": "LIGHTNING-STRIKE-CAPTION",
     "description": "LIGHTNING-STRIKE-DESCRIPTION",
     "icon": "icon/passive/lightning-strike",
-    "cooldown": 2.00,
+    "cooldown": 4.00,
     "abilities": [{"value" : "passives/lightning-strike/lightning-strike"}],
     "target-self": false,
     "target-ally": false,

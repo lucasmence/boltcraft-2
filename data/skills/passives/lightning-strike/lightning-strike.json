@@ -34,7 +34,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.50}
+                {"key": "damage", "coefficient": 0.20}
             ]
         }
     ]
