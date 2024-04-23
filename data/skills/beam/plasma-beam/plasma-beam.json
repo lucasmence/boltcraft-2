@@ -1,0 +1,32 @@
+{
+    "type": "load-ability",
+    "name": "plasma-beam",
+    "caption": "PLASMA-BEAM-CAPTION",
+    "description": "PLASMA-BEAM-DESCRIPTION",
+    "icon": "icon/skill/plasma-beam",
+    "energy-cost": 80,
+    "cooldown": 36.00,
+    "cast-time": 0.00,
+    "load-time": 5.00,
+    "reset-attribute-time": 0.25,
+    "duration": 5.00,
+    "ability-cast-loop": 0.10,
+    "stop-movement": false,  
+    "silence": true,
+    "stop-movement-final": true,
+    "auto-angle": true,
+    "key-pressing": false,
+    "attribute-load": "",
+    "angle-speed": 1.0,
+    "sound-name": "",
+    "animation": "attack-channel",
+    "animation-weapon": "attack-channel",
+    "buff": 
+    [
+        {"value": "beam/plasma-beam/slow-caster"}
+    ],
+    "abilities": 
+    [
+        {"value": "beam/plasma-beam/plasma-beam-damage"}
+    ]
+}

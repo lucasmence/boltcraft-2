@@ -1,0 +1,46 @@
+{
+    "type": "beam",
+    "name": "plasma-beam",
+    "caption": "PLASMA-BEAM-CAPTION",
+    "description": "PLASMA-BEAM-DESCRIPTION",
+    "icon": "icon/skill/plasma-beam",
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "energy-cost": 0,
+    "range": 400,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "delay": 0.0,
+    "stop-movement": false,
+    "missile-center": true,
+    "environment-destroy": true,
+    "scale": 1.0,
+    "special-effect-texture": "beams/plasma-beam",
+    "sound-name": "special-effects/static",
+    "sound-name-cast": "",
+    "animation": "spell",
+    "angle" : true,
+    "damage-type": 1,
+    "sfx-casting" : "cast/plasma-beam-cast",
+    "sfx-cast-bound" : false,
+    "prop-collide": false,
+    "sfx-damage" : "",
+    "sfx-damage-scale": 1.00,
+    "camera-shake-beam": 0.10,
+    "buff": 
+    [
+        {"value": "beam/plasma-beam/slow"},
+        {"value": "beam/plasma-beam/knockback"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.035}
+            ]
+        }
+    ]
+}

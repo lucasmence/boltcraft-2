@@ -43,7 +43,7 @@
             [
                 {"value": "aoe/meteor/meteor"},
                 {"value": "cone/volley/volley"},
-                {"value": "cone/volley/volley"}
+                {"value": "beam/plasma-beam/plasma-beam"}
             ]
         }
     ]
