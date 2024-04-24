@@ -30,7 +30,7 @@
     {
         "particles": true,
         "particles-rgba": [{"red": 100}, {"green": 150}, {"blue": 255}, {"alpha": 0}],
-        "particles-count": 4,
+        "particles-count": 0,
         "particles-duration": 2.0,
         "particles-size": 25.0,
         "ability-recast-loop": 0.03,
