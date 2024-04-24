@@ -42,7 +42,7 @@
             "skills":
             [
                 {"value": "aoe/meteor/meteor"},
-                {"value": "cone/volley/volley"},
+                {"value": "summon/frost-golem/frost-golem"},
                 {"value": "beam/plasma-beam/plasma-beam"}
             ]
         }

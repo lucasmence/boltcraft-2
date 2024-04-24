@@ -1,0 +1,57 @@
+{
+    "type": "linear",
+    "name": "shockwave",
+    "caption": "SHOCKWAVE-CAPTION",
+    "description": "SHOCKWAVE-DESCRIPTION",
+    "icon": "icon/skill/shockwave",
+    "energy-cost": 0,
+    "cooldown": 12.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "camera-shake": 1.00,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/shield-bash",
+    "animation": "attack-2",
+    "ability-preview": "units/special/frost-golem/shockwave-preview",
+    "buff":
+    [
+        {"value": "units/special/frost-golem/knockback-shockwave"},
+        {"value": "units/special/frost-golem/airborne-shockwave"},
+        {"value": "units/special/frost-golem/freeze"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/special/frost-golem/shockwave-smoke"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "ability-recast-loop": 0.04,
+        "range": 800,
+        "speed": 1000,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "cast-ability-end": true,
+        "prop-collide": true,
+        "prop-collide-center": true,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 1.19,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

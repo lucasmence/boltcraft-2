@@ -1,0 +1,41 @@
+{
+    "type": "summon",
+    "name": "frost-golem",
+    "caption": "FROST-GOLEM-CAPTION",
+    "description": "FROST-GOLEM-DESCRIPTION",
+    "icon": "icon/skill/frost-golem",
+    "unit": "characters/special/frost-golem",
+    "duration": 0.00,
+    "range": 200,
+    "energy-cost": 100,
+    "cooldown": 60.00,
+    "cast-time": 5.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "special-effect-texture": "",
+    "scale": 1,
+    "particles": {"red": 150, "green": 150, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "sound-name": "special-effects/fire-impact",
+    "animation": "channel",
+    "follower": false,
+    "give-rewards": false,
+    "limit-cast": 1,
+    "attribute-percent": 1.00,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "health", "coefficient": 1.00}
+            ]
+        },
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "health", "coefficient": 1.00}
+            ]
+        }
+    ]
+}

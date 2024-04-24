@@ -1,0 +1,20 @@
+{
+    "type": "ability-cast",
+    "name": "frost-armor",
+    "caption": "FROST-ARMOR-CAPTION",
+    "description": "FROST-ARMOR-DESCRIPTION",
+    "icon": "icon/passive/rage",
+    "cooldown": 0.15,
+    "buff": [{"value" : "units/special/frost-golem/frostbite-melee"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}

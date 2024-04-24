@@ -1,0 +1,43 @@
+{
+    "caption": "FROST-GOLEM-CAPTION",
+    "name": "frost-golem",
+    "intelligence": "frost-golem",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 5.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 8,
+    "armor-magical": 8,
+    "movement-speed": 300,
+    "sight-radius": 800.0,
+    "tenacity": 100,
+    "texture": "unit/frost-golem", 
+    "wanderer": "wanderer-free",
+    "abilities":
+    [
+        {"value": "units/special/frost-golem/tackle"},
+        {"value": "units/special/frost-golem/shockwave"}             
+    ],
+    "passives":
+    [
+        {"value": "units/frost-golem/recover"},
+        {"value": "units/frost-golem/frost-armor"}
+    ],
+    "level": 20,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
