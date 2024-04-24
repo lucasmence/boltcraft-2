@@ -19,6 +19,7 @@
     "animation": "channel",
     "follower": false,
     "give-rewards": false,
+    "move-on-recast": true,
     "limit-cast": 1,
     "attribute-percent": 1.00,
     "attributes":
