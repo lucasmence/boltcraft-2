@@ -43,7 +43,7 @@
             [
                 {"value": "misc/frost-shot/frost-shot"},
                 {"value": "misc/poison-shot/poison-shot"},
-                {"value": "cone/volley/volley"}
+                {"value": "summon/mech-spider/mech-spider"}
             ]
         }
     ]

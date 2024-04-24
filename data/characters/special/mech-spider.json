@@ -1,0 +1,45 @@
+{
+    "caption": "MECH-SPIDER-CAPTION",
+    "name": "mech-spider",
+    "intelligence": "mech-spider",
+    "icon": "",
+    "health": 600,
+    "health-regeneration": 3.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 5,
+    "armor-magical": 10,
+    "movement-speed": 330,
+    "sight-radius": 800.0,
+    "tenacity": 50,
+    "texture": "unit/mech-spider", 
+    "wanderer": "wanderer-free",
+    "aggro-priority": 1,
+    "abilities":
+    [
+        {"value": "units/special/mech-spider/grapple"},
+        {"value": "units/special/mech-spider/flamestream"} ,
+        {"value": "units/special/mech-spider/bounce"} ,
+        {"value": "units/special/mech-spider/cluster-rockets"}             
+    ],
+    "passives":
+    [
+        {"value": "units/mech-spider/recover"}
+    ],
+    "level": 20,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

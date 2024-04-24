@@ -1,0 +1,21 @@
+{
+    "type": "recover",
+    "name": "recover",
+    "caption": "REPAIR-CAPTION",
+    "description": "REPAIR-DESCRIPTION",
+    "icon": "icon/passive/rage",
+    "level": 0,
+    "buy-value": 0,
+    "cooldown": 8.00,
+    "interval": 0.10,
+    "health-per-second": 20.00,
+    "health-percentage": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "without-take-damage": true
+    }
+}
