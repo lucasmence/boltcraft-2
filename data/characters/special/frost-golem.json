@@ -13,7 +13,7 @@
     "sight-radius": 800.0,
     "tenacity": 100,
     "texture": "unit/frost-golem", 
-    "wanderer": "wanderer-free",
+    "wanderer": "wanderer-free-companion",
     "companion": true,
     "abilities":
     [

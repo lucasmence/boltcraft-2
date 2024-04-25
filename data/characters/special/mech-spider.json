@@ -13,7 +13,7 @@
     "sight-radius": 800.0,
     "tenacity": 50,
     "texture": "unit/mech-spider", 
-    "wanderer": "wanderer-free",
+    "wanderer": "wanderer-free-companion",
     "aggro-priority": 1,
     "companion": true,
     "abilities":
