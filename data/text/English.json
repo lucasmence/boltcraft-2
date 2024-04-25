@@ -705,11 +705,11 @@
     "BERSERK-ACTIVE-DESCRIPTION": "Reactivate this ability to interrupt the effect.",
     "HOOK-DESCRIPTION": "Fires a hook in a straight line that pulls a single enemy unit. \n{info}Damage:@ [damage] \n{info}Damage Type:@ [damage-type] \n{info}Stun:@ [<stun>duration] second(s).",
     "METEOR-DESCRIPTION": "After a short delay, causes damage and stun at the indicated location. \n{info}Damage:@ [<meteor-wave>damage] \n{info}Damage Type:@ [<meteor-wave>damage-type] \n{info}Stun:@ [<meteor-wave><stun>duration] second(s).",
-    "FROST-GOLEM-DESCRIPTION": "Summons a powerful Frost Golem to fight for you.",
+    "FROST-GOLEM-DESCRIPTION": "Summons a powerful Frost Golem to fight for you. \nRecast to move the summoned unit.",
     "PLASMA-BEAM-DESCRIPTION": "Shoots an electric beam in the indicated direction, causing damage per second and slowing enemies. \n{info}Damage:@ [<plasma-beam>damage] \n{info}Damage Type:@ [<plasma-beam>damage-type] \n{info}Slowness:@ [<plasma-beam><slow>movement-speed]% \n{info}Interval:@ [ability-cast-loop] second(s). \n{info}Duration:@ [duration] second(s).",
     "FROST-SHOT-DESCRIPTION": "When activated, your next attacks will cause {cyan}Frostbite@ to enemies. \n{info}Duration:@ [duration] second(s).",
     "POISON-SHOT-DESCRIPTION": "When activated, your next attacks will cause {purple}Poison@ to enemies. \n{info}Duration:@ [duration] second(s).",
-    "MECH-SPIDER-DESCRIPTION": "Summons a cunning robotic spider to fight for you.",
+    "MECH-SPIDER-DESCRIPTION": "Summons a cunning robotic spider to fight for you. \nRecast to move the summoned unit.",
     "FAKE-BUSH-DESCRIPTION": "Creates a fake bush that grants invisibility and persists until destroyed.",
     "HOP-DESCRIPTION": "Jump in the indicated direction, if you hit an enemy when landing, it causes damage and stun and repeats this effect one more time always landing {red}critical@ at second time. \n{info}Damage:@ [<hop-damage>damage] \n{info}Damage Type:@ [<hop-damage>damage-type] \n{info}Stun:@ [<hop-damage><stun>duration] second(s).",
 

@@ -714,11 +714,11 @@
     "BERSERK-ACTIVE-DESCRIPTION": "Reative esta habilidade para interromper o efeito.",
     "HOOK-DESCRIPTION": "Dispara um gancho em linha reta que puxa o primeiro inimigo que colidir.",
     "METEOR-DESCRIPTION": "Após um atraso, causa dano e atordoamento no local indicado.",
-    "FROST-GOLEM-DESCRIPTION": "Invoca um poderoso Golem congelante para lutar por você.",
+    "FROST-GOLEM-DESCRIPTION": "Invoca um poderoso Golem congelante para lutar por você. \nReconjure para mover a unidade convocada.",
     "PLASMA-BEAM-DESCRIPTION": "Dispara um raio elétrico na direção indicada, causando dano, lentidão e reduzindo a armadura mágica de inimigos atingidos.",
     "FROST-SHOT-DESCRIPTION": "Ao ativar, seus próximos ataques causarão {cyan}Queimadura Gélida@ nos inimigos.",
     "POISON-SHOT-DESCRIPTION": "Ao ativar, seus próximos ataque causarão {purple}Envenamento@ nos inimigos.",
-    "MECH-SPIDER-DESCRIPTION": "Invoca uma ardilosa aranha robótica para lutar por você.",
+    "MECH-SPIDER-DESCRIPTION": "Invoca uma ardilosa aranha robótica para lutar por você. \nReconjure para mover a unidade convocada.",
     "FAKE-BUSH-DESCRIPTION": "Cria um arbusto falso que concede invisibilidade e persiste até ser destruido.",
     "HOP-DESCRIPTION": "Salta na direção indicada, caso acerte algum inimigo ao aterrizar, causa dano e atordoamento e repete este efeito por mais uma vez.",
 
