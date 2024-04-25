@@ -1,0 +1,23 @@
+{
+    "type": "sacrifice",
+    "name": "disassembler",
+    "caption": "DISASSEMBLER-CAPTION",
+    "description": "DISASSEMBLER-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "distance": 500,
+    "energy-cost": 0,
+    "cooldown": 6.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "special-effect-texture": "",
+    "sound-name": "special-effects/disassembler",
+    "animation": "channel",
+    "particles": {"red": 175, "green": 175, "blue": 255, "alpha": 200},
+    "random": false,
+    "unit-map":
+    [
+        {"unit": "dummy", "energy-restore": 15},
+        {"unit": "arrow-turret", "energy-restore": 40},
+        {"unit": "mech-spider", "energy-restore": 50}
+    ]
+}

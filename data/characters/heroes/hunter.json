@@ -44,6 +44,7 @@
     [
         {"value": "weapons/bow"},
         {"value": "consumibles/speed-potion"},
-        {"value": "foods/cheese"}
+        {"value": "foods/cheese"},
+        {"value": "permanents/disassembler"}
     ]
 }

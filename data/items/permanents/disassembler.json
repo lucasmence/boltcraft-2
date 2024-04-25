@@ -1,0 +1,11 @@
+{
+    "caption": "DISASSEMBLER-CAPTION",
+    "description": "DISASSEMBLER-DESCRIPTION",
+    "name": "disassembler",
+    "icon": "icon/item/disassembler",
+    "texture": "items/disassembler",
+    "level": 0,
+    "buy-value": 0,
+    "sell-value": 0,
+    "ability": "items/disassembler/disassembler"
+}
