@@ -17,6 +17,7 @@
     "particles": {"red": 150, "green": 150, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
     "sound-name": "special-effects/fire-impact",
     "animation": "channel",
+    "special-effect-recast-move": "interface/click",
     "follower": false,
     "give-rewards": false,
     "move-on-recast": true,

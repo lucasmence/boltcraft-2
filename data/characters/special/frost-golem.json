@@ -14,6 +14,7 @@
     "tenacity": 100,
     "texture": "unit/frost-golem", 
     "wanderer": "wanderer-free",
+    "companion": true,
     "abilities":
     [
         {"value": "units/special/frost-golem/tackle"},

@@ -15,6 +15,7 @@
     "texture": "unit/mech-spider", 
     "wanderer": "wanderer-free",
     "aggro-priority": 1,
+    "companion": true,
     "abilities":
     [
         {"value": "units/special/mech-spider/grapple"},

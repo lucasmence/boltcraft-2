@@ -25,10 +25,6 @@
     "camera-shake": 0.25,
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 200},
     "ability-cast-damage-only": true,
-    "buff": 
-    [
-        {"value": "units/special/mech-spider/stun"}
-    ],
     "attributes":
     [
         {
