@@ -631,6 +631,7 @@
     "WAND-DESCRIPTION": "{info}Dano:@ [<wand-missile>damage] \n{info}Tipo de dano:@ [<wand-missile>damage-type] \n{info}Aumento dano para cada acerto consecutivo em um único alvo.@",
     "WAND-OLD-DESCRIPTION": "{info}Dano:@ [<wand-direction><wand-missile>damage] \n{info}Tipo de dano:@ [<wand-direction><wand-missile>damage-type] \n{info}Tempo de recarga por projétil:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s) ",
     "STAFF-OF-THE-DEAD-DESCRIPTION": "{info}Unidade:@ [unit-name] \n{info}Limite:@ [limit-cast] unidades(s)",
+    "STAFF-OF-THE-DEAD-MOVE-DESCRIPTION": "Move suas unidades para o local indicado.",
     "SPARKLING-GLOVES-DESCRIPTION": "{info}Dano:@ [<sparkling-gloves-blast>damage] \n{info}Tipo de dano:@ [<sparkling-gloves-blast>damage-type] \n{info}Armadilha - duração:@ [duration] segundo(s) \n{info}Atordoamento - duração:@ [<sparkling-gloves-blast><stun>duration] segundo(s)",
     "NECROMANCER-STAFF-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type]",
     "FIRE-STAFF-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Dano - queimadura:@ [<burn-fire-staff>damage] \n{info}Duração - queimadura:@ [<burn-fire-staff>duration] segundo(s)",

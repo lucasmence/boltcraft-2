@@ -20,7 +20,7 @@
     "animation-weapon": "attack-channel",
     "follower": true,
     "give-rewards": false,
-    "limit-cast": 2,
+    "limit-cast": 3,
     "attribute-percent": 1.00,
     "attributes":
     [

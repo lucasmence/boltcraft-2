@@ -1,0 +1,16 @@
+{
+    "type": "summon-move",
+    "name": "summon-move-zombies",
+    "caption": "STAFF-OF-THE-DEAD-CAPTION",
+    "description": "STAFF-OF-THE-DEAD-MOVE-DESCRIPTION",
+    "icon": "icon/skill/staff-of-the-dead",
+    "unit": "zombie-staff",
+    "energy-cost": 0,
+    "cooldown": 1.00,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "special-effect-texture": "interface/click",
+    "animation": "attack",
+    "animation-weapon": "attack"
+}

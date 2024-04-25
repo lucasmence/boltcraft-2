@@ -621,6 +621,7 @@
     "WAND-DESCRIPTION": "{info}Damage:@ [<wand-missile>damage] \n{info}Damage type:@ [<wand-missile>damage-type] \n{info}Increased damage for each consecutive hit on a single target.@ ",
     "WAND-OLD-DESCRIPTION": "{info}Damage:@ [<wand-direction><wand-missile>damage] \n{info}Damage type:@ [<wand-direction><wand-missile>damage-type] \n{info}Cooldown per missile:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s) ",
     "STAFF-OF-THE-DEAD-DESCRIPTION": "{info}Unit:@ [unit-name] \n{info}Limit:@ [limit-cast] units(s)",
+    "STAFF-OF-THE-DEAD-MOVE-DESCRIPTION": "Move your units to selected point.",
     "SPARKLING-GLOVES-DESCRIPTION": "{info}Damage:@ [<sparkling-gloves-blast>damage] \n{info}Damage type:@ [<sparkling-gloves-blast>damage-type] \n{info}Trap - duration:@ [duration] second(s) \n{info}Stun - duration:@ [<sparkling-gloves-blast><stun>duration] second(s)",
     "NECROMANCER-STAFF-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type]",
     "FIRE-STAFF-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Damage - burn:@ [<burn-fire-staff>damage] \n{info}Duration - burn:@ [<burn-fire-staff>duration] second(s)",

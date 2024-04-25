@@ -5,11 +5,12 @@
     "icon": "icon/item/staff-of-the-dead",
     "texture": "items/staff-of-the-dead",
     "level": 1,
-    "buy-value": 400,
-    "sell-value": 200,
+    "buy-value": 500,
+    "sell-value": 250,
     "adrenaline-cost": 40,
     "ability": "weapons/staff-of-the-dead/mass-summon",
     "ability-weapon": "weapons/staff-of-the-dead/staff-of-the-dead",
+    "ability-weapon-secondary": "weapons/staff-of-the-dead/summon-move-zombies",
     "active-tooltip": false,
 
     "weapon-sfx":
