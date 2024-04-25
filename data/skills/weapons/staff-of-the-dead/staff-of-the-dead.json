@@ -18,7 +18,7 @@
     "sound-name": "special-effects/fire-impact",
     "animation": "channel",
     "animation-weapon": "attack-channel",
-    "follower": true,
+    "follower": false,
     "give-rewards": false,
     "limit-cast": 3,
     "attribute-percent": 1.00,
