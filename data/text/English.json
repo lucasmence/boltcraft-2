@@ -451,6 +451,7 @@
     "GREATSWORD-CAPTION": "Greatsword",
     "ARCANE-GREATSTAFF-CAPTION": "Arcane Greatstaff",
     "STAFF-OF-THE-STORMLANDS-CAPTION": "Staff of the Stormlands",
+    "DISASSEMBLER-CAPTION": "Disassembler",
 
     "KEY-CAPTION": "Key",
     "GOLDEN-KEY-CAPTION": "Golden Key",
@@ -671,7 +672,7 @@
     "PUNCH-DESCRIPTION": "Deals damage in melee range. \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type]",
     "DASH-DESCRIPTION": "Dashes forward!",
 
-    "ARROW-TURRET-DESCRIPTION": "Summons a Turret that attacks nearby enemies. \n{info}Unit:@ [unit-name] \n{info}Duration:@ [duration] second(s)",
+    "ARROW-TURRET-DESCRIPTION": "Summons a Turret that attacks nearby enemies. \n{info}Unit:@ [unit-name]",
     "DUMMY-DESCRIPTION": "Summons a Dummy to taunt nearby enemies. \n{info}Unit:@ [unit-name] \n{info}Duration:@ [duration] second(s)",
 
     "DUAL-SLICE-DESCRIPTION": "Deal damage twice, both physical and magical. \n{info}Damage:@ [<dual-slice-physical>damage] / [<dual-slice-magical>damage] \n{info}Damage type:@ [<dual-slice-physical>damage-type] / [<dual-slice-magical>damage-type]",
@@ -730,6 +731,7 @@
     "MEAT-DESCRIPTION": "\n{info}Food:@ [<food-meat>food-instant] \n{info}Heal:@ [<heal-meat>damage-instant]%",
     "ROTTEN-FLESH-DESCRIPTION": "\n{info}Food:@ [<food-rotten-flesh>food-instant] \n{info}Damage:@ [<damage-rotten-flesh>damage-instant]%",
     
+    "DISASSEMBLER-DESCRIPTION": "Sacrifices the selected ally {cyan}Dummy@/{cyan}Arrow Turret@/{cyan}Mech-Spider@ to restore half the {purple}energy cost@ to the user.",
     "SCROLL-OF-BARRICADE-DESCRIPTION": "\n{info}Duration:@ [<barricade><wall>duration] second(s)",
     "SCROLL-OF-FIREBALL-DESCRIPTION": "\n{info}Damage:@ [<fireball-blast>damage] \n{info}Damage type:@ [<fireball-blast>damage-type] \n{info}AoE:@ [<fireball-blast>range]",
     "SCROLL-OF-RAISE-DEAD-DESCRIPTION": "\n{info}Unit:@ [<raise-dead-area><raise-dead-minion>unit-name] \n{info}Duration:@ Until it dies.",

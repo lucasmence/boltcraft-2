@@ -452,6 +452,7 @@
     "GREATSWORD-CAPTION": "Espada Longa",
     "ARCANE-GREATSTAFF-CAPTION": "Grão-Cajado Arcano",
     "STAFF-OF-THE-STORMLANDS-CAPTION": "Cajado das Terras Tempestuosas",
+    "DISASSEMBLER-CAPTION": "Desmontador",
 
     "KEY-CAPTION": "Chave",
     "GOLDEN-KEY-CAPTION": "Chave Dourada",
@@ -681,7 +682,7 @@
     "PUNCH-DESCRIPTION": "Causa dano em alcançe corpo-a-corpo. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type]",
     "DASH-DESCRIPTION": "Move-se para frente!",
 
-    "ARROW-TURRET-DESCRIPTION": "Invoca uma Torreta que ataca inimigos próximos. \n{info}Unidade:@ [unit-name] \n{info}Duração:@ [duration] segundo(s)",
+    "ARROW-TURRET-DESCRIPTION": "Invoca uma Torreta que ataca inimigos próximos. \n{info}Unidade:@ [unit-name]",
     "DUMMY-DESCRIPTION": "Invoca um Dummy para provocar inimigos próximos. \n{info}Unidade:@ [unit-name] \n{info}Duração:@ [duration] segundo(s)",
 
     "DUAL-SLICE-DESCRIPTION": "Causa dano duas vezes, tanto físico quanto mágico. \n{info}Dano:@ [<dual-slice-physical>damage] / [<dual-slice-magical>damage] \n{info}Tipo de dano:@ [<dual-slice-physical>damage-type] / [<dual-slice-magical>damage-type]",
@@ -739,6 +740,7 @@
     "MEAT-DESCRIPTION": "\n{info}Comida:@ [<food-meat>food-instant] \n{info}Cura:@ [<heal-meat>damage-instant]%",
     "ROTTEN-FLESH-DESCRIPTION": "\n{info}Comida:@ [<food-rotten-flesh>food-instant] \n{info}Dano:@ [<damage-rotten-flesh>damage-instant]% ",
     
+    "DISASSEMBLER-DESCRIPTION": "Sacrifica o aliado selecionado {cyan}Dummy@/{cyan}Torreta@/{cyan}mMca-Aranha@ para restaurar metade do {purple}custo de mana@ para o usuário.",
     "SCROLL-OF-BARRICADE-DESCRIPTION": "\n{info}Duração:@ [<barricade><wall>duration] segundo(s)",
     "SCROLL-OF-FIREBALL-DESCRIPTION": "\n{info}Dano:@ [<fireball-blast>damage] \n{info}Tipo de dano:@ [<fireball-blast>damage-type] \n{info}AoE:@ [<fireball-blast>range]",
     "SCROLL-OF-RAISE-DEAD-DESCRIPTION": "\n{info}Unidade:@ [<raise-dead-area><raise-dead-minion>unit-name] \n{info}Duração:@ Até morrer.",
