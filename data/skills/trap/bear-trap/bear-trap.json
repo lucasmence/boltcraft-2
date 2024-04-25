@@ -4,7 +4,7 @@
     "caption": "BEAR-TRAP-CAPTION",
     "description": "BEAR-TRAP-DESCRIPTION",
     "icon": "icon/skill/bear-trap",
-    "energy-cost": 15,
+    "energy-cost": 20,
     "expiration": 0.00,
     "cooldown": 1.50,
     "cooldown-per-charge": 10.00,

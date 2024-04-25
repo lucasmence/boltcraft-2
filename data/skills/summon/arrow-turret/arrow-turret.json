@@ -5,11 +5,11 @@
     "description": "ARROW-TURRET-DESCRIPTION",
     "icon": "icon/skill/arrow-turret",
     "unit": "characters/special/arrow-turret",
-    "duration": 20.00,
+    "duration": 0.00,
     "range": 200,
-    "energy-cost": 35,
-    "cooldown": 30.00,
-    "cast-time": 0.20,
+    "energy-cost": 80,
+    "cooldown": 10.00,
+    "cast-time": 1.00,
     "cast-time-show": true,
     "stop-movement": true,
     "special-effect-texture": "",
@@ -27,8 +27,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "health", "coefficient": 0.50},
-                {"key": "duration", "coefficient": 0.10}
+                {"key": "health", "coefficient": 0.50}
             ]
         },
         {
