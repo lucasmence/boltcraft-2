@@ -87,8 +87,7 @@
                 [
                     {"value" : "units/demon-laugh"}
                 ]},
-                {"action" : "system-sleep", "floatValue": 3.0},
-                {"action" : "unit-pause", "floats": [{"value": 600.00}], "strings": [{"value" : "boss"}]}
+                {"action" : "system-sleep", "floatValue": 3.0}
             ]
         }
     ],
