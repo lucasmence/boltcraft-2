@@ -178,6 +178,7 @@
     <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillStackableCast.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillSubstitution.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillSummonMove.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillWeapon.cpp" />
     <ClCompile Include="source\main.cpp" />
     <ClCompile Include="source\game-core-system\ai\intelligence.cpp" />
@@ -439,6 +440,7 @@
     <ClInclude Include="source\game-core-system\skill\subclass\skillSteelstorm.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillSubstitution.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillSummon.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillSummonMove.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillTeleport.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillTrap.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillWanderer.hpp" />
