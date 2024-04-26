@@ -2,19 +2,6 @@
     "list":
     [
         {
-            "level-required": 1,
-            "visible": false,
-            "passives":
-            [
-                {"value": "stats/health-points"},
-                {"value": "stats/mana-points"},
-                {"value": "stats/physical-power"},
-                {"value": "stats/magical-power"},
-                {"value": "stats/critical-chance"},
-                {"value": "stats/movement-speed"}
-            ]
-        },
-        {
             "level-required": 2,
             "visible": false,
             "passives":
@@ -38,19 +25,6 @@
         },
         {
             "level-required": 4,
-            "visible": false,
-            "passives":
-            [
-                {"value": "stats/health-points"},
-                {"value": "stats/mana-points"},
-                {"value": "stats/physical-power"},
-                {"value": "stats/magical-power"},
-                {"value": "stats/critical-chance"},
-                {"value": "stats/movement-speed"}
-            ]
-        },
-        {
-            "level-required": 5,
             "visible": false,
             "passives":
             [
@@ -107,19 +81,6 @@
             ]
         },
         {
-            "level-required": 10,
-            "visible": false,
-            "passives":
-            [
-                {"value": "stats/health-points"},
-                {"value": "stats/mana-points"},
-                {"value": "stats/physical-power"},
-                {"value": "stats/magical-power"},
-                {"value": "stats/critical-chance"},
-                {"value": "stats/movement-speed"}
-            ]
-        },
-        {
             "level-required": 11,
             "visible": false,
             "passives":
@@ -166,16 +127,7 @@
                 {"value": "stats/critical-chance"},
                 {"value": "stats/movement-speed"}
             ]
-        },
-        {
-            "level-required": 15,
-            "passives":
-            [
-                {"value": "dispel/dispel"},
-                {"value": "giant-killer/giant-killer"},
-                {"value": "shattershield/shattershield"}
-            ]
-        },
+        },  
         {
             "level-required": 16,
             "visible": false,
@@ -207,8 +159,8 @@
             "passives":
             [
                 {"value": "dispel/dispel"},
-                {"value": "dispel/dispel"},
-                {"value": "dispel/dispel"}
+                {"value": "giant-killer/giant-killer"},
+                {"value": "shattershield/shattershield"}
             ]
         },
         {
@@ -222,19 +174,6 @@
                 {"value": "stats/magical-power"},
                 {"value": "stats/critical-chance"},
                 {"value": "stats/movement-speed"}
-            ]
-        },
-        {
-            "level-required": 20,
-            "visible": false,
-            "passives":
-            [
-                {"value": "stats/health-points-super"},
-                {"value": "stats/mana-points-super"},
-                {"value": "stats/physical-power-super"},
-                {"value": "stats/magical-power-super"},
-                {"value": "stats/critical-chance-super"},
-                {"value": "stats/movement-speed-super"}
             ]
         },
         {
@@ -261,19 +200,6 @@
         },
         {
             "level-required": 23,
-            "visible": false,
-            "passives":
-            [
-                {"value": "stats/health-points-super"},
-                {"value": "stats/mana-points-super"},
-                {"value": "stats/physical-power-super"},
-                {"value": "stats/magical-power-super"},
-                {"value": "stats/critical-chance-super"},
-                {"value": "stats/movement-speed-super"}
-            ]
-        },
-        {
-            "level-required": 25,
             "visible": false,
             "passives":
             [
