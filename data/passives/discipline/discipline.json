@@ -1,0 +1,25 @@
+{
+    "type": "ability-cast",
+    "name": "discipline",
+    "caption": "DISCIPLINE-CAPTION",
+    "description": "DISCIPLINE-DESCRIPTION",
+    "icon": "icon/skill/discipline",
+    "cooldown": 0.00,
+    "auto-cast-loop": 1.00,
+    "buff": 
+    [
+        {"value" : "passives/devotion/devotion"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}
