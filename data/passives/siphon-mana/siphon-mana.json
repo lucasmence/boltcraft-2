@@ -1,0 +1,24 @@
+{
+    "type": "ability-cast",
+    "name": "siphon-mana",
+    "caption": "SIPHON-MANA-CAPTION",
+    "description": "SIPHON-MANA-DESCRIPTION",
+    "icon": "icon/passive/siphon-mana",
+    "buy-value": 0,
+    "cooldown": 0.00,
+    "buff": [{"value" : "passives/siphon-mana/siphon-mana"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    },
+    "trigger-value":
+    [
+        {"field": "energy-restore-instant", "value": 0.02}
+    ]
+}

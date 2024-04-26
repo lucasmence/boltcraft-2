@@ -206,9 +206,9 @@
             "level-required": 18,
             "passives":
             [
-                {"value": "dispel/dispel"},
-                {"value": "dispel/dispel"},
-                {"value": "dispel/dispel"}
+                {"value": "warm-up/warm-up"},
+                {"value": "shard-armor/shard-armor"},
+                {"value": "siphon-mana/siphon-mana"}
             ]
         },
         {
