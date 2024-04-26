@@ -245,6 +245,45 @@
                 {"value": "dispel/dispel"},
                 {"value": "dispel/dispel"}
             ]
+        },
+        {
+            "level-required": 22,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points-super"},
+                {"value": "stats/mana-points-super"},
+                {"value": "stats/physical-power-super"},
+                {"value": "stats/magical-power-super"},
+                {"value": "stats/critical-chance-super"},
+                {"value": "stats/movement-speed-super"}
+            ]
+        },
+        {
+            "level-required": 23,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points-super"},
+                {"value": "stats/mana-points-super"},
+                {"value": "stats/physical-power-super"},
+                {"value": "stats/magical-power-super"},
+                {"value": "stats/critical-chance-super"},
+                {"value": "stats/movement-speed-super"}
+            ]
+        },
+        {
+            "level-required": 25,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points-super"},
+                {"value": "stats/mana-points-super"},
+                {"value": "stats/physical-power-super"},
+                {"value": "stats/magical-power-super"},
+                {"value": "stats/critical-chance-super"},
+                {"value": "stats/movement-speed-super"}
+            ]
         }
     ]
 }

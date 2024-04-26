@@ -245,6 +245,45 @@
                 {"value": "dispel/dispel"},
                 {"value": "discipline/discipline"}
             ]
+        },
+        {
+            "level-required": 22,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points-super"},
+                {"value": "stats/health-points-regeneration-super"},
+                {"value": "stats/physical-power-super"},
+                {"value": "stats/physical-armor-super"},
+                {"value": "stats/magical-armor-super"},
+                {"value": "stats/movement-speed-super"}
+            ]
+        },
+        {
+            "level-required": 23,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points-super"},
+                {"value": "stats/health-points-regeneration-super"},
+                {"value": "stats/physical-power-super"},
+                {"value": "stats/physical-armor-super"},
+                {"value": "stats/magical-armor-super"},
+                {"value": "stats/movement-speed-super"}
+            ]
+        },
+        {
+            "level-required": 25,
+            "visible": false,
+            "passives":
+            [
+                {"value": "stats/health-points-super"},
+                {"value": "stats/health-points-regeneration-super"},
+                {"value": "stats/physical-power-super"},
+                {"value": "stats/physical-armor-super"},
+                {"value": "stats/magical-armor-super"},
+                {"value": "stats/movement-speed-super"}
+            ]
         }
     ]
 }
