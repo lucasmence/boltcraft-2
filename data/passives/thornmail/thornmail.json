@@ -1,0 +1,20 @@
+{
+    "type": "ability-cast",
+    "name": "thornmail",
+    "caption": "THORNMAIL-CAPTION",
+    "description": "THORNMAIL-DESCRIPTION",
+    "icon": "icon/passive/thornmail",
+    "cooldown": 0.00,
+    "buff": [{"value" : "passives/thornmail/thornmail"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}

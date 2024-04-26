@@ -206,8 +206,8 @@
             "level-required": 18,
             "passives":
             [
-                {"value": "dispel/dispel"},
-                {"value": "dispel/dispel"},
+                {"value": "thornmail/thornmail"},
+                {"value": "masochism/masochism"},
                 {"value": "dispel/dispel"}
             ]
         },
