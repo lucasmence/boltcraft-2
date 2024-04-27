@@ -215,8 +215,8 @@
             "level-required": 24,
             "passives":
             [
-                {"value": "dispel/dispel"},
-                {"value": "dispel/dispel"},
+                {"value": "cheat-death/cheat-death"},
+                {"value": "gladiator/gladiator"},
                 {"value": "discipline/discipline"}
             ]
         }
