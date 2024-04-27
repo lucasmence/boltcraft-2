@@ -1,0 +1,26 @@
+{
+    "type": "ability-cast",
+    "name": "take-cover",
+    "caption": "TAKE-COVER-CAPTION",
+    "description": "TAKE-COVER-DESCRIPTION",
+    "icon": "icon/passive/take-cover",
+    "cooldown": 0.00,
+    "range-prop": 48,
+    "auto-cast-loop": 0.50,
+    "abilities": 
+    [
+        {"value" : "passives/take-cover/take-cover"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}
