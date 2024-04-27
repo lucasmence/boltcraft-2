@@ -3,7 +3,7 @@
     "name": "cyborg",
     "caption": "CYBORG-CAPTION",
     "description": "CYBORG-DESCRIPTION",
-    "icon": "icon/skill/cyborg",
+    "icon": "icon/passive/cyborg",
     "cooldown": 0.00,
     "auto-cast-loop": 1.00,
     "passives": 
