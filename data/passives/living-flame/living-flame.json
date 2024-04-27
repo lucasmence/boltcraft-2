@@ -1,0 +1,26 @@
+{
+    "type": "attribute-boost",
+    "name": "living-flame",
+    "caption": "LIVING-FLAME-CAPTION",
+    "description": "LIVING-FLAME-DESCRIPTION",
+    "icon": "icon/passive/living-flame",
+    "cooldown": 0.00,
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    },
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 50
+        }
+    ]
+}

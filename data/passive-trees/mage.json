@@ -210,6 +210,15 @@
                 {"value": "stats/critical-chance-super"},
                 {"value": "stats/movement-speed-super"}
             ]
+        },
+        {
+            "level-required": 24,
+            "passives":
+            [
+                {"value": "living-flame/living-flame"},
+                {"value": "winterlord/winterlord"},
+                {"value": "mistruler/mistruler"}
+            ]
         }
     ]
 }

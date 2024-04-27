@@ -1,0 +1,25 @@
+{
+    "type": "ability-cast",
+    "name": "mistruler",
+    "caption": "MISTRULER-CAPTION",
+    "description": "MANA-COST-REDUCTION-DESCRIPTION",
+    "icon": "icon/passive/mistruler",
+    "cooldown": 0.00,
+    "auto-cast-loop": 1.00,
+    "abilities": 
+    [
+        {"value" : "passives/mistruler/mistruler"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}
