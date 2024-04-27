@@ -3,7 +3,7 @@
     "name": "discipline",
     "caption": "DISCIPLINE-CAPTION",
     "description": "DISCIPLINE-DESCRIPTION",
-    "icon": "icon/skill/discipline",
+    "icon": "icon/passive/discipline",
     "cooldown": 0.00,
     "auto-cast-loop": 1.00,
     "buff": 
