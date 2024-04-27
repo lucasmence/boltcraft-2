@@ -1,0 +1,27 @@
+{
+    "type": "ability-cast",
+    "name": "headshot",
+    "caption": "HEADSHOT-CAPTION",
+    "description": "HEADSHOT-DESCRIPTION",
+    "icon": "icon/passive/headshot",
+    "cooldown": 0.00,
+    "buff": 
+    [
+        {"value" : "passives/headshot/headshot"}
+    ],
+    "passives": 
+    [
+        {"value" : "critical/critical"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": true,
+        "deal-damage-session": false
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "type": "ability-cast",
+    "name": "caltrop",
+    "caption": "CALTROP-CAPTION",
+    "description": "CALTROP-DESCRIPTION",
+    "icon": "icon/passive/caltrop",
+    "cooldown": 0.00,
+    "auto-cast-loop": 3.00,
+    "abilities": 
+    [
+        {"value" : "passives/caltrop/caltrop"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}
