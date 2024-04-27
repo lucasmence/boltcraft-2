@@ -15,7 +15,7 @@
     "invincible": true,
     "terrain-immune": true,
     "silent": true,
-    "wanderer": "wanderer-follower",
+    "wanderer": "wanderer-free-companion",
     "texture": "unit/tundra-spirit",
     "abilities":
     [

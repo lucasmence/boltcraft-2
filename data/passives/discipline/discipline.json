@@ -8,7 +8,7 @@
     "auto-cast-loop": 1.00,
     "buff": 
     [
-        {"value" : "passives/devotion/devotion"}
+        {"value" : "passives/discipline/discipline"}
     ],
     "target-self": true,
     "target-ally": false,

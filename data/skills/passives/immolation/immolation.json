@@ -5,41 +5,39 @@
     "description": "IMMOLATION-DESCRIPTION",
     "icon": "icon/passive/immolation",
     "scale": 1.00,
-    "area": 64,
+    "area": 96,
     "range": 0,
     "damage": 1,
+    "damage-type": 1,
     "lifesteal": 0,
     "critical-chance": 0,
-    "damage-type": 0,
     "energy-cost": 0,
     "cooldown": 0.00,
     "cooldown-reduction": 0,
     "cast-time": 0.0,
     "cast-time-show": false,
     "delay": 0.00,
-    "continuous": false,
-    "duration": 0.00,
-    "interval-damage": 0.0,
     "special-effect-texture": "",
-    "special-effect-texture-delay": "",
-    "sound-name-continuous": "",
     "sound-name": "",
-    "sound-name-delay": "",
     "animation": "",
+    "buff": 
+    [
+        {"value": "passives/immolation/burning"}
+    ],
     "attributes":
     [
         {
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.10}
+                {"key": "damage", "coefficient": 0.05}
             ]
         },
         {
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.25}
+                {"key": "damage", "coefficient": 0.125}
             ]
         }
     ]

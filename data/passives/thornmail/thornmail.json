@@ -16,5 +16,9 @@
         "deal-damage": false,
         "deal-damage-critical": false,
         "deal-damage-session": false
-    }
+    },
+    "trigger-value":
+    [
+        {"field": "damage-instant", "value": 0.33}
+    ]
 }

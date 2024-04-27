@@ -919,7 +919,7 @@
     "STALKER-DESCRIPTION": "Restores mana per second when standing near walls. \n{info}Value:@ [<stalker>energy-restore-instant]",
     
     "THORNMAIL-DESCRIPTION": "Returns part of the damage dealt against a melee enemy. \n{info}Value:@ [trigger-value-damage-instant]%",
-    "IMMOLATION-DESCRIPTION": "Deals damage per second to nearby enemies. \n{info}Damage:@ [<immolation>damage] \n{info}Damage Type:@ [<immolation>damage-type]",
+    "IMMOLATION-DESCRIPTION": "Deals damage each {yellow}0.5@ second to nearby enemies. \n{info}Damage:@ [<immolation>damage] \n{info}Damage Type:@ [<immolation>damage-type]",
     "DEVOTION-DESCRIPTION": "Restores health when using a non-weapon skill. \n{info}Heal:@ [<devotion>damage-instant]%", 
     "WARM-UP-DESCRIPTION": "Increases magical power when dealing damage. \n{info}Value:@ [<boost-warm-up>MAGICAL-POWER] \n{info}Duration:@ [<boost-warm-up>duration] second(s)",
     "SHARD-ARMOR-DESCRIPTION": "Gains temporary shield based on damage dealt. \n{info}Value:@ [trigger-value-shield-value]% \n{info}Shield - duration:@ [<shard-armor>duration] second(s).",

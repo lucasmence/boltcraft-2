@@ -4,21 +4,22 @@
     "caption": "IMMOLATION-CAPTION",
     "description": "IMMOLATION-DESCRIPTION",
     "icon": "icon/passive/immolation",
-    "cooldown": 1.00,
-    "buff": 
+    "cooldown": 0.00,
+    "auto-cast-loop": 0.50,
+    "abilities": 
     [
         {"value" : "passives/immolation/immolation"}
     ],
     "target-self": true,
     "target-ally": false,
     "target-enemy": false,
-    "range-check-cycle": 0.15,
+    "sfx" : "",
+    "sfx-behind" : true,
     "events":
     {
         "cast-skill": false,
         "take-damage": false,
         "deal-damage": false,
-        "deal-damage-critical": false,
-        "range-check-enemy": 150
+        "deal-damage-critical": false
     }
 }

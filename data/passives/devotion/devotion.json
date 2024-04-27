@@ -9,10 +9,9 @@
     [
         {"value" : "passives/devotion/devotion"}
     ],
-    "target-self": false,
+    "target-self": true,
     "target-ally": false,
-    "target-enemy": true,
-    "cast-skill-weapon": false,
+    "target-enemy": false,
     "events":
     {
         "cast-skill": true,
