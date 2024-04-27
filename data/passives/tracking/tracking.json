@@ -1,0 +1,29 @@
+{
+    "type": "ability-cast",
+    "name": "tracking",
+    "caption": "TRACKING-CAPTION",
+    "description": "TRACKING-DESCRIPTION",
+    "icon": "icon/passive/tracking",
+    "cooldown": 0.00,
+    "auto-cast-loop": 5.00,
+    "passives": 
+    [
+        {"value" : "tracking/tracking-detector"}
+    ],
+    "abilities": 
+    [
+        {"value" : "passives/tracking/tracking"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

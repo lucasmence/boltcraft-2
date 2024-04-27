@@ -1,0 +1,22 @@
+{
+    "type": "aoe-target",
+    "name": "tracking",
+    "caption": "TRACKING-CAPTION",
+    "description": "TRACKING-DESCRIPTION",
+    "icon": "icon/passive/tracking",
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "stop-movement": false,
+    "range": 0,
+    "area": 2000,
+    "target-ally": false,
+    "target-self": false,
+    "target-enemy": true,
+    "max-targets": 10,
+    "missile": "passives/tracking/missile",
+    "animation": "",
+    "sound-name-active": ""
+    
+}

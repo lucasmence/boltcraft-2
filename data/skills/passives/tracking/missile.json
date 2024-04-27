@@ -1,0 +1,40 @@
+{
+    "type": "linear",
+    "name": "missile",
+    "caption": "MISSILE-CAPTION",
+    "description": "MISSILE-DESCRIPTION",
+    "icon": "icon/skill/attack",  
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "",
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 6.0, "max": 6.0},
+            "time": {"min": 2.0, "max": 2.0},
+            "color": {"min":{"red": 150, "green": 200, "blue": 200, "alpha": 100}, "max":{"red": 200, "green": 255, "blue": 255, "alpha": 150}},
+            "speed": {"min": 50.0, "max": 100.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.15
+        },
+        "range": 2000,
+        "speed": 500,
+        "camera-shake-damage": 0.00,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "auto-rotate": false,
+        "self-angle": false,
+        "point-area": true,
+        "environments-destroy": false,
+        "prop-collide": false,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}]
+    }
+}
