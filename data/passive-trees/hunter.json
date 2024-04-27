@@ -215,8 +215,8 @@
             "level-required": 24,
             "passives":
             [
-                {"value": "cyborg/cyborg"},
-                {"value": "cyborg/cyborg"},
+                {"value": "caltrop/caltrop"},
+                {"value": "headshot/headshot"},
                 {"value": "cyborg/cyborg"}
             ]
         }
