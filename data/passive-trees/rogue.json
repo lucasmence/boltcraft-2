@@ -180,9 +180,9 @@
             "level-required": 21,
             "passives":
             [
-                {"value": "dispel/dispel"},
-                {"value": "dispel/dispel"},
-                {"value": "dispel/dispel"}
+                {"value": "bittersteel/bittersteel"},
+                {"value": "secret-menu/secret-menu"},
+                {"value": "shadowstep/shadowstep"}
             ]
         },
         {
@@ -209,6 +209,15 @@
                 {"value": "stats/magical-power-super"},
                 {"value": "stats/critical-chance-super"},
                 {"value": "stats/movement-speed-super"}
+            ]
+        },
+        {
+            "level-required": 24,
+            "passives":
+            [
+                {"value": "painkiller/painkiller"},
+                {"value": "combo/combo"},
+                {"value": "black-ops/black-ops"}
             ]
         }
     ]
