@@ -8,5 +8,6 @@
     "level": 2,
     "buy-value": 400,
     "sell-value": 200,
-    "consumible": true
+    "consumible": true,
+    "potion": true
 }

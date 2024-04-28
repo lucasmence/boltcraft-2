@@ -9,5 +9,6 @@
     "buy-value": 200,
     "sell-value": 100,
     "potion-type": "health",
-    "consumible": true
+    "consumible": true,
+    "potion": true
 }

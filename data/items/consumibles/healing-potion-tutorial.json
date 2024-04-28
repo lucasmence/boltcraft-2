@@ -10,5 +10,6 @@
     "sell-value": 0,
     "potion-type": "health",
     "consumible": true,
-    "save-allowed": false
+    "save-allowed": false,
+    "potion": true
 }
