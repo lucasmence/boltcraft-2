@@ -1,0 +1,24 @@
+{
+    "type": "cooldown-reduction",
+    "name": "black-ops",
+    "caption": "BLACK-OPS-CAPTION",
+    "description": "BLACK-OPS-DESCRIPTION",
+    "icon": "icon/passive/black-ops",
+    "passives": 
+    [
+        {"value" : "black-ops/evasion"}
+    ],
+    "cooldown": 1.00,
+    "auto-cast": true,
+    "cooldown-reduction-value": 0.50,
+    "cooldown-reduction-ability-minimum": 1.00,
+    "sfx-cast": "",
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "stand": true
+    }
+}

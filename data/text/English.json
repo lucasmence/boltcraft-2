@@ -927,7 +927,7 @@
     "ARTILLERY-DESCRIPTION": "Dealing long-range damage disarms enemies. \n{info}Disarm - duration:@ [<artillery>duration] second(s). \n{info}Cooldown per target:@ [<seal-artillery>duration] second(s).",
     "TAKE-COVER-DESCRIPTION": "Receveis bonus {orange}Physical Damage@ while standing next to a wall. \n{info}Value:@ [<boost-take-cover>PHYSICAL-POWER]",
     "TRACKING-DESCRIPTION": "Tracks enemies across the map and breaks invisibility of nearby enemies.", 
-    "BITTERSTEEL-DESCRIPTION": "Increases damage dealt by any source.",
+    "BITTERSTEEL-DESCRIPTION": "Increases damage dealt by any source. \n{info}Value:@ [trigger-value-damage-instant]%",
     "COMBO-DESCRIPTION": "When using an item, receive the effect of a random potion.",
     "SHADOWSTEP-DESCRIPTION": "Reduces the mana cost of all skills.",
 
@@ -943,7 +943,7 @@
     "TENACITY-DESCRIPTION": "{info}Tenacity:@ [tenacity]",
     "PAINKILLER-DESCRIPTION": "Executes enemies with low health, reduced value against bosses. \n{info}Percent Health:@ [<painkiller>execute-health-below]x",
     "SECRET-MENU-DESCRIPTION": "Merchants start selling more items.",
-    "BLACK-OPS-DESCRIPTION": "Increases movement speed and reduces skill cooldowns while out of combat.",
+    "BLACK-OPS-DESCRIPTION": "Reduces the cooldown of ALL abilities by {cyan}50%@.",
 
     "ROARING-SKULL-DESCRIPTION": "Dealing damage fires an explosive skull. \n{info}Trigger count:@ [trigger-count] \n{info}Damage:@ [<skull-blast><skull-blast-damage>damage] \n{info}Damage type:@ [<skull-blast><skull-blast-damage>damage-type].",
     "DREAD-ROBES-DESCRIPTION": "Grants saturation when taking damage. \n{info}Saturation - duration:@ [<dread-robes>duration] second(s).",
