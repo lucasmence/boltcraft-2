@@ -1,0 +1,31 @@
+{
+    "type": "random-cast",
+    "name": "combo",
+    "caption": "COMBO-CAPTION",
+    "description": "COMBO-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "sfx-casting" : "",
+    "animation": "",
+    "camera-shake": 0.00,
+    "abilities":
+    [
+        {"value": "passives/combo/healing-potion"},
+        {"value": "passives/combo/mana-potion"},
+        {"value": "passives/combo/speed-potion"},
+        {"value": "passives/combo/adrenaline-potion"},
+        {"value": "passives/combo/protection-potion"}
+    ],
+    "labels":
+    [
+        {"value": "SHRINE-HEAL-CAPTION"},
+        {"value": "SHRINE-MANA-CAPTION"},
+        {"value": "SHRINE-HASTE-CAPTION"},
+        {"value": "SHRINE-ADRENALINE-CAPTION"},
+        {"value": "SHRINE-SHIELD-CAPTION"}      
+    ]        
+}

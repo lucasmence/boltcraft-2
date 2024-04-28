@@ -1,0 +1,24 @@
+{
+    "type": "ability-cast",
+    "name": "combo",
+    "caption": "COMBO-CAPTION",
+    "description": "COMBO-DESCRIPTION",
+    "icon": "icon/passive/combo",
+    "cooldown": 0.00,
+    "abilities": 
+    [
+        {"value" : "passives/combo/combo"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "use-potion": true,
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}

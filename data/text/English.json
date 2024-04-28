@@ -514,6 +514,7 @@
     "SHRINE-SHIELD-CAPTION": "Shield!",
     "SHRINE-SUMMON-CAPTION": "Summon!",
     "SHRINE-BOOST-CAPTION": "Power Boost!",
+    "SHRINE-ADRENALINE-CAPTION": "Adrenaline!",
 
     "BOW-CAPTION": "Bow",
     "DAGGER-CAPTION": "Dagger",
@@ -928,7 +929,7 @@
     "TAKE-COVER-DESCRIPTION": "Receveis bonus {orange}Physical Damage@ while standing next to a wall. \n{info}Value:@ [<boost-take-cover>PHYSICAL-POWER]",
     "TRACKING-DESCRIPTION": "Tracks enemies across the map and breaks invisibility of nearby enemies.", 
     "BITTERSTEEL-DESCRIPTION": "Increases damage dealt by any source. \n{info}Value:@ [trigger-value-damage-instant]%",
-    "COMBO-DESCRIPTION": "When using an item, receive the effect of a random potion.",
+    "COMBO-DESCRIPTION": "When using a potion, receive the effect of a random potion.",
     "SHADOWSTEP-DESCRIPTION": "Reduces the mana cost of all skills.",
 
     "CHEAT-DEATH-DESCRIPTION": "Negates fatal damage. \n{info}Invulnerability:@ [<cheat-death>duration] second(s).",

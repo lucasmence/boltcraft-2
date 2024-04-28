@@ -515,6 +515,7 @@
     "SHRINE-SHIELD-CAPTION": "Escudo!",
     "SHRINE-SUMMON-CAPTION": "Invocação!",
     "SHRINE-BOOST-CAPTION": "Poder!",
+    "SHRINE-ADRENALINE-CAPTION": "Adrenalina!",
 
     "BOW-CAPTION": "Arco",
     "DAGGER-CAPTION": "Adaga",
@@ -945,7 +946,7 @@
     "HEADSHOT-DESCRIPTION": "Ao ficar um periodo sem causar nenhum tipo de dano, faz com que a próxima instância de dano seja {red}crítico@.",
     "CYBORG-DESCRIPTION": "Reduz o consumo de comida e aumenta permanentemente a tenacidade.",
     "BITTERSTEEL-DESCRIPTION": "Aumenta o dano causado por qualquer fonte.",
-    "COMBO-DESCRIPTION": "Ao utilizar um item, receba o efeito de uma poção aleatória.",
+    "COMBO-DESCRIPTION": "Ao utilizar uma poção, receba o efeito de outra poção aleatória.",
     "SHADOWSTEP-DESCRIPTION": "Reduz o custo de mana de todas as habilidades.",
     "CAMOUFLAGE-DESCRIPTION": "Torna o usuário permanentemente invisível enquanto fora de combate, ao causar ou receber dano, esse efeito é cortado. Este efeito também é cancelado quando o usuário se apróximar demais de um inimigo.",
     "SECRET-MENU-DESCRIPTION": "Os mercadores passam a vender mais itens.",
