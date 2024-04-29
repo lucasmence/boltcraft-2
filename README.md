@@ -5,6 +5,6 @@
 - [X] Procedural Generation
 - [X] Fog of War
 - [X] Game Content
-- [ ] Alpha -> Current Development
-- [ ] Beta
+- [X] Alpha
+- [ ] Beta -> Current Development
 - [ ] Final release
