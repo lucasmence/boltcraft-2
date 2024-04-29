@@ -595,7 +595,7 @@
     "HOWL-OF-TERROR-CAPTION": "Rugido do Terror",
     "SCREAM-CAPTION": "Grito",
     "SHIELD-BASTION-CAPTION": "Bastião de Escudo",
-    "SCORCHED-LAND-CAPTION": "Terra Abrasada",
+    "HEAT-WAVE-CAPTION": "Onda de Calor",
     "FROZEN-WALL-CAPTION": "Parede Congelada",
     "VORTEX-CAPTION": "Vórtice",
     "RAIN-OF-ARROWS-CAPTION": "Chuva de Flechas",
@@ -616,6 +616,7 @@
     "MECH-SPIDER-CAPTION": "Meca-Aranha",
     "FAKE-BUSH-CAPTION": "Arbusto Falso",
     "HOP-CAPTION": "Saltar",
+    "WILDFIRE-CAPTION": "Fogo Descontrolado",
 
     "BOW-DESCRIPTION": "{info}Dano - Min.:@ [<missile>damage,empty] \n{info}Dano - Max.:@ [<missile>damage,full] \n{info}Tipo de dano:@ [<missile>damage-type] \n{info}Tempo de carregamento:@ [load-time] segundo(s) ",
     "BOW-ACTIVE-DESCRIPTION": "{info}Dano:@ [<missile>damage] \n{info}Tipo de dano:@ [<missile>damage-type]",
@@ -702,7 +703,7 @@
     "HOWL-OF-TERROR-DESCRIPTION": "Causa dano ao redor do usuário e amedrontamento em inimigos. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Duração - amedrontamento:@  segundo(s).",
     "SCREAM-DESCRIPTION": "Causa dano em area cônica e fraqueza em inimigos. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Duração - enfraquecimento:@ [<weakness>duration] segundo(s).",
     "SHIELD-BASTION-DESCRIPTION": "Projeta escudos ao redor do usuário que bloqueiam projéteis inimigos. \n{info}Duração:@ [duration] segundo(s).",
-    "SCORCHED-LAND-DESCRIPTION": "Gera uma área de chamas no local indicado que causa dano por segundo. \n{info}Dano:@ [<smoke><scorched-land-damage>damage-instant] \n{info}Tipo de dano:@ [<smoke><scorched-land-damage>damage-type] \n{info}Intervalo:@ [<smoke><scorched-land-damage>duration] segundo(s). \n{info}Duração:@ [<smoke>duration] segundo(s).",
+    "HEAT-WAVE-DESCRIPTION": "Cria um campo de calor que reduz {orange}Poder Físico@ e {purple}Armadura Mágica@. \n{info}Redução de Armadura Mágica:@ [<smoke><heat-wave>armor-magical] \n{info}Redução de potência física:@ [<smoke><heat-wave>PHYSICAL-POWER] \n{info}Duração:@ [<smoke>duration] segundo(s)",
     "FROZEN-WALL-DESCRIPTION": "Gera uma parede de gelo que congela inimigos. \n{info}Duração:@ [<frozen-wall-area>duration] segundo(s).",
     "VORTEX-DESCRIPTION": "Atordoa inimigos e arrasta eles para o centro do local indicado. \n{info}Dano por segundo:@ [<vortex-damage>damage] \n{info}Tipo de dano:@ [<vortex-damage>damage-type] \n{info}Duração:@ [<vortex-damage>duration] segundo(s).",
     "RAIN-OF-ARROWS-DESCRIPTION": "Causa dano por segundo e lentidão em inimigos em uma pequena área. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Intervalo:@ [interval-damage] segundo(s). \n{info}Lentidão:@ [<slow>movement-speed]%  \n{info}Duração:@ [duration] segundo(s).",
@@ -724,6 +725,8 @@
     "MECH-SPIDER-DESCRIPTION": "Invoca uma ardilosa aranha robótica para lutar por você. \nReconjure para mover a unidade convocada.",
     "FAKE-BUSH-DESCRIPTION": "Cria um arbusto falso que concede invisibilidade e persiste até ser destruido.",
     "HOP-DESCRIPTION": "Salta na direção indicada, caso acerte algum inimigo ao aterrizar, causa dano e atordoamento e repete este efeito por mais uma vez.",
+
+    "WILDFIRE-DESCRIPTION": "Gera uma área de chamas no local indicado que causa dano por segundo. \n{info}Dano - Inicial:@ [damage] \n{info}Dano:@ [<smoke><wildfire-damage>damage-instant] \n{info}Tipo de dano:@ [<smoke><wildfire-damage>damage-type] \n{info}Intervalo:@ [<smoke><wildfire-damage>duration] segundo(s). \n{info}Duração:@ [<smoke>duration] segundo(s).",
 
     "ADRENALINE-POTION-DESCRIPTION": "\n{info}Disponibiliza o uso da habilidade especial da arma (não use enquanto a habilidade especial estiver em espera).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Queimadura - dano:@ [<burning>damage] \n{info}Queimadura - Tipo de dano:@ [<burning>damage-type] \n{info}Queimadura - duração:@ [<burning>duration] segundo(s) ",

@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "debuff",
-    "name": "scorched-land-damage",
+    "name": "wildfire-damage",
     "caption": "MARK-CAPTION",
     "description": "MARK-DESCRIPTION",
     "icon": "icon/skill/attack",
@@ -40,7 +40,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "damage-instant", "coefficient": 0.10}
+                {"key": "damage-instant", "coefficient": 0.08}
             ]
         }
     ]

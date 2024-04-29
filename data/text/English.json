@@ -585,7 +585,7 @@
     "HOWL-OF-TERROR-CAPTION": "Howl of Terror",
     "SCREAM-CAPTION": "Scream",
     "SHIELD-BASTION-CAPTION": "Shield Bastion",
-    "SCORCHED-LAND-CAPTION": "Scorched Land",
+    "HEAT-WAVE-CAPTION": "Heat Wave",
     "FROZEN-WALL-CAPTION": "Frozen Wall",
     "VORTEX-CAPTION": "Vortex",
     "RAIN-OF-ARROWS-CAPTION": "Rain of Arrows",
@@ -606,6 +606,7 @@
     "MECH-SPIDER-CAPTION": "Mech-Spider",
     "FAKE-BUSH-CAPTION": "Fake Bush",
     "HOP-CAPTION": "Hop",
+    "WILDFIRE-CAPTION": "Wildfire",
 
     "BOW-DESCRIPTION": "{info}Damage - Min.:@ [<missile>damage,empty] \n{info}Damage - Max.:@ [<missile>damage,full] \n{info}Damage type:@ [<missile>damage-type] \n{info}Charging time:@ [load-time] second(s) ",
     "BOW-ACTIVE-DESCRIPTION": "{info}Damage:@ [<missile>damage] \n{info}Damage type:@ [<missile>damage-type]",
@@ -692,7 +693,7 @@
     "HOWL-OF-TERROR-DESCRIPTION": "Causes damage around the user and inflicts fear to the enemies. \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n {info}Duration - fear:@ second(s)",
     "SCREAM-DESCRIPTION": "Causes damage in a conical area and weakness to enemies. \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Duration - weakness:@ [<weakness>duration] second(s)",
     "SHIELD-BASTION-DESCRIPTION": "Projects shields around the user that block enemy projectiles. \n{info}Duration:@ [duration] second(s).",
-    "SCORCHED-LAND-DESCRIPTION": "Creates an area of flames at the indicated location that deals damage per second. \n{info}Damage:@ [<smoke><scorched-land-damage>damage-instant] \n{info}Damage type:@ [<smoke><scorched-land-damage>damage-type] \n{info}Interval:@ [<smoke><scorched-land-damage>duration] second(s) \n{info}Duração:@ [<smoke>duration] segundo(s)",
+    "HEAT-WAVE-DESCRIPTION": "Creates a heat field that reduces enemies {orange}Physical Power@ and {purple}Magical Armor@. \n{info}Magical Armor Reduction:@ [<smoke><heat-wave>armor-magical] \n{info}Physical Power Reduction:@ [<smoke><heat-wave>PHYSICAL-POWER] \n{info}Duration:@ [<smoke>duration] second(s)",
     "FROZEN-WALL-DESCRIPTION": "Creates an ice wall that freezes enemies. \n{info}Duration:@ [<frozen-wall-area>duration] second(s)",
     "VORTEX-DESCRIPTION": "Stuns enemies and drags them to the center of the indicated location. \n{info}Damage per second:@ [<vortex-damage>damage] \n{info}Damage type:@ [<vortex-damage>damage-type] \n{info}Duration:@ [<vortex-damage>duration] second(s)",
     "RAIN-OF-ARROWS-DESCRIPTION": "Causes damage per second and slows enemies in a small area. \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Interval:@ [interval-damage] second(s). \n{info}Slowness:@ [<slow>movement-speed]% \n{info}Duration:@ [duration] second(s)",
@@ -715,6 +716,8 @@
     "MECH-SPIDER-DESCRIPTION": "Summons a cunning robotic spider to fight for you. \nRecast to move the summoned unit.",
     "FAKE-BUSH-DESCRIPTION": "Creates a fake bush that grants invisibility and persists until destroyed.",
     "HOP-DESCRIPTION": "Jump in the indicated direction, if you hit an enemy when landing, it causes damage and stun and repeats this effect one more time always landing {red}critical@ at second time. \n{info}Damage:@ [<hop-damage>damage] \n{info}Damage Type:@ [<hop-damage>damage-type] \n{info}Stun:@ [<hop-damage><stun>duration] second(s).",
+
+    "WILDFIRE-DESCRIPTION": "Creates an area of flames at the indicated location that deals damage per second. \n{info}Damage - initial:@ [damage] \n{info}Damage:@ [<smoke><wildfire-damage>damage-instant] \n{info}Damage type:@ [<smoke><wildfire-damage>damage-type] \n{info}Interval:@ [<smoke><wildfire-damage>duration] second(s) \n{info}Duration:@ [<smoke>duration] second(s)",
 
     "ADRENALINE-POTION-DESCRIPTION": "\n{info}Makes the use of the weapon's special ability available (do not use while the special ability is on cooldown).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Burning - damage:@ [<burning>damage] \n{info}Burning - damage type:@ [<burning>damage-type] \n{info}Burning - duration:@ [<burning>duration] second(s) ",

@@ -32,7 +32,7 @@
             "level-required": 15,
             "skills":
             [
-                {"value": "aoe/scorched-land/scorched-land"},
+                {"value": "aoe/heat-wave/heat-wave"},
                 {"value": "linear/frozen-wall/frozen-wall"},
                 {"value": "aoe/vortex/vortex"}
             ]
