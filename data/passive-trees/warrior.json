@@ -182,7 +182,7 @@
             [
                 {"value": "thornmail/thornmail"},
                 {"value": "immolation/immolation"},
-                {"value": "devotion/devotion"}
+                {"value": "discipline/discipline"}
             ]
         },
         {
@@ -217,7 +217,7 @@
             [
                 {"value": "cheat-death/cheat-death"},
                 {"value": "gladiator/gladiator"},
-                {"value": "discipline/discipline"}
+                {"value": "devotion/devotion"}
             ]
         }
     ]

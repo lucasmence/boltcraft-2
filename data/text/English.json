@@ -934,7 +934,7 @@
 
     "CHEAT-DEATH-DESCRIPTION": "Negates fatal damage. \n{info}Invulnerability:@ [<cheat-death>duration] second(s).",
     "GLADIATOR-DESCRIPTION": "{info}Lifesteal:@ [trigger-value-damage-instant]x.",
-    "DISCIPLINE-DESCRIPTION": "Reduces food consumption. \n{info}Food per second:@ [<discipline>food-instant-decimal]",
+    "DISCIPLINE-DESCRIPTION": "Removes food consumption.",
     "LIVING-FLAME-DESCRIPTION": "{info}[MAGICAL-POWER-CAPTION] bonus:@ [MAGICAL-POWER]",
     "WINTERLORD-DESCRIPTION": "Reduces the cooldown of ALL abilities by {cyan}100%@.",
     "MISTRULER-DESCRIPTION": "",
