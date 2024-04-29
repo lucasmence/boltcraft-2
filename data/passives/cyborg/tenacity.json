@@ -19,6 +19,6 @@
     },
     "stats":
     {
-        "tenacity": 30
+        "tenacity": 50
     }
 }

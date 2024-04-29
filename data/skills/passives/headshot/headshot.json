@@ -21,6 +21,7 @@
     "delay": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
+    "distance-minimum": 200,
     "distance": 99999,
     "particles-cast": {"red": 75, "green": 75, "blue": 75, "alpha": 200, "size": 40.0},
     "stop-movement": false,
