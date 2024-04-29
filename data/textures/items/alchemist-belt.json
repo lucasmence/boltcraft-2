@@ -1,6 +1,6 @@
 {
     "texturename" : "items/alchemist-belt",
-    "light-color": {"red": 200, "green": 200, "blue": 255, "alpha": 128},
+    "light-color": {"red": 200, "green": 200, "blue": 0, "alpha": 128},
     "light-range": 96,
     "light-intensity": 0.3,
     "motion-trail-frequency": 0.02,
