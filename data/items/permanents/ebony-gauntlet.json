@@ -6,15 +6,7 @@
     "texture": "items/ebony-gauntlet",
     "level": 2,
     "buy-value": 1200,
-    "sell-value": 600,
-    "armor-physical": 1,    
-    "attributes":
-    [
-        {
-            "name": "PHYSICAL-POWER",
-            "value": 10
-        }
-    ],
+    "sell-value": 600,  
     "passives":
     [
         {"value": "items/ebony-gauntlet/ebony-gauntlet"}

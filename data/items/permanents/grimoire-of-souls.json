@@ -7,14 +7,6 @@
     "level": 2,
     "buy-value": 1200,
     "sell-value": 600,
-    "energy-regeneration": 0.50,
-    "attributes":
-    [
-        {
-            "name": "MAGICAL-POWER",
-            "value": 8
-        }
-    ],
     "passives":
     [
         {"value": "items/grimoire-of-souls/grimoire-of-souls"}

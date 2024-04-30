@@ -7,13 +7,6 @@
     "level": 4,
     "buy-value": 5000,
     "sell-value": 2500,
-    "attributes":
-    [
-        {
-            "name": "MAGICAL-POWER",
-            "value": 10
-        }
-    ],
     "passives":
     [
         {"value": "items/philosofical-stone/assimilate"}

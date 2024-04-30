@@ -7,13 +7,6 @@
     "level": 3,
     "buy-value": 3000,
     "sell-value": 1500,    
-    "attributes":
-    [
-        {
-            "name": "PHYSICAL-POWER",
-            "value": 10
-        }
-    ],
     "passives":
     [
         {"value": "items/ring-of-agility/ring-of-agility"}

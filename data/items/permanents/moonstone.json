@@ -7,6 +7,6 @@
     "level": 1,
     "buy-value": 500,
     "sell-value": 250,
-    "health": 35,
+    "health": 50,
     "health-regeneration": 0.25
 }

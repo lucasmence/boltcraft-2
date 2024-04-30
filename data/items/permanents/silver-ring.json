@@ -7,13 +7,6 @@
     "level": 1,
     "buy-value": 700,
     "sell-value": 350,
-    "attributes":
-    [
-        {
-            "name": "MAGICAL-POWER",
-            "value": 5
-        }
-    ],
     "passives":
     [
         {"value": "items/silver-ring/silver-ring"}

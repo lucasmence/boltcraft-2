@@ -7,13 +7,6 @@
     "level": 1,
     "buy-value": 700,
     "sell-value": 350,
-    "attributes":
-    [
-        {
-            "name": "PHYSICAL-POWER",
-            "value": 5
-        }
-    ],
     "passives":
     [
         {"value": "items/wooden-mask/wooden-mask"}
