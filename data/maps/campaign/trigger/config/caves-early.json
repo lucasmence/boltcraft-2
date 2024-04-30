@@ -20,6 +20,11 @@
     "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255},
     "prop-wall": "prop/cave-wall",
     "prop-wall-vertical": "prop/cave-wall",
+    "merchant-spawn-chance": 1.00,
+    "merchant-spawn":
+    [
+        {"value": "store-rotten-flesh"} 
+    ],
     "musics": 
     [
         {"value": "caves"},

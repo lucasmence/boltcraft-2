@@ -1,0 +1,13 @@
+{
+    "type": "item",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "foods/rotten-flesh", "minimum": 3, "maximum": 20}
+            ]
+        }
+    ]
+}
