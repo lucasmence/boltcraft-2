@@ -4,9 +4,9 @@
     "name": "draconomicon",
     "icon": "icon/item/draconomicon",
     "texture": "items/draconomicon",
-    "level": 2,
-    "buy-value": 1200,
-    "sell-value": 600,
+    "level": 4,
+    "buy-value": 4400,
+    "sell-value": 2200,
     "passives":
     [
         {"value": "items/draconomicon/draconomicon"}
@@ -15,7 +15,7 @@
     [
         {
             "name": "MAGICAL-POWER",
-            "value": 12
+            "value": 20
         }
     ]
 }

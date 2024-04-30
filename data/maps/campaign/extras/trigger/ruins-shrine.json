@@ -11,8 +11,7 @@
             "drops":
             [
                 {"value": "permanents/emerald-gem"},
-                {"value": "permanents/ring-of-starvation"},
-                {"value": "permanents/ring-of-guardian"}
+                {"value": "permanents/ring-of-starvation"}
             ]
         }
     ],

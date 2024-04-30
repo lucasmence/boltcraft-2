@@ -26,7 +26,8 @@
                 {"value": "weapons/torch"},
                 {"value": "weapons/dual-swords"},
                 {"value": "weapons/staff-of-the-dead"},
-                {"value": "weapons/sparkling-gloves"}
+                {"value": "weapons/sparkling-gloves"},
+                {"value": "permanents/draconomicon"}
             ]
         }
     ],

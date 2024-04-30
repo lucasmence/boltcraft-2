@@ -11,8 +11,7 @@
             "drops":
             [
                 {"value": "permanents/grimoire-of-souls"},
-                {"value": "permanents/ebony-gauntlet"},
-                {"value": "permanents/draconomicon"}
+                {"value": "permanents/ebony-gauntlet"}
             ]
         }
     ],

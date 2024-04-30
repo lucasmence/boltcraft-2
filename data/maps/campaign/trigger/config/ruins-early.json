@@ -19,13 +19,13 @@
                 {"value": "permanents/spiked-helmet"},
                 {"value": "permanents/violet-amulet"},
                 {"value": "foods/meat"},
-                {"value": "permanents/leather-chestplate"},
                 {"value": "weapons/katana"},
                 {"value": "weapons/pistol"},
                 {"value": "weapons/boomerang"},
                 {"value": "weapons/fire-staff"},
                 {"value": "weapons/frost-staff"},
-                {"value": "weapons/flail"}
+                {"value": "weapons/flail"},
+                {"value": "permanents/ring-of-guardian"}
             ]
         }
     ],
