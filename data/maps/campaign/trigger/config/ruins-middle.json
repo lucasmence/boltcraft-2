@@ -18,8 +18,7 @@
                 {"value": "weapons/boomerang"},
                 {"value": "weapons/fire-staff"},
                 {"value": "weapons/frost-staff"},
-                {"value": "weapons/flail"},
-                {"value": "permanents/ring-of-guardian"}
+                {"value": "weapons/flail"}
             ]
         }
     ],
