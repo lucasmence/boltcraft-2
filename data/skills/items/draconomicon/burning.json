@@ -7,7 +7,7 @@
     "icon": "icon/skill/fireball",
     "caption-status": "BURN-CAPTION",
     "description-status": "BURN-DESCRIPTION",
-    "duration": 5,
+    "duration": 3,
     "damage": 1,
     "movement-speed": 0,
     "attack-speed": 0,
@@ -37,7 +37,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.10}
+                {"key": "damage", "coefficient": 0.05}
             ]
         }
     ]

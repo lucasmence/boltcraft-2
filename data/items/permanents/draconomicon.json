@@ -10,12 +10,5 @@
     "passives":
     [
         {"value": "items/draconomicon/draconomicon"}
-    ],
-    "attributes":
-    [
-        {
-            "name": "MAGICAL-POWER",
-            "value": 20
-        }
     ]
 }

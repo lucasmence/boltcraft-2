@@ -4,7 +4,7 @@
     "caption": "DRACONOMICON-CAPTION",
     "description": "DRACONOMICON-DESCRIPTION",
     "icon": "icon/passive/shattershield",
-    "cooldown": 16.00,
+    "cooldown": 6.00,
     "abilities": [{"value" : "items/draconomicon/cone-of-fire"}],
     "target-self": false,
     "target-ally": false,
