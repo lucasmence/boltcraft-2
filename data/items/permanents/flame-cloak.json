@@ -1,0 +1,15 @@
+{
+    "caption": "FLAME-CLOAK-CAPTION",
+    "description": "FLAME-CLOAK-DESCRIPTION",
+    "name": "flame-cloak",
+    "icon": "icon/item/flame-cloak",
+    "texture": "items/flame-cloak",
+    "level": 4,
+    "buy-value": 4500,
+    "sell-value": 2250,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/flame-cloak/flame-cloak"}
+    ]
+}
