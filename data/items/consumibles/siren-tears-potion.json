@@ -1,0 +1,13 @@
+{
+    "caption": "SIREN-TEARS-POTION-CAPTION",
+    "description": "SIREN-TEARS-POTION-DESCRIPTION",
+    "name": "siren-tears-potion",
+    "icon": "icon/item/siren-tears-potion",
+    "texture": "items/siren-tears-potion",
+    "ability": "items/siren-tears-potion/siren-tears-potion",
+    "level": 4,
+    "buy-value": 1000,
+    "sell-value": 500,
+    "consumible": true,
+    "potion": true
+}

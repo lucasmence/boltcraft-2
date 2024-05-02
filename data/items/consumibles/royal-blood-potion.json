@@ -1,0 +1,13 @@
+{
+    "caption": "ROYAL-BLOOD-POTION-CAPTION",
+    "description": "ROYAL-BLOOD-POTION-DESCRIPTION",
+    "name": "royal-blood-potion",
+    "icon": "icon/item/royal-blood-potion",
+    "texture": "items/royal-blood-potion",
+    "ability": "items/royal-blood-potion/royal-blood-potion",
+    "level": 4,
+    "buy-value": 1000,
+    "sell-value": 500,
+    "consumible": true,
+    "potion": true
+}

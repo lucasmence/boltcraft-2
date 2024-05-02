@@ -1,0 +1,13 @@
+{
+    "caption": "PHASE-POTION-CAPTION",
+    "description": "PHASE-POTION-DESCRIPTION",
+    "name": "phase-potion",
+    "icon": "icon/item/phase-potion",
+    "texture": "items/phase-potion",
+    "ability": "items/phase-potion/phase-potion",
+    "level": 2,
+    "buy-value": 200,
+    "sell-value": 100,
+    "consumible": true,
+    "potion": true
+}
