@@ -7,7 +7,7 @@
     "level": 2,
     "buy-value": 2400,
     "sell-value": 1200,
-    "critical-chance": 6.00,
+    "critical-chance": 5.00,
     "sight-radius": 200,
     "sfx": "status/glasses"
 }
