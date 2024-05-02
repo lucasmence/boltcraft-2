@@ -7,8 +7,8 @@
     "ability": "items/foods/cookie/cookie",
     "level": 1,
     "priority": 3,
-    "buy-value": 80,
-    "sell-value": 40,
+    "buy-value": 100,
+    "sell-value": 50,
     "potion-type": "food",
     "consumible": true
 }
