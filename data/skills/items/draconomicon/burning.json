@@ -28,6 +28,7 @@
     "sound-name": "",
     "animation": "",
     "position": "ground",
+    "keyword-session": "burning",
     "particles": {"red": 100, "green": 100, "blue": 100, "alpha": 200},
     "particles-frequency": 0.10,
     "rgba": [{"red": 255}, {"green": 100}, {"blue": 50}, {"alpha": 255}],

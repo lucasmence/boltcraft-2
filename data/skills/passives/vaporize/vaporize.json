@@ -30,5 +30,6 @@
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "",
-    "position": "ground"
+    "position": "ground",
+    "keyword-session": "burning"
 }
