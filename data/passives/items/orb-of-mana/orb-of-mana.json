@@ -1,0 +1,28 @@
+{
+    "type": "ability-cast",
+    "name": "orb-of-mana",
+    "caption": "ORB-OF-MANA-CAPTION",
+    "description": "ORB-OF-MANA-DESCRIPTION",
+    "icon": "icon/passive/gladiator",
+    "cooldown": 0.00,
+    "buff": 
+    [
+        {"value" : "passives/siphon-mana/siphon-mana"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": true,
+        "deal-damage-critical": true
+    },
+    "trigger-value":
+    [
+        {"field": "energy-restore-instant", "value": 0.01}
+    ]
+}

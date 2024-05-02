@@ -1,0 +1,60 @@
+{
+    "type": "linear",
+    "name": "roaring-skull",
+    "caption": "WIND-BLAST-CAPTION",
+    "description": "WIND-BLAST-DESCRIPTION",
+    "icon": "icon/skill/attack",  
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "camera-shake": 0.00,
+    "stop-movement": false,
+    "weapon-damage": false,
+    "sound-name": "special-effects/wind-blast",
+    "buff":
+    [
+        {"value": "items/roaring-skull/knockback"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 200}, {"blue": 100}, {"alpha": 150}],
+        "particles-count": 2,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 2,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 225,
+        "speed": 800,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "death-effect": false,
+        "texture": "missile/wind-blast",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.08,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0,
+                "attributes-value": 0.00
+            },
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.08,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0,
+                "attributes-value": 0.00
+            }
+        ]
+    }
+}

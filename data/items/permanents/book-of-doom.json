@@ -1,0 +1,15 @@
+{
+    "caption": "BOOK-OF-DOOM-CAPTION",
+    "description": "BOOK-OF-DOOM-DESCRIPTION",
+    "name": "book-of-doom",
+    "icon": "icon/item/book-of-doom",
+    "texture": "items/book-of-doom",
+    "level": 4,
+    "buy-value": 4800,
+    "sell-value": 2400,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/book-of-doom/book-of-doom"}
+    ]
+}

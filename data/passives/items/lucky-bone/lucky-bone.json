@@ -1,0 +1,23 @@
+{
+    "type": "ability-cast",
+    "name": "lucky-bone",
+    "caption": "LUCKY-BONE-CAPTION",
+    "description": "LUCKY-BONE-DESCRIPTION",
+    "icon": "icon/passive/critical-acclaim",
+    "cooldown": 0.00,
+    "buff": 
+    [
+        {"value" : "items/lucky-bone/lucky-bone"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": true,
+        "deal-damage-session": false
+    }
+}

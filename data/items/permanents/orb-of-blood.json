@@ -1,0 +1,15 @@
+{
+    "caption": "ORB-OF-BLOOD-CAPTION",
+    "description": "ORB-OF-BLOOD-DESCRIPTION",
+    "name": "orb-of-blood",
+    "icon": "icon/item/orb-of-blood",
+    "texture": "items/orb-of-blood",
+    "level": 3,
+    "buy-value": 3600,
+    "sell-value": 1800,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/orb-of-blood/orb-of-blood"}
+    ]
+}

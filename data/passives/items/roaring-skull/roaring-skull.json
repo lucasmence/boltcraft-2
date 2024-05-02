@@ -1,11 +1,11 @@
 {
     "type": "ability-cast",
-    "name": "skull-blast",
-    "caption": "SKULL-BLAST-CAPTION",
+    "name": "roaring-skull",
+    "caption": "ROARING-SKULL-CAPTION",
     "description": "ROARING-SKULL-DESCRIPTION",
-    "icon": "icon/skill/attack",
-    "cooldown": 0.50,
-    "abilities": [{"value" : "items/roaring-skull/skull-blast"}],
+    "icon": "icon/passive/shattershield",
+    "cooldown": 1.00,
+    "abilities": [{"value" : "items/roaring-skull/roaring-skull"}],
     "target-self": false,
     "target-ally": false,
     "target-enemy": true,
@@ -15,7 +15,7 @@
         "take-damage": false,
         "deal-damage": true,
         "deal-damage-critical": true,
-        "deal-damage-session": false
-    },
-    "trigger-count": 8
+        "deal-damage-session": false,
+        "range-check-enemy": 200
+    }
 }

@@ -1,0 +1,15 @@
+{
+    "caption": "LUCKY-BONE-CAPTION",
+    "description": "LUCKY-BONE-DESCRIPTION",
+    "name": "lucky-bone",
+    "icon": "icon/item/lucky-bone",
+    "texture": "items/lucky-bone",
+    "level": 3,
+    "buy-value": 3500,
+    "sell-value": 1750,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/lucky-bone/lucky-bone"}
+    ]
+}

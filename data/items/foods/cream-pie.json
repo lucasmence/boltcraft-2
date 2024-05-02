@@ -1,0 +1,14 @@
+{
+    "caption": "CREAM-PIE-CAPTION",
+    "description": "CREAM-PIE-DESCRIPTION",
+    "name": "cream-pie",
+    "icon": "icon/item/cream-pie",
+    "texture": "items/cream-pie",
+    "ability": "items/foods/cream-pie/cream-pie",
+    "level": 1,
+    "priority": 3,
+    "buy-value": 100,
+    "sell-value": 50,
+    "potion-type": "food",
+    "consumible": true
+}

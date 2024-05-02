@@ -1,0 +1,15 @@
+{
+    "caption": "SOULCATCHER-CAPTION",
+    "description": "SOULCATCHER-DESCRIPTION",
+    "name": "soulcatcher",
+    "icon": "icon/item/soulcatcher",
+    "texture": "items/soulcatcher",
+    "level": 4,
+    "buy-value": 3899,
+    "sell-value": 1949,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/soulcatcher/soulcatcher"}
+    ]
+}

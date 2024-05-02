@@ -1,0 +1,14 @@
+{
+    "type": "ability-cast",
+    "name": "soulcatcher",
+    "caption": "SOULCATCHER-CAPTION",
+    "description": "SOULCATCHER-DESCRIPTION",
+    "icon": "icon/passive/soulcatcher",
+    "cooldown": 0.00,
+    "abilities": [{"value" : "items/soulcatcher/soulcatcher"}],
+    "events":
+    {
+        "kill-unit": true,
+        "kill-unit-summoned": true
+    }
+}

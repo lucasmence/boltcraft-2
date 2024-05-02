@@ -1,0 +1,15 @@
+{
+    "caption": "ORB-OF-MANA-CAPTION",
+    "description": "ORB-OF-MANA-DESCRIPTION",
+    "name": "orb-of-mana",
+    "icon": "icon/item/orb-of-mana",
+    "texture": "items/orb-of-mana",
+    "level": 3,
+    "buy-value": 3600,
+    "sell-value": 1800,
+    "scale": 1.0,
+    "passives":
+    [
+        {"value": "items/orb-of-mana/orb-of-mana"}
+    ]
+}
