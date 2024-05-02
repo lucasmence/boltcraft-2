@@ -7,7 +7,6 @@
     "level": 2,
     "buy-value": 2000,
     "sell-value": 1000,
-    "armor-physical": 2,
     "passives":
     [
         {"value": "items/spiked-helmet/spiked-helmet"}
