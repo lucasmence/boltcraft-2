@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "banana",
+    "caption": "BANANA-CAPTION",
+    "description": "BANANA-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 5.00,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "",
+    "abilities":
+    [
+        {"value": "items/foods/banana/food"},
+        {"value": "items/foods/banana/trap"}
+    ]        
+}

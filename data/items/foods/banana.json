@@ -1,0 +1,14 @@
+{
+    "caption": "BANANA-CAPTION",
+    "description": "BANANA-DESCRIPTION",
+    "name": "banana",
+    "icon": "icon/item/banana",
+    "texture": "items/banana",
+    "ability": "items/foods/banana/banana",
+    "level": 1,
+    "priority": 4,
+    "buy-value": 80,
+    "sell-value": 40,
+    "potion-type": "food",
+    "consumible": true
+}

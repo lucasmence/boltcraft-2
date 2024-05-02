@@ -118,7 +118,9 @@
                 {"value": "foods/cookie", "minimum": 10, "maximum": 10},
                 {"value": "foods/rotten-flesh", "minimum": 10, "maximum": 10},
                 {"value": "foods/meat", "minimum": 10, "maximum": 10},
-                {"value": "foods/cream-pie", "minimum": 10, "maximum": 10}
+                {"value": "foods/cream-pie", "minimum": 10, "maximum": 10},
+                {"value": "foods/cabbage", "minimum": 10, "maximum": 10},
+                {"value": "foods/banana", "minimum": 10, "maximum": 10}
             ]
         }
     ]

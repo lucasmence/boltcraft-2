@@ -1,0 +1,14 @@
+{
+    "caption": "CABBAGE-CAPTION",
+    "description": "CABBAGE-DESCRIPTION",
+    "name": "cabbage",
+    "icon": "icon/item/cabbage",
+    "texture": "items/cabbage",
+    "ability": "items/foods/cabbage/cabbage",
+    "level": 1,
+    "priority": 4,
+    "buy-value": 100,
+    "sell-value": 50,
+    "potion-type": "food",
+    "consumible": true
+}
