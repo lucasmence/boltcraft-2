@@ -1,0 +1,12 @@
+{
+    "caption": "JADE-NECKLACE-CAPTION",
+    "description": "JADE-NECKLACE-DESCRIPTION",
+    "name": "jade-necklace",
+    "icon": "icon/item/jade-necklace",
+    "texture": "items/jade-necklace",
+    "level": 2,
+    "buy-value": 2800,
+    "sell-value": 1400,
+    "energy-regeneration": 2.0, 
+    "armor-magical": -12
+}

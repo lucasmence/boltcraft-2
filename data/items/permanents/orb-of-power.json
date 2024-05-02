@@ -1,0 +1,18 @@
+{
+    "caption": "ORB-OF-POWER-CAPTION",
+    "description": "ORB-OF-POWER-DESCRIPTION",
+    "name": "orb-of-power",
+    "icon": "icon/item/orb-of-power",
+    "texture": "items/orb-of-power",
+    "level": 4,
+    "buy-value": 4000,
+    "sell-value": 2000,
+    "armor-magical": -15, 
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 50
+        }
+    ]
+}

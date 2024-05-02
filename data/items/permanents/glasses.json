@@ -1,0 +1,13 @@
+{
+    "caption": "GLASSES-CAPTION",
+    "description": "GLASSES-DESCRIPTION",
+    "name": "glasses",
+    "icon": "icon/item/glasses",
+    "texture": "items/glasses",
+    "level": 2,
+    "buy-value": 2400,
+    "sell-value": 1200,
+    "critical-chance": 6.00,
+    "sight-radius": 200,
+    "sfx": "status/glasses"
+}

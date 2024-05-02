@@ -1,0 +1,18 @@
+{
+    "caption": "ORB-OF-MIGHTY-CAPTION",
+    "description": "ORB-OF-MIGHTY-DESCRIPTION",
+    "name": "orb-of-mighty",
+    "icon": "icon/item/orb-of-mighty",
+    "texture": "items/orb-of-mighty",
+    "level": 4,
+    "buy-value": 4000,
+    "sell-value": 2000,
+    "armor-physical": -15, 
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "value": 50
+        }
+    ]
+}
