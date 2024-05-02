@@ -1,0 +1,13 @@
+{
+    "caption": "THIEF-CLOAK-CAPTION",
+    "description": "THIEF-CLOAK-DESCRIPTION",
+    "name": "thief-cloak",
+    "icon": "icon/item/thief-cloak",
+    "texture": "items/thief-cloak",
+    "level": 4,
+    "buy-value": 4900,
+    "sell-value": 2450,
+    "armor-physical": 4,
+    "armor-magical": 4,
+    "movement-speed": 20
+}

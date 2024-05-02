@@ -1,0 +1,13 @@
+{
+    "caption": "THIEF-BOOTS-CAPTION",
+    "description": "THIEF-BOOTS-DESCRIPTION",
+    "name": "thief-boots",
+    "icon": "icon/item/thief-boots",
+    "texture": "items/thief-boots",
+    "level": 4,
+    "buy-value": 4100,
+    "sell-value": 2050,
+    "armor-physical": 1,
+    "armor-magical": 1,
+    "movement-speed": 50
+}

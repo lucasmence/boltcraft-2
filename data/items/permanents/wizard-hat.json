@@ -1,0 +1,18 @@
+{
+    "caption": "WIZARD-HAT-CAPTION",
+    "description": "WIZARD-HAT-DESCRIPTION",
+    "name": "wizard-hat",
+    "icon": "icon/item/wizard-hat",
+    "texture": "items/wizard-hat",
+    "level": 4,
+    "buy-value": 4700,
+    "sell-value": 2350,
+    "armor-magical": 3,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 15
+        }
+    ]
+}

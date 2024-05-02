@@ -1,0 +1,19 @@
+{
+    "caption": "RANGER-HOOD-CAPTION",
+    "description": "RANGER-HOOD-DESCRIPTION",
+    "name": "ranger-hood",
+    "icon": "icon/item/ranger-hood",
+    "texture": "items/ranger-hood",
+    "level": 4,
+    "buy-value": 5000,
+    "sell-value": 2500,
+    "sight-radius": 100,
+    "armor-physical": 3,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "value": 15
+        }
+    ]
+}

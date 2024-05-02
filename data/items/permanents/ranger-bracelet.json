@@ -1,0 +1,22 @@
+{
+    "caption": "RANGER-BRACELET-CAPTION",
+    "description": "RANGER-BRACELET-DESCRIPTION",
+    "name": "ranger-bracelet",
+    "icon": "icon/item/ranger-bracelet",
+    "texture": "items/ranger-bracelet",
+    "level": 4,
+    "buy-value": 4400,
+    "sell-value": 2200,
+    "critical-chance": 5.00,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "value": 10
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "value": 10
+        }
+    ]
+}

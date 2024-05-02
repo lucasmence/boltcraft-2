@@ -1,0 +1,12 @@
+{
+    "caption": "IRON-HELMET-CAPTION",
+    "description": "IRON-HELMET-DESCRIPTION",
+    "name": "iron-helmet",
+    "icon": "icon/item/iron-helmet",
+    "texture": "items/iron-helmet",
+    "level": 4,
+    "buy-value": 4600,
+    "sell-value": 2300,
+    "health-regeneration": 3.0,
+    "armor-physical": 4
+}
