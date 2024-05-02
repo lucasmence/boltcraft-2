@@ -5,7 +5,7 @@
     "icon": "icon/item/invisibility-potion",
     "texture": "items/invisibility-potion",
     "ability": "items/invisibility-potion/invisibility",
-    "level": 2,
+    "level": 3,
     "buy-value": 400,
     "sell-value": 200,
     "consumible": true,
