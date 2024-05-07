@@ -1,0 +1,42 @@
+{
+    "type": "weapon",
+    "name": "trident",
+    "caption": "TRIDENT-CAPTION",
+    "description": "TRIDENT-DESCRIPTION",
+    "icon": "icon/skill/trident",
+    "energy-cost": 0,
+    "cooldown": 0.40,
+    "cast-time": 0.10,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "duration": 0.20,
+    "camera-shake-damage": 0.10,
+    "buff": 
+    [
+        {"value": "weapons/trident/knockback"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/trident/charge"}
+    ],
+    "particles": {"red": 0, "green": 200, "blue": 150,  "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.32}
+            ]
+        }
+    ]
+}

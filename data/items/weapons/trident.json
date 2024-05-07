@@ -1,0 +1,24 @@
+{
+    "caption": "TRIDENT-CAPTION",
+    "description": "TRIDENT-DESCRIPTION",
+    "name": "trident",
+    "icon": "icon/item/trident",
+    "texture": "items/trident",
+    "level": 4,
+    "buy-value": 4475,
+    "sell-value": 2235,
+    "adrenaline-cost": 8,
+    "ability": "weapons/trident/aqua-jet",
+    "ability-weapon": "weapons/trident/trident",
+    "ability-weapon-secondary": "weapons/trident/trident-missile",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/trident"
+        }
+    ]
+}

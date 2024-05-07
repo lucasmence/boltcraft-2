@@ -1,0 +1,18 @@
+{
+    "type": "charged",
+    "name": "trident-missile",
+    "caption": "TRIDENT-MISSILE-CAPTION",
+    "description": "TRIDENT-MISSILE-DESCRIPTION",
+    "icon": "icon/skill/trident-missile",
+    "energy-cost": 0,
+    "expiration": 0.00,
+    "cooldown": 0.20,
+    "cooldown-per-charge": 2.50,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "charges": 2,
+    "ability": "weapons/trident/trident-missile-cast",
+    "animation": "",
+    "animation-weapon": ""
+}

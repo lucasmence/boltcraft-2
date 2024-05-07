@@ -1,0 +1,35 @@
+{
+    "type": "dash",
+    "name": "aqua-jet",
+    "caption": "AQUA-JET-CAPTION",
+    "description": "AQUA-JET-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "distance": 250,
+    "speed": 1000,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.00,
+    "allow-collide": false,
+    "wall-collide": false,
+    "special-effect-texture": "missile/trident",
+    "sound-name": "special-effects/water-2",
+    "animation": "attack",
+    "particles": {"red": 50, "green": 150, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "buff": [{"value": "weapons/trident/ghost"}],
+    "target-point": false,
+    "motion-trail": true,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.80}
+            ]
+        }
+    ]
+}
