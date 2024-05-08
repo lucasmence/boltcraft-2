@@ -1,0 +1,54 @@
+{
+    "type": "cone-damage",
+    "name": "water-gun-blast",
+    "caption": "WATER-GUN-BLAST-CAPTION",
+    "description": "WATER-GUN-BLAST-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "missiles": 8,
+    "angle": 7,
+    "depth": 99999,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "caster-angle": true,
+    "range": 99999,
+    "buff": 
+    [
+        {"value": "weapons/trident/knockback-water-gun"}
+    ],
+    "sound-name": "",
+    "animation": "",
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 150,
+        "speed": 1000,
+        "scale": 1.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "absorb": true,
+        "texture": "missile/water",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 50}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.014,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
