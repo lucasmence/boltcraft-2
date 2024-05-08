@@ -1,0 +1,21 @@
+{
+    "caption": "ARBALEST-CAPTION",
+    "description": "ARBALEST-DESCRIPTION",
+    "name": "arbalest",
+    "icon": "icon/item/arbalest",
+    "texture": "items/arbalest",
+    "level": 4,
+    "buy-value": 4800,
+    "sell-value": 2400,
+    "adrenaline-cost": 16,
+    "ability": "weapons/arbalest/arbalest-turret",
+    "ability-weapon": "weapons/arbalest/arbalest",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/arbalest"
+        }
+    ]
+}

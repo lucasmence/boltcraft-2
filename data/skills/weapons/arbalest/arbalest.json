@@ -1,0 +1,19 @@
+{
+    "type": "multi-skill",
+    "name": "arbalest",
+    "caption": "ARBALEST-CAPTION",
+    "description": "ARBALEST-SHOT-DESCRIPTION",
+    "icon": "icon/skill/arbalest",
+    "energy-cost": 0,
+    "duration": 0.00,
+    "cooldown": 2.50,
+    "cast-time": 0.50,
+    "stop-movement": true,
+    "lock-casting": true,
+    "cast-time-show": true,
+    "abilities": [
+        {"value": "weapons/arbalest/arbalest-load"},
+        {"value": "weapons/arbalest/arbalest-shot"}
+    ],
+    "animation": "attack"
+}

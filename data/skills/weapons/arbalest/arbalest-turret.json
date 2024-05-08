@@ -1,0 +1,42 @@
+{
+    "type": "summon",
+    "name": "arbalest-turret",
+    "caption": "ARBALEST-TURRET-CAPTION",
+    "description": "ARBALEST-TURRET-DESCRIPTION",
+    "icon": "icon/skill/arrow-turret",
+    "unit": "characters/special/arbalest-turret",
+    "duration": 15.00,
+    "range": 100,
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 1.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "special-effect-texture": "",
+    "scale": 1,
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "sound-name": "special-effects/fire-impact",
+    "animation": "spell",
+    "animation-weapon": "attack",
+    "follower": false,
+    "give-rewards": false,
+    "limit-cast": 0,
+    "attribute-percent": 1.00,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "health", "coefficient": 1.00}
+            ]
+        },
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "health", "coefficient": 0.50}
+            ]
+        }
+    ]
+}

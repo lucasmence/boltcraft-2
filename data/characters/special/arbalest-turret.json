@@ -1,0 +1,36 @@
+{
+    "caption": "ARROW-TURRET-CAPTION",
+    "name": "arrow-turret",
+    "intelligence": "arrow-turret",
+    "icon": "",
+    "health": 300,
+    "health-regeneration": 0.00,
+    "energy": 100,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 0,
+    "texture": "unit/arbalest-turret",
+    "tenacity": 100,
+    "aggro-priority": 1,
+    "abilities":
+    [
+        {"value": "weapons/arbalest/arbalest"}
+    ],
+    "level": 5,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
