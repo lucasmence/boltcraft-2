@@ -1,0 +1,23 @@
+{
+    "caption": "GREATSWORD-CAPTION",
+    "description": "GREATSWORD-DESCRIPTION",
+    "name": "greatsword",
+    "icon": "icon/item/greatsword",
+    "texture": "items/greatsword",
+    "level": 4,
+    "buy-value": 4550,
+    "sell-value": 2275,
+    "adrenaline-cost": 32,
+    "ability": "weapons/greatsword/pulse",
+    "ability-weapon": "weapons/greatsword/greatsword",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/greatsword"
+        }
+    ]
+}

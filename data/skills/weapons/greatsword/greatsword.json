@@ -1,0 +1,22 @@
+{
+    "type": "multi-skill",
+    "name": "greatsword",
+    "caption": "GREATSWORD-CAPTION",
+    "description": "GREATSWORD-DESCRIPTION",
+    "icon": "icon/skill/greatsword",
+    "energy-cost": 0,
+    "duration": 2.00,
+    "cooldown": 0.00,
+    "cast-time": 0.15,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "is-combo": true,
+    "lock-casting": true,
+    "keyword": "sword",
+    "abilities": [
+        {"value": "weapons/greatsword/attack-cone-1"},
+        {"value": "weapons/greatsword/attack-cone-2"},
+        {"value": "weapons/greatsword/attack-piercing"}
+    ],
+    "animation": "attack"
+}
