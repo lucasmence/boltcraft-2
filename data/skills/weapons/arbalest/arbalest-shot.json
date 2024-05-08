@@ -13,11 +13,16 @@
     "sound-name": "special-effects/crossbow-shot",  
     "animation": "attack",
     "animation-weapon": "attack",
+    "trigger-ability-on-cast": true,
     "buff":
     [
         {"value": "weapons/arbalest/knockback"},
         {"value": "weapons/arbalest/stun"},
         {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/arbalest/dash"}
     ],
     "missile":
     {
