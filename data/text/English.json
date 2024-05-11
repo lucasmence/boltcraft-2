@@ -962,7 +962,7 @@
     "ANSKA-HELMET-DESCRIPTION": "Grants stackable health regeneration after dealing damage. \n{info}Heal per second:@ [<anska-helmet>damage] \n{info}Duration:@ [<anska-helmet>duration] second(s).",
     "BOOK-OF-DOOM-DESCRIPTION": "Executes enemies with low health. \n{info}Percent Health:@ [<book-of-doom>execute-health-below]x",
     "LUCKY-BONE-DESCRIPTION": "Receives extra gold when lands a critical hit. \n{info}Gold:@ [<lucky-bone>gold-gain]",
-    "ROARING-SKULL-DESCRIPTION": "Dealing damage releases a shockwave. \n{info}Damage:@ [<shockwave>damage] \n{info}Damage type:@ [<shockwave>damage-type].",
+    "ROARING-SKULL-DESCRIPTION": "Dealing damage releases a shockwave. \n{info}Damage:@ [<roaring-skull>damage] \n{info}Damage type:@ [<roaring-skull>damage-type].",
     "DREAD-ROBES-DESCRIPTION": "Grants saturation when taking damage. \n{info}Saturation - duration:@ [<dread-robes>duration] second(s).",
     "ASSIMILATE-DESCRIPTION": "{info}Damage dealt conversion:@ [trigger-value-shield-value]% \n{info}Shield - duration:@ [<assimilate>duration] second(s).",
     "BLOCK-DESCRIPTION": "{info}Damage absorbed:@ [trigger-value-damage-instant]%",
