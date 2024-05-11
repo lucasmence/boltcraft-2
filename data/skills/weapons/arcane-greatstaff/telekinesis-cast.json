@@ -1,0 +1,31 @@
+{
+    "type": "aoe-damage",
+    "name": "telekinesis-active",
+    "caption": "ARCANE-GREATSTAFF-CAPTION",
+    "description": "ARCANE-GREATSTAFF-DESCRIPTION",
+    "icon": "icon/skill/arcane-greatstaff",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 1000,
+    "range": 999999,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.30,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/telekinesis",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff": 
+    [
+        {"value": "weapons/arcane-greatstaff/pullback-telekinesis"},
+        {"value": "weapons/arcane-greatstaff/damage-telekinesis"},
+        {"value": "weapons/arcane-greatstaff/airborne-telekinesis"},
+        {"value": "weapons/arcane-greatstaff/adrenaline"}     
+    ]
+}

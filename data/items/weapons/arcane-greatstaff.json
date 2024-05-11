@@ -1,0 +1,23 @@
+{
+    "caption": "ARCANE-GREATSTAFF-CAPTION",
+    "description": "ARCANE-GREATSTAFF-DESCRIPTION",
+    "name": "arcane-greatstaff",
+    "icon": "icon/item/arcane-greatstaff",
+    "texture": "items/arcane-greatstaff",
+    "level": 5,
+    "buy-value": 5600,
+    "sell-value": 2800,
+    "adrenaline-cost": 18,
+    "ability": "weapons/arcane-greatstaff/energy-field",
+    "ability-weapon": "weapons/arcane-greatstaff/arcane-greatstaff",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/arcane-greatstaff"
+        }
+    ]
+}

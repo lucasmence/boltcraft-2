@@ -1,0 +1,16 @@
+{
+    "type": "bidirecional",
+    "name": "telekinesis",
+    "caption": "TELEKINESIS-CAPTION",
+    "description": "TELEKINESIS-DESCRIPTION",
+    "icon": "icon/skill/arcane-greatstaff",
+    "energy-cost": 0,
+    "range": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": true,
+    "delay": 0.10,
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "abilities": [{"value": "weapons/arcane-greatstaff/telekinesis-wave"}]
+}
