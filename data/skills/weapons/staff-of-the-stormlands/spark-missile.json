@@ -1,6 +1,6 @@
 {
     "type": "linear",
-    "name": "blast-grenade",
+    "name": "spark-missile",
     "caption": "BLAST-GRENADE-CAPTION",
     "description": "BLAST-GRENADE-DESCRIPTION",
     "icon": "icon/skill/blast-grenade",
@@ -23,7 +23,7 @@
         "lifesteal": 0,
         "critical-chance": 0,
         "range": 200,
-        "speed": 1200,
+        "speed": 600,
 		"scale": 1,
         "single-target": false,
         "wave": true,

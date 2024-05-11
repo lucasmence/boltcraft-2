@@ -19,7 +19,8 @@
     "animation-weapon": "",
     "buff": 
     [
-        {"value": "weapons/staff-of-the-stormlands/slow"}
+        {"value": "weapons/staff-of-the-stormlands/slow"},  
+        {"value": "buff/adrenaline"}
     ],
     "abilities": 
     [

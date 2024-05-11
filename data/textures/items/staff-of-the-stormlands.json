@@ -1,5 +1,5 @@
 {
-    "texturename" : "items/staff-of-stormlands",
+    "texturename" : "items/staff-of-the-stormlands",
     "light-color": {"red": 200, "green": 200, "blue": 255, "alpha": 128},
     "light-range": 96,
     "light-intensity": 0.3,

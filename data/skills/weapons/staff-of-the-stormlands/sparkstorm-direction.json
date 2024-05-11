@@ -28,10 +28,10 @@
     "animation-weapon": "attack",
     "abilities": 
     [
-        {"value": "weapons/staff-of-the-stormlands/spark-missile"}
+        {"value": "weapons/staff-of-the-stormlands/sparkstorm-missile"}
     ],
     "abilities-pos-cast": 
     [
-        {"value": "spark-missile"}
+        {"value": "sparkstorm-missile"}
     ]
 }

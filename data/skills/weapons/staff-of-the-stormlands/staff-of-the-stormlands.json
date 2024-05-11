@@ -5,7 +5,7 @@
     "description": "STAFF-OF-THE-STORMLANDS-DESCRIPTION",
     "icon": "icon/skill/staff-of-the-stormlands",
     "energy-cost": 0,
-    "cooldown": 2.50,
+    "cooldown": 1.50,
     "cast-time": 0.00,
     "load-time": 0.15,
     "reset-attribute-time": 0.50,
