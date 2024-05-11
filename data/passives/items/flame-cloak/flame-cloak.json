@@ -2,7 +2,7 @@
     "type": "ability-cast",
     "name": "flame-cloak",
     "caption": "FLAME-CLOAK-CAPTION",
-    "description": "",
+    "description": "FLAME-CLOAK-DESCRIPTION",
     "icon": "icon/skill/attack",
     "cooldown": 0.00,
     "auto-cast-loop": 1.00,

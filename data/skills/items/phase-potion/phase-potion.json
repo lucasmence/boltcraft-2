@@ -2,7 +2,7 @@
     "type": "buff",
     "buff-type": "buff",
     "name": "phase-potion",
-    "caption": "HEALING-POTION-CAPTION",
+    "caption": "PHASE-POTION-CAPTION",
     "description": "PHASE-POTION-DESCRIPTION",
     "caption-status": "BANISH-CAPTION",
     "description-status": "BANISH-DESCRIPTION",

@@ -2,7 +2,7 @@
     "type": "buff",
     "buff-type": "buff",
     "name": "siren-tears-potion",
-    "caption": "HEALING-POTION-CAPTION",
+    "caption": "SIREN-TEARS-POTION-CAPTION",
     "description": "SIREN-TEARS-POTION-DESCRIPTION",
     "caption-status": "BOOST-CAPTION",
     "description-status": "BOOST-DESCRIPTION",

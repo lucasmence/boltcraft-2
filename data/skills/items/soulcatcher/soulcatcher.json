@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "heal-soulcatcher",
+    "name": "soulcatcher",
     "caption": "HEALING-POTION-CAPTION",
     "description": "HEALING-POTION-DESCRIPTION",
     "caption-status": "HEAL-CAPTION",

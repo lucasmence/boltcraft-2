@@ -503,7 +503,7 @@
     "TRIDENT-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Melee \n{info}Damage:@ Medium \n{info}Attack frequency:@ Medium \n{info}Charge:@ Yes \n{info}Turns:@ 1 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n{info}Special effects:@ High critical strike chance. \n\n{info}Type:@ Long-range \n{info}Damage:@ High \n{info}Attack frequency:@ Very Slow \n{info}Charge:@ No \n{info}Turns:@ 1 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n{info}Special effects:@ None.",
     "ARBALEST-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {red}Very Hard@ \n{info}Type:@ Long-range \n{info}Damage:@ Very High \n{info}Attack frequency:@ Very Slow \n{info}Charge:@ Yes \n{info}Turns:@ 1 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n {info}Special effects:@ Requires charging on first launch. Pushes user back when shooting.",
     "GREATSWORD-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Melee \n{info}Damage:@ Low\n{info}Attack frequency:@ Medium \n{info}Charge:@ Yes \n{info}Turns:@ 3 \n{info}Damage type:@ Physical \n{info}Scale:@ Physical Power \n{info}Special effects:@ It's a sword... a big one.",
-    "ARCANE-GREATSTAFF-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Long-range \n{info}Damage:@ High \n{info}Attack frequency:@ Medium \n{info}Charge:@ No \n{info}Turns:@ 1 \n{info}Damage type:@ Magic \n{info}Scale:@ Magic Power \n{info}Special effects:@ Fires a laser beam in a straight line.",
+    "ARCANE-GREATSTAFF-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Long-range \n{info}Damage:@ Medium \n{info}Attack frequency:@ Medium \n{info}Charge:@ No \n{info}Turns:@ 1 \n{info}Damage type:@ Magic \n{info}Scale:@ Magic Power \n{info}Special effects:@ Fires a laser beam in a straight line.",
     "STAFF-OF-THE-STORMLANDS-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Long-range \n{info}Damage:@ Medium \n{info}Attack Frequency:@ Slow \n{info}Charge:@ No \n{info}Turns:@ 1 \n{info}Damage Type:@ Magic \n{info}Scale:@ Power Magical \n{info}Special effects:@ Slows ancient enemies."
   },
   "SKILLS" :
@@ -737,6 +737,9 @@
     "COOKIE-DESCRIPTION": "\n{info}Food:@ [<food-cookie>food-instant] \n{info}Mana Restore:@ [<cookie-mana-restore>energy-restore-instant]% ",
     "MEAT-DESCRIPTION": "\n{info}Food:@ [<food-meat>food-instant] \n{info}Heal:@ [<heal-meat>damage-instant]%",
     "ROTTEN-FLESH-DESCRIPTION": "\n{info}Food:@ [<food-rotten-flesh>food-instant] \n{info}Damage:@ [<damage-rotten-flesh>damage-instant]%",
+    "ROYAL-BLOOD-POTION-DESCRIPTION": "\n{info}Physical Power:@ [PHYSICAL-POWER] \n{info}Duration:@ [duration] second(s)",
+    "SIREN-TEARS-POTION-DESCRIPTION": "\n{info}Magical Power:@ [MAGICAL-POWER] \n{info}Duration:@ [duration] second(s)",
+    "PHASE-POTION-DESCRIPTION": "\n{info}Banishment - Duration:@ [duration] second(s)",
     
     "DISASSEMBLER-DESCRIPTION": "Sacrifices the selected ally {cyan}Dummy@/{cyan}Arrow Turret@/{cyan}Mech-Spider@ to restore half the {purple}energy cost@ to the user.",
     "SCROLL-OF-BARRICADE-DESCRIPTION": "\n{info}Duration:@ [<barricade><wall>duration] second(s)",
@@ -951,7 +954,15 @@
     "SECRET-MENU-DESCRIPTION": "Merchants start selling more items.",
     "BLACK-OPS-DESCRIPTION": "Reduces the cooldown of ALL abilities by {cyan}50%@.",
 
-    "ROARING-SKULL-DESCRIPTION": "Dealing damage fires an explosive skull. \n{info}Trigger count:@ [trigger-count] \n{info}Damage:@ [<skull-blast><skull-blast-damage>damage] \n{info}Damage type:@ [<skull-blast><skull-blast-damage>damage-type].",
+    "ETHEREAL-BOOTS-DESCRIPTION": "Grants immunity to {orange}lava@ and {orange}spikes@ damage.",
+    "FLAME-CLOAK-DESCRIPTION": "Grants immunity to {orange}burning@ effect.",
+    "SOULCATCHER-DESCRIPTION": "Restores health after killing an enemy.\n{info}Heal:@ [<soulcatcher>damage-instant]%",
+    "ORB-OF-BLOOD-DESCRIPTION": "{info}Lifesteal:@ [trigger-value-damage-instant]%",
+    "ORB-OF-MANA-DESCRIPTION": "{info}Mana restore:@ [trigger-value-energy-restore-instant]% of damage dealt",
+    "ANSKA-HELMET-DESCRIPTION": "Grants stackable health regeneration after dealing damage. \n{info}Heal per second:@ [<anska-helmet>damage] \n{info}Duration:@ [<anska-helmet>duration] second(s).",
+    "BOOK-OF-DOOM-DESCRIPTION": "Executes enemies with low health. \n{info}Percent Health:@ [<book-of-doom>execute-health-below]x",
+    "LUCKY-BONE-DESCRIPTION": "Receives extra gold when lands a critical hit. \n{info}Gold:@ [<lucky-bone>gold-gain]",
+    "ROARING-SKULL-DESCRIPTION": "Dealing damage releases a shockwave. \n{info}Damage:@ [<shockwave>damage] \n{info}Damage type:@ [<shockwave>damage-type].",
     "DREAD-ROBES-DESCRIPTION": "Grants saturation when taking damage. \n{info}Saturation - duration:@ [<dread-robes>duration] second(s).",
     "ASSIMILATE-DESCRIPTION": "{info}Damage dealt conversion:@ [trigger-value-shield-value]% \n{info}Shield - duration:@ [<assimilate>duration] second(s).",
     "BLOCK-DESCRIPTION": "{info}Damage absorbed:@ [trigger-value-damage-instant]%",

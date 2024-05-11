@@ -2,7 +2,7 @@
     "type": "buff",
     "buff-type": "buff",
     "name": "royal-blood-potion",
-    "caption": "HEALING-POTION-CAPTION",
+    "caption": "ROYAL-BLOOD-POTION-CAPTION",
     "description": "ROYAL-BLOOD-POTION-DESCRIPTION",
     "caption-status": "BOOST-CAPTION",
     "description-status": "BOOST-DESCRIPTION",

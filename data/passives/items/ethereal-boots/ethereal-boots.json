@@ -2,7 +2,7 @@
     "type": "ability-cast",
     "name": "ethereal-boots",
     "caption": "ETHEREAL-BOOTS-CAPTION",
-    "description": "",
+    "description": "ETHEREAL-BOOTS-DESCRIPTION",
     "icon": "icon/skill/ethereal-boots",
     "cooldown": 0.00,
     "auto-cast-loop": 1.00,
