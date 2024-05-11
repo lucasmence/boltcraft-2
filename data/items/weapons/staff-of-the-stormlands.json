@@ -1,0 +1,23 @@
+{
+    "caption": "STAFF-OF-THE-STORMLANDS-CAPTION",
+    "description": "STAFF-OF-THE-STORMLANDS-DESCRIPTION",
+    "name": "staff-of-the-stormlands",
+    "icon": "icon/item/staff-of-the-stormlands",
+    "texture": "items/staff-of-the-stormlands",
+    "level": 4,
+    "buy-value": 4800,
+    "sell-value": 2400,
+    "adrenaline-cost": 30,
+    "ability": "weapons/staff-of-the-stormlands/sparkstorm",
+    "ability-weapon": "weapons/staff-of-the-stormlands/staff-of-the-stormlands",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/staff-of-the-stormlands"
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "type": "aoe-damage",
+    "name": "sparkstorm-direction",
+    "caption": "WAND-CAPTION",
+    "description": "WAND-DESCRIPTION",
+    "icon": "icon/skill/magic-missile",
+    "level": 0,
+    "buy-value": 0,
+    "scale": 4.00,
+    "area": 150,
+    "range": 400,
+    "range-minimum": 100,
+    "range-random-angle": 360,
+    "range-random": true,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.00,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "animation-weapon": "attack",
+    "abilities": 
+    [
+        {"value": "weapons/staff-of-the-stormlands/spark-missile"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "spark-missile"}
+    ]
+}
