@@ -26,7 +26,9 @@
     "target-self": false,
     "stackable": false,
     "ignore-tenacity": false,
-    "special-effect-texture": "status/telekinesis",
+    "special-effect-texture": "",
+    "particles": {"red": 255, "green": 0, "blue": 200, "alpha": 100},
+    "particles-frequency": 0.10,
     "sound-name": "",
     "animation": "",
     "position": "body"

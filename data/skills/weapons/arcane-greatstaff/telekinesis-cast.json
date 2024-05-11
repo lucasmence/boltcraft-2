@@ -25,7 +25,6 @@
     [
         {"value": "weapons/arcane-greatstaff/pullback-telekinesis"},
         {"value": "weapons/arcane-greatstaff/damage-telekinesis"},
-        {"value": "weapons/arcane-greatstaff/airborne-telekinesis"},
-        {"value": "weapons/arcane-greatstaff/adrenaline"}     
+        {"value": "weapons/arcane-greatstaff/airborne-telekinesis"}     
     ]
 }

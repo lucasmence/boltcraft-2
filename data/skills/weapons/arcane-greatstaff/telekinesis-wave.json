@@ -12,7 +12,8 @@
     "animation": "attack",
     "buff": 
     [
-        {"value": "weapons/arcane-greatstaff/mark-telekinesis"}
+        {"value": "weapons/arcane-greatstaff/mark-telekinesis"},
+        {"value": "buff/adrenaline"}
     ],
     "missile":
     {
