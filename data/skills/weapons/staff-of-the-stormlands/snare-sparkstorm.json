@@ -7,7 +7,7 @@
     "icon": "icon/status/snare",
     "caption-status": "SNARE-CAPTION",
     "description-status": "SNARE-DESCRIPTION",
-    "duration": 2.00,
+    "duration": 3.00,
     "damage": 0,
     "movement-speed": 0,
     "attack-speed": 0,
@@ -27,6 +27,8 @@
     "ignore-tenacity": true,
     "snare": true,
     "special-effect-texture": "",
+    "particles": {"red": 255, "green": 255, "blue": 0, "alpha": 100},
+    "particles-frequency": 0.10,
     "sound-name": "",
     "animation": "",
     "position": ""

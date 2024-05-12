@@ -8,7 +8,7 @@
     "buy-value": 5600,
     "sell-value": 2800,
     "adrenaline-cost": 18,
-    "ability": "weapons/arcane-greatstaff/energy-field",
+    "ability": "weapons/arcane-greatstaff/pulse",
     "ability-weapon": "weapons/arcane-greatstaff/arcane-greatstaff",
     "active-tooltip": false,
 

@@ -29,7 +29,8 @@
         "wave": true,
         "center": true,
         "self-angle": true,
-        "texture": "missile/boomerang",
+        "prop-destroy": false,
+        "texture": "missile/telekinesis-wave",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
         "motion-trail": true
     }

@@ -5,12 +5,12 @@
     "description": "WAND-WEAPON-DESCRIPTION",
     "icon": "icon/skill/magic-missile",
     "energy-cost": 0,
-    "missiles": 10,
-    "angle": 4.0,
+    "missiles": 20,
+    "angle": 18.0,
     "depth": 600,
-    "cooldown": 0.50,
-    "cast-time": 0.05,
-    "stop-movement": true,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stop-movement": false,
     "damage-once": true,
     "weapon-damage": true,
     "sound-name": "special-effects/faerie-wind",
@@ -18,7 +18,7 @@
     "animation-weapon": "attack",
     "buff": 
     [
-        {"value": "weapons/wand/knockback-pulse"}
+        {"value": "weapons/arcane-greatstaff/knockback-pulse"}
     ],
     "missile":
     {
@@ -43,12 +43,19 @@
         "lifesteal": 0,
         "critical-chance": 1,
         "range": 500,
-        "speed": 1200,
+        "speed": 1500,
         "scale": 1,
         "damage-reduction": 0.00,
         "camera-shake-damage": 0.20,
         "auto-rotate": true,
         "single-target": false,
+        "rotate-once": true,
+        "motion-trail": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": false,
+        "bounce-wall-reset-range": true,
+        "prop-collide-edge": false,
+        "bounce-wall-limit": 4,
         "wave": true,
         "center": true,
         "texture": "missile/arcane-missile",
@@ -56,7 +63,7 @@
         [
             {
                 "name": "MAGICAL-POWER",
-                "damage": 0.80,
+                "damage": 0.40,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,

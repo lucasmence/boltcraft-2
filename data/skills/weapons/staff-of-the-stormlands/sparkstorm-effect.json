@@ -32,7 +32,7 @@
         "particles-count": 3,
         "particles-duration": 2.0,
         "particles-size": 25.0,
-        "ability-recast-loop": 0.08,
+        "ability-recast-loop": 0.15,
         "caster-position-spawn": false,
         "damage": 1,
         "damage-type": 1,
@@ -49,7 +49,7 @@
         "prop-collide": true,
         "motion-trail": false,
         "prop-destroy": false,
-        "texture": "missile/arcane-missile",
+        "texture": "missile/spark-missile",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
         "attributes":
         [

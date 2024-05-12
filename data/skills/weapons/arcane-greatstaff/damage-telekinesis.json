@@ -10,7 +10,7 @@
     "duration": 0.50,
     "damage": 0,
     "damage-type": 1,
-    "damage-instant": 40,
+    "damage-instant": 1,
     "movement-speed": 0,
     "attack-speed": 0,
     "attack-damage": 0,
@@ -43,7 +43,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "damage-instant", "coefficient": 0.40}
+                {"key": "damage-instant", "coefficient": 0.50}
             ]
         }
     ]

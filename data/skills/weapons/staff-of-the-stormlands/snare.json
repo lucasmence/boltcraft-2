@@ -27,6 +27,8 @@
     "ignore-tenacity": true,
     "snare": true,
     "special-effect-texture": "",
+    "particles": {"red": 255, "green": 255, "blue": 0, "alpha": 100},
+    "particles-frequency": 0.10,
     "sound-name": "",
     "animation": "",
     "position": ""
