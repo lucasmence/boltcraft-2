@@ -115,6 +115,7 @@
                 {"value": "weapons/greatsword", "minimum": 1, "maximum": 1},
                 {"value": "weapons/staff-of-the-stormlands", "minimum": 1, "maximum": 1},
                 {"value": "weapons/arcane-greatstaff", "minimum": 1, "maximum": 1},
+                {"value": "weapons/whip", "minimum": 1, "maximum": 1},
                 {"value": "foods/ale", "minimum": 10, "maximum": 10},
                 {"value": "foods/apple", "minimum": 10, "maximum": 10},
                 {"value": "foods/bread", "minimum": 10, "maximum": 10},

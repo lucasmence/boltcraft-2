@@ -1,0 +1,50 @@
+{
+    "type": "weapon",
+    "name": "whip-cone-second",
+    "caption": "WHIP-CAPTION",
+    "description": "WHIP-DESCRIPTION",
+    "icon": "icon/skill/whip",
+    "energy-cost": 0,
+    "cooldown": 0.25,
+    "cast-time": 0.05,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack-2",
+    "duration": 0.20,
+    "camera-shake-damage": 0.10,
+    "clash": false,
+    "sfx-clash": "abilities/clash",
+    "sound-name-clash": "special-effects/steel-clash-single",
+    "buff-clash": 
+    [
+        {"value": "misc/clash/knockback"}
+    ],
+    "buff": 
+    [
+        {"value": "weapons/whip/bleeding"},
+        {"value": "weapons/whip/knockback"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/whip/charge"}
+    ],
+    "particles": {"red": 200, "green": 100, "blue": 100, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.40}
+            ]
+        }
+    ]
+}

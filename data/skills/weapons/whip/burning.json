@@ -1,0 +1,46 @@
+{
+    "type": "buff",
+    "buff-type": "debuff",
+    "name": "burning",
+    "caption": "BURN-CAPTION",
+    "description": "BURN-DESCRIPTION",
+    "icon": "icon/skill/fireball",
+    "caption-status": "BURN-CAPTION",
+    "description-status": "BURN-DESCRIPTION",
+    "duration": 10.0,
+    "damage": 1,
+    "movement-speed": 0,
+    "attack-speed": 0,
+    "attack-damage": 0,
+    "lifesteal": 0,
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "stun": 0,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "distance": 99999,
+    "stop-movement": false,
+    "target-ally": true,
+    "target-enemy": true,
+    "target-self": true,
+    "weapon-damage": true,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "position": "ground",
+    "keyword-session": "burning",
+    "particles": {"red": 100, "green": 100, "blue": 100, "alpha": 200},
+    "particles-frequency": 0.10,
+    "rgba": [{"red": 255}, {"green": 100}, {"blue": 50}, {"alpha": 255}],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.10}
+            ]
+        }
+    ]
+}
