@@ -25,7 +25,6 @@
     "buff": 
     [
         {"value": "weapons/axe/armor-break"},
-        {"value": "weapons/axe/combo"},
         {"value": "weapons/axe/knockback"},  
         {"value": "buff/adrenaline"}
     ],
