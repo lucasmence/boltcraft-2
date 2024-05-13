@@ -52,7 +52,7 @@
         "rotate-once": true,
         "motion-trail": true,
         "bounce-wall": true,
-        "bounce-wall-reset": false,
+        "bounce-wall-reset": true,
         "bounce-wall-reset-range": true,
         "prop-collide-edge": false,
         "bounce-wall-limit": 4,
