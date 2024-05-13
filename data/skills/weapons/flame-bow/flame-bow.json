@@ -1,0 +1,22 @@
+{
+    "type": "load-ability",
+    "name": "flame-bow",
+    "caption": "FLAME-BOW-CAPTION",
+    "description": "FLAME-BOW-DESCRIPTION",
+    "icon": "icon/skill/flame-bow",
+    "energy-cost": 0,
+    "cooldown": 0.60,
+    "cast-time": 0.00,
+    "load-time": 0.50,
+    "reset-attribute-time": 0.50,
+    "duration": 20.00,
+    "stop-movement": false,
+    "key-pressing": true,
+    "silence": true,
+    "animation": "attack-channel",
+    "animation-weapon": "attack-channel",
+    "attribute-load": "CHARGED-POWER",
+    "sound-name": "",
+    "buff": [{"value": "weapons/flame-bow/slow"}],
+    "abilities": [{"value": "weapons/flame-bow/missile"}]
+}

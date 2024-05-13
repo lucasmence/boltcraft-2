@@ -1,0 +1,84 @@
+{
+    "type": "cone-damage",
+    "name": "volley",
+    "caption": "VOLLEY-CAPTION",
+    "description": "VOLLEY-DESCRIPTION",
+    "icon": "icon/skill/volley",
+    "energy-cost": 0,
+    "missiles": 10,
+    "angle": 8.0,
+    "depth": 600,
+    "cooldown": 0.50,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "camera-shake": 0.20,
+    "stop-movement": true,
+    "damage-once": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "animation-weapon": "attack", 
+    "buff":
+    [
+        {"value": "weapons/flame-bow/knockback-volley"},
+        {"value": "weapons/flame-bow/burning"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 0.5, "max": 1.5},
+            "time": {"min": 2.0, "max": 2.0},
+            "color": {"min":{"red": 200, "green": 100, "blue": 0, "alpha": 150}, "max":{"red": 255, "green": 150, "blue": 0, "alpha": 220}},
+            "speed": {"min": 75.0, "max": 150.0},
+            "fade-time": {"min": 0.2, "max": 0.2},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.05
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 200}, {"blue": 50}, {"alpha": 200}],
+        "particles-count": 16,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "death-effect": true,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 1200,
+        "speed": 1200,
+        "scale": 1,
+        "auto-rotate": true,
+        "single-target": false,
+        "rotate-once": true,
+        "motion-trail": true,
+        "wave": true,
+        "center": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": true,
+        "bounce-wall-reset-range": true,
+        "prop-collide-edge": false,
+        "bounce-wall-limit": 4,
+        "texture": "missile/flame-arrow",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.30,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            },
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.00,
+                "critical-chance": 0.10,
+                "speed": 0.00,
+                "range": 1.00,
+                "scale": 0.0
+            }
+            
+        ]
+    }
+}

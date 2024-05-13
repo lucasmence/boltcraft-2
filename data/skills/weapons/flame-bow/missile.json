@@ -1,0 +1,73 @@
+{
+    "type": "linear",
+    "name": "missile",
+    "caption": "FLAME-BOW-CAPTION",
+    "description": "FLAME-BOW-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/flame-bow",  
+    "energy-cost": 0,
+    "cooldown": 0.15,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "weapon-damage": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "weapons/flame-bow/knockback"}, 
+        {"value": "weapons/flame-bow/burning"}, 
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 0.5, "max": 1.5},
+            "time": {"min": 2.0, "max": 2.0},
+            "color": {"min":{"red": 200, "green": 100, "blue": 0, "alpha": 150}, "max":{"red": 255, "green": 150, "blue": 0, "alpha": 220}},
+            "speed": {"min": 75.0, "max": 150.0},
+            "fade-time": {"min": 0.2, "max": 0.2},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.05
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 200}, {"blue": 50}, {"alpha": 100}],
+        "particles-count": 12,
+        "particles-duration": 1.5,
+        "particles-size": 35.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 350,
+        "speed": 1000,
+        "range-pos-hit": 50,
+        "camera-shake-damage": 0.10,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "texture": "missile/flame-arrow",
+        "attributes":
+        [
+            {
+                "name": "CHARGED-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00,
+                "attributes-use": true
+            },
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.0,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00,
+                "attributes-value": 4.0
+            }
+        ]
+    }
+}
