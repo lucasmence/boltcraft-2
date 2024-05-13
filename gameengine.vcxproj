@@ -175,6 +175,7 @@
     <ClCompile Include="source\game-core-system\skill\subclass\skillAmbush.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillAnimateDead.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillConsecutiveCast.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillItemSpawn.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillLockpicking.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillStackableCast.cpp" />
@@ -422,6 +423,7 @@
     <ClInclude Include="source\game-core-system\skill\subclass\skillConsecutiveCast.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillCycle.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillDash.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillItemSpawn.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillLinear.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillLinearBoomerang.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillLoadAbility.hpp" />
