@@ -1,0 +1,35 @@
+{
+    "type": "item-spawn",
+    "name": "dig",
+    "caption": "DIG-CAPTION",
+    "description": "DIG-DESCRIPTION",
+    "icon": "icon/skill/dig", 
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.20,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "sound-name": "special-effects/pickaxe",
+    "items": 
+    [
+        {"value": "foods/ale"},
+        {"value": "foods/apple"},
+        {"value": "foods/bread"},
+        {"value": "foods/carrot"},
+        {"value": "foods/cheese"},
+        {"value": "foods/cookie"},
+        {"value": "foods/rotten-flesh"},
+        {"value": "foods/meat"},
+        {"value": "foods/cream-pie"},
+        {"value": "foods/cabbage"},
+        {"value": "foods/banana"},
+        {"value": "consumibles/mana-potion"},
+        {"value": "consumibles/healing-potion"},
+        {"value": "consumibles/adrenaline-potion"},
+        {"value": "consumibles/protection-potion"},
+        {"value": "consumibles/speed-potion"},
+        {"value": "consumibles/refresh-potion"}
+    ]
+}
