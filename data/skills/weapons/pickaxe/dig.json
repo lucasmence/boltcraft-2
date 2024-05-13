@@ -30,6 +30,7 @@
         {"value": "consumibles/adrenaline-potion"},
         {"value": "consumibles/protection-potion"},
         {"value": "consumibles/speed-potion"},
-        {"value": "consumibles/refresh-potion"}
+        {"value": "consumibles/refresh-potion"},
+        {"value": "power-ups/gold-coin-level-2"}
     ]
 }
