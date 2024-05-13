@@ -59,6 +59,7 @@
     ],
     "CONFIGURATION":
     {
+        "npc-damage-overtime-lethal": false,
         "passives-limit-enabled": false,
         "camera-unlock": false,
         "reset-unit-chase": false,
