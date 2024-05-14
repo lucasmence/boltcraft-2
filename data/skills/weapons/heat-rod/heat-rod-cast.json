@@ -3,7 +3,7 @@
     "name": "flamethrower",
     "caption": "FLAMETHROWER-CAPTION",
     "description": "FLAMETHROWER-DESCRIPTION",
-    "icon": "icon/skill/attack",
+    "icon": "icon/skill/heat-rod",
     "energy-cost": 0,
     "missiles": 4,
     "angle": 4,

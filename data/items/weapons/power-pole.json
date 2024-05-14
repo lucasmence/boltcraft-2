@@ -1,0 +1,23 @@
+{
+    "caption": "POWER-POLE-CAPTION",
+    "description": "POWER-POLE-DESCRIPTION",
+    "name": "power-pole",
+    "icon": "icon/item/power-pole",
+    "texture": "items/power-pole",
+    "level": 4,
+    "buy-value": 4700,
+    "sell-value": 2350,
+    "adrenaline-cost": 11,
+    "ability": "weapons/power-pole/rock-slide",
+    "ability-weapon": "weapons/power-pole/power-pole",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/power-pole",
+            "weapon-sfx-distance": 0.3
+        }
+    ]
+}
