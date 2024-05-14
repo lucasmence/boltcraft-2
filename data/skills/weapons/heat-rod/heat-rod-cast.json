@@ -1,0 +1,55 @@
+{
+    "type": "cone-damage",
+    "name": "flamethrower",
+    "caption": "FLAMETHROWER-CAPTION",
+    "description": "FLAMETHROWER-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "missiles": 4,
+    "angle": 4,
+    "depth": 600,
+    "camera-shake": 0.10,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "weapon-damage": true,
+    "sound-name": "special-effects/flame-burst",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "weapons/heat-rod/knockback"},
+        {"value": "weapons/heat-rod/burning"},
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "kill-energy-restore": 0,
+        "range": 300,
+        "speed": 1200,
+        "scale": 1.00,
+        "single-target": false,
+        "death-effect": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "camera-shake-damage": 0.10,
+        "texture": "missile/fireball",
+        "rgba": [{"red": 255}, {"green": 175}, {"blue": 175}, {"alpha": 75}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.02,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

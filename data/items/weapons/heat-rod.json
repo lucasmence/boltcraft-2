@@ -1,0 +1,23 @@
+{
+    "caption": "HEAT-ROD-CAPTION",
+    "description": "HEAT-ROD-DESCRIPTION",
+    "name": "heat-rod",
+    "icon": "icon/item/heat-rod",
+    "texture": "items/heat-rod",
+    "level": 4,
+    "buy-value": 4600,
+    "sell-value": 2300,
+    "adrenaline-cost": 220,
+    "ability": "weapons/heat-rod/desintegrate",
+    "ability-weapon": "weapons/heat-rod/heat-rod",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/heat-rod",
+            "weapon-sfx-distance": 0.3
+        }
+    ]
+}
