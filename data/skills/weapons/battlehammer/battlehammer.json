@@ -1,0 +1,21 @@
+{
+    "type": "multi-skill",
+    "name": "battlehammer",
+    "caption": "BATTLEHAMMER-CAPTION",
+    "description": "BATTLEHAMMER-DESCRIPTION",
+    "icon": "icon/skill/battlehammer",
+    "energy-cost": 0,
+    "duration": 4.00,
+    "cooldown": 0.00,
+    "cast-time": 0.05,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "is-combo": true,
+    "lock-casting": true,
+    "keyword": "battlehammer",
+    "abilities": [
+        {"value": "weapons/battlehammer/attack-cone-1"},
+        {"value": "weapons/battlehammer/attack-cone-2"}
+    ],
+    "animation": "attack"
+}
