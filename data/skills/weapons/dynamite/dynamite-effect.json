@@ -1,0 +1,69 @@
+{
+    "type": "cone-damage",
+    "name": "dynamite-effect",
+    "caption": "BLAST-GRENADE-CAPTION",
+    "description": "BLAST-GRENADE-DESCRIPTION",
+    "icon": "icon/skill/blast-grenade",
+    "energy-cost": 0,
+    "missiles": 20,
+    "angle": 18.0,
+    "depth": 600,
+    "range": 99999,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "camera-shake": 1.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/fire-4",
+    "animation": "",
+    "animation-weapon": "",
+    "buff": 
+    [
+        {"value": "weapons/dynamite/knockback"},
+        {"value": "weapons/dynamite/airborne"},
+        {"value": "weapons/dynamite/stun"},
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/dynamite/dynamite-smoke"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 150}, {"blue": 0}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "ability-recast-loop": 0.05,
+        "caster-position-spawn": false,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0.00,
+        "critical-chance": 1,
+        "range": 130,
+        "speed": 1200,
+        "scale": 1,
+        "damage-reduction": 0.00,
+        "auto-rotate": false,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": true,
+        "motion-trail": false,
+        "prop-destroy": false,
+        "texture": "abilities/fire",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 125}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 1.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

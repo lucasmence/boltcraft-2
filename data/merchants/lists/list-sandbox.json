@@ -120,6 +120,7 @@
                 {"value": "weapons/pickaxe", "minimum": 1, "maximum": 1},
                 {"value": "weapons/heat-rod", "minimum": 1, "maximum": 1},
                 {"value": "weapons/power-pole", "minimum": 1, "maximum": 1},
+                {"value": "weapons/dynamite", "minimum": 1, "maximum": 1},
                 {"value": "foods/ale", "minimum": 10, "maximum": 10},
                 {"value": "foods/apple", "minimum": 10, "maximum": 10},
                 {"value": "foods/bread", "minimum": 10, "maximum": 10},
