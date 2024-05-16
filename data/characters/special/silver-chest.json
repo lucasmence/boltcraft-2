@@ -18,8 +18,7 @@
     "level": 0,
     "passives":
     [
-        {"value": "items/keys/silver-key"},
-        {"value": "units/misc/chest-alarm"}
+        {"value": "items/keys/silver-key"}
     ],
     "mode-challenge":
     {
