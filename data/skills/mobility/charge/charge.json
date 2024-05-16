@@ -5,7 +5,7 @@
     "description": "CHARGE-DESCRIPTION",
     "icon": "icon/skill/charge",
     "energy-cost": 0,
-    "cooldown": 8.00,
+    "cooldown": 4.00,
     "cast-time": 0.00,
     "load-time": 0.50,
     "reset-attribute-time": 0.75,
