@@ -18,15 +18,6 @@
     "level": 0,
     "passives":
     [
-        {"value": "items/keys/golden-key"},
-        {"value": "units/misc/chest-alarm"}
-    ],
-    "mode-challenge":
-    {
-        "passives":
-        [
-            {"value": "items/keys/golden-key"},
-            {"value": "units/misc/chest-alarm-challenge"}
-        ]
-    }
+        {"value": "items/keys/golden-key"}
+    ]
 }
