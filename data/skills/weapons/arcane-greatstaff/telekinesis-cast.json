@@ -1,6 +1,6 @@
 {
     "type": "aoe-damage",
-    "name": "telekinesis-active",
+    "name": "telekinesis-cast",
     "caption": "ARCANE-GREATSTAFF-CAPTION",
     "description": "ARCANE-GREATSTAFF-DESCRIPTION",
     "icon": "icon/skill/arcane-greatstaff",

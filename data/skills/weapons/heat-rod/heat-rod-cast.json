@@ -1,6 +1,6 @@
 {
     "type": "cone-damage",
-    "name": "flamethrower",
+    "name": "heat-rod",
     "caption": "FLAMETHROWER-CAPTION",
     "description": "FLAMETHROWER-DESCRIPTION",
     "icon": "icon/skill/heat-rod",

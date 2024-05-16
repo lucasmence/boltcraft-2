@@ -2,7 +2,7 @@
     "type": "aoe-damage",
     "name": "arbalest-load",
     "caption": "ARBALEST-CAPTION",
-    "description": "ARBALEST-LOAD-DESCRIPTION",
+    "description": "CROSSBOW-LOAD-DESCRIPTION",
     "icon": "icon/skill/arbalest",
     "heal": true,
     "scale": 1.00,

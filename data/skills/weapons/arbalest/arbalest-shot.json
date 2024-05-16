@@ -2,7 +2,7 @@
     "type": "linear",
     "name": "arbalest-shot",
     "caption": "ARBALEST-CAPTION",
-    "description": "ARBALEST-SHOT-DESCRIPTION",
+    "description": "CROSSBOW-SHOT-DESCRIPTION",
     "icon": "icon/skill/arbalest",
     "energy-cost": 0,
     "cooldown": 2.00,
