@@ -1,0 +1,20 @@
+{
+    "type": "chest-key",
+    "name": "emerald-key",
+    "caption": "KEY-CAPTION",
+    "description": "KEY-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 2.00,
+    "key": "emerald-key",
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "fatal-damage": false
+    }
+}
