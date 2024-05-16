@@ -143,7 +143,7 @@
     "prop-wall": "prop/shrub-wall",
     "prop-wall-vertical": "prop/shrub-wall-vertical",
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 18,
+    "unit-spawn-limit": 12,
     "unit-spawn":
     [
         {"value": "enemies/spectral-zombie"},

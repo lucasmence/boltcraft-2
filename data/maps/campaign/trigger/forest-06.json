@@ -6,7 +6,7 @@
     "procedural-exit-door": "environment/portal",
     "procedural-room-size": 7,
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 20,
+    "unit-spawn-limit": 12,
     "unit-spawn":
     [
         {"value": "enemies/zombie"},
