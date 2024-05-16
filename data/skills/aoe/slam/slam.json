@@ -5,7 +5,7 @@
     "description": "SLAM-DESCRIPTION",
     "icon": "icon/skill/slam",
     "energy-cost": 0,
-    "cooldown": 24.00,
+    "cooldown": 8.00,
     "cast-time": 0.00,
     "stop-movement": false,
     "sound-name": "special-effects/explosion-1",

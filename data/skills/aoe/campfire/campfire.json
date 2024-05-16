@@ -20,7 +20,7 @@
     "delay": 0.0,
     "continuous": true,
     "sfx-behind": true,
-    "duration": 5.00,
+    "duration": 4.00,
     "interval-damage": 1.00,
     "circle-model-size": [{"x": 256.0}, {"y": 0.0}],
     "rgba-circle-model": [{"red": 100}, {"green": 255}, {"blue": 100}, {"alpha": 10}],
@@ -45,7 +45,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.20}
+                {"key": "damage", "coefficient": 0.50}
             ]
         }
     ]

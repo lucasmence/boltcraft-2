@@ -9,7 +9,7 @@
     "range": 64,
     "damage": 1,
     "lifesteal": 0,
-    "critical-chance": 1,
+    "critical-chance": 5,
     "damage-type": 0,
     "energy-cost": 0,
     "cooldown": 0.00,
@@ -28,7 +28,8 @@
     "buff": 
     [
         {"value": "aoe/smashing-strike/stun"},
-        {"value": "aoe/smashing-strike/knockback"}
+        {"value": "aoe/smashing-strike/knockback"},
+        {"value": "aoe/smashing-strike/execute"}
     ],
     "abilities": 
     [
@@ -44,7 +45,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.40}
+                {"key": "damage", "coefficient": 1.20}
             ]
         }
     ]

@@ -6,10 +6,11 @@
     "icon": "icon/skill/axe-throw",
     "energy-cost": 0,
     "expiration": 0.00,
-    "cooldown": 4.00,
+    "cooldown": 0.50,
+    "cooldown-per-charge": 3.00,
     "cast-time": 0.00,
     "stop-movement": false,
-    "charges": 2,
+    "charges": 5,
     "ability": "linear/axe-throw/axe-throw-missile",
     "animation": "attack"
 }

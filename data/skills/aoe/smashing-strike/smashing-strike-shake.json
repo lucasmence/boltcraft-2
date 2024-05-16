@@ -16,7 +16,7 @@
     "cooldown-reduction": 0,
     "cast-time": 0.00,
     "delay": 0.0,
-    "camera-shake": 0.25,
+    "camera-shake": 1.0,
     "special-effect-texture": "",
     "special-effect-texture-delay": "",
     "sound-name": "",

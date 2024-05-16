@@ -655,7 +655,7 @@
     "CLEAVE-DESCRIPTION": "Cause dano ao redor do usuario. \n{info}Dano:@ [<cleave-damage>damage] \n{info}Tipo de dano:@ [<cleave-damage>damage-type] \n{info}Escala de roubo de vida:@ [<cleave-damage>lifesteal]x ",
     "COUNTER-DESCRIPTION": "Nega o próximo dano e desarma inimigos. \n{info}Efeito - duração:@ [duration] segundo(s)",
     "SLAM-DESCRIPTION": "Puxa os inimigos próximos para perto e aplica atordoamento. \n{info}Dano:@ [<slam-damage>damage] \n{info}Tipo de dano:@ [<slam-damage>damage-type] \n{info}Alcançe:@ [<slam-damage>area] \n{info}Atordoamento - duração:@ [<slam-damage><stun>duration] segundo(s) ",
-    "SMASHING-STRIKE-DESCRIPTION": "Causa dano no local indicado. \n{info}Dano:@ [<smashing-strike-blast>damage] \n{info}Tipo de dano:@ [<smashing-strike-blast>damage-type] \n{info}Atordoamento - duração:@ [<smashing-strike-blast><stun>duration] segundo(s) ",
+    "SMASHING-STRIKE-DESCRIPTION": "Causa dano no local indicado e executa inimigos com a vida baixa. \n{info}Dano:@ [<smashing-strike-blast>damage] \n{info}Tipo de dano:@ [<smashing-strike-blast>damage-type] \n{info}Atordoamento - duração:@ [<smashing-strike-blast><stun>duration] segundo(s) \n{info}Execução - % PV:@ [<smashing-strike-blast><execute-smashing-strike>execute-health-below]x",
 
     "FREEZING-BEAM-DESCRIPTION": "Lança um raio em linha reta causando dano e congelamento. \n{info}Dano:@ [<freezing-beam>damage] \n{info}Tipo de dano:@ [<freezing-beam>damage-type] \n{info}Frio - lentidão:@ [<freezing-beam><frostbite>movement-speed]% \n{info}Frio - duração:@ [<freezing-beam><frostbite>duration] segundo(s) ",
     

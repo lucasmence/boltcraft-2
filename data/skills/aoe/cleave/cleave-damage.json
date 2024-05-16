@@ -9,7 +9,7 @@
     "range": 0,
     "damage": 1,
     "lifesteal": 0.50,
-    "critical-chance": 1,
+    "critical-chance": 5,
     "damage-type": 0,
     "energy-cost": 0,
     "cooldown": 0.00,
@@ -34,7 +34,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.30}
+                {"key": "damage", "coefficient": 0.50}
             ]
         }
     ]
