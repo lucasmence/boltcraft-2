@@ -1,0 +1,54 @@
+{
+    "caption": "TASKMASTER-CAPTION",
+    "name": "taskmaster",
+    "intelligence": "taskmaster",
+    "icon": "",
+    "health": 975,
+    "health-regeneration": 2.50,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "movement-speed": 300,
+    "wanderer": "wanderer-free",
+    "texture": "unit/taskmaster",
+    "weapon": "mobility/punch/punch",
+    "mode-challenge":
+    {
+        "items-starter":
+        [
+            {"value": "units/whip-faster"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/whip"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/whip"}
+            ]
+        }
+    ],
+    "level": 17,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

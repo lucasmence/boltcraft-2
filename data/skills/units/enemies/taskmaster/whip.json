@@ -1,0 +1,19 @@
+{
+    "type": "multi-skill",
+    "name": "whip",
+    "caption": "WHIP-CAPTION",
+    "description": "WHIP-DESCRIPTION",
+    "icon": "icon/skill/whip",
+    "energy-cost": 0,
+    "duration": 2.00,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "is-combo": true,
+    "lock-casting": true,
+    "abilities": [
+        {"value": "units/enemies/taskmaster/attack-cone-1"},
+        {"value": "units/enemies/taskmaster/attack-cone-2"}
+    ],
+    "animation": "attack"
+}

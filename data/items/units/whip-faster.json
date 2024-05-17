@@ -1,0 +1,22 @@
+{
+    "caption": "WHIP-CAPTION",
+    "description": "WHIP-DESCRIPTION",
+    "name": "whip",
+    "icon": "icon/item/whip",
+    "texture": "items/whip",
+    "level": 4,
+    "buy-value": 4400,
+    "sell-value": 2200,
+    "adrenaline-cost": 999,
+    "ability": "weapons/whip/flame-whip",
+    "ability-weapon": "units/enemies/taskmaster/whip-faster",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/whip"
+        }
+    ]
+}
