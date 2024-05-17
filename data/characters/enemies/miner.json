@@ -1,0 +1,59 @@
+{
+    "caption": "MINER-CAPTION",
+    "name": "miner",
+    "intelligence": "miner",
+    "icon": "",
+    "health": 650,
+    "health-regeneration": 1.50,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "movement-speed": 250,
+    "wanderer": "wanderer-free-random",
+    "texture": "unit/miner",
+    "weapon": "mobility/punch/punch",
+    "abilities":
+    [
+        {"value": "units/enemies/miner/throw-rock"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/miner/throw-rock"},
+            {"value": "units/enemies/miner/minecart-charge"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/pickaxe"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/pickaxe"}
+            ]
+        }
+    ],
+    "level": 15,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

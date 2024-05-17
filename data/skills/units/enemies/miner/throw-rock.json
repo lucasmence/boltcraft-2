@@ -1,0 +1,65 @@
+{
+    "type": "linear",
+    "name": "throw-rock",
+    "caption": "SHURIKEN-CAPTION",
+    "description": "SHURIKEN-DESCRIPTION",
+    "icon": "icon/skill/shuriken",
+    "energy-cost": 0,
+    "cooldown": 4.00,
+    "cast-time": 0.25,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "special-effects/earth-1",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/enemies/miner/knockback-rock"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 200}, {"green": 175}, {"blue": 75}, {"alpha": 120}],
+        "particles-count": 8,
+        "particles-duration": 2.0,
+        "particles-size": 40.0,
+        "damage": 1,
+        "bounce": false,
+        "bounce-reduction-percent": 25,
+        "bounce-reduction-max": 50,
+        "bounce-targets": 0,
+        "bounce-range": 300,
+        "bounce-single-target-energy-reduction": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 800,
+        "speed": 800,
+        "camera-shake-damage": 0.10,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "auto-rotate": true,
+        "self-angle": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": true,
+        "bounce-wall-reset-range": true,
+        "bounce-wall-limit": 12,
+        "prop-collide-edge": false,
+        "max-targets": 5,
+        "scale": 1.00,
+        "sound-name-damage": "special-effects/sand",
+        "texture": "missile/sandstone-boulder",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.40,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

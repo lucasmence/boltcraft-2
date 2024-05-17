@@ -1,0 +1,30 @@
+{
+    "type": "dash",
+    "name": "dash",
+    "caption": "DASH-CAPTION",
+    "description": "DASH-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "distance": 300,
+    "speed": 900,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 4.00,
+    "cast-time": 0.25,
+    "cast-time-show": true,
+    "allow-collide": false,
+    "wall-collide": true,
+    "special-effect-texture": "status/minecart",
+    "sound-name": "special-effects/wind-3",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/enemies/miner/knockback-charge"},
+        {"value": "units/enemies/miner/airborne"}
+    ],
+    "particles": {"red": 100, "green": 100, "blue": 150, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "target-point": false,
+    "motion-trail": false
+}
