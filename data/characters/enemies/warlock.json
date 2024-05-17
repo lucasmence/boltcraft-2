@@ -16,8 +16,7 @@
     "terrain-immune": true,
     "abilities":
     [
-        {"value": "units/enemies/warlock/shield-aura"},
-        {"value": "units/enemies/warlock/hex"}
+        {"value": "units/enemies/warlock/shield-aura"}
     ],
     "mode-challenge":
     {
