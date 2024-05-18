@@ -1,0 +1,54 @@
+{
+    "caption": "DEMOLISHER-CAPTION",
+    "name": "demolisher",
+    "intelligence": "demolisher",
+    "icon": "",
+    "health": 950,
+    "health-regeneration": 3.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 320,
+    "wanderer": "wanderer",
+    "texture": "unit/demolisher",
+    "weapon": "mobility/punch/punch",
+    "mode-challenge":
+    {
+        "intelligence": "demolisher-challenge",
+        "items-starter":
+        [
+            {"value": "units/dynamite-enhanced"}
+        ]    
+    },
+    "items-starter":
+    [
+        {"value": "units/dynamite"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/dynamite"}
+            ]
+        }
+    ],
+    "level": 19,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

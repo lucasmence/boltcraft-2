@@ -1,0 +1,23 @@
+{
+    "type": "summon",
+    "name": "prop",
+    "caption": "SHOCKWAVE-CAPTION",
+    "description": "SHOCKWAVE-DESCRIPTION",
+    "icon": "icon/skill/shockwave",
+    "unit": "",
+    "prop": "prop/stalagmite",
+    "duration": 20.00,
+    "range": 99999,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "scale": 1.0,
+    "sound-name": "special-effects/sand",
+    "animation": "",
+    "follower": false,
+    "give-rewards": false,
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 200}
+}

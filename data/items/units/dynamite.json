@@ -1,0 +1,22 @@
+{
+    "caption": "DYNAMITE-CAPTION",
+    "description": "DYNAMITE-DESCRIPTION",
+    "name": "dynamite",
+    "icon": "icon/item/dynamite",
+    "texture": "items/dynamite",
+    "level": 4,
+    "buy-value": 4900,
+    "sell-value": 2450,
+    "adrenaline-cost": 999,
+    "ability": "weapons/dynamite/splashing-blast",
+    "ability-weapon": "units/enemies/demolisher/dynamite",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/dynamite" 
+        }
+    ]
+}
