@@ -1,0 +1,53 @@
+{
+    "type": "aoe-damage",
+    "name": "rock-slide-area",
+    "caption": "ROCK-SLIDE-CAPTION",
+    "description": "ROCK-SLIDE-DESCRIPTION",
+    "icon": "icon/skill/rain-of-arrows",
+    "scale": 1.00,
+    "area": 128,
+    "range": 99999,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 3.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "delay": 1.00,
+    "continuous": true,
+    "duration": 3.00,
+    "interval-damage": 0.25,
+    "special-effect-texture": "",
+    "special-effect-texture-delay": "",
+    "circle-model-size": [{"x": 96.0}, {"y": 0.0}],
+    "delay-circle-model-size": [{"x": 128.0}, {"y": 0.0}],
+    "rgba-delay-circle-model": [{"red": 255}, {"green": 0}, {"blue": 0}, {"alpha": 50}],
+    "rgba-circle-model": [{"red": 255}, {"green": 0}, {"blue": 0}, {"alpha": 50}],
+    "special-effect-continuous-texture": "abilities/boulderfall",
+    "special-effect-continuous-loop": 0.10,
+    "special-effect-continuous-random": true,
+    "special-effect-continuous-distance": 40.0,
+    "special-effect-continuous-position": "top",
+    "particles-continuous": {"red": 150, "green": 150, "blue": 75, "alpha": 100, "duration": 6.00, "count": 5, "size": 60, "speed": 6.0, "particle-alpha-reduction": 1},
+    "sound-name-continuous": "",
+    "sound-name": "special-effects/earth-1",
+    "sound-name-delay": "",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "units/enemies/geomancer/slow"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.20}
+            ]
+        }
+    ]
+}

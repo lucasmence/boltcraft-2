@@ -1,0 +1,60 @@
+{
+    "caption": "GEOMANCER-CAPTION",
+    "name": "geomancer",
+    "intelligence": "geomancer",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 1.00,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 3,
+    "armor-magical": 3,
+    "movement-speed": 280,
+    "wanderer": "wanderer-free",
+    "texture": "unit/geomancer",
+    "weapon": "mobility/punch/punch",
+    "terrain-immune": true,
+    "abilities":
+    [
+        {"value": "units/enemies/geomancer/rock-slide"}
+    ],
+    "mode-challenge":
+    {
+        "intelligence": "geomancer-challenge",
+        "abilities":
+        [
+            {"value": "units/enemies/geomancer/rock-slide"},
+            {"value": "units/enemies/geomancer/barricade"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/power-pole"}
+    ],
+    "level": 20,
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/power-pole"}
+            ]
+        }
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "type": "linear",
+    "name": "power-pole",
+    "caption": "POWER-POLE-CAPTION",
+    "description": "POWER-POLE-DESCRIPTION",
+    "icon": "icon/skill/power-pole",
+    "energy-cost": 0,
+    "cooldown": 2.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sfx-casting" : "cast/cave-boulder-birth",
+    "sound-name": "special-effects/earth-1",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "weapon-damage": true,
+    "buff": 
+    [
+        {"value": "units/enemies/geomancer/knockback"},
+        {"value": "units/enemies/geomancer/stun"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 0.5, "max": 1.5},
+            "time": {"min": 2.0, "max": 2.0},
+            "color": {"min":{"red": 200, "green": 200, "blue": 50, "alpha": 150}, "max":{"red": 100, "green": 100, "blue": 75, "alpha": 220}},
+            "speed": {"min": 75.0, "max": 150.0},
+            "fade-time": {"min": 0.2, "max": 0.2},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.05
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 150}, {"green": 150}, {"blue": 75}, {"alpha": 100}],
+        "particles-count": 12,
+        "particles-duration": 1.0,
+        "particles-size": 30.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 1200,
+        "speed": 800,
+        "scale": 1,
+        "range-pos-hit": 100,
+        "camera-shake-damage": 0.10,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": false,
+        "bounce-wall-reset-range": false,
+        "prop-collide-edge": false,
+        "bounce-wall-limit": 12,
+        "texture": "missile/cave-boulder",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 1.30,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
