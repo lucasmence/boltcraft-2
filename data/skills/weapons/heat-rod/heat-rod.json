@@ -17,6 +17,7 @@
     "auto-angle": true,
     "key-pressing": true,
     "animation": "attack-channel",
+    "animation-weapon": "attack-channel",
     "attribute-load": "",
     "angle-speed": 1.0,
     "sound-name": "special-effects/fire-5",

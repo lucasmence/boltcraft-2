@@ -16,6 +16,7 @@
     "weapon-damage": true,
     "sound-name": "special-effects/flame-burst",
     "animation": "attack",
+    "animation-weapon": "attack",
     "buff": 
     [
         {"value": "weapons/heat-rod/knockback"},
