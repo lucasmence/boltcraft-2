@@ -20,8 +20,7 @@
     "abilities": 
     [
         {"value": "units/enemies/demolisher/splashing-bounce-area"},
-        {"value": "units/enemies/demolisher/dynamite-area-effect"},
-        {"value": "units/enemies/demolisher/dynamite-enhanced-effect"}
+        {"value": "units/enemies/demolisher/dynamite-area-effect"}
     ],
     "missile":
     {

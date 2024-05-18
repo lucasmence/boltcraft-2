@@ -14,7 +14,7 @@
     "animation": "attack",
     "abilities": 
     [
-        {"value": "units/enemies/demolisher/splashing-area"},
+        {"value": "units/enemies/demolisher/splashing-area-enhanced"},
         {"value": "units/enemies/demolisher/dynamite-enhanced-effect"},
         {"value": "units/enemies/demolisher/dynamite-area-effect"}
     ],
