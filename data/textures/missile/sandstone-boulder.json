@@ -1,6 +1,6 @@
 {
     "texturename" : "missiles/sandstone-boulder",
-    "motion-trail-frequency": 0.05,
+    "motion-trail-frequency": 0.02,
 
     "animation" :
     [

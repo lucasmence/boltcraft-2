@@ -10,7 +10,7 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "tenacity": 0,
-    "movement-speed": 250,
+    "movement-speed": 300,
     "wanderer": "wanderer-free-random",
     "texture": "unit/miner",
     "weapon": "mobility/punch/punch",
