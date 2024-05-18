@@ -19,7 +19,6 @@
     "animation-weapon": "attack",
     "buff": 
     [
-        {"value": "units/enemies/pyromancer/knockback"},
         {"value": "units/enemies/pyromancer/burning"}
     ],
     "missile":
@@ -29,8 +28,8 @@
         "lifesteal": 0,
         "critical-chance": 0,
         "kill-energy-restore": 0,
-        "range": 400,
-        "speed": 1000,
+        "range": 500,
+        "speed": 600,
         "scale": 1.00,
         "single-target": false,
         "death-effect": false,
