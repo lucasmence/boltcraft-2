@@ -30,7 +30,7 @@
         "critical-chance": 0,
         "kill-energy-restore": 0,
         "range": 400,
-        "speed": 1200,
+        "speed": 1000,
         "scale": 1.00,
         "single-target": false,
         "death-effect": false,
