@@ -1,0 +1,22 @@
+{
+    "caption": "HEAT-ROD-CAPTION",
+    "description": "HEAT-ROD-DESCRIPTION",
+    "name": "heat-rod",
+    "icon": "icon/item/bow",
+    "texture": "items/bow",
+    "level": 1,
+    "buy-value": 400,
+    "sell-value": 200,
+    "adrenaline-cost": 999,
+    "ability": "weapons/bow/volley",
+    "ability-weapon": "units/enemies/pyromancer/heat-rod",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/heat-rod"
+        }
+    ]
+}

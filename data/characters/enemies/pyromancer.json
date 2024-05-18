@@ -1,0 +1,60 @@
+{
+    "caption": "PYROMANCER-CAPTION",
+    "name": "pyromancer",
+    "intelligence": "pyromancer",
+    "icon": "",
+    "health": 900,
+    "health-regeneration": 1.00,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical": 5,
+    "movement-speed": 260,
+    "wanderer": "wanderer-free",
+    "texture": "unit/pyromancer",
+    "weapon": "mobility/punch/punch",
+    "terrain-immune": true,
+    "abilities":
+    [
+        {"value": "units/enemies/pyromancer/circle-of-flames"}
+    ],
+    "mode-challenge":
+    {
+        "intelligence": "pyromancer-challenge",
+        "items-starter":
+        [
+            {"value": "units/heat-rod-quicker"},
+            {"value": "permanents/flame-cloak"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/heat-rod"}
+    ],
+    "level": 18,
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/heat-rod"}
+            ]
+        }
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

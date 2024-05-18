@@ -1,0 +1,57 @@
+{
+    "type": "cone-damage",
+    "name": "lightning-orb-blast",
+    "caption": "LIGHTNING-ORB-CAPTION",
+    "description": "LIGHTNING-ORB-DESCRIPTION",
+    "icon": "icon/skill/lightning-orb",
+    "energy-cost": 0,
+    "missiles": 40,
+    "angle": 9.0,
+    "depth": 600,
+    "range": 300,
+    "cooldown": 10.00,
+    "cast-time": 1.50,
+    "cast-time-show": true,
+    "camera-shake": 0.20,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/fire-5",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "abilities": 
+    [
+        {"value": "units/enemies/pyromancer/circle-of-flames-smoke"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0.00,
+        "critical-chance": 0,
+        "range": 200,
+        "speed": 1200,
+        "scale": 1,
+        "damage-reduction": 0.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "cast-ability-end": true,
+        "wave": true,
+        "center": true,
+        "prop-collide": true,
+        "motion-trail": true,
+        "texture": "missile/fireball",
+        "rgba": [{"red": 255}, {"green": 175}, {"blue": 175}, {"alpha": 50}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
