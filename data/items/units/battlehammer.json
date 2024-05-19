@@ -1,0 +1,23 @@
+{
+    "caption": "BATTLEHAMMER-CAPTION",
+    "description": "BATTLEHAMMER-DESCRIPTION",
+    "name": "battlehammer",
+    "icon": "icon/item/battlehammer",
+    "texture": "items/battlehammer",
+    "level": 5,
+    "buy-value": 5100,
+    "sell-value": 2550,
+    "adrenaline-cost": 999,
+    "ability": "weapons/battlehammer/leap",
+    "ability-weapon": "units/enemies/troll-zombie/battlehammer",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/battlehammer"
+        }
+    ]
+}

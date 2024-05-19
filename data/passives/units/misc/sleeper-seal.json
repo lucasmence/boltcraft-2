@@ -1,0 +1,19 @@
+{
+    "type": "ability-cast",
+    "name": "sleeper-seal",
+    "caption": "EVASION-CAPTION",
+    "description": "EVASION-DESCRIPTION",
+    "icon": "icon/passive/evasion",
+    "cooldown": 1.00,
+    "buff": [{"value" : "passives/sleeper/sleep-seal"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}

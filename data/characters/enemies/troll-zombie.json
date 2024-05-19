@@ -1,0 +1,65 @@
+{
+    "caption": "TROLL-ZOMBIE-CAPTION",
+    "name": "troll-zombie",
+    "intelligence": "troll-zombie",
+    "icon": "",
+    "health": 2000,
+    "health-regeneration": 8.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 310,
+    "sight-radius": 800.0,
+    "tenacity": 90,
+    "texture": "unit/troll-zombie",
+    "weapon": "mobility/punch/punch",
+    "elite": false,    
+    "silent": true,  
+    "abilities":
+    [
+        {"value": "units/enemies/troll-zombie/slam"},
+        {"value": "units/enemies/troll-zombie/leap"}              
+    ],
+    "passives":
+    [
+        {"value": "units/misc/sleeper"}           
+    ],
+    "mode-challenge":
+    {
+        "passives":
+        [
+                   
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/battlehammer"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/battlehammer"}
+            ]
+        }
+    ],
+    "level": 21,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

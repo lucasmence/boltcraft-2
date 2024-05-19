@@ -1,0 +1,50 @@
+{
+    "type": "weapon",
+    "name": "battlehammer-cone",
+    "caption": "BATTLEHAMER-CAPTION",
+    "description": "BATTLEHAMMER-DESCRIPTION",
+    "icon": "icon/skill/battlehammer",
+    "energy-cost": 0,
+    "cooldown": 2.00,
+    "cast-time": 0.05,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "duration": 0.20,
+    "camera-shake-damage": 0.40,
+    "clash": true,
+    "sfx-clash": "abilities/clash",
+    "sound-name-clash": "special-effects/steel-clash-single",
+    "buff-clash": 
+    [
+        {"value": "misc/clash/knockback"}
+    ],
+    "buff": 
+    [
+        {"value": "units/enemies/troll-zombie/combo"},
+        {"value": "units/enemies/troll-zombie/knockback"},
+        {"value": "units/enemies/troll-zombie/airborne"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/enemies/troll-zombie/charge"}
+    ],
+    "particles": {"red": 200, "green": 100, "blue": 100, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 1.80}
+            ]
+        }
+    ]
+}

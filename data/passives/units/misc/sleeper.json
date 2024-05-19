@@ -1,0 +1,34 @@
+{
+    "type": "ability-cast",
+    "name": "sleeper",
+    "caption": "RING-OF-STARVATION-CAPTION",
+    "description": "RING-OF-STARVATION-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "cooldown": 0.00,
+    "auto-cast-loop": 3.00,
+    "abilities": 
+    [
+        {"value" : "passives/sleeper/sleep"}
+    ],
+    "buffs-blacklist":
+    [
+        {"value": "sleeper-seal"}
+    ],
+    "passives": 
+    [
+        {"value" : "units/misc/sleeper-seal"},
+        {"value" : "units/misc/sleeper-seal-distance"}
+    ],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "sfx" : "",
+    "sfx-behind" : true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": false,
+        "deal-damage": false,
+        "deal-damage-critical": false
+    }
+}
