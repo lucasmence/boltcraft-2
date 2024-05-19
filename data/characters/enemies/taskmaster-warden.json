@@ -1,0 +1,55 @@
+{
+    "caption": "TASKMASTER-WARDEN-CAPTION",
+    "name": "taskmaster-warden",
+    "intelligence": "taskmaster-warden",
+    "icon": "",
+    "health": 975,
+    "health-regeneration": 2.50,
+    "shield": 1800,
+    "shield-regeneration": 10.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "movement-speed": 300,
+    "wanderer": "wanderer-free",
+    "texture": "unit/taskmaster-warden",
+    "weapon": "mobility/punch/punch",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/enemies/taskmaster/mass-summon"}
+    ],
+    "mode-challenge":
+    {
+        "items-starter":
+        [
+            {"value": "units/whip-faster"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/whip"}
+    ],
+    "item-drop":
+    [
+        
+    ],
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

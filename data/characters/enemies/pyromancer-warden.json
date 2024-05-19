@@ -1,0 +1,58 @@
+{
+    "caption": "PYROMANCER-WARDEN-CAPTION",
+    "name": "pyromancer-warden",
+    "intelligence": "pyromancer-warden",
+    "icon": "",
+    "health": 900,
+    "health-regeneration": 1.00,
+    "shield": 1500,
+    "shield-regeneration": 10.00,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical": 5,
+    "movement-speed": 260,
+    "wanderer": "wanderer-free",
+    "texture": "unit/pyromancer-warden",
+    "weapon": "mobility/punch/punch",
+    "terrain-immune": true,
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/enemies/pyromancer/circle-of-flames"},
+        {"value": "units/enemies/pyromancer/mass-summon"}
+    ],
+    "mode-challenge":
+    {
+        "intelligence": "pyromancer-warden-challenge",
+        "items-starter":
+        [
+            {"value": "units/heat-rod-quicker"},
+            {"value": "permanents/flame-cloak"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/heat-rod"}
+    ],
+    "level": 0,
+    "item-drop":
+    [
+        
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

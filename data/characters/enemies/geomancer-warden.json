@@ -1,0 +1,58 @@
+{
+    "caption": "GEOMANCER-WARDEN-CAPTION",
+    "name": "geomancer-warden",
+    "intelligence": "geomancer-warden",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 1.00,
+    "shield": 1500,
+    "shield-regeneration": 10.00,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 3,
+    "armor-magical": 3,
+    "movement-speed": 280,
+    "wanderer": "wanderer-free",
+    "texture": "unit/geomancer-warden",
+    "weapon": "mobility/punch/punch",
+    "elite": true,
+    "abilities":
+    [
+        {"value": "units/enemies/geomancer/rock-slide"},
+        {"value": "units/enemies/geomancer/mass-summon"}
+    ],
+    "mode-challenge":
+    {
+        "intelligence": "geomancer-warden-challenge",
+        "abilities":
+        [
+            {"value": "units/enemies/geomancer/rock-slide"},
+            {"value": "units/enemies/geomancer/barricade"},            
+            {"value": "units/enemies/geomancer/mass-summon"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/power-pole"}
+    ],
+    "level": 0,
+    "item-drop":
+    [
+       
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

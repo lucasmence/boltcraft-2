@@ -1,0 +1,62 @@
+{
+    "caption": "TROLL-ZOMBIE-WARDEN-CAPTION",
+    "name": "troll-zombie-warden",
+    "intelligence": "troll-zombie",
+    "icon": "",
+    "health": 2000,
+    "health-regeneration": 8.00,
+    "shield": 2000,
+    "shield-regeneration": 10.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 320,
+    "sight-radius": 800.0,
+    "tenacity": 90,
+    "texture": "unit/troll-zombie-warden",
+    "weapon": "mobility/punch/punch",
+    "elite": true,    
+    "silent": true,  
+    "abilities":
+    [
+        {"value": "units/enemies/troll-zombie/slam"},
+        {"value": "units/enemies/troll-zombie/leap"}              
+    ],
+    "passives":
+    [
+        {"value": "units/misc/sleeper"},
+        {"value": "units/troll-zombie-warden/cheat-death"}            
+    ],
+    "mode-challenge":
+    {
+        "passives":
+        [
+            {"value": "units/troll-zombie-warden/cheat-death"}           
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/battlehammer"}
+    ],
+    "item-drop":
+    [
+        
+    ],
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
