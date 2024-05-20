@@ -1,0 +1,20 @@
+{
+    "config":"campaign/trigger/config/caves-late",
+    "procedural": true,
+    "procedural-list": "campaign/caves",
+    "procedural-exit-door": "environment/trapdoor",
+    "procedural-room-size": 4,
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 8,
+    "unit-spawn":
+    [
+        {"value": "enemies/miner"},
+        {"value": "enemies/burning-archer"},
+        {"value": "enemies/taskmaster"},
+        {"value": "enemies/pyromancer"},
+        {"value": "enemies/demolisher"},
+        {"value": "enemies/geomancer"},
+        {"value": "enemies/troll-zombie"}   
+    ],
+    "exit": "campaign/caves-08"
+}

@@ -12,7 +12,7 @@
             ],
             "then":
             [  
-                {"action" : "apply-map-fog", "integers": [{"value": 800}]},
+                {"action" : "apply-map-fog", "integers": [{"value": 900}]},
                 {"action" : "trigger-reset"}  
             ]
         }

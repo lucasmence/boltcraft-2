@@ -1,0 +1,18 @@
+{
+    "config":"campaign/trigger/config/caves-early",
+    "procedural": true,
+    "procedural-list": "campaign/caves",
+    "procedural-exit-door": "environment/trapdoor",
+    "procedural-room-size": 3,
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 5,
+    "unit-spawn":
+    [
+        {"value": "enemies/assassin"},
+        {"value": "enemies/warlock"}, 
+        {"value": "enemies/miner"},
+        {"value": "enemies/burning-archer"},
+        {"value": "enemies/taskmaster"}    
+    ],
+    "exit": "campaign/caves-03"
+}

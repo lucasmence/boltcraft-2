@@ -5,11 +5,13 @@
     "procedural-exit-door": "environment/trapdoor",
     "procedural-room-size": 3,
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 8,
+    "unit-spawn-limit": 5,
     "unit-spawn":
     [
-        {"value": "enemies/zombie"},
-        {"value": "enemies/skeleton"}     
+        {"value": "enemies/assassin"},
+        {"value": "enemies/warlock"}, 
+        {"value": "enemies/miner"},
+        {"value": "enemies/burning-archer"}    
     ],
     "exit": "campaign/caves-02"
 }
