@@ -5,7 +5,7 @@
     "description": "VOLLEY-DESCRIPTION",
     "icon": "icon/skill/volley",
     "energy-cost": 0,
-    "missiles": 8,
+    "missiles": 5,
     "angle": 72.0,
     "depth": 600,
     "range": 99999,

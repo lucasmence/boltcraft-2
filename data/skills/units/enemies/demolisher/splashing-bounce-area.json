@@ -24,7 +24,7 @@
     "buff-target-rules": false,
     "circle-model-size": [{"x": 0.0}, {"y": 0.0}],
     "rgba-circle-model": [{"red": 150}, {"green": 150}, {"blue": 150}, {"alpha": 0}],
-    "rgba-special-effect": [{"red": 100}, {"green": 100}, {"blue": 100}, {"alpha": 0}],
+    "rgba-special-effect": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
     "special-effect-texture-delay": "missile/dynamite",
     "sound-name": "",
     "sound-name-delay": "",
