@@ -1,7 +1,7 @@
 {
     "type": "linear",
     "name": "dynamite",
-    "caption": "DYNAMITE-CAPTION",
+    "caption": "BOMB-CAPTION",
     "description": "DYNAMITE-DESCRIPTION",
     "icon": "icon/skill/bomb",
     "energy-cost": 0,
