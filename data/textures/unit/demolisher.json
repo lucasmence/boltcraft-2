@@ -1,6 +1,5 @@
 {
     "texturename" : "units/demolisher",
-    "texture-blood": "status/bone-dust",
 
     "motion-trail-frequency": 0.02,
     "animation" :
@@ -76,7 +75,7 @@
             "side-flip" : false,
             "speed" : 2.0,
             "name" : "death", 
-            "sound" : "units/zombie"
+            "sound" : "units/zombie-death"
         }
     ]      
 }
