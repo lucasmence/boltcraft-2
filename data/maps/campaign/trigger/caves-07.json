@@ -4,6 +4,9 @@
     "procedural-list": "campaign/caves",
     "procedural-exit-door": "environment/trapdoor",
     "procedural-room-size": 4,
+    "quest-guardian-data": "enemies/geomancer-warden",
+    "quest-guardian-name": "geomancer-warden",
+    "quest-guardian-caption": "GEOMANCER-WARDEN",
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 8,
     "unit-spawn":

@@ -4,6 +4,9 @@
     "procedural-list": "campaign/caves",
     "procedural-exit-door": "environment/trapdoor",
     "procedural-room-size": 5,
+    "quest-guardian-data": "enemies/troll-zombie-warden",
+    "quest-guardian-name": "troll-zombie-warden",
+    "quest-guardian-caption": "TROLL-ZOMBIE-WARDEN",
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 9,
     "unit-spawn":

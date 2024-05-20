@@ -4,6 +4,9 @@
     "procedural-list": "campaign/caves",
     "procedural-exit-door": "environment/trapdoor",
     "procedural-room-size": 3,
+    "quest-guardian-data": "enemies/taskmaster-warden",
+    "quest-guardian-name": "taskmaster-warden",
+    "quest-guardian-caption": "TASKMASTER-WARDEN",
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 5,
     "unit-spawn":
