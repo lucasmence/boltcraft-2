@@ -1,0 +1,22 @@
+{
+    "caption": "FLAME-BOW-CAPTION",
+    "description": "FLAME-BOW-DESCRIPTION",
+    "name": "flame-bow",
+    "icon": "icon/item/flame-bow",
+    "texture": "items/flame-bow",
+    "level": 4,
+    "buy-value": 4300,
+    "sell-value": 2150,
+    "adrenaline-cost": 999,
+    "ability": "weapons/flame-bow/volley",
+    "ability-weapon": "units/enemies/burning-archer-guardian/flame-bow",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/flame-bow"
+        }
+    ]    
+}

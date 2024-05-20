@@ -1,0 +1,54 @@
+{
+    "caption": "GUARDIAN-CAPTION",
+    "name": "burning-archer",
+    "intelligence": "burning-archer",
+    "icon": "",
+    "health": 2600,
+    "health-regeneration": 8.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 320,
+    "texture": "unit/burning-archer-guardian",
+    "weapon": "mobility/punch/punch",
+    "elite": true,
+    "mode-challenge":
+    {
+        "intelligence": "burning-archer-challenge",
+        "items-starter":
+        [
+            {"value": "units/flame-bow-guardian-faster"}
+        ]    
+    },
+    "items-starter":
+    [
+        {"value": "units/flame-bow-guardian"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/flame-bow"}
+            ]
+        }
+    ],
+    "level": 23,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
