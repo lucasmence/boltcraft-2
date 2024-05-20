@@ -10,7 +10,6 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 320,
-    "wanderer": "wanderer",
     "texture": "unit/demolisher-guardian",
     "weapon": "mobility/punch/punch",
     "elite": true,
