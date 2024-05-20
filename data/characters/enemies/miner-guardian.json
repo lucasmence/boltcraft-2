@@ -1,0 +1,63 @@
+{
+    "caption": "GUARDIAN-CAPTION",
+    "name": "miner",
+    "intelligence": "miner",
+    "icon": "",
+    "health": 2500,
+    "health-regeneration": 10.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "movement-speed": 330,
+    "texture": "unit/miner-guardian",
+    "weapon": "mobility/punch/punch",
+    "elite": true,
+    "passives":
+    [
+        {"value": "units/miner/blink"}
+    ],
+    "abilities":
+    [
+        {"value": "units/enemies/miner/throw-rock"}
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/miner/throw-rock"},
+            {"value": "units/enemies/miner/minecart-charge"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/diamond-pickaxe"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/diamond-pickaxe"}
+            ]
+        }
+    ],
+    "level": 23,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 140
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 140
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

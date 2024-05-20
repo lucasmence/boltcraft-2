@@ -1,0 +1,20 @@
+{
+    "type": "ability-cast",
+    "name": "blink",
+    "caption": "RAGE-CAPTION",
+    "description": "RAGE-DESCRIPTION",
+    "icon": "icon/passive/rage",
+    "cooldown": 2.00,
+    "abilities": [{"value" : "units/enemies/miner/blink"}],
+    "target-self": true,
+    "target-ally": false,
+    "target-enemy": false,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}

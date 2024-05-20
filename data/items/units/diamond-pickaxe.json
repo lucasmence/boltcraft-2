@@ -1,0 +1,22 @@
+{
+    "caption": "PICKAXE-CAPTION",
+    "description": "PICKAXE-DESCRIPTION",
+    "name": "pickaxe",
+    "icon": "icon/item/pickaxe",
+    "texture": "items/pickaxe",
+    "level": 3,
+    "buy-value": 2500,
+    "sell-value": 1250,
+    "adrenaline-cost": 999,
+    "ability": "weapons/pickaxe/dig",
+    "ability-weapon": "units/enemies/miner/pickaxe",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/diamond-pickaxe"
+        }
+    ]
+}
