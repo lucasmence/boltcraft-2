@@ -1,0 +1,55 @@
+{
+    "caption": "GUARDIAN-CAPTION",
+    "name": "demolisher-guardian",
+    "intelligence": "demolisher",
+    "icon": "",
+    "health": 2200,
+    "health-regeneration": 6.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 320,
+    "wanderer": "wanderer",
+    "texture": "unit/demolisher-guardian",
+    "weapon": "mobility/punch/punch",
+    "elite": true,
+    "mode-challenge":
+    {
+        "intelligence": "demolisher-challenge",
+        "items-starter":
+        [
+            {"value": "units/bomb-enhanced"}
+        ]    
+    },
+    "items-starter":
+    [
+        {"value": "units/bomb"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/bomb"}
+            ]
+        }
+    ],
+    "level": 23,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "type": "linear",
+    "name": "splashing-blast",
+    "caption": "DYNAMITE-CAPTION",
+    "description": "DYNAMITE-DESCRIPTION",
+    "icon": "icon/skill/dynamite",
+    "energy-cost": 0,
+    "cooldown": 1.75,
+    "cast-time": 0.25,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/impulse",  
+    "animation": "attack",
+    "abilities": 
+    [
+        {"value": "units/enemies/demolisher-guardian/splashing-area-enhanced"},
+        {"value": "units/enemies/demolisher-guardian/dynamite-enhanced-effect"},
+        {"value": "units/enemies/demolisher-guardian/dynamite-area-effect"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 300,
+        "speed": 1000,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "cast-ability-end": true,
+        "auto-rotate": false,
+        "self-angle": false,
+        "point-area": true,
+        "jump-speed": 0.0,
+        "jump-speed-scale": 0.40,
+        "texture": "missile/bomb"
+    }
+}

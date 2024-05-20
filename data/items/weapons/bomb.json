@@ -1,0 +1,22 @@
+{
+    "caption": "BOMB-CAPTION",
+    "description": "DYNAMITE-DESCRIPTION",
+    "name": "bomb",
+    "icon": "icon/item/bomb",
+    "texture": "items/bomb",
+    "level": 4,
+    "buy-value": 5000,
+    "sell-value": 2500,
+    "adrenaline-cost": 10,
+    "ability": "weapons/bomb/splashing-blast",
+    "ability-weapon": "weapons/bomb/bomb",
+    "active-tooltip": false,
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/bomb" 
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "type": "cone-damage",
+    "name": "splashing-effect",
+    "caption": "VOLLEY-CAPTION",
+    "description": "VOLLEY-DESCRIPTION",
+    "icon": "icon/skill/volley",
+    "energy-cost": 0,
+    "missiles": 5,
+    "angle": 72.0,
+    "depth": 600,
+    "range": 99999,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "camera-shake": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/impulse",
+    "animation": "",
+    "animation-weapon": "", 
+    "abilities": 
+    [
+        {"value": "weapons/bomb/splashing-bounce-area"},
+        {"value": "weapons/bomb/dynamite-area-effect"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 0,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 200,
+        "speed": 1000,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "cast-ability-end": true,
+        "auto-rotate": false,
+        "self-angle": false,
+        "point-area": true,
+        "prop-collide": false,
+        "jump-speed": 0.0,
+        "jump-speed-scale": 0.40,
+        "texture": "missile/bomb"
+    }
+}

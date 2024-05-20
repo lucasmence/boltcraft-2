@@ -1,0 +1,58 @@
+{
+    "type": "cone-damage",
+    "name": "dynamite-effect",
+    "caption": "BLAST-GRENADE-CAPTION",
+    "description": "BLAST-GRENADE-DESCRIPTION",
+    "icon": "icon/skill/blast-grenade",
+    "energy-cost": 0,
+    "missiles": 10,
+    "angle": 36.0,
+    "depth": 600,
+    "range": 99999,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "camera-shake": 1.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/fire-4",
+    "animation": "",
+    "animation-weapon": "",
+    "buff": 
+    [
+        {"value": "units/enemies/demolisher-guardian/knockback"},
+        {"value": "units/enemies/demolisher-guardian/airborne"},
+        {"value": "units/enemies/demolisher-guardian/stun"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0.00,
+        "critical-chance": 1,
+        "range": 150,
+        "speed": 1200,
+        "scale": 1,
+        "damage-reduction": 0.00,
+        "auto-rotate": false,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": true,
+        "motion-trail": false,
+        "prop-destroy": false,
+        "texture": "abilities/fire",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 125}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 2.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
