@@ -4,8 +4,8 @@
     "name": "golden-key",
     "icon": "icon/item/golden-key",
     "texture": "items/golden-key",
-    "level": 3,
-    "buy-value": 1000,
-    "sell-value": 500,
+    "level": 1,
+    "buy-value": 0,
+    "sell-value": 0,
     "inventory-allowed": false
 }
