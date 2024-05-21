@@ -1,0 +1,74 @@
+{
+    "trigger":
+    [
+
+    ],
+    "item-drop":
+    [
+        {
+            "name": "golden-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "permanents/flame-cloak"},
+                {"value": "permanents/ethereal-boots"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 100, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "keys/golden-key"}
+            ]
+        }    
+    ],    
+    "environments-drop": 
+    [
+        {
+            "chance": 100, 
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-enviroment"}
+            ] 
+        },
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/banana"},
+                {"value": "foods/ale"},
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"}
+            ] 
+        }       
+    ],
+    "min-food-spawn": 1,
+    "max-food-spawn": 3,
+    "list-food-spawn":
+    [
+        {"value": "foods/rotten-flesh"},
+        {"value": "foods/banana"},
+        {"value": "foods/ale"}
+    ], 
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 0,
+    "list-chests-spawn":
+    [
+    ],
+    "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255},
+    "procedural": false,
+    "unit-spawn-range": 500.00,
+    "unit-spawn-limit": 1,
+    "unit-spawn":
+    [
+        {"value": "enemies/miner-guardian"},
+        {"value": "enemies/burning-archer-guardian"},
+        {"value": "enemies/demolisher-guardian"}     
+    ]
+
+}
