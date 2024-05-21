@@ -21,6 +21,8 @@
                 {"value": "permanents/book-of-doom", "minimum": 1, "maximum": 1},
                 {"value": "permanents/soulcatcher", "minimum": 1, "maximum": 1},
                 {"value": "permanents/anska-helmet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/draconomicon", "minimum": 1, "maximum": 1},
+                {"value": "permanents/ring-of-guardian", "minimum": 1, "maximum": 1},
                 {"value": "weapons/trident", "minimum": 1, "maximum": 1},
                 {"value": "weapons/arbalest", "minimum": 1, "maximum": 1},
                 {"value": "weapons/arcane-greatstaff", "minimum": 1, "maximum": 1},
