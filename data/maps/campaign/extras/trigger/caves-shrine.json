@@ -1,7 +1,21 @@
 {
     "trigger":
     [
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
 
+            ],
+            "then":
+            [  
+                {"action" : "apply-map-fog", "integers": [{"value": 900}]},
+                {"action" : "trigger-reset"}  
+            ]
+        }
     ],
     "item-drop":
     [

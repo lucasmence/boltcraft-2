@@ -13,7 +13,6 @@
             "then": 
             [
                 {"action" : "apply-map-fog", "integers": [{"value": 900}]},
-                {"action" : "system-sleep", "floatValue": 0.5},
                 {"action" : "minimap-disable"},
                 {"action" : "trigger-reset"}  
             ]

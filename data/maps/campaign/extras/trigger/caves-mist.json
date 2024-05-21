@@ -13,6 +13,7 @@
             "then":
             [  
                 {"action" : "apply-map-fog", "integers": [{"value": 350}]},
+                {"action" : "minimap-disable"},
                 {"action" : "trigger-reset"}  
             ]
         }

@@ -1,4 +1,23 @@
 {
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then":
+            [  
+                {"action" : "apply-map-fog", "integers": [{"value": 900}]},
+                {"action" : "minimap-disable"},
+                {"action" : "trigger-reset"}  
+            ]
+        }
+    ],
     "procedural": false,  
     "slider-sfx": "status/minecart"
 }

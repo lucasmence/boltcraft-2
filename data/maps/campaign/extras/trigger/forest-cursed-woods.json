@@ -14,6 +14,7 @@
             [  
                 {"action" : "change-mass-environment", "strings": [{"value" : "environment/torch-1"}, {"value" : "environment/torch-2"}]},
                 {"action" : "apply-map-fog", "integers": [{"value": 350}]},
+                {"action" : "minimap-disable"},
                 {"action" : "trigger-reset"}  
             ]
         }
