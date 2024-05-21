@@ -1,0 +1,11 @@
+{
+    "caption": "EMERALD-KEY-CAPTION",
+    "description": "EMERALD-KEY-DESCRIPTION",
+    "name": "emerald-key",
+    "icon": "icon/item/emerald-key",
+    "texture": "items/emerald-key",
+    "level": 3,
+    "buy-value": 1200,
+    "sell-value": 600,
+    "inventory-allowed": false
+}

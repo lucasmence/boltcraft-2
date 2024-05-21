@@ -17,13 +17,114 @@
             ]
         }
     ],
+    "item-drop":
+    [
+        {
+            "name": "emerald-chest",
+            "chance": 100,
+            "drops":
+            [
+                {"value": "weapons/greatsword"},
+                {"value": "permanents/soulcatcher"},
+                {"value": "permanents/soulcatcher"},
+                {"value": "permanents/golden-ring"},
+                {"value": "permanents/book-of-doom"},
+                {"value": "permanents/soulcatcher"},
+                {"value": "permanents/orb-of-blood"},
+                {"value": "permanents/orb-of-mana"},
+                {"value": "permanents/orb-of-power"},
+                {"value": "permanents/orb-of-mighty"}
+            ]
+        }
+    ],
+    "item-drop-list":
+    [
+        {
+            "chance": 5, 
+            "level-minimum": 1, 
+            "level-maximum": 30,
+            "drops": 
+            [
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"},
+                {"value": "foods/rotten-flesh"},
+                {"value": "foods/ale"},
+                {"value": "power-ups/gold-coin-level-1"},
+                {"value": "keys/emerald-key"}
+            ]
+        }    
+    ],
+    "min-items-spawn": 4,
+    "max-items-spawn": 6,
+    "list-items-spawn":
+    [
+        {"value": "consumibles/healing-potion"},
+        {"value": "consumibles/mana-potion"},
+        {"value": "power-ups/gold-coin-level-2"},
+        {"value": "power-ups/gold-coin-level-1"},
+        {"value": "power-ups/gold-coin-level-1"},
+        {"value": "power-ups/gold-coin-level-1"},
+        {"value": "power-ups/gold-coin-level-1"},
+        {"value": "power-ups/gold-coin-level-1"}
+    ],
+    "min-food-spawn": 1,
+    "max-food-spawn": 2,
+    "list-food-spawn":
+    [
+        {"value": "foods/rotten-flesh"},
+        {"value": "foods/ale"}
+    ],    
+    "environments-drop": 
+    [
+        {
+            "chance": 100, 
+            "drops":
+            [
+                {"value": "power-ups/gold-coin-enviroment"}
+            ] 
+        },
+        {
+            "chance": 5, 
+            "drops":
+            [
+                {"value": "foods/rotten-flesh"},
+                {"value": "foods/banana"},
+                {"value": "foods/ale"},
+                {"value": "consumibles/healing-potion"},
+                {"value": "consumibles/mana-potion"},
+                {"value": "permanents/golden-ring"}
+            ] 
+        }      
+    ],
+    "min-chests-spawn": 0,
+    "max-chests-spawn": 2,
+    "list-chests-spawn":
+    [
+        {"value": "special/emerald-chest"}
+    ],
+    "shrine-chance": 50,
+    "min-shrines-spawn": 0,
+    "max-shrines-spawn": 2,
+    "list-shrines-spawn":
+    [
+        {"value": "special/shrine-deluxe"}
+    ],
     "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255},
     "prop-wall": "prop/cave-wall",
     "prop-wall-vertical": "prop/cave-wall",
-    "merchant-spawn-chance": 1.00,
+    "merchant-spawn-chance": 0.50,
     "merchant-spawn":
     [
-        {"value": "store-rotten-flesh"} 
+        {"value": "store-caves-01-general"},
+        {"value": "store-caves-03-potions"}  
+    ],
+    "special-exits-chance": 0.30,
+    "special-exits":
+    [
+        {"value": "campaign/extras/caves-merchant"},
+        {"value": "campaign/extras/caves-village"},
+        {"value": "campaign/extras/caves-shrine"},
+        {"value": "campaign/extras/caves-mist"}  
     ],
     "musics": 
     [

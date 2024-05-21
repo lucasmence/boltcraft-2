@@ -1,0 +1,35 @@
+{
+    "type": "item",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "keys/emerald-key", "minimum": 1, "maximum": 2},
+                {"value": "permanents/necklace-of-glory", "minimum": 1, "maximum": 1},
+                {"value": "permanents/jade-necklace", "minimum": 1, "maximum": 1},
+                {"value": "permanents/glasses", "minimum": 1, "maximum": 1},
+                {"value": "permanents/wizard-robes", "minimum": 1, "maximum": 1},
+                {"value": "permanents/wizard-hat", "minimum": 1, "maximum": 1},
+                {"value": "permanents/iron-chestplate", "minimum": 1, "maximum": 1},
+                {"value": "permanents/iron-helmet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/thief-cloak", "minimum": 1, "maximum": 1},
+                {"value": "permanents/thief-boots", "minimum": 1, "maximum": 1},
+                {"value": "permanents/ranger-hood", "minimum": 1, "maximum": 1},
+                {"value": "permanents/ranger-bracelet", "minimum": 1, "maximum": 1},
+                {"value": "permanents/book-of-doom", "minimum": 1, "maximum": 1},
+                {"value": "permanents/soulcatcher", "minimum": 1, "maximum": 1},
+                {"value": "permanents/anska-helmet", "minimum": 1, "maximum": 1},
+                {"value": "weapons/trident", "minimum": 1, "maximum": 1},
+                {"value": "weapons/arbalest", "minimum": 1, "maximum": 1},
+                {"value": "weapons/arcane-greatstaff", "minimum": 1, "maximum": 1},
+                {"value": "weapons/staff-of-the-stormlands", "minimum": 1, "maximum": 1},
+                {"value": "foods/cabbage", "minimum": 1, "maximum": 3},
+                {"value": "foods/cream-pie", "minimum": 1, "maximum": 2},
+                {"value": "foods/cookie", "minimum": 1, "maximum": 3},
+                {"value": "foods/apple", "minimum": 2, "maximum": 5}
+            ]
+        }
+    ]
+}

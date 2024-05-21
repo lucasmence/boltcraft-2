@@ -27,6 +27,7 @@
                 {"value": "spellbooks/spellbook-of-polymorph", "minimum": 10, "maximum": 10},
                 {"value": "keys/silver-key", "minimum": 10, "maximum": 10},
                 {"value": "keys/golden-key", "minimum": 10, "maximum": 10},
+                {"value": "keys/emerald-key", "minimum": 10, "maximum": 10},
                 {"value": "permanents/bone-helmet", "minimum": 10, "maximum": 10},
                 {"value": "permanents/leather-boots", "minimum": 10, "maximum": 10},
                 {"value": "permanents/leather-bracelet", "minimum": 10, "maximum": 10},

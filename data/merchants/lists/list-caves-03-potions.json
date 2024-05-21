@@ -1,0 +1,24 @@
+{
+    "type": "item",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "consumibles/mana-potion", "minimum": 1, "maximum": 2},
+                {"value": "consumibles/healing-potion", "minimum": 1, "maximum": 2},
+                {"value": "consumibles/adrenaline-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/protection-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/speed-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/speed-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/refresh-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/invisibility-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/restoration-potion", "minimum": 1, "maximum": 2},
+                {"value": "consumibles/royal-blood-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/siren-tears-potion", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/phase-potion", "minimum": 2, "maximum": 4}
+            ]
+        }
+    ]
+}

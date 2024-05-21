@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-caves-02-survival",
+    "models":
+    [
+        {"value": "unit/merchant"}
+    ],
+    "gold": {"minimum": 500, "maximum": 800},
+    "stock": {"minimum": 3, "maximum": 6},
+    "list": "list-caves-02-survival"
+    
+}

@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-caves-01-general",
+    "models":
+    [
+        {"value": "unit/merchant"}
+    ],
+    "gold": {"minimum": 1500, "maximum": 4000},
+    "stock": {"minimum": 4, "maximum": 12},
+    "list": "list-caves-01-general"
+    
+}

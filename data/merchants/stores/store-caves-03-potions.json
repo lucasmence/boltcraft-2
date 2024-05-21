@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-caves-03-potions",
+    "models":
+    [
+        {"value": "unit/merchant"}
+    ],
+    "gold": {"minimum": 1000, "maximum": 2000},
+    "stock": {"minimum": 5, "maximum": 8},
+    "list": "list-caves-03-potions"
+    
+}
