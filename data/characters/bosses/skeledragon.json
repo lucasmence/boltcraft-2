@@ -3,8 +3,8 @@
     "name": "skeledragon",
     "intelligence": "skeledragon",
     "icon": "",
-    "health": 1000,
-    "health-regeneration": 1.00,
+    "health": 3000,
+    "health-regeneration": 5.00,
     "energy": 100,
     "energy-regeneration": 5.00,
     "armor-physical": 0,
@@ -40,7 +40,7 @@
     "passives":
     [
         {"value": "units/skeledragon/steamroller"},
-        {"value": "units/skeledragon/blue-flame-sfx"}
+        {"value": "units/skeledragon/flame-sfx"}
     ],
     "item-drop":
     [
@@ -49,6 +49,13 @@
             "drops":
             [
                 {"value": "permanents/roaring-skull"}
+            ]
+        },
+        {
+            "chance": 100,
+            "drops":
+            [
+                {"value": "permanents/lucky-bone"}
             ]
         }
     ],

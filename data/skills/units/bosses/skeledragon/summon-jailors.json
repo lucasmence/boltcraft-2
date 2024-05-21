@@ -4,7 +4,7 @@
     "caption": "SUMMON-JAILORS-CAPTION",
     "description": "SUMMON-JAILORS-DESCRIPTION",
     "icon": "icon/skill/attack",
-    "unit": "characters/special/skeleton-jailor",
+    "unit": "characters/special/burning-archer-jailor",
     "duration": 0.00,
     "range": 99999,
     "energy-cost": 0,
@@ -22,6 +22,6 @@
     "animation": "",
     "follower": false,
     "dies-with-summoner": false,
-    "give-rewards": false,
+    "give-rewards": true,
     "attribute-percent": 0.00
 }

@@ -47,7 +47,7 @@
         "prop-collide": true,
         "motion-trail": true,
         "prop-destroy": false,
-        "texture": "missile/flame-blue",
+        "texture": "missile/flame",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}]
     }
 }

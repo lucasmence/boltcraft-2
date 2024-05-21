@@ -1,6 +1,6 @@
 {
     "type": "ability-cast",
-    "name": "blue-flame-sfx",
+    "name": "flame-sfx",
     "caption": "SFX-CAPTION",
     "description": "SFX-DESCRIPTION",
     "icon": "icon/skill/attack",
@@ -8,7 +8,7 @@
     "auto-cast-loop": 1.00,
     "buff": 
     [
-        {"value" : "units/bosses/skeledragon/blue-flame"}
+        {"value" : "units/bosses/skeledragon/flame"}
     ],
     "target-self": true,
     "target-ally": false,

@@ -46,7 +46,7 @@
         "self-angle": false,
         "use-particles-center": false,
         "prop-collide": true,
-        "texture": "abilities/fire-blue",
+        "texture": "abilities/fire",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}]
     }
 }

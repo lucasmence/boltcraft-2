@@ -38,7 +38,7 @@
         "wave": true,
         "center": true,
         "motion-trail": true,
-        "texture": "abilities/fire-blue",
+        "texture": "abilities/fire",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 50}]
     }
 }

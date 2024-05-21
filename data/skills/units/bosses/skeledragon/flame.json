@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "blue-flame-sfx",
+    "name": "flame-sfx",
     "caption": "SFX-CAPTION",
     "description": "SFX-DESCRIPTION",
     "icon": "icon/status/poison",
@@ -30,7 +30,7 @@
     "sound-name": "",
     "animation": "",
     "position": "head",
-    "particles": {"red": 50, "green": 200, "blue": 255, "alpha": 100},
+    "particles": {"red": 255, "green": 200, "blue": 50, "alpha": 100},
     "particles-frequency": 0.05,
     "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}]
 }

@@ -39,6 +39,6 @@
         "prop-collide-center": false,             
         "jump-speed": 0.0,
         "jump-speed-scale": 0.30,
-        "texture": "missile/flame-blue"
+        "texture": "missile/flame"
     }
 }
