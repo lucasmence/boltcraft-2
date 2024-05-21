@@ -144,7 +144,7 @@
     "CAVES-BOSS": "The Death Pit",
     "CAVES-MIST": "The Mist Caves",
     "CAVES-MERCHANT": "Caves Merchant",
-    "CAVES-ELSEWHERE": "Elsewhere",
+    "CAVES-ELSEWHERE": "The Caves",
     "CAVES-SHRINE": "Caves Shrine",
     "CAVES-VILLAGE": "Caves Village"
   },
@@ -770,6 +770,8 @@
     "COOKIE-DESCRIPTION": "\n{info}Food:@ [<food-cookie>food-instant] \n{info}Mana Restore:@ [<cookie-mana-restore>energy-restore-instant]% ",
     "MEAT-DESCRIPTION": "\n{info}Food:@ [<food-meat>food-instant] \n{info}Heal:@ [<heal-meat>damage-instant]%",
     "ROTTEN-FLESH-DESCRIPTION": "\n{info}Food:@ [<food-rotten-flesh>food-instant] \n{info}Damage:@ [<damage-rotten-flesh>damage-instant]%",
+    "BANANA-DESCRIPTION": "\n{info}Food:@ [<food-banana>food-instant] \n{info}Trap - duration:@ [<banana-peel>duration] second(s)",
+    "CABBAGE-DESCRIPTION": "\n{info}Food:@ [<food-cabbage>food-instant] \n{info}Critical Bonus - Value:@ [<critical-boost-cabbage>critical-chance-bonus]% \n{info}Critical Bonus - duration:@ [<critical-boost-cabbage>duration] second(s)",
     "ROYAL-BLOOD-POTION-DESCRIPTION": "\n{info}Physical Power:@ [PHYSICAL-POWER] \n{info}Duration:@ [duration] second(s)",
     "SIREN-TEARS-POTION-DESCRIPTION": "\n{info}Magical Power:@ [MAGICAL-POWER] \n{info}Duration:@ [duration] second(s)",
     "PHASE-POTION-DESCRIPTION": "\n{info}Banishment - Duration:@ [duration] second(s)",
