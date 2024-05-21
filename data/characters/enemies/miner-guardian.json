@@ -10,7 +10,7 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "tenacity": 0,
-    "movement-speed": 330,
+    "movement-speed": 315,
     "texture": "unit/miner-guardian",
     "weapon": "mobility/punch/punch",
     "elite": true,
@@ -49,11 +49,11 @@
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 140
+            "base": 100
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 140
+            "base": 100
         },
         {
             "name": "CHARGED-POWER",
