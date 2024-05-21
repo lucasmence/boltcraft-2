@@ -77,7 +77,7 @@
             "side-flip" : false,
             "speed" : 2.0,
             "name" : "death", 
-            "sound" : "units/zombie-death"
+            "sound" : "units/zombie-death-2"
         }
     ]      
 }

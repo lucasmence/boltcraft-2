@@ -75,7 +75,7 @@
             "side-flip" : false,
             "speed" : 2.0,
             "name" : "death", 
-            "sound" : "units/demon-death"
+            "sound" : "units/troll-death"
         }
     ]      
 }

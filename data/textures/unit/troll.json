@@ -113,7 +113,7 @@
             "side-flip" : false,
             "speed" : 2.0,
             "name" : "death", 
-            "sound" : "units/dragon-death"
+            "sound" : "units/troll-death"
         }
     ]      
 }
