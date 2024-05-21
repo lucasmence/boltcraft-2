@@ -4,9 +4,9 @@
     "name": "lucky-bone",
     "icon": "icon/item/lucky-bone",
     "texture": "items/lucky-bone",
-    "level": 3,
-    "buy-value": 3500,
-    "sell-value": 1750,
+    "level": 5,
+    "buy-value": 6000,
+    "sell-value": 3000,
     "scale": 1.0,
     "passives":
     [

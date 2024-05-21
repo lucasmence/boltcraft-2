@@ -15,7 +15,7 @@
     "target-kill-cooldown-reduction-percentage": 0,
     "energy-restore-instant": 0,
     "energy-restore-percentage": false,
-    "gold-gain": 5,
+    "gold-gain": 25,
     "movement-speed": 0,
     "attack-speed": 0,
     "attack-damage": 0,
