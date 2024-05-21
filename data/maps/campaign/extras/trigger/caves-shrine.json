@@ -69,6 +69,7 @@
         {"value": "enemies/miner-guardian"},
         {"value": "enemies/burning-archer-guardian"},
         {"value": "enemies/demolisher-guardian"}     
-    ]
+    ],        
+    "slider-sfx": "status/minecart"
 
 }

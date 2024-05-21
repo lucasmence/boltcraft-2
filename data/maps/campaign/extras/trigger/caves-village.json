@@ -111,6 +111,7 @@
         {"value": "foods/banana"},
         {"value": "foods/ale"},
         {"value": "foods/rotten-flesh"}
-    ]
+    ],        
+    "slider-sfx": "status/minecart"
 
 }

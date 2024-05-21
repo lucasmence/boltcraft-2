@@ -42,5 +42,6 @@
     [
         {"value": "foods/banana"}
     ], 
-    "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255}
+    "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255},        
+    "slider-sfx": "status/minecart"
 }

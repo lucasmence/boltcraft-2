@@ -31,6 +31,7 @@
     "special-exits":
     [
 
-    ]
+    ],        
+    "slider-sfx": "status/minecart"
 
 }
