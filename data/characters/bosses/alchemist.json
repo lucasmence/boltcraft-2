@@ -46,20 +46,6 @@
             [
                 {"value": "permanents/philosofical-stone"}
             ]
-        },
-        {
-            "chance": 100,
-            "drops":
-            [
-                {"value": "permanents/alchemist-robes"}
-            ]
-        },
-        {
-            "chance": 100,
-            "drops":
-            [
-                {"value": "permanents/alchemist-belt"}
-            ]
         }
     ],
     "level": 20,

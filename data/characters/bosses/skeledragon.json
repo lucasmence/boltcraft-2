@@ -50,13 +50,6 @@
             [
                 {"value": "permanents/roaring-skull"}
             ]
-        },
-        {
-            "chance": 100,
-            "drops":
-            [
-                {"value": "permanents/lucky-bone"}
-            ]
         }
     ],
     "mode-challenge":

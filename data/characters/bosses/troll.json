@@ -44,20 +44,6 @@
             [
                 {"value": "weapons/troll-wooden-club"}
             ]
-        },
-        {
-            "chance": 100,
-            "drops":
-            [
-                {"value": "permanents/troll-tribalwear"}
-            ]
-        },
-        {
-            "chance": 100,
-            "drops":
-            [
-                {"value": "permanents/rustic-talisman"}
-            ]
         }
     ],
     "level": 15,

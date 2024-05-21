@@ -4,17 +4,10 @@
     "name": "rustic-talisman",
     "icon": "icon/item/rustic-talisman",
     "texture": "items/rustic-talisman",
-    "level": 3,
-    "buy-value": 1500,
-    "sell-value": 750,
-    "energy-regeneration": 0.50,
-    "armor-magical": 2, 
-    "scale": 1.0,
-    "attributes":
-    [
-        {
-            "name": "MAGICAL-POWER",
-            "value": 10
-        }
-    ]
+    "level": 0,
+    "buy-value": 0,
+    "sell-value": 0,
+    "energy-regeneration": 0.00,
+    "armor-magical": 0, 
+    "scale": 1.0
 }
