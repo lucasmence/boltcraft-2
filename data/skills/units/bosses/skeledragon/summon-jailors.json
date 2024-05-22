@@ -16,7 +16,7 @@
     "scale": 1,
     "limit": 1,
     "total": 3,
-    "regions": [{"value": 21}, {"value": 22}, {"value": 23}],
+    "regions": [{"value": 41}, {"value": 42}, {"value": 43}],
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
     "sound-name": "special-effects/fire-impact",
     "animation": "",

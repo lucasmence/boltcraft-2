@@ -1,0 +1,48 @@
+{
+    "caption": "BURNING-ARCHER-CAPTION",
+    "name": "burning-archer",
+    "intelligence": "burning-archer",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 1.50,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 300,
+    "wanderer": "wanderer",
+    "texture": "unit/burning-archer",
+    "weapon": "mobility/punch/punch",
+    "mode-challenge":
+    {
+        "intelligence": "burning-archer-challenge",
+        "items-starter":
+        [
+            {"value": "units/flame-bow-faster"}
+        ]    
+    },
+    "passives":
+    [
+        {"value": "units/skeleton-jailor/locking-aura"}
+    ],
+    "items-starter":
+    [
+        {"value": "units/flame-bow"}
+    ],
+    "level": 18,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
