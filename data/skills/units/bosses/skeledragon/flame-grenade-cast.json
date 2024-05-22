@@ -12,7 +12,7 @@
     "sfx-casting" : "",
     "sound-name": "special-effects/impulse",  
     "animation": "attack",
-    "particles": {"red": 0, "green": 200, "blue": 255, "alpha": 125, "duration": 2.00, "count": 24, "size": 40},
+    "particles": {"red": 255, "green": 100, "blue": 0, "alpha": 125, "duration": 2.00, "count": 24, "size": 40},
     "abilities": 
     [
         {"value": "units/bosses/skeledragon/flame-grenade-area"},
