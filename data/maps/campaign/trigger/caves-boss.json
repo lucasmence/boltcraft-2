@@ -37,18 +37,16 @@
         {
             "events":
             [
-                {"event": "region-entered", "integerValue": 50, "unitName" : "hero"},
-                {"event": "region-entered", "integerValue": 51, "unitName" : "hero"}
-            ],
-            "conditions":
-            [
-
+                {"event": "region-entered", "integerValue": 20, "unitName" : "hero"}
             ],
             "then": 
             [  
+                {"action" : "unit-teleport-region", "integers": [{"value" : 21}], "strings": [{"value" : "hero"}]},
                 {"action" : "game-event-change", "integerValue": 3},
-                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "spawn-unit-region", "integers": [{"value": 22}], "strings": [{"value" : "characters/bosses/skeledragon"}, {"value": "enemy"}, {"value": "boss"}], "booleans": [{"value": false}]},
                 {"action" : "fog-toggle", "booleans": [{"value": false }]},
+                {"action" : "system-sleep", "floatValue": 0.5},
                 {"action" : "music-pause"}, 
                 {"action" : "camera-move-unit", "unitName": "boss", "floats": [{"value" : 2.0}]},
                 {"action" : "system-sleep", "floatValue": 2.5},
@@ -63,16 +61,6 @@
                 {"action" : "fog-toggle", "booleans": [{"value": true }]},
                 {"action" : "game-event-change", "integerValue": 1},
                 {"action" : "music-change", "strings": [{"value" : "boss"}]}
-            ]
-        }, 
-        {
-            "events":
-            [
-                {"event": "region-entered", "integerValue": 20, "unitName" : "hero"}
-            ],
-            "then": 
-            [  
-                {"action" : "unit-teleport-region", "integers": [{"value" : 21}], "strings": [{"value" : "hero"}]}
             ]
         },    
         {
@@ -206,16 +194,15 @@
     ],  
     "min-food-spawn": 0,
     "max-food-spawn": 0,
-    "quest-defeat-enemies": 1,
     "procedural": false,
     "procedural-list": "",
     "procedural-exit-door": "",
     "procedural-room-size": 0,
     "unit-spawn-range": 200,
-    "unit-spawn-limit": 1,
+    "unit-spawn-limit": 0,
     "unit-spawn":
     [
-        {"value": "bosses/skeledragon"}  
+        
     ],
     "merchant-spawn-chance": 0.0,
     "merchant-spawn":
