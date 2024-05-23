@@ -36,11 +36,12 @@
     ],
     "MENU-MAP":
     [     
-        {"map": "maps/misc/menu-2", "x": 200, "y": 600, "x-max": 1000, "y-max": 0, "duration": 30.00}               
+        {"map": "maps/campaign/caves-00", "x": 1000, "y": 4600, "x-max": 1500, "y-max": 650, "duration": 60.00}      
     ],
     "MENU-MAP-UNUSED":
     [     
-        {"map": "maps/misc/menu-1", "x": 800, "y": 850, "x-max": 500, "y-max": 0, "duration": 30.00}            
+        {"map": "maps/misc/menu-1", "x": 800, "y": 850, "x-max": 500, "y-max": 0, "duration": 30.00},
+        {"map": "maps/misc/menu-2", "x": 200, "y": 600, "x-max": 1000, "y-max": 0, "duration": 30.00}           
     ],
     "MENU-MUSIC":
     [
