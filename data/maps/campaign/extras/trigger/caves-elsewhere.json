@@ -16,6 +16,23 @@
                 {"action" : "minimap-disable"},
                 {"action" : "trigger-reset"}  
             ]
+        },   
+        {
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 10, "unitName" : "hero"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [  
+                {"action" : "break-map-fog"},
+                {"action" : "apply-map-fog", "integers": [{"value": 500}]},
+                {"action" : "unit-teleport-region", "integers": [{"value" : 11}], "strings": [{"value" : "hero"}]},
+                {"action" : "music-change", "strings": [{"value" : "mysterious-place"}]}
+            ]
         }
     ],
     "procedural": false,  
