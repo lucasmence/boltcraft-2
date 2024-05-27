@@ -20,7 +20,8 @@
     "animation-weapon": "",
     "buff": 
     [
-        {"value": "units/bosses/skeledragon/flame-grenade-damage"}
+        {"value": "units/bosses/skeledragon/flame-grenade-damage"},
+        {"value": "units/bosses/skeledragon/burning"}
     ],
     "missile":
     {

@@ -20,7 +20,8 @@
     "buff":
     [
         {"value": "units/bosses/skeledragon/knockback-flamestream"},
-        {"value": "units/bosses/skeledragon/flamestream-damage"}
+        {"value": "units/bosses/skeledragon/flamestream-damage"},
+        {"value": "units/bosses/skeledragon/burning"}
     ],
     "missile":
     {
