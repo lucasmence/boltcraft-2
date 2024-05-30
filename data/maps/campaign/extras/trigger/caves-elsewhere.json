@@ -33,6 +33,22 @@
                 {"action" : "unit-teleport-region", "integers": [{"value" : 11}], "strings": [{"value" : "hero"}]},
                 {"action" : "music-change", "strings": [{"value" : "mysterious-place"}]}
             ]
+        },   
+        {
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 90, "unitName" : "hero"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [  
+                {"action" : "break-map-fog"},
+                {"action" : "apply-map-fog", "integers": [{"value": 200}]},
+                {"action" : "music-pause"}
+            ]
         }
     ],
     "procedural": false,  
