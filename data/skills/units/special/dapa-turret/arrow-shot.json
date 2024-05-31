@@ -1,0 +1,48 @@
+{
+    "type": "linear",
+    "name": "arrow-shot",
+    "caption": "ARROW-SHOT-CAPTION",
+    "description": "ARROW-SHOT-DESCRIPTION",
+    "icon": "icon/skill/arrow",
+    "energy-cost": 0,
+    "cooldown": 0.75,
+    "cast-time": 0.25,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "weapon": true,
+    "sound-name": "special-effects/arrow-cast",  
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "units/special/dapa-turret/knockback"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 150}, {"green": 150}, {"blue": 0}, {"alpha": 150}],
+        "particles-count": 12,
+        "particles-duration": 0.4,
+        "particles-size": 40.0,
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 2000,
+        "speed": 1500,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "texture": "missile/turret-arrow",
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.20,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

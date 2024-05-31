@@ -1,0 +1,63 @@
+{
+    "caption": "DAPA-CAPTION",
+    "name": "dapa",
+    "intelligence": "dapa",
+    "icon": "",
+    "health": 100,
+    "health-regeneration": 6.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 300,
+    "sight-radius": 800.0,
+    "tenacity": 0,
+    "texture": "unit/dapa",
+    "elite": true,   
+    "silent": false,
+    "abilities":
+    [
+                              
+    ],
+    "passives":
+    [
+        
+    ],
+    "mode-challenge":
+    {
+        "abilities":
+        [
+                               
+        ],
+        "passives":
+        [
+            {"value": "units/dapa/spawn"}
+        ]
+    },
+    "item-drop":
+    [
+        {
+            "chance": 100,
+            "drops":
+            [
+                {"value": "permanents/lucky-bone"}
+            ]
+        }
+    ],
+    "level": 24,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

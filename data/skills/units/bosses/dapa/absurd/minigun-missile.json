@@ -1,0 +1,55 @@
+{
+    "type": "linear",
+    "name": "minigun-missile",
+    "caption": "WAND-CAPTION",
+    "description": "WAND-DESCRIPTION",
+    "icon": "icon/skill/magic-missile",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "special-effects/fireball",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "weapon-damage": true,
+    "buff": 
+    [
+        {"value": "units/bosses/dapa/absurd/knockback-minigun"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 150}, {"blue": 0}, {"alpha": 100}],
+        "particles-count": 12,
+        "particles-duration": 1.0,
+        "particles-size": 30.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 1600,
+        "speed": 800,
+        "scale": 1,
+        "range-pos-hit": 50,
+        "camera-shake-damage": 0.10,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "texture": "missile/thin-bullet",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.05,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

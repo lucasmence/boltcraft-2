@@ -1,0 +1,38 @@
+{
+    "caption": "DAPA-CAPTION",
+    "name": "baby-dapa",
+    "intelligence": "baby-dapa",
+    "icon": "",
+    "health": 330,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 410,
+    "tenacity": 0,
+    "texture": "unit/baby-dapa",
+    "wanderer": "wanderer-free-random",
+    "companion": true,
+    "abilities":
+    [
+        {"value": "units/bosses/dapa/absurd/laserbeam"},
+        {"value": "units/bosses/dapa/meme/polymorph"}
+    ],
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 50
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 50
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

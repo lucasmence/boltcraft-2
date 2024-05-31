@@ -1,0 +1,51 @@
+{
+    "type": "weapon",
+    "name": "flame-sword",
+    "caption": "SWORD-CAPTION",
+    "description": "SWORD-DESCRIPTION",
+    "icon": "icon/skill/sword",
+    "energy-cost": 0,
+    "cooldown": 1.20,
+    "cast-time": 0.30,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "ignore-weapon-animation": true,
+    "animation-cast": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "duration": 0.20,
+    "camera-shake-damage": 0.30,
+    "clash": true,
+    "sfx-clash": "",
+    "sound-name-clash": "",
+    "buff-clash": 
+    [
+        {"value": "misc/clash/knockback"}
+    ],
+    "buff": 
+    [
+        {"value": "units/bosses/dapa/standard/knockback-sword"},
+        {"value": "units/bosses/dapa/standard/burning"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/bosses/dapa/standard/charge-sword"}
+    ],
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.49}
+            ]
+        }
+    ]
+}

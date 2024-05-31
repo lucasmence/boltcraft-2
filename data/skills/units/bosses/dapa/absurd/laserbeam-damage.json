@@ -1,0 +1,46 @@
+{
+    "type": "beam",
+    "name": "freezing-beam",
+    "caption": "FREEZING-BEAM-CAPTION",
+    "description": "FREEZING-BEAM-DESCRIPTION",
+    "icon": "icon/skill/freezing-beam",
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "energy-cost": 0,
+    "range": 2000,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "delay": 0.30,
+    "rgba-delay-model": [{"red": 100}, {"green": 100}, {"blue": 100}, {"alpha": 80}],
+    "size-delay-model": [{"width": 64}, {"height": 64}],
+    "stop-movement": true,
+    "missile-center": true,
+    "environment-destroy": true,
+    "scale": 1.0,
+    "special-effect-texture": "beams/laserbeam",
+    "sound-name": "special-effects/beam",
+    "sound-name-cast": "",
+    "animation": "attack-2",
+    "angle" : true,
+    "damage-type": 1,
+    "sfx-casting" : "cast/laserbeam-cast",
+    "sfx-cast-bound" : false,
+    "sfx-damage" : "",
+    "sfx-damage-scale": 1.00,
+    "camera-shake-beam": 0.20,
+    "buff": 
+    [
+        {"value": "units/bosses/dapa/absurd/knockback-laserbeam"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 2.00}
+            ]
+        }
+    ]
+}

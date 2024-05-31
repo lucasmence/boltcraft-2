@@ -1,0 +1,27 @@
+{
+    "texturename" : "missiles/giant-fireball",
+    "light-color": {"red": 255, "green": 150, "blue": 100, "alpha": 100},
+    "light-range": 700,
+    "motion-trail-frequency": 0.04,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 640,
+            "sprite-direction-height" : 640, 
+            "sprite-limit" : 640,
+            "sprite-range" : 640,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.05,
+            "loop" : true,
+            "name" : "stand"   
+        }
+    ]
+}

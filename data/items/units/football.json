@@ -1,0 +1,23 @@
+{
+    "caption": "FOOTBALL-CAPTION",
+    "description": "FOOTBALL-DESCRIPTION",
+    "name": "football",
+    "icon": "icon/item/boomerang",
+    "texture": "items/boomerang",
+    "level": 2,
+    "buy-value": 1300,
+    "sell-value": 650,
+    "adrenaline-cost": 9999,
+    "ability": "weapons/boomerang/typhoon",
+    "ability-weapon": "units/bosses/dapa/meme/football",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/football"
+        }
+    ]
+}
