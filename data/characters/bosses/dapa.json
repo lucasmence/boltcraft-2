@@ -3,7 +3,7 @@
     "name": "dapa",
     "intelligence": "dapa",
     "icon": "",
-    "health": 100,
+    "health": 6000,
     "health-regeneration": 6.00,
     "energy": 100,
     "energy-regeneration": 5.00,
