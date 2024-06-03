@@ -47,7 +47,33 @@
             [  
                 {"action" : "break-map-fog"},
                 {"action" : "apply-map-fog", "integers": [{"value": 200}]},
-                {"action" : "music-pause"}
+                {"action" : "music-pause"},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "erase-world", "integers": [{"value": 99}]}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "region-between-units", "floatValue": 200, "unitName": "dapa-throne"}
+            ], 
+            "conditions":
+            [
+                {"condition": "unit-check-target", "unitName": "hero"},
+                {"condition": "game-event-check", "integerValue": 1}
+            ],
+            "then": 
+            [
+                {"action" : "break-map-fog"},
+                {"action" : "apply-map-fog", "integers": [{"value": 500}]},
+                {"action" : "music-pause"},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "sound-play", "strings": [{"value" : "events/suspense"}]},
+                {"action" : "play-animation", "strings": [{"value": "dapa-throne"}, {"value": "summon"}], "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 5.0},
+                {"action" : "unit-remove", "strings": [{"value": "dapa-throne"}]},
+                {"action" : "break-map-fog"},
+                {"action" : "game-event-change", "integerValue": 3}
             ]
         }
     ],
