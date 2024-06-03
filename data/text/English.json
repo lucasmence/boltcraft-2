@@ -1109,6 +1109,151 @@
   },
   "DIALOGUES" :
   {
+    "DAPA" :
+    {
+      "QUESTS":
+      [
+        {
+          "NAME": "WELCOME-1",
+          "TEXT": "WELCOME-1"
+        },
+        {
+          "NAME": "WELCOME-2",
+          "TEXT": "WELCOME-2"
+        },
+        {
+          "NAME": "QUIZ-TIME",
+          "TEXT": "QUIZ-TIME"
+        },
 
+        {
+          "NAME": "QUIZ-1",
+          "TEXT": "QUIZ-1",
+          "OPTIONS":
+          [
+            {"TEXT": "QUIZ-1-A"},
+            {"TEXT": "QUIZ-1-B"},
+            {"TEXT": "QUIZ-1-C"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-1-A",
+          "TEXT": "QUIZ-1-A"
+        },
+        {
+          "NAME": "QUIZ-1-B",
+          "TEXT": "QUIZ-1-B"
+        },
+        {
+          "NAME": "QUIZ-1-C",
+          "TEXT": "QUIZ-1-C"
+        },
+
+        {
+          "NAME": "QUIZ-2",
+          "TEXT": "QUIZ-2",
+          "OPTIONS":
+          [
+            {"TEXT": "QUIZ-2-A"},
+            {"TEXT": "QUIZ-2-B"},
+            {"TEXT": "QUIZ-2-C"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-2-A",
+          "TEXT": "QUIZ-2-A"
+        },
+        {
+          "NAME": "QUIZ-2-B",
+          "TEXT": "QUIZ-2-B"
+        },
+        {
+          "NAME": "QUIZ-2-C",
+          "TEXT": "QUIZ-2-C"
+        },
+
+        {
+          "NAME": "QUIZ-3",
+          "TEXT": "QUIZ-3",
+          "OPTIONS":
+          [
+            {"TEXT": "QUIZ-3-A"},
+            {"TEXT": "QUIZ-3-B"},
+            {"TEXT": "QUIZ-3-C"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-3-A",
+          "TEXT": "QUIZ-3-A"
+        },
+        {
+          "NAME": "QUIZ-3-B",
+          "TEXT": "QUIZ-3-B"
+        },
+        {
+          "NAME": "QUIZ-3-C",
+          "TEXT": "QUIZ-3-C"
+        },
+
+        {
+          "NAME": "QUIZ-4",
+          "TEXT": "QUIZ-4",
+          "OPTIONS":
+          [
+            {"TEXT": "QUIZ-4-A"},
+            {"TEXT": "QUIZ-4-B"},
+            {"TEXT": "QUIZ-4-C"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-4-A",
+          "TEXT": "QUIZ-4-A"
+        },
+        {
+          "NAME": "QUIZ-4-B",
+          "TEXT": "QUIZ-4-B"
+        },
+        {
+          "NAME": "QUIZ-4-C",
+          "TEXT": "QUIZ-4-C"
+        },
+
+        {
+          "NAME": "QUIZ-5",
+          "TEXT": "QUIZ-5",
+          "OPTIONS":
+          [
+            {"TEXT": "QUIZ-5-A"},
+            {"TEXT": "QUIZ-5-B"},
+            {"TEXT": "QUIZ-5-C"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-5-A",
+          "TEXT": "QUIZ-5-A"
+        },
+        {
+          "NAME": "QUIZ-5-B",
+          "TEXT": "QUIZ-5-B"
+        },
+        {
+          "NAME": "QUIZ-5-C",
+          "TEXT": "QUIZ-5-C"
+        },
+
+        {
+          "NAME": "QUIZ-END",
+          "TEXT": "QUIZ-END"
+        },
+        {
+          "NAME": "CHALLENGE-MODE-WARNING",
+          "TEXT": "CHALLENGE-MODE-WARNING"
+        },
+        {
+          "NAME": "WELCOME-END",
+          "TEXT": "WELCOME-END"
+        }
+      ]   
+    }
   }
 }
