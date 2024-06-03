@@ -72,8 +72,23 @@
                 {"action" : "play-animation", "strings": [{"value": "dapa-throne"}, {"value": "summon"}], "booleans": [{"value": true}]},
                 {"action" : "system-sleep", "floatValue": 5.0},
                 {"action" : "unit-remove", "strings": [{"value": "dapa-throne"}]},
-                {"action" : "break-map-fog"},
-                {"action" : "game-event-change", "integerValue": 3}
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "break-map-fog"},      
+                {"action" : "unit-teleport-region", "integers": [{"value" : 71}], "strings": [{"value" : "hero"}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 80}], "strings": [{"value" : "characters/bosses/dapa"}, {"value": "enemy"}, {"value": "dapa"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 72}], "strings": [{"value" : "characters/special/dapa"}, {"value": "neutral"}, {"value": "dapa-actor"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 73}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 74}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 75}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 76}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 77}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 78}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 79}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
+                {"action" : "music-change", "strings": [{"value" : "quiz-time-1x"}]},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "WELCOME-1"}]},  
+                {"action" : "system-sleep", "floatValue": 5.0},
+                {"action" : "game-event-change", "integerValue": 1}
             ]
         }
     ],
