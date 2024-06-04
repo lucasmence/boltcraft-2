@@ -15,8 +15,7 @@
     "animation-weapon": "attack",
     "buff":
     [
-        {"value": "units/enemies/huntsman/knockback"},
-        {"value": "units/enemies/huntsman/stun"}
+        {"value": "units/enemies/huntsman/knockback"}
     ],
     "missile":
     {
