@@ -9,7 +9,7 @@
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 310,
+    "movement-speed": 290,
     "wanderer": "wanderer-free-random",
     "texture": "unit/assassin",
     "weapon": "mobility/punch/punch",
