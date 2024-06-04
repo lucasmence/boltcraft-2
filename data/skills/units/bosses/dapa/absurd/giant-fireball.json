@@ -11,7 +11,7 @@
     "stop-movement": true,
     "weapon": true,
     "sfx-casting" : "cast/giant-fireball-cast",
-    "sound-name": "special-effects/arrow-cast",  
+    "sound-name": "special-effects/evil-laugh-1",  
     "animation": "spell-3-channel",
     "animation-weapon": "spell-3-channel",
     "missile":

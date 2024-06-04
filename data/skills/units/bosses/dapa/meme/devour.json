@@ -21,7 +21,7 @@
     "auto-angle": true,
     "animation": "special-2-channel",
     "attribute-load": "special-2-channel",
-    "sound-name": "",
+    "sound-name": "special-effects/evil-laugh-1",
     "buff": [{"value": "units/bosses/dapa/meme/snare-charm"}],
     "abilities": [{"value": "units/bosses/dapa/meme/devour-area"}]
 }

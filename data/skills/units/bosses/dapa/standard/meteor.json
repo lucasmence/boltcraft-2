@@ -21,7 +21,7 @@
     "auto-angle": true,
     "animation": "spell-3-channel",
     "attribute-load": "spell-3-channel",
-    "sound-name": "",
+    "sound-name": "special-effects/evil-laugh-1",
     "buff": [{"value": "units/bosses/dapa/standard/snare-flamethrower"}],
     "abilities": [{"value": "units/bosses/dapa/standard/meteor-area"}]
 }
