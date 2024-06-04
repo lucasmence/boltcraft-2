@@ -31,8 +31,7 @@
                 {"action" : "break-map-fog"},
                 {"action" : "apply-map-fog", "integers": [{"value": 500}]},
                 {"action" : "unit-teleport-region", "integers": [{"value" : 11}], "strings": [{"value" : "hero"}]},
-                {"action" : "music-change", "strings": [{"value" : "mysterious-place"}]},
-                {"action" : "portal-enable", "integers": [{"value" : 5}], "booleans": [{"value" : false}]}
+                {"action" : "music-change", "strings": [{"value" : "mysterious-place"}]}
             ]
         },   
         {
@@ -719,16 +718,30 @@
                 {"action" : "game-event-change", "integerValue": 3},
                 {"action" : "system-sleep", "floatValue": 1.50},
                 {"action" : "unit-teleport-region", "integers": [{"value" : 71}], "strings": [{"value" : "hero"}]},
-                {"action" : "spawn-unit-region", "integers": [{"value": 72}], "strings": [{"value" : "characters/special/dapa"}, {"value": "neutral"}, {"value": "dapa-actor"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 72}], "strings": [{"value" : "characters/special/dapa-cinematic"}, {"value": "neutral"}, {"value": "dapa-actor"}], "booleans": [{"value": false}]},
                 {"action" : "system-sleep", "floatValue": 1.00},
                 {"action" : "play-animation", "strings": [{"value": "dapa-actor"}, {"value": "defeat"}], "booleans": [{"value": true}]},
+                {"action" : "sound-play", "strings": [{"value" : "events/secret-scream"}]}, 
                 {"action" : "system-sleep", "floatValue": 8.00},
                 {"action" : "unit-remove", "strings": [{"value": "dapa-actor"}]},
                 {"action" : "set-game-context", "strings": [{"value" : "battle-ended"}]},
                 {"action" : "game-event-change", "integerValue": 1},
                 {"action" : "music-change", "strings": [{"value" : "shrine"}]},
-                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
-                {"action" : "portal-enable", "integers": [{"value" : 5}], "booleans": [{"value" : true}]}
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]}
+            ]
+        },   
+        {
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 87, "unitName" : "hero"}
+            ],
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "battle-ended"}]}  
+            ],
+            "then": 
+            [  
+                {"action" : "exit"}
             ]
         }
     ],
