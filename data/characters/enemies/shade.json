@@ -9,11 +9,11 @@
     "energy-regeneration": 0.00,
     "armor-physical": 10,
     "armor-magical": 0,
-    "movement-speed": 340,
+    "movement-speed": 310,
     "wanderer": "wanderer-free-random",
     "texture": "unit/shade",
     "terrain-immune": true,
-    "ethereal": true,
+    "ethereal": false,
     "abilities":
     [
         {"value": "units/enemies/shade/spirits"},
@@ -26,7 +26,7 @@
             {"value": "units/enemies/shade/spirits-faster"},
             {"value": "units/enemies/shade/flamestream"}
         ],
-        "intelligence": "beetle-bomber-challenge"
+        "intelligence": "shade-challenge"
     },
     "level": 12,
     "attributes":
