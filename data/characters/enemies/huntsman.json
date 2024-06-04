@@ -23,7 +23,8 @@
         "items-starter":
         [
             {"value": "units/crossbow-faster"}
-        ]    
+        ],
+        "intelligence": "huntsman-challenge"    
     },
     "items-starter":
     [
