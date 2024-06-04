@@ -1114,12 +1114,12 @@
       "QUESTS":
       [
         {
-          "NAME": "WELCOME-1",
-          "TEXT": "WELCOME-1"
+          "NAME": "DAPA-1",
+          "TEXT": "DAPA-1"
         },
         {
-          "NAME": "WELCOME-2",
-          "TEXT": "WELCOME-2"
+          "NAME": "DAPA-2",
+          "TEXT": "DAPA-2"
         },
         {
           "NAME": "QUIZ-TIME",
@@ -1148,7 +1148,23 @@
           "NAME": "QUIZ-1-C",
           "TEXT": "QUIZ-1-C"
         },
-
+        
+        {
+          "NAME": "QUIZ-1-A2",
+          "TEXT": "QUIZ-1-A2"
+        },
+        {
+          "NAME": "QUIZ-1-B2",
+          "TEXT": "QUIZ-1-B2"
+        },
+        {
+          "NAME": "QUIZ-1-C2",
+          "TEXT": "QUIZ-1-C2"
+        },
+        {
+          "NAME": "QUIZ-1-END",
+          "TEXT": "QUIZ-1-END"
+        },
         {
           "NAME": "QUIZ-2",
           "TEXT": "QUIZ-2",
