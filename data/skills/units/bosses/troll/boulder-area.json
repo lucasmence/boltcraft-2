@@ -19,8 +19,7 @@
     "animation-weapon": "",
     "buff": 
     [
-        {"value": "units/bosses/troll/knockback-boulder"},
-        {"value": "units/bosses/troll/stun-boulder"}
+        {"value": "units/bosses/troll/knockback-boulder"}
     ],
     "abilities": 
     [

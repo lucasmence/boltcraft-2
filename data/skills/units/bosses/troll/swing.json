@@ -22,8 +22,7 @@
     "sound-name-clash": "",
     "buff": 
     [
-        {"value": "units/bosses/troll/knockback-swing"},
-        {"value": "units/bosses/troll/stun-swing"}
+        {"value": "units/bosses/troll/knockback-swing"}
     ],
     "abilities": 
     [
