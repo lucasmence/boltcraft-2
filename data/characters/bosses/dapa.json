@@ -1,6 +1,6 @@
 {
     "caption": "DAPA-CAPTION",
-    "name": "dapa",
+    "name": "boss",
     "intelligence": "dapa",
     "icon": "",
     "health": 6000,
@@ -13,6 +13,7 @@
     "sight-radius": 800.0,
     "tenacity": 0,
     "texture": "unit/dapa",
+    "weapon": "mobility/punch/punch",
     "elite": true,   
     "silent": false,
     "abilities":
