@@ -7,7 +7,7 @@
     "icon": "icon/status/poison",
     "caption-status": "POISON-CAPTION",
     "description-status": "POISON-DESCRIPTION",
-    "duration": 15,
+    "duration": 6,
     "damage": 1,
     "movement-speed": 0,
     "attack-speed": 0,
@@ -42,7 +42,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.09}
+                {"key": "damage", "coefficient": 0.14}
             ]
         }
     ]
