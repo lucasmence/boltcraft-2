@@ -18,6 +18,6 @@
     "sound-name": "special-effects/fire-impact",
     "animation": "",
     "follower": false,
-    "dies-with-summoner": false,
+    "dies-with-summoner": true,
     "give-rewards": false
 }

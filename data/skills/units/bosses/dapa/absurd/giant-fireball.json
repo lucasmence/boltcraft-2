@@ -42,6 +42,7 @@
         "single-target": false,
         "environments-destroy": true,
         "motion-trail": true,
+        "immune": true,
         "attributes":
         [
             {

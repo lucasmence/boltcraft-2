@@ -19,5 +19,6 @@
     "animation": "",
     "follower": false,
     "give-rewards": false,
+    "dies-with-summoner": true,
     "attribute-percent": 0.00
 }
