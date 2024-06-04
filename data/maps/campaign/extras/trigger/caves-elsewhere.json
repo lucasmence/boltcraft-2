@@ -31,7 +31,8 @@
                 {"action" : "break-map-fog"},
                 {"action" : "apply-map-fog", "integers": [{"value": 500}]},
                 {"action" : "unit-teleport-region", "integers": [{"value" : 11}], "strings": [{"value" : "hero"}]},
-                {"action" : "music-change", "strings": [{"value" : "mysterious-place"}]}
+                {"action" : "music-change", "strings": [{"value" : "mysterious-place"}]},
+                {"action" : "portal-enable", "integers": [{"value" : 5}], "booleans": [{"value" : false}]}
             ]
         },   
         {
@@ -83,13 +84,13 @@
                 {"action" : "sound-play", "strings": [{"value" : "events/crowd-claps"}]}, 
                 {"action" : "spawn-unit-region", "integers": [{"value": 80}], "strings": [{"value" : "characters/bosses/dapa"}, {"value": "enemy"}, {"value": "dapa"}], "booleans": [{"value": false}]},
                 {"action" : "spawn-unit-region", "integers": [{"value": 72}], "strings": [{"value" : "characters/special/dapa"}, {"value": "neutral"}, {"value": "dapa-actor"}], "booleans": [{"value": false}]},
-                {"action" : "spawn-unit-region", "integers": [{"value": 73}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
-                {"action" : "spawn-unit-region", "integers": [{"value": 74}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
-                {"action" : "spawn-unit-region", "integers": [{"value": 75}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
-                {"action" : "spawn-unit-region", "integers": [{"value": 76}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
-                {"action" : "spawn-unit-region", "integers": [{"value": 77}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
-                {"action" : "spawn-unit-region", "integers": [{"value": 78}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
-                {"action" : "spawn-unit-region", "integers": [{"value": 79}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 73}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd1"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 74}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd2"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 75}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd3"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 76}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd4"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 77}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd5"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 78}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd6"}], "booleans": [{"value": false}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 79}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd7"}], "booleans": [{"value": false}]},
                 {"action" : "music-change", "strings": [{"value" : "quiz-time-1x"}]},
                 {"action" : "system-sleep", "floatValue": 10.0},
                 {"action" : "music-pause"},
@@ -686,11 +687,48 @@
             [
                 {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "QUIZ-END-2"}]},  
                 {"action" : "system-sleep", "floatValue": 3.0},
+                {"action" : "unit-remove", "strings": [{"value": "dapa-actor"}]},
+                {"action" : "unit-remove", "strings": [{"value": "dummy-crowd1"}]},
+                {"action" : "unit-remove", "strings": [{"value": "dummy-crowd2"}]},
+                {"action" : "unit-remove", "strings": [{"value": "dummy-crowd3"}]},
+                {"action" : "unit-remove", "strings": [{"value": "dummy-crowd4"}]},
+                {"action" : "unit-remove", "strings": [{"value": "dummy-crowd5"}]},
+                {"action" : "unit-remove", "strings": [{"value": "dummy-crowd6"}]},
+                {"action" : "unit-remove", "strings": [{"value": "dummy-crowd7"}]},
                 {"action" : "game-event-change", "integerValue": 1},
                 {"action" : "music-change", "strings": [{"value" : "secret-boss"}]},
                 {"action" : "system-sleep", "floatValue": 2.0},
-                {"action" : "unit-intelligence-range-min-change", "unitName": "dapa", "floatValue": 5000.0}
+                {"action" : "unit-intelligence-range-min-change", "unitName": "dapa", "floatValue": 5000.0},
+                {"action" : "set-game-context", "strings": [{"value" : "battle-started"}]}
                  
+            ]
+        },
+        {"events":
+            [
+                {"event": "unit-kill", "unitName": "dapa"}
+            ], 
+            "conditions":
+            [ 
+
+            ],
+            "then": 
+            [
+                {"action" : "music-pause"},
+                {"action" : "system-sleep", "floatValue": 5.0},
+                {"action" : "music-pause"},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 1.50},
+                {"action" : "unit-teleport-region", "integers": [{"value" : 71}], "strings": [{"value" : "hero"}]},
+                {"action" : "spawn-unit-region", "integers": [{"value": 72}], "strings": [{"value" : "characters/special/dapa"}, {"value": "neutral"}, {"value": "dapa-actor"}], "booleans": [{"value": false}]},
+                {"action" : "system-sleep", "floatValue": 1.00},
+                {"action" : "play-animation", "strings": [{"value": "dapa-ator"}, {"value": "defeat"}], "booleans": [{"value": true}]},
+                {"action" : "system-sleep", "floatValue": 8.00},
+                {"action" : "unit-remove", "strings": [{"value": "dapa-actor"}]},
+                {"action" : "set-game-context", "strings": [{"value" : "battle-ended"}]},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "music-change", "strings": [{"value" : "shrine"}]},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "portal-enable", "integers": [{"value" : 5}], "booleans": [{"value" : true}]}
             ]
         }
     ],
