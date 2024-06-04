@@ -42,7 +42,7 @@
         "critical-chance": 1,
         "range": 600,
         "range-pos-hit": 70,
-        "speed": 900,
+        "speed": 700,
         "single-target": true,
         "wave": true,
         "center": true,
