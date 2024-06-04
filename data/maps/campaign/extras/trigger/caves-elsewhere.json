@@ -247,7 +247,7 @@
             ], 
             "conditions":
             [
-                {"condition": "dialog-box-option", "integers": [{"value": 11}, {"value": 1}]}
+                {"condition": "dialog-box-option", "integers": [{"value": 11}, {"value": 2}]}
             ],
             "then": 
             [
@@ -277,7 +277,7 @@
             ], 
             "conditions":
             [
-                {"condition": "dialog-box-option", "integers": [{"value": 11}, {"value": 2}]}
+                {"condition": "dialog-box-option", "integers": [{"value": 11}, {"value": 1}]}
             ],
             "then": 
             [
@@ -326,7 +326,7 @@
             ], 
             "conditions":
             [
-                {"condition": "dialog-box-option", "integers": [{"value": 12}, {"value": 0}]}
+                {"condition": "dialog-box-option", "integers": [{"value": 12}, {"value": 2}]}
             ],
             "then": 
             [
@@ -356,7 +356,7 @@
             ], 
             "conditions":
             [
-                {"condition": "dialog-box-option", "integers": [{"value": 12}, {"value": 1}]}
+                {"condition": "dialog-box-option", "integers": [{"value": 12}, {"value": 0}]}
             ],
             "then": 
             [
@@ -386,7 +386,7 @@
             ], 
             "conditions":
             [
-                {"condition": "dialog-box-option", "integers": [{"value": 12}, {"value": 2}]}
+                {"condition": "dialog-box-option", "integers": [{"value": 12}, {"value": 1}]}
             ],
             "then": 
             [
@@ -465,7 +465,7 @@
             ], 
             "conditions":
             [
-                {"condition": "dialog-box-option", "integers": [{"value": 13}, {"value": 1}]}
+                {"condition": "dialog-box-option", "integers": [{"value": 13}, {"value": 2}]}
             ],
             "then": 
             [
@@ -495,7 +495,7 @@
             ], 
             "conditions":
             [
-                {"condition": "dialog-box-option", "integers": [{"value": 13}, {"value": 2}]}
+                {"condition": "dialog-box-option", "integers": [{"value": 13}, {"value": 1}]}
             ],
             "then": 
             [
