@@ -18,7 +18,8 @@
         "items-starter":
         [
             {"value": "units/vine-bow-gas"}
-        ]    
+        ],
+        "intelligence": "deadeye-challenge"   
     },
     "items-starter":
     [
