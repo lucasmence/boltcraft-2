@@ -26,7 +26,9 @@
     "buff": 
     [
         {"value": "units/enemies/necromancer/animate-dead-mark"},
-        {"value": "units/enemies/necromancer/animate-dead-mark-segment"}
+        {"value": "units/enemies/necromancer/animate-dead-mark-segment"},
+        {"value": "units/enemies/necromancer/animate-dead-slowness"},
+        {"value": "units/enemies/necromancer/animate-dead-stun"}
     ],
     "attribute-percent": 0.00,
     "particles": {"red": 100, "green": 120, "blue": 100, "alpha": 100, "duration": 2.00, "count": 24, "size": 40}
