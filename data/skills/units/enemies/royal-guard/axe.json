@@ -6,7 +6,7 @@
     "icon": "icon/skill/sword",
     "energy-cost": 0,
     "cooldown": 1.00,
-    "cast-time": 0.20,
+    "cast-time": 0.40,
     "trigger-ability-on-cast": true,
     "cast-time-show": true,
     "stop-movement": true,
