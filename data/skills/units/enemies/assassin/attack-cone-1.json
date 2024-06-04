@@ -6,7 +6,7 @@
     "icon": "icon/skill/dual-swords",
     "energy-cost": 0,
     "cooldown": 0.20,
-    "cast-time": 0.10,
+    "cast-time": 0.20,
     "trigger-ability-on-cast": true,
     "cast-time-show": true,
     "stop-movement": true,
