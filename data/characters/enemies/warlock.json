@@ -24,7 +24,8 @@
         [
             {"value": "units/enemies/warlock/invulnerability-aura"},
             {"value": "units/enemies/warlock/hex"}
-        ]
+        ],
+        "intelligence": "warlock-challenge"
     },
     "items-starter":
     [
