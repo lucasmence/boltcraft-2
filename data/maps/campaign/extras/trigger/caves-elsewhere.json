@@ -14,7 +14,7 @@
             [  
                 {"action" : "apply-map-fog", "integers": [{"value": 900}]},
                 {"action" : "minimap-disable"},
-                {"action" : "trigger-reset"}  
+                {"action" : "trigger-reset"}
             ]
         },   
         {
@@ -73,8 +73,14 @@
                 {"action" : "system-sleep", "floatValue": 5.0},
                 {"action" : "unit-remove", "strings": [{"value": "dapa-throne"}]},
                 {"action" : "game-event-change", "integerValue": 3},
-                {"action" : "break-map-fog"},      
+                {"action" : "music-pause"},
                 {"action" : "unit-teleport-region", "integers": [{"value" : 71}], "strings": [{"value" : "hero"}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "none"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "DAPA-1"}]},  
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "DAPA-2"}]}, 
+                {"action" : "break-map-fog"},  
+                {"action" : "sound-play", "strings": [{"value" : "events/crowd-claps"}]}, 
                 {"action" : "spawn-unit-region", "integers": [{"value": 80}], "strings": [{"value" : "characters/bosses/dapa"}, {"value": "enemy"}, {"value": "dapa"}], "booleans": [{"value": false}]},
                 {"action" : "spawn-unit-region", "integers": [{"value": 72}], "strings": [{"value" : "characters/special/dapa"}, {"value": "neutral"}, {"value": "dapa-actor"}], "booleans": [{"value": false}]},
                 {"action" : "spawn-unit-region", "integers": [{"value": 73}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
@@ -85,9 +91,117 @@
                 {"action" : "spawn-unit-region", "integers": [{"value": 78}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
                 {"action" : "spawn-unit-region", "integers": [{"value": 79}], "strings": [{"value" : "characters/special/dummy-crowd"}, {"value": "enemy"}, {"value": "dummy-crowd"}], "booleans": [{"value": false}]},
                 {"action" : "music-change", "strings": [{"value" : "quiz-time-1x"}]},
-                {"action" : "system-sleep", "floatValue": 2.0},
-                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "WELCOME-1"}]},  
+                {"action" : "system-sleep", "floatValue": 10.0},
+                {"action" : "music-pause"},
+                {"action" : "sound-play", "strings": [{"value" : "events/quiz-next"}]}, 
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "QUIZ-TIME"}]},  
+                {"action" : "system-sleep", "floatValue": 3.0},
+                {"action" : "set-game-context", "strings": [{"value" : "quiz-time-1"}]},
+                {"action" : "music-change", "strings": [{"value" : "quiz-time-2x"}]},
+                {"action" : "text-dialogbox", "integers": [{"value" : 10}], "strings": [{"value" : "dragomir"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "QUIZ-1"}]}   
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "dialog-box-close"}
+            ], 
+            "conditions":
+            [
+                {"condition": "dialog-box-option", "integers": [{"value": 10}, {"value": 0}]}
+            ],
+            "then": 
+            [
+                {"action" : "music-pause"},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "sound-play", "strings": [{"value" : "events/quiz-answer"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "music-change", "strings": [{"value" : "quiz-time-1x"}]},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "QUIZ-1-A"}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "sound-play", "strings": [{"value" : "events/crowd-claps"}]}, 
+                {"action" : "system-sleep", "floatValue": 10.0},
+                {"action" : "music-pause"},
+                {"action" : "sound-play", "strings": [{"value" : "events/quiz-power-up"}]}, 
+                {"action" : "add-item", "unitName": "boss", "strings": [{"value": "items/units/flame-sword"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "QUIZ-1-A2"}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "set-game-context", "strings": [{"value" : "quiz-time-2"}]},
+                {"action" : "call-event"}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "dialog-box-close"}
+            ], 
+            "conditions":
+            [
+                {"condition": "dialog-box-option", "integers": [{"value": 10}, {"value": 1}]}
+            ],
+            "then": 
+            [
+                {"action" : "music-pause"},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "sound-play", "strings": [{"value" : "events/quiz-answer"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "music-change", "strings": [{"value" : "quiz-time-1x"}]},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "QUIZ-1-B"}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "sound-play", "strings": [{"value" : "events/crowd-shocked"}]}, 
+                {"action" : "system-sleep", "floatValue": 4.0},
+                {"action" : "music-pause"},
+                {"action" : "sound-play", "strings": [{"value" : "events/quiz-power-up"}]}, 
+                {"action" : "add-item", "unitName": "boss", "strings": [{"value": "items/units/minigun"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "QUIZ-1-B2"}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "set-game-context", "strings": [{"value" : "quiz-time-2"}]},
+                {"action" : "call-event"}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "dialog-box-close"}
+            ], 
+            "conditions":
+            [
+                {"condition": "dialog-box-option", "integers": [{"value": 10}, {"value": 2}]}
+            ],
+            "then": 
+            [
+                {"action" : "music-pause"},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "sound-play", "strings": [{"value" : "events/quiz-answer"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "music-change", "strings": [{"value" : "quiz-time-1x"}]},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "QUIZ-1-C"}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "sound-play", "strings": [{"value" : "events/crowd-laugh"}]}, 
                 {"action" : "system-sleep", "floatValue": 5.0},
+                {"action" : "music-pause"},
+                {"action" : "sound-play", "strings": [{"value" : "events/quiz-power-up"}]}, 
+                {"action" : "add-item", "unitName": "boss", "strings": [{"value": "items/units/football"}]}, 
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "text-dialogbox", "integers": [{"value" : 1}], "strings": [{"value" : "dapa"}, {"value" : "UNITS"}, {"value" : "DAPA-CAPTION"}, {"value" : "DAPA"}, {"value" : "QUIZ-1-C2"}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "set-game-context", "strings": [{"value" : "quiz-time-2"}]},
+                {"action" : "call-event"}
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "call-event"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "quiz-time-2"}]}        
+            ],
+            "then": 
+            [
                 {"action" : "game-event-change", "integerValue": 1}
             ]
         }
