@@ -14,7 +14,8 @@
     "weapon-damage": true,
     "buff": 
     [
-        {"value": "units/bosses/dapa/absurd/knockback-minigun"}
+        {"value": "units/bosses/dapa/absurd/knockback-minigun"},
+        {"value": "units/bosses/dapa/absurd/slowness-minigun"}
     ],
     "missile":
     {
@@ -44,7 +45,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.05,
+                "damage": 0.10,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
