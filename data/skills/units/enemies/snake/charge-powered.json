@@ -9,7 +9,7 @@
     "cooldown": 2.00,
     "cast-time": 0.00,
     "cast-time-show": false,
-    "charges": 7,
+    "charges": 3,
     "ability": "units/enemies/snake/charge-cast",
     "animation": "attack"
 }
