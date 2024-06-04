@@ -8,7 +8,7 @@
     "reset-chase-when-attacks": true,
     "kite-range": 400,
     "kite-distance": 150,
-    "kite-cooldown-max": 0.05,
+    "kite-cooldown-max": 3.00,
     "skill-range": 
     [
         {"value": 800},
