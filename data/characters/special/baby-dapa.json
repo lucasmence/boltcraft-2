@@ -16,7 +16,6 @@
     "companion": true,
     "abilities":
     [
-        {"value": "units/bosses/dapa/absurd/laserbeam"},
         {"value": "units/bosses/dapa/meme/polymorph"}
     ],
     "level": 0,
