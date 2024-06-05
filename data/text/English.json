@@ -1123,7 +1123,7 @@
         },
         {
           "NAME": "QUIZ-TIME",
-          "TEXT": "{red}Então vamos se preparar porque vai começar o QUIZ!@"
+          "TEXT": "Então vamos se preparar porque vai começar o {red}QUIZ!@"
         },
 
         {
@@ -1208,9 +1208,9 @@
           "TEXT": "Valendoo uma coxinha! Você já se {purple}saciou@ hoje?",
           "OPTIONS":
           [
+            {"TEXT": "Sempre..."}, 
             {"TEXT": "Sim."},
-            {"TEXT": "Estou fazendo isso agora mesmo!"},
-            {"TEXT": "Sempre..."}          
+            {"TEXT": "Estou fazendo isso agora mesmo!"}         
           ]
         },
         {
