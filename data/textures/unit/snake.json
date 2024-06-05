@@ -75,7 +75,7 @@
             "side-flip" : false,
             "speed" : 2.0,
             "name" : "death", 
-            "sound" : "units/monster-death"
+            "sound" : "units/snake-death"
         }
     ]      
 }
