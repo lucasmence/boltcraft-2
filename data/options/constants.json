@@ -73,6 +73,7 @@
         "elite-percentage-damage-reduction": 0.75,
         "tenacity-percentage-damage-reduction": 0.5,
         "health-restore-per-level": 0.12, 
+        "slide-cooldown": 7.0,
         "path-node-minimap": 64.0,
         "path-node-size": 32.0,
         "path-show": false,
