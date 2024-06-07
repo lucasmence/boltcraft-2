@@ -33,7 +33,7 @@
             "skills":
             [
                 {"value": "mobility/ambush/ambush"},
-                {"value": "misc/spell-steal/spell-steal"},
+                {"value": "misc/steal-weapon/steal-weapon"},
                 {"value": "mobility/substitution/substitution"}
             ]
         },
