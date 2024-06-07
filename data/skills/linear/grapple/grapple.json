@@ -5,7 +5,7 @@
     "description": "GRAPPLE-DESCRIPTION",
     "icon": "icon/skill/grapple",
     "energy-cost": 20,
-    "cooldown": 3.00,
+    "cooldown": 2.50,
     "cast-time": 0.00,
     "stop-movement": false,
     "sound-name": "special-effects/whip",

@@ -14,6 +14,10 @@
     "chests": 
     [
         {"name" : "silver-chest", "energy-cost": 20},
-        {"name" : "golden-chest", "energy-cost": 40}
+        {"name" : "golden-chest", "energy-cost": 40},
+        {"name" : "ruined-chest", "energy-cost": 40},
+        {"name" : "emerald-chest", "energy-cost": 60},
+        {"name" : "crystal-chest", "energy-cost": 80},
+        {"name" : "chest", "energy-cost": 40}
     ]
 }

@@ -5,7 +5,7 @@
     "description": "HOOK-DESCRIPTION",
     "icon": "icon/skill/hook",
     "energy-cost": 0,
-    "cooldown": 9.00,
+    "cooldown": 8.00,
     "cast-time": 0.10,
     "cast-time-show": true,
     "stop-movement": false,
