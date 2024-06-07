@@ -501,6 +501,9 @@
     <ClCompile Include="source\game-core-system\skill\subclass\skillItemSpawn.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
+    <ClCompile Include="source\game-core-system\skill\subclass\skillStealWeapon.cpp">
+      <Filter>skill\subclass</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="source\game-core-system\manager.hpp">
@@ -1008,6 +1011,9 @@
       <Filter>passive\subclass</Filter>
     </ClInclude>
     <ClInclude Include="source\game-core-system\skill\subclass\skillItemSpawn.hpp">
+      <Filter>skill\subclass</Filter>
+    </ClInclude>
+    <ClInclude Include="source\game-core-system\skill\subclass\skillStealWeapon.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
   </ItemGroup>

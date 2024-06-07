@@ -179,6 +179,7 @@
     <ClCompile Include="source\game-core-system\skill\subclass\skillLockpicking.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillStackableCast.cpp" />
+    <ClCompile Include="source\game-core-system\skill\subclass\skillStealWeapon.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillSubstitution.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillSummonMove.cpp" />
     <ClCompile Include="source\game-core-system\skill\subclass\skillWeapon.cpp" />
@@ -441,6 +442,7 @@
     <ClInclude Include="source\game-core-system\skill\subclass\skillSkyfall.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillSpellSteal.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillStackableCast.hpp" />
+    <ClInclude Include="source\game-core-system\skill\subclass\skillStealWeapon.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillSteelstorm.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillSubstitution.hpp" />
     <ClInclude Include="source\game-core-system\skill\subclass\skillSummon.hpp" />

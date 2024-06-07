@@ -603,6 +603,7 @@
     "MIRROR-IMAGE-CAPTION": "Mirror Image",
     "WALL-JUMP-CAPTION": "Wall Jump",
     "SPELL-STEAL-CAPTION": "Spell Steal",
+    "STEAL-WEAPON-CAPTION": "Steal Weapon",
     "HOWL-OF-TERROR-CAPTION": "Howl of Terror",
     "SCREAM-CAPTION": "Scream",
     "SHIELD-BASTION-CAPTION": "Shield Bastion",
@@ -725,6 +726,7 @@
     "MIRROR-IMAGE-DESCRIPTION": "Summons clones that deal reduced damage. \n{info}Original damage:@ [damage-percent] \n{info}Duration:@ [duration] second(s)",
     "WALL-JUMP-DESCRIPTION": "The user launches in the opposite direction of the cursor, if it collides with a wall then jumps in the indicated direction. \n{info}Distance - initial:@ [distance] \n{info}Distance - leap:@ [<leap>distance]",
     "SPELL-STEAL-DESCRIPTION": "Copies the last {red}no-weapon@ casted ability from selected enemy. \n{info}Current target:@ {green}[target-name]@",
+    "STEAL-WEAPON-DESCRIPTION": "Adds a {yellow}temporary worthless@ copy of a non-boss enemy's weapon to your inventory (if there is space). {red}Melee range cast@.",    
     
     "HOWL-OF-TERROR-DESCRIPTION": "Causes damage around the user and inflicts fear to the enemies. \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n {info}Duration - fear:@ second(s)",
     "SCREAM-DESCRIPTION": "Causes damage in a conical area and weakness to enemies. \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Duration - weakness:@ [<weakness>duration] second(s)",
