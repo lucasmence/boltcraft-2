@@ -32,7 +32,7 @@
             "level-required": 15,
             "skills":
             [
-                {"value": "aoe/heat-wave/heat-wave"},
+                {"value": "load-ability/cinderstorm/cinderstorm"},
                 {"value": "linear/frozen-wall/frozen-wall"},
                 {"value": "aoe/vortex/vortex"}
             ]

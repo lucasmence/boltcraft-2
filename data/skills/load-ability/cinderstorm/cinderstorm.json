@@ -4,12 +4,12 @@
     "caption": "CINDERSTORM-CAPTION",
     "description": "CINDERSTORM-DESCRIPTION",
     "icon": "icon/skill/cinderstorm",
-    "energy-cost": 0,
-    "cooldown": 0.50,
+    "energy-cost": 40,
+    "cooldown": 2.00,
     "cast-time": 0.00,
     "load-time": 0.30,
     "reset-attribute-time": 0.50,
-    "duration": 1.00,
+    "duration": 0.70,
     "ability-cast-loop": 0.05,
     "stop-movement": true,
     "key-pressing": false,
@@ -22,6 +22,6 @@
     "attribute-load": "",
     "sound-name": "",
     "animation-weapon": "attack",
-    "buff": [{"value": "weapons/fire-staff/snare"}],
-    "abilities": [{"value": "weapons/fire-staff/cinderstorm-direction"}]
+    "buff": [{"value": "load-ability/cinderstorm/snare"}],
+    "abilities": [{"value": "load-ability/cinderstorm/cinderstorm-direction"}]
 }

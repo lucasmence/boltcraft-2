@@ -28,7 +28,7 @@
     "animation-weapon": "attack",
     "abilities": 
     [
-        {"value": "weapons/fire-staff/cinderstorm-missile"}
+        {"value": "load-ability/cinderstorm/cinderstorm-missile"}
     ],
     "abilities-pos-cast": 
     [
