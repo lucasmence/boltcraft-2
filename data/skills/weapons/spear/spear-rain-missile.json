@@ -13,8 +13,7 @@
     "weapon-damage": true,
     "buff":
     [
-        {"value": "weapons/spear/knockback-spear-rain"},
-        {"value": "weapons/spear/stun"}
+        {"value": "weapons/spear/knockback-spear-rain"}
     ],
     "missile":
     {

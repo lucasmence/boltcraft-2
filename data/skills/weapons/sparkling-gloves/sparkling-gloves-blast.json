@@ -19,7 +19,6 @@
     "weapon-damage": true,
     "buff": 
     [
-        {"value": "weapons/sparkling-gloves/stun"},
         {"value": "weapons/sparkling-gloves/knockback"},  
         {"value": "buff/adrenaline"}
     ],

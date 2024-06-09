@@ -8,7 +8,7 @@
     "caption-status": "KNOCKBACK-CAPTION",
     "description-status": "KNOCKBACK-DESCRIPTION",
     "duration": 0.10,
-    "knockback-speed": 600,
+    "knockback-speed": 300,
     "damage": 0,
     "damage-instant": 0,
     "damage-instant-percentage": false,

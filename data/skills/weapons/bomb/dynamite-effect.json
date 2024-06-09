@@ -21,7 +21,6 @@
     [
         {"value": "weapons/bomb/knockback"},
         {"value": "weapons/bomb/airborne"},
-        {"value": "weapons/bomb/stun"},
         {"value": "buff/adrenaline"}
     ],
     "abilities": 

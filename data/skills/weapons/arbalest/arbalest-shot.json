@@ -17,7 +17,6 @@
     "buff":
     [
         {"value": "weapons/arbalest/knockback"},
-        {"value": "weapons/arbalest/stun"},
         {"value": "buff/adrenaline"}
     ],
     "abilities": 

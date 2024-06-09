@@ -20,8 +20,7 @@
     "buff": 
     [
         {"value": "weapons/dynamite/knockback"},
-        {"value": "weapons/dynamite/airborne"},
-        {"value": "weapons/dynamite/stun"}
+        {"value": "weapons/dynamite/airborne"}
     ],
     "abilities": 
     [

@@ -16,7 +16,6 @@
     "buff":
     [
         {"value": "weapons/crossbow/knockback"},
-        {"value": "weapons/crossbow/stun"},
         {"value": "buff/adrenaline"}
     ],
     "missile":

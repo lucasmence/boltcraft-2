@@ -48,7 +48,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.99,
+                "damage": 1.50,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,

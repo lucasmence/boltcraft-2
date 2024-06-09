@@ -23,7 +23,6 @@
     "buff": 
     [
         {"value": "weapons/katana/final-slash-damage"},
-        {"value": "weapons/katana/stun"},
         {"value": "weapons/katana/ghost"}
     ],
     "particles": {"red": 150, "green": 0, "blue": 0, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},

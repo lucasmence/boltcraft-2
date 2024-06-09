@@ -15,8 +15,7 @@
     "animation-weapon": "attack",
     "buff":
     [
-        {"value": "weapons/rusty-sword/knockback"}, 
-        {"value": "weapons/rusty-sword/stun"}
+        {"value": "weapons/rusty-sword/knockback"}
     ],
     "missile":
     {

@@ -5,7 +5,7 @@
     "description": "DYNAMITE-DESCRIPTION",
     "icon": "icon/skill/dynamite",
     "energy-cost": 0,
-    "cooldown": 4.00,
+    "cooldown": 1.50,
     "cast-time": 0.50,
     "cast-time-show": true,
     "stop-movement": true,

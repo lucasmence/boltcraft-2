@@ -27,6 +27,7 @@
     "target-self": true,
     "ignore-tenacity": true,
     "snare": true,
+    "invulnerable": true,
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "",
