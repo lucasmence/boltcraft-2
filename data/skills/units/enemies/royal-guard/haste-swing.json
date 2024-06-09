@@ -21,7 +21,7 @@
     "armor-physical": 50,
     "armor-magical": 50,
     "food-efficiency": 0.0,
-    "tenacity": 100,
+    "tenacity": 0,
     "distance": 0,
     "stop-movement": false,
     "motion-trail": true,
