@@ -5,7 +5,7 @@
     "description": "WHIP-DESCRIPTION",
     "icon": "icon/skill/whip",
     "energy-cost": 0,
-    "duration": 2.00,
+    "duration": 3.00,
     "cooldown": 0.00,
     "cast-time": 0.00,
     "stop-movement": false,
