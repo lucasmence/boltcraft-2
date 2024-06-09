@@ -5,7 +5,7 @@
     "description": "PICKAXE-DESCRIPTION",
     "icon": "icon/skill/pickaxe",
     "energy-cost": 0,
-    "cooldown": 0.50,
+    "cooldown": 1.50,
     "cast-time": 0.15,
     "trigger-ability-on-cast": true,
     "cast-time-show": true,
