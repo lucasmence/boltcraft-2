@@ -69,8 +69,8 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage-first-time", "coefficient": 0.08},
-                {"key": "damage-second-time", "coefficient": 0.24}
+                {"key": "damage-first-time", "coefficient": 0.20},
+                {"key": "damage-second-time", "coefficient": 0.40}
             ]
         }
     ]
