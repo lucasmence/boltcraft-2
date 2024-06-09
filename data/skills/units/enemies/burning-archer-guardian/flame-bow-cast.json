@@ -6,7 +6,7 @@
     "icon": "icon/skill/volley",
     "energy-cost": 0,
     "missiles": 5,
-    "angle": 8.0,
+    "angle": 6.0,
     "depth": 600,
     "cooldown": 0.00,
     "cast-time": 0.0,
@@ -46,7 +46,7 @@
         "lifesteal": 0,
         "critical-chance": 1,
         "range": 1200,
-        "speed": 700,
+        "speed": 600,
         "scale": 1,
         "auto-rotate": true,
         "single-target": false,
@@ -59,7 +59,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.60,
+                "damage": 0.30,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,

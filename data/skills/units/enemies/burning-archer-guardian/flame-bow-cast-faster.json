@@ -6,7 +6,7 @@
     "icon": "icon/skill/volley",
     "energy-cost": 0,
     "missiles": 5,
-    "angle": 8.0,
+    "angle": 6.0,
     "depth": 600,
     "cooldown": 0.00,
     "cast-time": 0.0,
