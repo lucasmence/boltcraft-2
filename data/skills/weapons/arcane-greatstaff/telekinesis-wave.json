@@ -22,7 +22,7 @@
         "damage-type": 1,
         "lifesteal": 0,
         "critical-chance": 0,
-        "range": 150,
+        "range": 75,
         "speed": 1000,
         "scale": 1.00,
         "single-target": false,
