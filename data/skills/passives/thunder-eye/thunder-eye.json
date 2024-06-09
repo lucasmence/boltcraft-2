@@ -27,7 +27,7 @@
         "particles-size": 25.0,
         "damage": 1,
         "damage-type": 1,
-        "lifesteal": 0.5,
+        "lifesteal": 2.0,
         "critical-chance": 1,
         "speed": 500,
         "scale": 1.00,
@@ -42,7 +42,7 @@
         [
             {
                 "name": "MAGICAL-POWER",
-                "damage": 0.10,
+                "damage": 0.15,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
