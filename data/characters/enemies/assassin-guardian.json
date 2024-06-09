@@ -3,7 +3,7 @@
     "name": "assassin",
     "intelligence": "assassin-guardian",
     "icon": "",
-    "health": 1000,
+    "health": 800,
     "health-regeneration": 2.00,
     "energy": 0,
     "energy-regeneration": 0.00,

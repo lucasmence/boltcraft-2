@@ -3,7 +3,7 @@
     "name": "troll-zombie",
     "intelligence": "troll-zombie",
     "icon": "",
-    "health": 2000,
+    "health": 1000,
     "health-regeneration": 8.00,
     "energy": 100,
     "energy-regeneration": 5.00,

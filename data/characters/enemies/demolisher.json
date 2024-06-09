@@ -3,7 +3,7 @@
     "name": "demolisher",
     "intelligence": "demolisher",
     "icon": "",
-    "health": 950,
+    "health": 500,
     "health-regeneration": 3.00,
     "energy": 0,
     "energy-regeneration": 0.00,

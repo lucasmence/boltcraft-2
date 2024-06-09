@@ -3,12 +3,12 @@
     "name": "snake",
     "intelligence": "snake",
     "icon": "",
-    "health": 400,
-    "health-regeneration": 2.00,
+    "health": 200,
+    "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
-    "armor-magical": 6,
+    "armor-magical": 0,
     "movement-speed": 500,
     "wanderer": "wanderer-free-random",
     "texture": "unit/snake",
@@ -27,9 +27,9 @@
     },
     "segments": 
     {
-        "length": 8,
+        "length": 6,
         "unit": "characters/special/snake-body",
-        "damage-reduction": 0.15,
+        "damage-reduction": 0.30,
         "distance": 10.0
     },    
     "level": 9,

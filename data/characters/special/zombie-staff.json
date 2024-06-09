@@ -3,7 +3,7 @@
     "name": "zombie-staff",
     "intelligence": "zombie",
     "icon": "",
-    "health": 160,
+    "health": 180,
     "health-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,

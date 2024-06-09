@@ -3,7 +3,7 @@
     "name": "denture",
     "intelligence": "zombie",
     "icon": "",
-    "health": 150,
+    "health": 120,
     "health-regeneration": 12.00,
     "energy": 0,
     "energy-regeneration": 0.00,
