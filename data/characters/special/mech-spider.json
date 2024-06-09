@@ -3,7 +3,7 @@
     "name": "mech-spider",
     "intelligence": "mech-spider",
     "icon": "",
-    "health": 600,
+    "health": 800,
     "health-regeneration": 3.00,
     "energy": 100,
     "energy-regeneration": 5.00,
