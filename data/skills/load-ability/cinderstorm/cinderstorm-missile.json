@@ -7,6 +7,7 @@
     "energy-cost": 0,
     "cooldown": 0.00,
     "cast-time": 0.00,
+    "camera-shake": 0.10,
     "stop-movement": false,
     "sound-name": "special-effects/fireball",
     "animation": "attack",
