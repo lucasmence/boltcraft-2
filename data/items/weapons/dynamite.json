@@ -7,7 +7,7 @@
     "level": 4,
     "buy-value": 4900,
     "sell-value": 2450,
-    "adrenaline-cost": 12,
+    "adrenaline-cost": 6,
     "ability": "weapons/dynamite/splashing-blast",
     "ability-weapon": "weapons/dynamite/dynamite",
     "active-tooltip": false,

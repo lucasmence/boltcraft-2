@@ -7,7 +7,7 @@
     "level": 3,
     "buy-value": 2000,
     "sell-value": 1000,
-    "adrenaline-cost": 36,
+    "adrenaline-cost": 8,
     "ability": "weapons/katana/final-slash",
     "ability-weapon": "weapons/katana/katana",
     "active-tooltip": false,

@@ -7,7 +7,7 @@
     "level": 4,
     "buy-value": 5000,
     "sell-value": 2500,
-    "adrenaline-cost": 10,
+    "adrenaline-cost": 5,
     "ability": "weapons/bomb/splashing-blast",
     "ability-weapon": "weapons/bomb/bomb",
     "active-tooltip": false,

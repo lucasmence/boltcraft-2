@@ -5,7 +5,7 @@
     "description": "MASS-SUMMON-DESCRIPTION",
     "icon": "icon/skill/attack",
     "unit": "characters/special/zombie-staff",
-    "duration": 12.00,
+    "duration": 8.00,
     "range": 99999,
     "energy-cost": 0,
     "cooldown": 0.00,
@@ -17,7 +17,7 @@
     "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
     "sound-name": "special-effects/fire-impact",
     "animation": "",
-    "follower": true,
+    "follower": false,
     "dies-with-summoner": true,
     "give-rewards": false,
     "attribute-percent": 1.00,
@@ -27,7 +27,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "health", "coefficient": 0.50}
+                {"key": "health", "coefficient": 0.30}
             ]
         }
     ]

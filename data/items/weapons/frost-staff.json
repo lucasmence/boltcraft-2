@@ -7,7 +7,7 @@
     "level": 3,
     "buy-value": 1800,
     "sell-value": 900,
-    "adrenaline-cost": 18,
+    "adrenaline-cost": 5,
     "ability": "weapons/frost-staff/coldwave",
     "ability-weapon": "weapons/frost-staff/frost-staff",
     "active-tooltip": false,

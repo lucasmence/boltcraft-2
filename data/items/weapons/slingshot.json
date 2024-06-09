@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 300,
     "sell-value": 150,
-    "adrenaline-cost": 18,
+    "adrenaline-cost": 6,
     "ability": "weapons/slingshot/mangonel",
     "ability-weapon": "weapons/slingshot/slingshot",
     "active-tooltip": false,

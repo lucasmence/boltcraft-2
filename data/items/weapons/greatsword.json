@@ -7,7 +7,7 @@
     "level": 4,
     "buy-value": 4550,
     "sell-value": 2275,
-    "adrenaline-cost": 32,
+    "adrenaline-cost": 8,
     "ability": "weapons/greatsword/pulse",
     "ability-weapon": "weapons/greatsword/greatsword",
     "active-tooltip": false,

@@ -7,7 +7,7 @@
     "level": 4,
     "buy-value": 4600,
     "sell-value": 2300,
-    "adrenaline-cost": 220,
+    "adrenaline-cost": 100,
     "ability": "weapons/heat-rod/desintegrate",
     "ability-weapon": "weapons/heat-rod/heat-rod",
     "active-tooltip": false,

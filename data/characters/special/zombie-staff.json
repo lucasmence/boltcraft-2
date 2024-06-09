@@ -13,6 +13,7 @@
     "tenacity": 50,
     "texture": "unit/summoned-zombie",
     "wanderer": "wanderer-free-companion",
+    "aggro-priority": -1,
     "companion": true,
     "abilities":
     [

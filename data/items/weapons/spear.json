@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 550,
     "sell-value": 275,
-    "adrenaline-cost": 32,
+    "adrenaline-cost": 8,
     "ability": "weapons/spear/spear-rain",
     "ability-weapon": "weapons/spear/spear",
     "ability-weapon-secondary": "weapons/spear/spear-missile",

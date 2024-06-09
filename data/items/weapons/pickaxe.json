@@ -7,7 +7,7 @@
     "level": 3,
     "buy-value": 2500,
     "sell-value": 1250,
-    "adrenaline-cost": 20,
+    "adrenaline-cost": 7,
     "ability": "weapons/pickaxe/dig",
     "ability-weapon": "weapons/pickaxe/pickaxe",
     "active-tooltip": false,

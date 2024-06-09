@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 300,
     "sell-value": 150,
-    "adrenaline-cost": 12,
+    "adrenaline-cost": 5,
     "ability": "weapons/rusty-bow/shattering-arrow",
     "ability-weapon": "weapons/rusty-bow/rusty-bow",
     "active-tooltip": false,

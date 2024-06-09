@@ -7,7 +7,7 @@
     "level": 4,
     "buy-value": 4700,
     "sell-value": 2350,
-    "adrenaline-cost": 11,
+    "adrenaline-cost": 5,
     "ability": "weapons/power-pole/rock-slide",
     "ability-weapon": "weapons/power-pole/power-pole",
     "active-tooltip": false,

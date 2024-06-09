@@ -7,7 +7,7 @@
     "level": 3,
     "buy-value": 1900,
     "sell-value": 950,
-    "adrenaline-cost": 18,
+    "adrenaline-cost": 6,
     "ability": "weapons/dual-poison-daggers/dual-throw",
     "ability-weapon": "weapons/dual-poison-daggers/dual-poison-daggers",
     "active-tooltip": false,

@@ -7,7 +7,7 @@
     "level": 5,
     "buy-value": 5600,
     "sell-value": 2800,
-    "adrenaline-cost": 18,
+    "adrenaline-cost": 8,
     "ability": "weapons/arcane-greatstaff/pulse",
     "ability-weapon": "weapons/arcane-greatstaff/arcane-greatstaff",
     "active-tooltip": false,

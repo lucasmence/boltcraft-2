@@ -7,7 +7,7 @@
     "level": 4,
     "buy-value": 4800,
     "sell-value": 2400,
-    "adrenaline-cost": 16,
+    "adrenaline-cost": 10,
     "ability": "weapons/arbalest/arbalest-turret",
     "ability-weapon": "weapons/arbalest/arbalest",
     "active-tooltip": false,

@@ -7,7 +7,7 @@
     "level": 2,
     "buy-value": 1500,
     "sell-value": 750,
-    "adrenaline-cost": 12,
+    "adrenaline-cost": 4,
     "ability": "weapons/crossbow/super-bolt",
     "ability-weapon": "weapons/crossbow/crossbow",
     "active-tooltip": false,

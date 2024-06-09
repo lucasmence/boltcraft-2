@@ -7,7 +7,7 @@
     "level": 4,
     "buy-value": 4400,
     "sell-value": 2200,
-    "adrenaline-cost": 44,
+    "adrenaline-cost": 8,
     "ability": "weapons/whip/flame-whip",
     "ability-weapon": "weapons/whip/whip",
     "active-tooltip": false,

@@ -7,7 +7,7 @@
     "level": 3,
     "buy-value": 3000,
     "sell-value": 1500,
-    "adrenaline-cost": 40,
+    "adrenaline-cost": 10,
     "ability": "weapons/golden-axe/berserk",
     "ability-weapon": "weapons/golden-axe/axe",
     "active-tooltip": false,

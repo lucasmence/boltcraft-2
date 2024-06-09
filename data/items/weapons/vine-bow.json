@@ -7,7 +7,7 @@
     "level": 2,
     "buy-value": 1550,
     "sell-value": 775,
-    "adrenaline-cost": 14,
+    "adrenaline-cost": 4,
     "ability": "weapons/vine-bow/gas-shot",
     "ability-weapon": "weapons/vine-bow/vine-bow",
     "active-tooltip": false,

@@ -7,7 +7,7 @@
     "level": 4,
     "buy-value": 4300,
     "sell-value": 2150,
-    "adrenaline-cost": 18,
+    "adrenaline-cost": 7,
     "ability": "weapons/flame-bow/volley",
     "ability-weapon": "weapons/flame-bow/flame-bow",
     "active-tooltip": false,

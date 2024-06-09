@@ -7,7 +7,7 @@
     "level": 1,
     "buy-value": 500,
     "sell-value": 250,
-    "adrenaline-cost": 8,
+    "adrenaline-cost": 4,
     "ability": "weapons/sparkling-gloves/zap-bolt",
     "ability-weapon": "weapons/sparkling-gloves/sparkling-gloves",
     "active-tooltip": false,
