@@ -773,7 +773,7 @@
     "RESTORATION-POTION-DESCRIPTION": "\n{info}Heal:@ [damage-instant] \n{info}Heal per second:@ [damage] \n{info}Mana:@ [energy-restore-instant] \n{info}Mana per second:@ [energy-restore] \n{info}Regeneration - Duration:@ [duration] second(s)",
     "COOKIE-DESCRIPTION": "\n{info}Food:@ [<food-cookie>food-instant] \n{info}Mana Restore:@ [<cookie-mana-restore>energy-restore-instant]% ",
     "MEAT-DESCRIPTION": "\n{info}Food:@ [<food-meat>food-instant] \n{info}Heal:@ [<heal-meat>damage-instant]%",
-    "ROTTEN-FLESH-DESCRIPTION": "\n{info}Food:@ [<food-rotten-flesh>food-instant] \n{info}Damage:@ [<damage-rotten-flesh>damage-instant]%",
+    "ROTTEN-FLESH-DESCRIPTION": "\n{info}Food:@ [<food-rotten-flesh>food-instant] \n{info}Damage per second:@ [<damage-rotten-flesh>damage]% \n{info}Duration:@ [<damage-rotten-flesh>duration] second(s)",
     "BANANA-DESCRIPTION": "\n{info}Food:@ [<food-banana>food-instant] \n{info}Trap - duration:@ [<banana-peel>duration] second(s)",
     "CABBAGE-DESCRIPTION": "\n{info}Food:@ [<food-cabbage>food-instant] \n{info}Critical Bonus - Value:@ [<critical-boost-cabbage>critical-chance-bonus]% \n{info}Critical Bonus - duration:@ [<critical-boost-cabbage>duration] second(s)",
     "ROYAL-BLOOD-POTION-DESCRIPTION": "\n{info}Physical Power:@ [PHYSICAL-POWER] \n{info}Duration:@ [duration] second(s)",
