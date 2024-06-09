@@ -37,6 +37,7 @@
     "animation": "",
     "buff": 
     [
-        {"value": "units/enemies/pyromancer/circle-of-flames-damage"}
+        {"value": "units/enemies/pyromancer/circle-of-flames-damage"},
+        {"value": "units/enemies/pyromancer/burning"}
     ]
 }
