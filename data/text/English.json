@@ -678,7 +678,7 @@
 
     "CAMPFIRE-DESCRIPTION": "Temporarily applies the health regeneration effect at the indicated location. \n{info}Heal per second:@ [damage] \n{info}Duration:@ [duration] second(s) ",
     "CLEAVE-DESCRIPTION": "Deal damage around you. \n{info}Damage:@ [<cleave-damage>damage] \n{info}Damage type:@ [<cleave-damage>damage-type] \n{info}Lifesteal scale:@ [<cleave-damage>lifesteal]x ",
-    "COUNTER-DESCRIPTION": "Negates incoming damage and disarms enemies. \n{info}Effect - duration:@ [duration] second(s)",
+    "COUNTER-DESCRIPTION": "Negates incoming damage and stuns enemies. \n{info}Effect - duration:@ [duration] second(s)",
     "SLAM-DESCRIPTION": "Pulls nearby enemies and applies stun. \n{info}Damage:@ [<slam-damage>damage] \n{info}Damage type:@ [<slam-damage>damage-type] \n{info}Range:@ [<slam-damage>area] \n{info}Stun - duration:@ [<slam-damage><stun>duration] second(s) ",
     "SMASHING-STRIKE-DESCRIPTION": "Deal damage at the indicated location and execute low health enemies. \n{info}Damage:@ [<smashing-strike-blast>damage] \n{info}Damage type:@ [<smashing-strike-blast>damage-type] \n{info}Stun - duration:@ [<smashing-strike-blast><stun>duration] second(s) \n{info}Execute - % HP:@ [<smashing-strike-blast><execute-smashing-strike>execute-health-below]x",
 
@@ -914,7 +914,7 @@
     "THIEF-DESCRIPTION": "{info}Physical Armor bonus:@ [armor-physical] \n{info}Magical Armor bonus:@ [armor-magical]",
     "NINJA-DESCRIPTION": "{info}Sight Radius bonus:@ [sight-radius] \n{info}Movement Speed bonus:@ [movement-speed]",
 
-    "COUNTER-DESCRIPTION": "\n{info}Damage:@ [<counter-trigger>damage] \n{info}Damage type:@ [<counter-trigger>damage-type] \n{info}Physical Armor reduction:@ [<counter-trigger><armor-break>armor-physical] \n{info}Reduction - duration:@ [<counter-trigger><armor-break>duration] second(s) \n{info}Disarm - duration:@ [<counter-trigger><disarm>duration] second(s)",
+    "COUNTER-DESCRIPTION": "\n{info}Damage:@ [<counter-trigger>damage] \n{info}Damage type:@ [<counter-trigger>damage-type] \n{info}Stun - duration:@ [<counter-trigger><stun>duration] second(s)",
 
     "ADRENALINE-DESCRIPTION": "Cast skills to gain movement speed. \n{info}Haste:@ [<haste-adrenaline>movement-speed]% \n{info}Duration:@ [<haste-adrenaline>duration] second(s)",
     "BASH-DESCRIPTION": "Dealing damage stuns the target. \n{info}Stun - duration:@ [<stun>duration] second(s)",
