@@ -7,7 +7,7 @@
     "icon": "icon/status/poison",
     "caption-status": "POISON-CAPTION",
     "description-status": "POISON-DESCRIPTION",
-    "duration": 6,
+    "duration": 5,
     "damage": 1,
     "movement-speed": 0,
     "attack-speed": 0,
