@@ -19,8 +19,7 @@
     "animation-weapon": "",
     "buff":
     [
-        {"value": "units/enemies/huntsman-guardian/knockback"},
-        {"value": "units/enemies/huntsman-guardian/stun"}
+        {"value": "units/enemies/huntsman-guardian/knockback"}
     ],
     "missile":
     {
@@ -35,13 +34,13 @@
         "lifesteal": 0,
         "critical-chance": 1,
         "range": 1500,
-        "speed": 1000,
+        "speed": 700,
         "auto-rotate": true,
         "rotate-once": true,
         "bounce-wall": true,
         "bounce-wall-reset": true,
         "bounce-wall-reset-range": true,
-        "bounce-wall-limit": 4,
+        "bounce-wall-limit": 2,
         "prop-collide-edge": false,
         "wave": true,
         "center": true,

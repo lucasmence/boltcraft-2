@@ -19,8 +19,7 @@
     "animation-weapon": "",
     "buff":
     [
-        {"value": "units/enemies/huntsman-guardian/knockback"},
-        {"value": "units/enemies/huntsman-guardian/stun"}
+        {"value": "units/enemies/huntsman-guardian/knockback"}
     ],
     "missile":
     {
