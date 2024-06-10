@@ -3,7 +3,7 @@
     "name": "snake",
     "intelligence": "snake",
     "icon": "",
-    "health": 200,
+    "health": 250,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,

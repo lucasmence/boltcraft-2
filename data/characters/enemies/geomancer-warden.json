@@ -3,7 +3,7 @@
     "name": "geomancer-warden",
     "intelligence": "geomancer-warden",
     "icon": "",
-    "health": 575,
+    "health": 650,
     "health-regeneration": 1.00,
     "shield": 500,
     "shield-regeneration": 0.00,

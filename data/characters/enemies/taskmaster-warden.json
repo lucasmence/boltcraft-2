@@ -3,7 +3,7 @@
     "name": "taskmaster-warden",
     "intelligence": "taskmaster-warden",
     "icon": "",
-    "health": 530,
+    "health": 575,
     "health-regeneration": 0.50,
     "shield": 500,
     "shield-regeneration": 0.00,
