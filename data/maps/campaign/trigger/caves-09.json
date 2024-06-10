@@ -3,12 +3,12 @@
     "procedural": true,
     "procedural-list": "campaign/caves",
     "procedural-exit-door": "environment/trapdoor",
-    "procedural-room-size": 4,
+    "procedural-room-size": 3,
     "quest-guardian-data": "characters/enemies/troll-zombie-warden",
     "quest-guardian-name": "boss",
     "quest-guardian-caption": "TROLL-ZOMBIE-WARDEN-CAPTION",
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 9,
+    "unit-spawn-limit": 8,
     "unit-spawn":
     [
         {"value": "enemies/miner"},

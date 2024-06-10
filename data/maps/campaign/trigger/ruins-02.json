@@ -10,7 +10,7 @@
     "procedural-exit-door": "environment/castle-door",
     "procedural-room-size": 3,
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 7,
+    "unit-spawn-limit": 6,
     "unit-spawn":
     [
         {"value": "enemies/skeleton-knight"}, 

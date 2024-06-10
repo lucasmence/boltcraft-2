@@ -3,12 +3,12 @@
     "procedural": true,
     "procedural-list": "campaign/caves",
     "procedural-exit-door": "environment/trapdoor",
-    "procedural-room-size": 3,
+    "procedural-room-size": 2,
     "quest-guardian-data": "characters/enemies/pyromancer-warden",
     "quest-guardian-name": "boss",
     "quest-guardian-caption": "PYROMANCER-WARDEN-CAPTION",
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 7,
+    "unit-spawn-limit": 6,
     "unit-spawn":
     [
         {"value": "enemies/miner"},
