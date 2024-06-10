@@ -137,9 +137,9 @@
     "procedural": true,
     "procedural-list": "campaign/caves",
     "procedural-exit-door": "environment/trapdoor",
-    "procedural-room-size": 4,
+    "procedural-room-size": 3,
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 7,
+    "unit-spawn-limit": 6,
     "unit-spawn":
     [
         {"value": "enemies/miner"},
