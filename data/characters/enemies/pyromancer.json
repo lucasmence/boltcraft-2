@@ -3,7 +3,7 @@
     "name": "pyromancer",
     "intelligence": "pyromancer",
     "icon": "",
-    "health": 500,
+    "health": 550,
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 2.00,

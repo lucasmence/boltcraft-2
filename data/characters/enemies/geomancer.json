@@ -3,7 +3,7 @@
     "name": "geomancer",
     "intelligence": "geomancer",
     "icon": "",
-    "health": 575,
+    "health": 650,
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 2.00,

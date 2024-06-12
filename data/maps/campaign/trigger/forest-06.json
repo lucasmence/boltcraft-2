@@ -4,9 +4,9 @@
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
-    "procedural-room-size": 7,
+    "procedural-room-size": 5,
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 12,
+    "unit-spawn-limit": 9,
     "unit-spawn":
     [
         {"value": "enemies/zombie"},

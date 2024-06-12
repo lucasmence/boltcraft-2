@@ -3,7 +3,7 @@
     "name": "taskmaster",
     "intelligence": "taskmaster",
     "icon": "",
-    "health": 530,
+    "health": 575,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,

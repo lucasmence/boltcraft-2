@@ -685,7 +685,7 @@
     "FREEZING-BEAM-DESCRIPTION": "Fires a beam in a straight line causing damage and frostbite. \n{info}Damage:@ [<freezing-beam>damage] \n{info}Damage type:@ [<freezing-beam>damage-type] \n{info}Frostbite - slowness:@ [<freezing-beam><frostbite>movement-speed]% \n{info}Frostbite - duration:@ [<freezing-beam><frostbite>duration] second(s) ",
 
     "ICE-BLOCK-DESCRIPTION": "Becomes invulnerable and frozen. \n{info}Heal per second:@ [damage] \n{info}Duration:@ [duration] second(s) ",
-    "STEALTH-MODE-DESCRIPTION": "Turns invisible and deals bonus damage on the next attack. \n{info}Bonus Physical Power on next attack:@ [<boost-stealth-mode>attributes-scale] \n{info}Bonus - duration:@ [<boost-stealth-mode>duration] second(s) \n{info}Invisibility - duration:@ [<invisibility-stealth-mode>duration] second(s) ",
+    "STEALTH-MODE-DESCRIPTION": "Turns invisible, grants haste and bonus physical power. \n{info}Physical Power - Bonus:@ [attributes-scale]x \n{info}Haste:@ [movement-speed]% \n{info}Duration:@ [duration] second(s)",
 
     "CONE-OF-COLD-DESCRIPTION": "Deals damage and applies frostbite. \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Frostbite - slowness:@ [<frostbite>movement-speed]% \n{info}Frostbite - duration:@ [<frostbite>duration] second(s) ",
     "VOLLEY-DESCRIPTION": "Shoots a cone of arrows. \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type]",

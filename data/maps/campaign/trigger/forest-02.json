@@ -1,12 +1,12 @@
 {
     "config":"campaign/trigger/config/forest-early",
-    "quest-defeat-enemies": 5,
+    "quest-defeat-enemies": 3,
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
-    "procedural-room-size": 6,
+    "procedural-room-size": 3,
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 8,
+    "unit-spawn-limit": 7,
     "unit-spawn":
     [
         {"value": "enemies/zombie"},

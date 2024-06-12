@@ -8,7 +8,7 @@
     "quest-guardian-name": "boss",
     "quest-guardian-caption": "TASKMASTER-WARDEN-CAPTION",
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 6,
+    "unit-spawn-limit": 5,
     "unit-spawn":
     [
         {"value": "enemies/warlock"}, 

@@ -8,7 +8,7 @@
     "quest-guardian-name": "boss",
     "quest-guardian-caption": "GEOMANCER-WARDEN-CAPTION",
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 8,
+    "unit-spawn-limit": 7,
     "unit-spawn":
     [
         {"value": "enemies/miner"},
