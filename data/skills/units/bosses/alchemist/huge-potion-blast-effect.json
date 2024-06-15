@@ -41,7 +41,7 @@
         "lifesteal": 0.00,
         "critical-chance": 1,
         "range": 200,
-        "speed": 1200,
+        "speed": 600,
         "scale": 1,
         "damage-reduction": 0.00,
         "auto-rotate": false,

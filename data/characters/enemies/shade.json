@@ -3,30 +3,34 @@
     "name": "shade",
     "intelligence": "shade",
     "icon": "",
-    "health": 200,
+    "health": 300,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 270,
+    "movement-speed": 400,
     "wanderer": "wanderer-free-random",
     "texture": "unit/shade",
     "terrain-immune": true,
-    "ethereal": false,
+    "ethereal": true,
+    "motion-trail": true,
     "abilities":
     [
-        {"value": "units/enemies/shade/spirits"},
-        {"value": "units/enemies/shade/flamestream"}
+        {"value": "units/enemies/shade/tackle"}
+    ],
+    "passives":
+    [
+        {"value": "units/shade/blink-force"}
     ],
     "mode-challenge":
     {
-        "abilities":
+        "passives":
         [
-            {"value": "units/enemies/shade/spirits-faster"},
-            {"value": "units/enemies/shade/flamestream"}
-        ],
-        "intelligence": "shade-challenge"
+            {"value": "units/ghoul/invisibility"},
+            {"value": "units/ghoul/ghost"},
+            {"value": "units/shade/blink-force"}
+        ]
     },
     "level": 12,
     "attributes":

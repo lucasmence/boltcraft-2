@@ -18,10 +18,9 @@
     "abilities":
     [
         {"value": "units/bosses/alchemist/potion-blast"},
-        {"value": "units/bosses/alchemist/bouncing-potion-blast"},
-        {"value": "units/bosses/alchemist/omega-potion-blast"},
         {"value": "units/bosses/alchemist/healing-potion"},
         {"value": "units/bosses/alchemist/huge-potion-blast"},
+        {"value": "units/bosses/alchemist/healing-potion-final"},
         {"value": "units/bosses/alchemist/radioactive-potion"}                    
     ],
     "mode-challenge":
@@ -29,12 +28,10 @@
         "abilities":
         [
             {"value": "units/bosses/alchemist/potion-blast"},
-            {"value": "units/bosses/alchemist/bouncing-potion-blast"},
-            {"value": "units/bosses/alchemist/omega-potion-blast"},
-            {"value": "units/bosses/alchemist/healing-potion-greater"},
+            {"value": "units/bosses/alchemist/healing-potion"},
             {"value": "units/bosses/alchemist/huge-potion-blast"},
-            {"value": "units/bosses/alchemist/radioactive-potion"},
-            {"value": "units/bosses/alchemist/potion-blast-extra"}                    
+            {"value": "units/bosses/alchemist/healing-potion-final-greater"},
+            {"value": "units/bosses/alchemist/radioactive-potion"}                     
         ],   
         "intelligence": "alchemist-challenge"  
     },

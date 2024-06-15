@@ -10,6 +10,7 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 500,
+    "scale": 1.2,
     "wanderer": "wanderer-free-random",
     "texture": "unit/snake",
     "terrain-immune": true,
@@ -29,7 +30,7 @@
     {
         "length": 6,
         "unit": "characters/special/snake-body",
-        "damage-reduction": 0.30,
+        "damage-reduction": 0.35,
         "distance": 10.0
     },    
     "level": 9,

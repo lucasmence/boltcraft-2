@@ -15,7 +15,8 @@
     "abilities": 
     [
         {"value": "units/enemies/demolisher-guardian/splashing-area"},
-        {"value": "units/enemies/demolisher-guardian/dynamite-area-effect"}
+        {"value": "units/enemies/demolisher-guardian/dynamite-area-effect"},
+        {"value": "units/enemies/demolisher-guardian/dynamite-preview"}
     ],
     "missile":
     {

@@ -7,7 +7,7 @@
     ],
     "direction": {"x": 0.0, "y": 1.0},
     "size": {"min": 0.75, "max": 1.25},
-    "frequency": 0.10,
+    "frequency": 0.40,
     "speed": 500.0,
     "duration": 5.0,
     "speed-variation": {"min": 0.2, "max": 1.5}

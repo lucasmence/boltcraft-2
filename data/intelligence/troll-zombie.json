@@ -10,6 +10,6 @@
     [
         {"value": 140},
         {"value": 240, "health-lesser-than": 95},
-        {"value": 800, "health-lesser-than": 80}
+        {"value": 1000, "health-lesser-than": 80}
     ]
 }

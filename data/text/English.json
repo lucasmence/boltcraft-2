@@ -461,16 +461,17 @@
     "DISASSEMBLER-CAPTION": "Disassembler",
 
     "KEY-CAPTION": "Key",
-    "GOLDEN-KEY-CAPTION": "Golden Key",
-    "SILVER-KEY-CAPTION": "Silver Key",
+    "GOLDEN-KEY-CAPTION": "Shrine Key",
+    "SILVER-KEY-CAPTION": "Forest Key",
     "BOSS-KEY-CAPTION": "Boss Key",
     "IRON-KEY-CAPTION": "Iron Key",
-    "RUINED-KEY-CAPTION": "Vintage Key",
-    "EMERALD-KEY-CAPTION": "Emerald Key",
+    "RUINED-KEY-CAPTION": "Ruins Key",
+    "EMERALD-KEY-CAPTION": "Cave Key",
+    "CRYSTAL-KEY-CAPTION": "Sanctuary Key",
 
     "GOLD-COIN-CAPTION": "Gold Coin",
 
-    "GOLDEN-RING-DESCRIPTION": "This is worth a lot of gold.",
+    "GOLDEN-RING-DESCRIPTION": "This item is worth a lot of gold.",
     "EMERALD-GEM-DESCRIPTION": "Reveals nearby invisible enemies.",
     "RING-OF-ANTIDOTE-DESCRIPTION": "Poison immunity.",
 

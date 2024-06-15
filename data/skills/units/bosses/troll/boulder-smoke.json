@@ -28,10 +28,10 @@
     "special-effect-texture": "",
     "special-effect-texture-delay": "",
     "special-effect-continuous-texture": "abilities/mark",
-    "special-effect-continuous-loop": 0.10,
+    "special-effect-continuous-loop": 0.12,
     "special-effect-continuous-random": true,
     "special-effect-continuous-distance": 1.0,
-    "particles-continuous": {"red": 200, "green": 200, "blue": 200, "alpha": 80, "duration": 0.50, "count": 1, "size": 40},
+    "particles-continuous": {"red": 200, "green": 200, "blue": 200, "alpha": 80, "duration": 0.25, "count": 1, "size": 40},
     "sound-name": "",
     "sound-name-delay": "",
     "animation": ""

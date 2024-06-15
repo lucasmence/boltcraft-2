@@ -5,7 +5,7 @@
     "description": "DYNAMITE-DESCRIPTION",
     "icon": "icon/skill/dynamite",
     "energy-cost": 0,
-    "cooldown": 2.50,
+    "cooldown": 3.00,
     "cast-time": 0.50,
     "cast-time-show": true,
     "stop-movement": true,
@@ -16,7 +16,8 @@
     [
         {"value": "units/enemies/demolisher/splashing-area-enhanced"},
         {"value": "units/enemies/demolisher/dynamite-enhanced-effect"},
-        {"value": "units/enemies/demolisher/dynamite-area-effect"}
+        {"value": "units/enemies/demolisher/dynamite-area-effect"},
+        {"value": "units/enemies/demolisher/dynamite-preview"}
     ],
     "missile":
     {

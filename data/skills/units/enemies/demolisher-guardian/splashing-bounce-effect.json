@@ -30,7 +30,7 @@
         "damage-type": 0,
         "lifesteal": 0.00,
         "critical-chance": 1,
-        "range": 150,
+        "range": 128,
         "speed": 1200,
         "scale": 1,
         "damage-reduction": 0.00,
@@ -47,7 +47,7 @@
         [
             {
                 "name": "MAGICAL-POWER",
-                "damage": 2.00,
+                "damage": 0.99,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,

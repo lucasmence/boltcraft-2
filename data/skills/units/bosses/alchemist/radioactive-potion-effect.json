@@ -28,7 +28,7 @@
     "missile":
     {
         "particles": true,
-        "particles-rgba": [{"red": 120}, {"green": 200}, {"blue": 100}, {"alpha": 125}],
+        "particles-rgba": [{"red": 225}, {"green": 175}, {"blue": 50}, {"alpha": 125}],
         "particles-count": 6,
         "particles-duration": 2.0,
         "particles-size": 25.0,

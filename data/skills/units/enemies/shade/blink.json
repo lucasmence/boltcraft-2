@@ -1,0 +1,19 @@
+{
+    "type": "teleport",
+    "name": "blink",
+    "caption": "BLINK-CAPTION",
+    "description": "BLINK-DESCRIPTION",
+    "icon": "icon/skill/blink",
+    "distance": 300,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "special-effect-texture": "",
+    "sound-name": "special-effects/dread-smoke",
+    "animation": "",
+    "animation-weapon": "",
+    "random" : true,
+    "force-cast": true,
+    "forget-target": false,
+    "motion-trail": false
+}

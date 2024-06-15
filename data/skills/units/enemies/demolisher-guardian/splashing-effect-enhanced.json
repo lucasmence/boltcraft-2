@@ -21,7 +21,8 @@
     [
         {"value": "units/enemies/demolisher-guardian/splashing-bounce-area"},
         {"value": "units/enemies/demolisher-guardian/dynamite-area-effect"},
-        {"value": "units/enemies/demolisher-guardian/dynamite-enhanced-effect"}
+        {"value": "units/enemies/demolisher-guardian/dynamite-enhanced-effect"},
+        {"value": "units/enemies/demolisher-guardian/dynamite-preview"}
     ],
     "missile":
     {

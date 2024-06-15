@@ -7,7 +7,7 @@
     "icon": "icon/skill/attack",
     "caption-status": "DAMAGE-CAPTION",
     "description-status": "DAMAGE-DESCRIPTION",
-    "duration": 10.00,
+    "duration": 5.00,
     "damage": 1,
     "damage-instant": 0,
     "damage-type": 2,
@@ -41,7 +41,7 @@
             "fields":
             [
                 {"key": "damage-instant", "coefficient": 0.50},
-                {"key": "damage", "coefficient": 0.14}
+                {"key": "damage", "coefficient": 0.19}
             ]
         }
     ]

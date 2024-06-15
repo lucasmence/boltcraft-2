@@ -5,7 +5,7 @@
     "description": "ALE-DESCRIPTION",
     "icon": "icon/skill/attack",
     "energy-cost": 0,
-    "cooldown": 5.00,
+    "cooldown": 0.50,
     "cast-time": 0.10,
     "cast-time-show": true,
     "stop-movement": false,

@@ -30,6 +30,7 @@
                 {"action" : "camera-lock-hero", "activated": true},
                 {"action" : "game-event-change", "integerValue": 1},
                 {"action" : "wall-remove", "integers": [{"value" : 50}]} ,
+                {"action" : "portal-enable", "integers": [{"value": 10}], "booleans": [{"value": true}]},
                 {"action" : "system-sleep", "floatValue": 2.0},
                 {"action" : "music-change", "strings": [{"value" : "ruins-3"}]}    
             ]
@@ -76,6 +77,7 @@
             "then": 
             [
                 {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "portal-enable", "integers": [{"value": 10}], "booleans": [{"value": false}]},
                 {"action" : "minimap-disable"},
                 {"action" : "add-intro-sound", 
                  "strings": 
