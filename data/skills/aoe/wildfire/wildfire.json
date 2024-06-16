@@ -9,10 +9,10 @@
     "angle": 9.0,
     "depth": 600,
     "range": 0,
-    "cooldown": 60.00,
-    "cast-time": 1.50,
+    "cooldown": 90.00,
+    "cast-time": 0.75,
     "cast-time-show": true,
-    "camera-shake": 0.30,
+    "camera-shake": 1.50,
     "stop-movement": true,
     "damage-once": true,
     "sound-name": "special-effects/torch-swing",
@@ -52,7 +52,7 @@
         [
             {
                 "name": "MAGICAL-POWER",
-                "damage": 0.50,
+                "damage": 1.50,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
