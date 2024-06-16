@@ -1,0 +1,63 @@
+{
+    "type": "cone-damage",
+    "name": "ice-age",
+    "caption": "ICE-AGE-CAPTION",
+    "description": "ICE-AGE-DESCRIPTION",
+    "icon": "icon/skill/ice-age",
+    "energy-cost": 100,
+    "missiles": 72,
+    "angle": 5,
+    "depth": 600,
+    "cooldown": 90.00,
+    "cast-time": 0.75,
+    "cast-time-show": true,
+    "camera-shake": 1.50,
+    "stop-movement": true,
+    "damage-once": true,
+    "cast-point": true,
+    "sound-name": "special-effects/wind-6",
+    "animation": "attack",  
+    "animation-weapon": "attack",  
+    "buff": 
+    [
+        {"value": "cone/ice-age/freeze"}
+    ],
+    "abilities": 
+    [
+        {"value": "cone/ice-age/ice-age-smoke"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 100}, {"green": 150}, {"blue": 255}, {"alpha": 0}],
+        "particles-count": 0,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "ability-recast-loop": 0.03,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 300,
+        "speed": 1500,
+        "scale": 1.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": true,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 1.50,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.05,
+                "scale": 0.0
+            }
+        ]
+    }
+}
