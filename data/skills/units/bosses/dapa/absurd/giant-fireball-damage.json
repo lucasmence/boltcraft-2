@@ -10,7 +10,7 @@
     "damage": 1,
     "lifesteal": 0.00,
     "critical-chance": 0,
-    "damage-type": 0,
+    "damage-type": 1,
     "energy-cost": 0,
     "cooldown": 0.00,
     "cooldown-reduction": 0,
