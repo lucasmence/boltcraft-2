@@ -45,6 +45,15 @@
                 {"value": "misc/berserk/berserk"},
                 {"value": "linear/hook/hook"}
             ]
+        },
+        {
+            "level-required": 25,
+            "skills":
+            [
+                {"value": "cone/earthquake/earthquake"},
+                {"value": "aoe/bladestorm/bladestorm"},
+                {"value": "buff/avatar/avatar"}
+            ]
         }
     ]
 }

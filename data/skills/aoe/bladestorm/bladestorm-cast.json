@@ -1,0 +1,41 @@
+{
+    "type": "aoe-damage",
+    "name": "bladestorm",
+    "caption": "BLADESTORM-CAPTION",
+    "description": "BLADESTORM-DESCRIPTION",
+    "icon": "icon/skill/bladestorm",
+    "level": 1,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 128,
+    "range": 0,
+    "damage": 1,
+    "lifesteal": 0.10,
+    "critical-chance": 5,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "camera-shake-damage": 0.20,
+    "stop-movement": false,
+    "weapon-damage": true,
+    "rgba-special-effect": [{"red": 220}, {"green": 220}, {"blue": 255}, {"alpha": 200}],
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 150, "count": 14, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "sound-name": "special-effects/cleave",
+    "animation": "",
+    "special-effect-texture": "abilities/cleave",
+    "buff": 
+    [
+        {"value": "aoe/bladestorm/knockback"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.10}
+            ]
+        }
+    ]
+}

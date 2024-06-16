@@ -1,0 +1,66 @@
+{
+    "type": "cone-damage",
+    "name": "earthquake",
+    "caption": "EARTHQUAKE-CAPTION",
+    "description": "EARTHQUAKE-DESCRIPTION",
+    "icon": "icon/skill/earthquake",
+    "energy-cost": 0,
+    "missiles": 72,
+    "angle": 5,
+    "depth": 600,
+    "cooldown": 120.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "camera-shake": 1.00,
+    "stop-movement": true,
+    "damage-once": true,
+    "cast-point": true,
+    "sound-name": "special-effects/explosion-1",
+    "animation": "attack",  
+    "animation-weapon": "attack",  
+    "buff": 
+    [
+        {"value": "cone/earthquake/airborne"},
+        {"value": "cone/earthquake/stun"},
+        {"value": "cone/earthquake/knockback"}
+    ],
+    "abilities": 
+    [
+        {"value": "cone/earthquake/earthquake-smoke"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 150}, {"green": 150}, {"blue": 25}, {"alpha": 0}],
+        "particles-count": 0,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "ability-recast-loop": 0.03,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 300,
+        "speed": 1500,
+        "scale": 1.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": false,
+        "environments-destroy": true,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 1.80,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
