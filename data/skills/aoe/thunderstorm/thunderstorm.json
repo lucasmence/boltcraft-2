@@ -1,0 +1,53 @@
+{
+    "type": "aoe-damage",
+    "name": "thunderstorm",
+    "caption": "THUNDERSTORM-CAPTION",
+    "description": "THUNDERSTORM-DESCRIPTION",
+    "icon": "icon/skill/thunderstorm",
+    "scale": 1.00,
+    "area": 250,
+    "range": 100,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 5,
+    "damage-type": 1,
+    "energy-cost": 100,
+    "cooldown": 90.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.75,
+    "cast-time-show": true,
+    "delay": 0.10,
+    "continuous": true,
+    "single-target": true,
+    "duration": 10.00,
+    "interval-damage": 0.50,
+    "special-effect-texture": "",
+    "special-effect-texture-delay": "",
+    "circle-model-size": [{"x": 250.0}, {"y": 0.0}],
+    "rgba-circle-model": [{"red": 100}, {"green": 100}, {"blue": 150}, {"alpha": 30}],
+    "special-effect-continuous-texture": "abilities/rain",
+    "special-effect-continuous-loop": 0.02,
+    "special-effect-continuous-random": true,
+    "special-effect-continuous-distance": 150.0,
+    "special-effect-continuous-position": "top",
+    "particles-continuous": {"red": 100, "green": 100, "blue": 200, "alpha": 25, "duration": 6.00, "count": 20, "size": 60, "speed": 6.0, "particle-alpha-reduction": 1},
+    "sound-name-continuous": "",
+    "sound-name": "",
+    "sound-name-delay": "",
+    "animation": "spell",
+    "buff": 
+    [
+        {"value": "aoe/thunderstorm/stun"},
+        {"value": "aoe/thunderstorm/mark"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.40}
+            ]
+        }
+    ]
+}
