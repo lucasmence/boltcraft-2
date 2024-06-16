@@ -45,6 +45,15 @@
                 {"value": "summon/frost-golem/frost-golem"},
                 {"value": "beam/plasma-beam/plasma-beam"}
             ]
+        },
+        {
+            "level-required": 25,
+            "skills":
+            [
+                {"value": "aoe/wildfire/wildfire"},
+                {"value": "cone/ice-age/ice-age"},
+                {"value": "aoe/thunderstorm/thunderstorm"}
+            ]
         }
     ]
 }
