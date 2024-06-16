@@ -1,9 +1,9 @@
 {
     "type": "aoe-damage",
     "name": "cinderstorm-direction",
-    "caption": "WAND-CAPTION",
-    "description": "WAND-DESCRIPTION",
-    "icon": "icon/skill/magic-missile",
+    "caption": "CINDERSTORM-CAPTION",
+    "description": "CINDERSTORM-DESCRIPTION",
+    "icon": "icon/skill/cinderstorm",
     "level": 0,
     "buy-value": 0,
     "scale": 4.00,
