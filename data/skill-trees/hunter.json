@@ -45,6 +45,15 @@
                 {"value": "misc/poison-shot/poison-shot"},
                 {"value": "summon/mech-spider/mech-spider"}
             ]
+        },
+        {
+            "level-required": 25,
+            "skills":
+            [
+                {"value": "aoe/cyclone/cyclone"},
+                {"value": "linear/omega-shot/omega-shot"},
+                {"value": "buff/reload/reload"}
+            ]
         }
     ]
 }

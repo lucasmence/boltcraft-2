@@ -1,0 +1,47 @@
+{
+    "texturename" : "missiles/omega-shot",
+    "light-color": {"red": 75, "green": 75, "blue": 255, "alpha": 100},
+    "light-range": 80,
+    "light-intensity": 0.4,
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 32, 
+            "sprite-limit" : 128,
+            "sprite-range" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.05,
+            "loop" : true,
+            "name" : "stand"   
+        },
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 32,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 32, 
+            "sprite-limit" : 128,
+            "sprite-range" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.16,
+            "loop" : false,
+            "name" : "particle",
+            "frequency": 10.0        
+        }
+    ]
+}

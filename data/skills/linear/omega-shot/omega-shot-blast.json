@@ -1,0 +1,76 @@
+{
+    "type": "cone-damage",
+    "name": "blast-grenade",
+    "caption": "BLAST-GRENADE-CAPTION",
+    "description": "BLAST-GRENADE-DESCRIPTION",
+    "icon": "icon/skill/blast-grenade",
+    "energy-cost": 0,
+    "missiles": 60,
+    "angle": 6.0,
+    "depth": 600,
+    "range": 99999,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "camera-shake": 0.60,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/fire-4",
+    "animation": "",
+    "animation-weapon": "",
+    "buff": 
+    [
+        {"value": "linear/omega-shot/knockback"},
+        {"value": "linear/omega-shot/airborne"},
+        {"value": "linear/omega-shot/stun"}
+    ],
+    "abilities": 
+    [
+        {"value": "linear/omega-shot/omega-shot-smoke"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 100}, {"green": 100}, {"blue": 200}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "ability-recast-loop": 0.10,
+        "caster-position-spawn": false,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0.00,
+        "critical-chance": 1,
+        "range": 300,
+        "speed": 1500,
+        "scale": 1,
+        "damage-reduction": 0.00,
+        "auto-rotate": false,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": true,
+        "motion-trail": true,
+        "prop-destroy": true,
+        "texture": "abilities/fire-blue",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 125}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 1.99,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            },
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.49,
+                "critical-chance": 0.05,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

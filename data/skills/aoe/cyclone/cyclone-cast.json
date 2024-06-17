@@ -1,0 +1,22 @@
+{
+    "type": "aoe-target",
+    "name": "cyclone",
+    "caption": "CYCLONE-CAPTION",
+    "description": "CYCLONE-DESCRIPTION",
+    "icon": "icon/skill/cyclone",
+    "buy-value": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "stop-movement": false,
+    "range": 0,
+    "area": 300,
+    "target-ally": false,
+    "target-self": false,
+    "target-enemy": true,
+    "max-targets": 4,
+    "missile": "aoe/cyclone/cyclone-missile",
+    "animation": "",
+    "sound-name-active": "shuriken"
+    
+}

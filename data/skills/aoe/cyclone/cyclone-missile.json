@@ -1,0 +1,61 @@
+{
+    "type": "linear",
+    "name": "cyclone-missile",
+    "caption": "CYCLONE-CAPTION",
+    "description": "CYCLONE-DESCRIPTION",
+    "icon": "icon/passive/cyclone",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "aoe/cyclone/knockback"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 75}, {"green": 75}, {"blue": 75}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 40.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 450,
+        "speed": 1500,
+        "scale": 1.00,
+        "homing": true,
+        "homing-range-check": 450.0,
+        "single-target": true,
+        "wave": false,
+        "center": true,
+        "motion-trail": false,
+        "texture": "missile/arrow",        
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            },
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.05,
+                "critical-chance": 0.05,
+                "speed": 0.00,
+                "range": 0.50,
+                "scale": 0.0
+            }
+        ]
+    }
+}
