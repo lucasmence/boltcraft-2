@@ -3,7 +3,7 @@
     "name": "cyclone-missile",
     "caption": "CYCLONE-CAPTION",
     "description": "CYCLONE-DESCRIPTION",
-    "icon": "icon/passive/cyclone",
+    "icon": "icon/skill/cyclone",
     "energy-cost": 0,
     "cooldown": 0.00,
     "cast-time": 0.00,
