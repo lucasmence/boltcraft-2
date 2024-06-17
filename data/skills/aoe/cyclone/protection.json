@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "bladestorm-protection",
+    "name": "cyclone-protection",
     "caption": "REFRESH-POTION-CAPTION",
     "description": "REFRESH-POTION-DESCRIPTION",
     "caption-status": "POTION-CAPTION",

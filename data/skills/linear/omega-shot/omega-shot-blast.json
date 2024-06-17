@@ -1,6 +1,6 @@
 {
     "type": "cone-damage",
-    "name": "blast-grenade",
+    "name": "omega-shot-blast",
     "caption": "BLAST-GRENADE-CAPTION",
     "description": "BLAST-GRENADE-DESCRIPTION",
     "icon": "icon/skill/blast-grenade",
