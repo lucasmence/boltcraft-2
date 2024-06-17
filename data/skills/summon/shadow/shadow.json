@@ -1,0 +1,37 @@
+{
+    "type": "summon",
+    "name": "shadow",
+    "caption": "SHADOW-CAPTION",
+    "description": "SHADOW-DESCRIPTION",
+    "icon": "icon/skill/shadow",
+    "unit": "",
+    "duration": 30.00,
+    "range": 64,
+    "energy-cost": 60,
+    "cooldown": 60.00,
+    "cast-time": 0.20,
+    "sfx-casting" : "",
+    "cast-time-show": true,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "sfx-death": "",
+    "scale": 1,
+    "particles": {"red": 150, "green": 150, "blue": 150, "alpha": 150, "duration": 2.00, "count": 24, "size": 40},
+    "sound-name": "special-effects/fire-impact",
+    "animation": "",
+    "follower": false,
+    "give-rewards": false,
+    "shadow": true,
+    "decoy": true,
+    "decoy-copy-abilities": true,
+    "decoy-copy-weapon": true,
+    "move-on-recast": true,
+    "limit-cast": 1,
+    "total": 1,
+    "attribute-percent": 1.00,
+    "damage-percent": 0.50,
+    "buff":
+    [
+        {"value": "summon/shadow/ethereal-shadow"}
+    ]
+}

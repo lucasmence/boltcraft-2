@@ -1,0 +1,20 @@
+{
+    "type": "multicast",
+    "name": "big-shot",
+    "caption": "BIG-SHOT-CAPTION",
+    "description": "BIG-SHOT-DESCRIPTION",
+    "icon": "icon/skill/big-shot",
+    "energy-cost": 50,
+    "cooldown": 50.00,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "misc/big-shot/reload"},
+        {"value": "misc/big-shot/adrenaline"},
+        {"value": "misc/big-shot/potion-effect"}
+    ]        
+}

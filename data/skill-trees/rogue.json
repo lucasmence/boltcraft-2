@@ -45,6 +45,15 @@
                 {"value": "mobility/hop/hop"},
                 {"value": "aoe/shadow-strike/shadow-strike"}
             ]
+        },
+        {
+            "level-required": 25,
+            "skills":
+            [
+                {"value": "buff/execute/execute"},
+                {"value": "misc/big-shot/big-shot"},
+                {"value": "summon/shadow/shadow"}
+            ]
         }
     ]
 }
