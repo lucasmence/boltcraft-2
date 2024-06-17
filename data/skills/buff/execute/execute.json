@@ -12,7 +12,7 @@
     "damage-instant": 1,
     "damage-instant-percentage": false,
     "damage-instant-percentage-missing-health": 40,
-    "target-kill-cooldown-reduction-percentage": 95,
+    "target-kill-cooldown-reduction-percentage": 90,
     "movement-speed": 0,
     "attack-speed": 0,
     "attack-damage": 0,
