@@ -1,0 +1,11 @@
+{
+    "caption": "TOME-OF-TIME-CAPTION",
+    "description": "TOME-OF-TIME-DESCRIPTION",
+    "name": "tome-of-time",
+    "icon": "icon/item/tome-of-time",
+    "texture": "items/tome-of-time",
+    "level": 5,
+    "buy-value": 10000,
+    "sell-value": 1500,
+    "ability": "items/tome-of-time/tome-of-time"
+}

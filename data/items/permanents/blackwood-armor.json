@@ -1,0 +1,14 @@
+{
+    "caption": "BLACKWOOD-ARMOR-CAPTION",
+    "description": "BLACKWOOD-ARMOR-DESCRIPTION",
+    "name": "blackwood-armor",
+    "icon": "icon/item/blackwood-armor",
+    "texture": "items/blackwood-armor",
+    "level": 5,
+    "buy-value": 8000,
+    "sell-value": 1000,
+    "passives":
+    [
+        {"value": "items/blackwood-armor/blackwood-armor"}
+    ]
+}

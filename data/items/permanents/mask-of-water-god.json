@@ -1,0 +1,14 @@
+{
+    "caption": "MASK-OF-WATER-GOD-CAPTION",
+    "description": "MASK-OF-WATER-GOD-DESCRIPTION",
+    "name": "mask-of-water-god",
+    "icon": "icon/item/mask-of-water-god",
+    "texture": "items/mask-of-water-god",
+    "level": 5,
+    "buy-value": 10000,
+    "sell-value": 1500,
+    "passives":
+    [
+        {"value": "items/mask-of-water-god/mask-of-water-god"}
+    ]
+}

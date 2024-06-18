@@ -1,0 +1,14 @@
+{
+    "caption": "CRYSTAL-ARMOR-CAPTION",
+    "description": "CRYSTAL-ARMOR-DESCRIPTION",
+    "name": "crystal-armor",
+    "icon": "icon/item/crystal-armor",
+    "texture": "items/crystal-armor",
+    "level": 5,
+    "buy-value": 8000,
+    "sell-value": 1000,
+    "passives":
+    [
+        {"value": "items/crystal-armor/crystal-armor"}
+    ]
+}

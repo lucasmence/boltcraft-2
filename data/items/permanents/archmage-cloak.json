@@ -1,0 +1,14 @@
+{
+    "caption": "ARCHMAGE-CLOAK-CAPTION",
+    "description": "ARCHMAGE-CLOAK-DESCRIPTION",
+    "name": "archmage-cloak",
+    "icon": "icon/item/archmage-cloak",
+    "texture": "items/archmage-cloak",
+    "level": 5,
+    "buy-value": 10000,
+    "sell-value": 1500,
+    "passives":
+    [
+        {"value": "items/archmage-cloak/archmage-cloak"}
+    ]
+}

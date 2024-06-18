@@ -1,0 +1,14 @@
+{
+    "caption": "SHADOWMOON-CLOAK-CAPTION",
+    "description": "SHADOWMOON-CLOAK-DESCRIPTION",
+    "name": "shadowmoon-cloak",
+    "icon": "icon/item/shadowmoon-cloak",
+    "texture": "items/shadowmoon-cloak",
+    "level": 5,
+    "buy-value": 9000,
+    "sell-value": 1400,
+    "passives":
+    [
+        {"value": "items/shadowmoon-cloak/shadowmoon-cloak"}
+    ]
+}
