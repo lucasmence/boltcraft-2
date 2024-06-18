@@ -33,7 +33,7 @@
             "speed": {"min": 75.0, "max": 150.0},
             "fade-time": {"min": 0.2, "max": 0.2},
             "radius": {"min": 16.0, "max": 32.0},
-            "frequency": 0.05
+            "frequency": 0.30
         },
         "particles": true,
         "particles-rgba": [{"red": 255}, {"green": 150}, {"blue": 0}, {"alpha": 100}],
@@ -65,7 +65,7 @@
         [
             {
                 "name": "MAGICAL-POWER",
-                "damage": 0.14,
+                "damage": 0.08,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
