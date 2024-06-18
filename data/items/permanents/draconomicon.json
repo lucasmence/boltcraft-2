@@ -5,8 +5,8 @@
     "icon": "icon/item/draconomicon",
     "texture": "items/draconomicon",
     "level": 4,
-    "buy-value": 4400,
-    "sell-value": 2200,
+    "buy-value": 5500,
+    "sell-value": 1900,
     "passives":
     [
         {"value": "items/draconomicon/draconomicon"}

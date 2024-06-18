@@ -6,7 +6,7 @@
     "texture": "items/battlehammer",
     "level": 5,
     "buy-value": 5100,
-    "sell-value": 2550,
+    "sell-value": 510,
     "adrenaline-cost": 5,
     "ability": "weapons/battlehammer/leap",
     "ability-weapon": "weapons/battlehammer/battlehammer",

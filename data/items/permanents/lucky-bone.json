@@ -6,7 +6,7 @@
     "texture": "items/lucky-bone",
     "level": 5,
     "buy-value": 6000,
-    "sell-value": 3000,
+    "sell-value": 1000,
     "scale": 1.0,
     "passives":
     [

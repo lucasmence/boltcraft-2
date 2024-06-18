@@ -5,8 +5,8 @@
     "icon": "icon/item/leather-boots",
     "texture": "items/leather-boots",
     "level": 1,
-    "buy-value": 300,
-    "sell-value": 150,
+    "buy-value": 500,
+    "sell-value": 50,
     "movement-speed": 10,
     "scale": 1.0
 }

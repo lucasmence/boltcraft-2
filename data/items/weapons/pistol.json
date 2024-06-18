@@ -6,7 +6,7 @@
     "texture": "items/pistol",
     "level": 3,
     "buy-value": 1900,
-    "sell-value": 950,
+    "sell-value": 190,
     "adrenaline-cost": 12,
     "ability": "weapons/pistol/showdown",
     "ability-weapon": "weapons/pistol/pistol",

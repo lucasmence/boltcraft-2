@@ -4,9 +4,9 @@
     "name": "jade-necklace",
     "icon": "icon/item/jade-necklace",
     "texture": "items/jade-necklace",
-    "level": 2,
-    "buy-value": 2800,
-    "sell-value": 1400,
+    "level": 3,
+    "buy-value": 4000,
+    "sell-value": 1000,
     "energy-regeneration": 2.0, 
     "armor-magical": -12
 }

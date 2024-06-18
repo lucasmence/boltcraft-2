@@ -6,7 +6,7 @@
     "texture": "items/necromancer-staff",
     "level": 2,
     "buy-value": 600,
-    "sell-value": 300,
+    "sell-value": 60,
     "adrenaline-cost": 5,
     "ability": "weapons/necromancer-staff/animate-dead",
     "ability-weapon": "weapons/necromancer-staff/necromancer-staff",

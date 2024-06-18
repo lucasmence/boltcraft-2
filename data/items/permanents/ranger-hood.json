@@ -5,8 +5,8 @@
     "icon": "icon/item/ranger-hood",
     "texture": "items/ranger-hood",
     "level": 4,
-    "buy-value": 5000,
-    "sell-value": 2500,
+    "buy-value": 6400,
+    "sell-value": 2100,
     "sight-radius": 100,
     "armor-physical": 3,
     "attributes":

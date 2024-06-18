@@ -5,9 +5,9 @@
     "icon": "icon/item/leather-helmet",
     "texture": "items/leather-helmet",
     "level": 1,
-    "buy-value": 650,
-    "sell-value": 325,
-    "health": 25,
-    "sight-radius": 25,
+    "buy-value": 1300,
+    "sell-value": 125,
+    "health": 50,
+    "sight-radius": 50,
     "armor-physical": 1
 }

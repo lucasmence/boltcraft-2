@@ -5,8 +5,8 @@
     "icon": "icon/item/iron-helmet",
     "texture": "items/iron-helmet",
     "level": 4,
-    "buy-value": 4600,
-    "sell-value": 2300,
+    "buy-value": 5900,
+    "sell-value": 1900,
     "health-regeneration": 3.0,
-    "armor-physical": 4
+    "armor-physical": 3
 }

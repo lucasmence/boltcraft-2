@@ -6,7 +6,7 @@
     "texture": "items/staff-of-the-dead",
     "level": 2,
     "buy-value": 700,
-    "sell-value": 350,
+    "sell-value": 70,
     "adrenaline-cost": 80,
     "ability": "weapons/staff-of-the-dead/mass-summon",
     "ability-weapon": "weapons/staff-of-the-dead/staff-of-the-dead",

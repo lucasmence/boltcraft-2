@@ -6,7 +6,7 @@
     "texture": "items/pickaxe",
     "level": 3,
     "buy-value": 2500,
-    "sell-value": 1250,
+    "sell-value": 250,
     "adrenaline-cost": 7,
     "ability": "weapons/pickaxe/dig",
     "ability-weapon": "weapons/pickaxe/pickaxe",

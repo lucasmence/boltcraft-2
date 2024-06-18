@@ -6,7 +6,7 @@
     "texture": "items/boomerang",
     "level": 2,
     "buy-value": 1300,
-    "sell-value": 650,
+    "sell-value": 130,
     "adrenaline-cost": 10,
     "ability": "weapons/boomerang/typhoon",
     "ability-weapon": "weapons/boomerang/boomerang",

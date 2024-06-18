@@ -5,8 +5,8 @@
     "icon": "icon/item/ring-of-antidote",
     "texture": "items/ring-of-antidote",
     "level": 3,
-    "buy-value": 3500,
-    "sell-value": 1750,
+    "buy-value": 5000,
+    "sell-value": 500,
     "passives":
     [
         {"value": "items/ring-of-antidote/ring-of-antidote"}

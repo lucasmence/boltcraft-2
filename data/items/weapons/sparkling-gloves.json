@@ -6,7 +6,7 @@
     "texture": "items/sparkling-gloves",
     "level": 1,
     "buy-value": 500,
-    "sell-value": 250,
+    "sell-value": 50,
     "adrenaline-cost": 4,
     "ability": "weapons/sparkling-gloves/zap-bolt",
     "ability-weapon": "weapons/sparkling-gloves/sparkling-gloves",

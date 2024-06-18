@@ -6,7 +6,7 @@
     "texture": "items/roaring-skull",
     "level": 5,
     "buy-value": 5000,
-    "sell-value": 2500,
+    "sell-value": 1200,
     "passives":
     [
         {"value": "items/roaring-skull/roaring-skull"}

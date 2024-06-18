@@ -5,8 +5,8 @@
     "icon": "icon/item/spiked-helmet",
     "texture": "items/spiked-helmet",
     "level": 2,
-    "buy-value": 2000,
-    "sell-value": 1000,
+    "buy-value": 2200,
+    "sell-value": 200,
     "passives":
     [
         {"value": "items/spiked-helmet/spiked-helmet"}

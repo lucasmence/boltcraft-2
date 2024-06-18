@@ -5,9 +5,9 @@
     "icon": "icon/item/wizard-hat",
     "texture": "items/wizard-hat",
     "level": 4,
-    "buy-value": 4700,
+    "buy-value": 6700,
     "sell-value": 2350,
-    "armor-magical": 3,
+    "armor-magical": 4,
     "attributes":
     [
         {

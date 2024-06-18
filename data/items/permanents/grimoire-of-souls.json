@@ -5,8 +5,8 @@
     "icon": "icon/item/grimoire-of-souls",
     "texture": "items/grimoire-of-souls",
     "level": 2,
-    "buy-value": 1200,
-    "sell-value": 600,
+    "buy-value": 1600,
+    "sell-value": 300,
     "passives":
     [
         {"value": "items/grimoire-of-souls/grimoire-of-souls"}

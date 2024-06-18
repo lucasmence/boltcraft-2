@@ -5,8 +5,8 @@
     "icon": "icon/item/ebony-gauntlet",
     "texture": "items/ebony-gauntlet",
     "level": 2,
-    "buy-value": 1200,
-    "sell-value": 600,  
+    "buy-value": 2000,
+    "sell-value": 500,  
     "passives":
     [
         {"value": "items/ebony-gauntlet/ebony-gauntlet"}

@@ -5,8 +5,8 @@
     "icon": "icon/item/thief-boots",
     "texture": "items/thief-boots",
     "level": 4,
-    "buy-value": 4100,
-    "sell-value": 2050,
+    "buy-value": 5100,
+    "sell-value": 1750,
     "armor-physical": 1,
     "armor-magical": 1,
     "movement-speed": 50

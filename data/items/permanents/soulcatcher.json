@@ -5,8 +5,8 @@
     "icon": "icon/item/soulcatcher",
     "texture": "items/soulcatcher",
     "level": 4,
-    "buy-value": 3899,
-    "sell-value": 1949,
+    "buy-value": 6000,
+    "sell-value": 600,
     "scale": 1.0,
     "passives":
     [

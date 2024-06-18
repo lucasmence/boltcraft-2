@@ -6,7 +6,7 @@
     "texture": "items/philosofical-stone",
     "level": 4,
     "buy-value": 5000,
-    "sell-value": 2500,
+    "sell-value": 600,
     "passives":
     [
         {"value": "items/philosofical-stone/assimilate"}

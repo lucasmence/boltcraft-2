@@ -5,8 +5,8 @@
     "icon": "icon/item/book-of-doom",
     "texture": "items/book-of-doom",
     "level": 4,
-    "buy-value": 4800,
-    "sell-value": 2400,
+    "buy-value": 5800,
+    "sell-value": 2000,
     "scale": 1.0,
     "passives":
     [

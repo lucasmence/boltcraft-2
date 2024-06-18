@@ -6,7 +6,7 @@
     "texture": "items/spear",
     "level": 1,
     "buy-value": 550,
-    "sell-value": 275,
+    "sell-value": 55,
     "adrenaline-cost": 8,
     "ability": "weapons/spear/spear-rain",
     "ability-weapon": "weapons/spear/spear",

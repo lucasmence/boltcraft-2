@@ -6,7 +6,7 @@
     "texture": "items/trident",
     "level": 4,
     "buy-value": 4475,
-    "sell-value": 2235,
+    "sell-value": 445,
     "adrenaline-cost": 8,
     "ability": "weapons/trident/water-gun",
     "ability-weapon": "weapons/trident/trident",

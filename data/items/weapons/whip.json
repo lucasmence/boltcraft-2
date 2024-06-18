@@ -6,7 +6,7 @@
     "texture": "items/whip",
     "level": 4,
     "buy-value": 4400,
-    "sell-value": 2200,
+    "sell-value": 440,
     "adrenaline-cost": 8,
     "ability": "weapons/whip/flame-whip",
     "ability-weapon": "weapons/whip/whip",

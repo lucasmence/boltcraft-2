@@ -6,7 +6,7 @@
     "texture": "items/rusty-sword",
     "level": 1,
     "buy-value": 500,
-    "sell-value": 250,
+    "sell-value": 50,
     "adrenaline-cost": 7,
     "ability": "weapons/rusty-sword/wind-blast",
     "ability-weapon": "weapons/sword/sword",

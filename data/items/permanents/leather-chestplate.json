@@ -5,8 +5,8 @@
     "icon": "icon/item/leather-chestplate",
     "texture": "items/leather-chestplate",
     "level": 1,
-    "buy-value": 750,
-    "sell-value": 350,
-    "health": 50,
+    "buy-value": 1400,
+    "sell-value": 150,
+    "health": 100,
     "armor-physical": 1
 }

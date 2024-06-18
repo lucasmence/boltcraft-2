@@ -4,9 +4,9 @@
     "name": "glasses",
     "icon": "icon/item/glasses",
     "texture": "items/glasses",
-    "level": 2,
-    "buy-value": 2400,
-    "sell-value": 1200,
+    "level": 3,
+    "buy-value": 3000,
+    "sell-value": 400,
     "critical-chance": 5.00,
     "sight-radius": 200,
     "sfx": "status/glasses"

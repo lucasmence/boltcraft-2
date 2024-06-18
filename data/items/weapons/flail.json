@@ -6,7 +6,7 @@
     "texture": "items/flail",
     "level": 3,
     "buy-value": 1700,
-    "sell-value": 850,
+    "sell-value": 170,
     "adrenaline-cost": 10,
     "ability": "weapons/flail/power-swing",
     "ability-weapon": "weapons/flail/flail",

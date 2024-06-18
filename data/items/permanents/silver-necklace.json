@@ -5,8 +5,8 @@
     "icon": "icon/item/silver-necklace",
     "texture": "items/silver-necklace",
     "level": 1,
-    "buy-value": 550,
-    "sell-value": 275,
+    "buy-value": 800,
+    "sell-value": 100,
     "energy-regeneration": 0.50,
     "armor-magical": 1, 
     "scale": 1.0

@@ -5,7 +5,7 @@
     "icon": "icon/item/wizard-robes",
     "texture": "items/wizard-robes",
     "level": 4,
-    "buy-value": 4800,
+    "buy-value": 6800,
     "sell-value": 2400,
     "energy": 150,
     "armor-magical": 4

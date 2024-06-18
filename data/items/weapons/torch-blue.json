@@ -6,7 +6,7 @@
     "texture": "items/torch-blue",
     "level": 2,
     "buy-value": 800,
-    "sell-value": 400,
+    "sell-value": 80,
     "adrenaline-cost": 4,
     "ability": "weapons/torch-blue/flamethrower",
     "ability-weapon": "weapons/torch-blue/torch",

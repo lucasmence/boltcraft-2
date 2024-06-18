@@ -6,7 +6,7 @@
     "texture": "items/staff-of-the-stormlands",
     "level": 4,
     "buy-value": 4800,
-    "sell-value": 2400,
+    "sell-value": 480,
     "adrenaline-cost": 10,
     "ability": "weapons/staff-of-the-stormlands/sparkstorm",
     "ability-weapon": "weapons/staff-of-the-stormlands/staff-of-the-stormlands",

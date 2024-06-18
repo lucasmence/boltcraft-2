@@ -6,7 +6,7 @@
     "texture": "items/vine-bow",
     "level": 2,
     "buy-value": 1550,
-    "sell-value": 775,
+    "sell-value": 155,
     "adrenaline-cost": 4,
     "ability": "weapons/vine-bow/gas-shot",
     "ability-weapon": "weapons/vine-bow/vine-bow",

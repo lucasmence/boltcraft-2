@@ -6,7 +6,7 @@
     "texture": "items/bomb",
     "level": 4,
     "buy-value": 5000,
-    "sell-value": 2500,
+    "sell-value": 500,
     "adrenaline-cost": 5,
     "ability": "weapons/bomb/splashing-blast",
     "ability-weapon": "weapons/bomb/bomb",

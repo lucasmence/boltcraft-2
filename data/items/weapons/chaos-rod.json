@@ -6,7 +6,7 @@
     "texture": "items/chaos-rod",
     "level": 3,
     "buy-value": 2200,
-    "sell-value": 1100,
+    "sell-value": 220,
     "adrenaline-cost": 40,
     "ability": "weapons/chaos-rod/arcanewave",
     "ability-weapon": "weapons/chaos-rod/chaos-rod",
