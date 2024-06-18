@@ -18,6 +18,6 @@
     },
     "trigger-value":
     [
-        {"field": "shield-value", "value": 0.10}
+        {"field": "shield-value", "value": 0.20}
     ]
 }
