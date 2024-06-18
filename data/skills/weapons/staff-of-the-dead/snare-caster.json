@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "snare",
+    "name": "snare-staff-of-the-dead",
     "caption": "SNARE-CAPTION",
     "description": "SNARE-DESCRIPTION",
     "icon": "icon/status/snare",
