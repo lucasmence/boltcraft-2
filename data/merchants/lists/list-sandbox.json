@@ -17,6 +17,7 @@
                 {"value": "consumibles/royal-blood-potion", "minimum": 10, "maximum": 10},
                 {"value": "consumibles/siren-tears-potion", "minimum": 10, "maximum": 10},
                 {"value": "consumibles/phase-potion", "minimum": 10, "maximum": 10},
+                {"value": "consumibles/divine-potion", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-barricade", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-fireball", "minimum": 10, "maximum": 10},
                 {"value": "spellbooks/scroll-of-raise-dead", "minimum": 10, "maximum": 10},
@@ -84,6 +85,12 @@
                 {"value": "permanents/thief-boots", "minimum": 10, "maximum": 10},
                 {"value": "permanents/ranger-hood", "minimum": 10, "maximum": 10},
                 {"value": "permanents/ranger-bracelet", "minimum": 10, "maximum": 10},
+                {"value": "permanents/archmage-cloak", "minimum": 10, "maximum": 10},
+                {"value": "permanents/tome-of-time", "minimum": 10, "maximum": 10},
+                {"value": "permanents/shadowmoon-cloak", "minimum": 10, "maximum": 10},
+                {"value": "permanents/crystal-armor", "minimum": 10, "maximum": 10},
+                {"value": "permanents/blackwood-armor", "minimum": 10, "maximum": 10},
+                {"value": "permanents/mask-of-water-god", "minimum": 10, "maximum": 10},
                 {"value": "weapons/bow", "minimum": 1, "maximum": 1},
                 {"value": "weapons/dagger", "minimum": 1, "maximum": 1},
                 {"value": "weapons/slingshot", "minimum": 1, "maximum": 1},
@@ -135,7 +142,8 @@
                 {"value": "foods/meat", "minimum": 10, "maximum": 10},
                 {"value": "foods/cream-pie", "minimum": 10, "maximum": 10},
                 {"value": "foods/cabbage", "minimum": 10, "maximum": 10},
-                {"value": "foods/banana", "minimum": 10, "maximum": 10}
+                {"value": "foods/banana", "minimum": 10, "maximum": 10},
+                {"value": "foods/pepper", "minimum": 10, "maximum": 10}
             ]
         }
     ]

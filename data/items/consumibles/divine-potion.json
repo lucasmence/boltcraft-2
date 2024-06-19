@@ -1,0 +1,13 @@
+{
+    "caption": "DIVINE-POTION-CAPTION",
+    "description": "DIVINE-POTION-DESCRIPTION",
+    "name": "divine-potion",
+    "icon": "icon/item/divine-potion",
+    "texture": "items/divine-potion",
+    "ability": "items/divine-potion/divine-potion",
+    "level": 5,
+    "buy-value": 1500,
+    "sell-value": 500,
+    "consumible": true,
+    "potion": true
+}

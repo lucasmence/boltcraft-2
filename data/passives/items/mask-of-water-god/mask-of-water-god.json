@@ -1,0 +1,20 @@
+{
+    "type": "ability-cast",
+    "name": "mask-of-water-god",
+    "caption": "MASK-OF-WATER-GOD-CAPTION",
+    "description": "MASK-OF-WATER-GOD-DESCRIPTION",
+    "icon": "icon/passive/thornmail",
+    "cooldown": 1.50,
+    "buff": [{"value" : "items/mask-of-water-god/mask-of-water-god"}],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "cast-skill": false,
+        "take-damage": true,
+        "deal-damage": false,
+        "deal-damage-critical": false,
+        "deal-damage-session": false
+    }
+}

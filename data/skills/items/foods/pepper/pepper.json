@@ -1,0 +1,19 @@
+{
+    "type": "multicast",
+    "name": "pepper",
+    "caption": "PEPPER-CAPTION",
+    "description": "PEPPER-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "",
+    "abilities":
+    [
+        {"value": "items/foods/pepper/food"},
+        {"value": "items/foods/pepper/food-efficiency"}
+    ]        
+}

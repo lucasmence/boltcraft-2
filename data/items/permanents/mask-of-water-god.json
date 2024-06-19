@@ -5,7 +5,7 @@
     "icon": "icon/item/mask-of-water-god",
     "texture": "items/mask-of-water-god",
     "level": 5,
-    "buy-value": 10000,
+    "buy-value": 9999,
     "sell-value": 1500,
     "passives":
     [

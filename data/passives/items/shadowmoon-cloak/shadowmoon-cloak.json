@@ -1,0 +1,20 @@
+{
+    "type": "ability-cast",
+    "name": "shadowmoon-cloak",
+    "caption": "SHADOWMOON-CLOAK-CAPTION",
+    "description": "SHADOWMOON-CLOAK-DESCRIPTION",
+    "icon": "icon/passive/serial-killer",
+    "cooldown": 0.00,
+    "buff": 
+    [
+        {"value" : "items/shadowmoon-cloak/shadowmoon-cloak"}
+    ],
+    "target-self": false,
+    "target-ally": false,
+    "target-enemy": true,
+    "events":
+    {
+        "kill-unit": true,
+        "kill-unit-summoned": true
+    }
+}
