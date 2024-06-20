@@ -28,7 +28,6 @@
     "target-enemy": false,
     "target-self": true,
     "motion-trail": true,
-    "bleeding-cycle": 0.05,
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "",

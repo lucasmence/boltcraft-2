@@ -7,8 +7,8 @@
     "ability": "items/foods/meat/meat",
     "level": 1,
     "priority": 4,
-    "buy-value": 100,
-    "sell-value": 50,
+    "buy-value": 200,
+    "sell-value": 100,
     "potion-type": "food",
     "consumible": true
 }
