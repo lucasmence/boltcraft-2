@@ -15,7 +15,7 @@
     "buff": 
     [
         {"value": "weapons/staff-of-lifedraining/slow"}, 
-        {"value": "weapons/staff-of-lifedraining/mark"}, 
+        {"value": "weapons/staff-of-lifedraining/damage"}, 
         {"value": "buff/adrenaline"}
     ],
     "missile":
@@ -35,6 +35,7 @@
         "auto-rotate": true,
         "motion-trail": false,
         "prop-collide": false,
+        "environments-destroy": false,
         "texture": "missile/blood-wave",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}]
     }

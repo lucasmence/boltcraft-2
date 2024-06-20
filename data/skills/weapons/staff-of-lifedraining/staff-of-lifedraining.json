@@ -21,6 +21,5 @@
     "animation": "",
     "sound-name": "special-effects/blood",
     "buff": [],
-    "passives": [{"value": "abilities/staff-of-lifedraining/staff-of-lifedraining"}],
     "abilities": [{"value": "weapons/staff-of-lifedraining/drain-area"}]
 }
