@@ -1,0 +1,22 @@
+{
+    "caption": "CRYSTAL-BOW-CAPTION",
+    "description": "CRYSTAL-BOW-DESCRIPTION",
+    "name": "crystal-bow",
+    "icon": "icon/item/crystal-bow",
+    "texture": "items/crystal-bow",
+    "level": 4,
+    "buy-value": 6000,
+    "sell-value": 600,
+    "adrenaline-cost": 10,
+    "ability": "weapons/crystal-bow/arrowfall",
+    "ability-weapon": "weapons/crystal-bow/crystal-bow",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx": "weapons/crystal-bow"
+        }
+    ]    
+}

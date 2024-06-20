@@ -1,0 +1,51 @@
+{
+    "type": "aoe-damage",
+    "name": "arrowfall",
+    "caption": "RAIN-OF-ARROWS-CAPTION",
+    "description": "RAIN-OF-ARROWS-DESCRIPTION",
+    "icon": "icon/skill/rain-of-arrows",
+    "scale": 1.00,
+    "area": 150,
+    "range": 0,
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cooldown-reduction": 0,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "delay": 0.10,
+    "continuous": true,
+    "duration": 3.00,
+    "interval-damage": 0.25,
+    "special-effect-texture": "",
+    "special-effect-texture-delay": "",
+    "circle-model-size": [{"x": 150.0}, {"y": 0.0}],
+    "rgba-circle-model": [{"red": 150}, {"green": 100}, {"blue": 150}, {"alpha": 60}],
+    "special-effect-continuous-texture": "abilities/crystal-arrowfall",
+    "special-effect-continuous-loop": 0.02,
+    "special-effect-continuous-random": true,
+    "special-effect-continuous-distance": 130.0,
+    "special-effect-continuous-position": "top",
+    "particles-continuous": {"red": 200, "green": 200, "blue": 200, "alpha": 25, "duration": 6.00, "count": 20, "size": 60, "speed": 6.0, "particle-alpha-reduction": 1},
+    "sound-name-continuous": "special-effects/arrow-shot",
+    "sound-name": "special-effects/arrow-shot",
+    "sound-name-delay": "",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "weapons/crystal-bow/slow-arrowfall"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.12}
+            ]
+        }
+    ]
+}

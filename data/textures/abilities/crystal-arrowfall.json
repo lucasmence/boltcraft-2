@@ -1,0 +1,32 @@
+{
+    "texturename" : "abilities/crystal-arrowfall",
+    "motion-trail-frequency": 0.02,
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 32,
+            "sprite-direction-height" : 160, 
+            "sprite-limit" : 128,
+            "sprite-range" : 32,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speeds" : 
+            [
+                {"value": 0.08},
+                {"value": 0.08},
+                {"value": 0.08},
+                {"value": 0.08},
+                {"value": 1.50}
+            ],
+            "loop" : false,
+            "name" : "stand"           
+        }
+    ]
+}

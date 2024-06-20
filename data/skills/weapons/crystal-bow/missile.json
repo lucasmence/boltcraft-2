@@ -1,0 +1,61 @@
+{
+    "type": "linear",
+    "name": "missile",
+    "caption": "CRYSTAL-BOW-CAPTION",
+    "description": "CRYSTAL-BOW-ACTIVE-DESCRIPTION",
+    "icon": "icon/skill/crystal-bow",  
+    "energy-cost": 0,
+    "cooldown": 0.15,
+    "cast-time": 0.05,
+    "stop-movement": true,
+    "weapon-damage": true,
+    "sound-name": "special-effects/arrow-cast",
+    "animation": "attack",
+    "buff":
+    [
+        {"value": "weapons/crystal-bow/knockback"}, 
+        {"value": "buff/adrenaline"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
+        "particles-count": 12,
+        "particles-duration": 1.5,
+        "particles-size": 35.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 400,
+        "speed": 1000,
+        "camera-shake-damage": 0.10,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "death-effect": true,
+        "texture": "missile/crystal-arrow",
+        "attributes":
+        [
+            {
+                "name": "CHARGED-POWER",
+                "damage": 0.10,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00,
+                "attributes-use": true
+            },
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.0,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00,
+                "attributes-value": 4.0
+            }
+        ]
+    }
+}
