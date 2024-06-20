@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "food-carrot",
+    "name": "food-pepper",
     "caption": "FOOD-CAPTION",
     "description": "FOOD-DESCRIPTION",
     "caption-status": "FOOD-RESTORE-CAPTION",

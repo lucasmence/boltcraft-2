@@ -2,7 +2,7 @@
     "type": "load-ability",
     "name": "crystal-bow",
     "caption": "CRYSTAL-BOW-CAPTION",
-    "description": "CRYSTAL-BOW-DESCRIPTION",
+    "description": "BOW-DESCRIPTION",
     "icon": "icon/skill/crystal-bow",
     "energy-cost": 0,
     "cooldown": 0.50,

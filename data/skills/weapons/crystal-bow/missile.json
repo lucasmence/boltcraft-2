@@ -2,7 +2,7 @@
     "type": "linear",
     "name": "missile",
     "caption": "CRYSTAL-BOW-CAPTION",
-    "description": "CRYSTAL-BOW-ACTIVE-DESCRIPTION",
+    "description": "BOW-ACTIVE-DESCRIPTION",
     "icon": "icon/skill/crystal-bow",  
     "energy-cost": 0,
     "cooldown": 0.15,

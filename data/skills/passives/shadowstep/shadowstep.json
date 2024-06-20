@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "mana-cost-reduction",
+    "name": "shadowstep-mana-cost-reduction",
     "caption": "MANA-COST-REDUCTION-CAPTION",
     "description": "MANA-COST-REDUCTION-DESCRIPTION",
     "caption-status": "MANA-COST-REDUCTION-CAPTION",

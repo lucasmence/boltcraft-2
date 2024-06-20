@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "buff",
-    "name": "efficiency-pepper",
+    "name": "food-efficiency-pepper",
     "caption": "SPEED-POTION-CAPTION",
     "description": "SPEED-POTION-DESCRIPTION",
     "caption-status": "HASTE-CAPTION",
