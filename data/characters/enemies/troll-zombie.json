@@ -29,8 +29,7 @@
     {
         "passives":
         [
-            {"value": "units/skeleton-knight/haste"},
-            {"value": "units/skeleton-knight/haste-seal"}
+            {"value": "units/misc/do-nothing"} 
         ]
     },
     "items-starter":
