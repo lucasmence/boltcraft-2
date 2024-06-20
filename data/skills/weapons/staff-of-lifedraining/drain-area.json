@@ -1,0 +1,36 @@
+{
+    "type": "aoe-damage",
+    "name": "drain",
+    "caption": "STAFF-OF-LIFEDRAINING-CAPTION",
+    "description": "STAFF-OF-LIFEDRAINING-DESCRIPTION",
+    "icon": "icon/skill/staff-of-lifedraining",
+    "level": 0,
+    "buy-value": 0,
+    "scale": 1.00,
+    "area": 128,
+    "range": 300,
+    "range-minimum": 300,
+    "range-random-angle": 14,
+    "range-random": true,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 1,
+    "energy-cost": 0.0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.00,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "sound-name": "",
+    "animation": "",
+    "abilities": 
+    [
+        {"value": "weapons/staff-of-lifedraining/drain"}
+    ],
+    "abilities-pos-cast": 
+    [
+        {"value": "drain"}
+    ]
+}

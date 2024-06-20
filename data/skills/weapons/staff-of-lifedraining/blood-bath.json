@@ -1,0 +1,63 @@
+{
+    "type": "cone-damage",
+    "name": "blood-bath",
+    "caption": "BLAST-GRENADE-CAPTION",
+    "description": "BLAST-GRENADE-DESCRIPTION",
+    "icon": "icon/skill/blast-grenade",
+    "energy-cost": 0,
+    "missiles": 20,
+    "angle": 18.0,
+    "depth": 600,
+    "range": 200,
+    "cooldown": 0.50,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "camera-shake": 0.20,
+    "stop-movement": true,
+    "damage-once": true,
+    "sound-name": "special-effects/blood",
+    "animation": "spell",
+    "animation-weapon": "attack",
+    "buff": 
+    [
+        {"value": "weapons/staff-of-lifedraining/knockback"},
+        {"value": "weapons/staff-of-lifedraining/armor-break"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 150}, {"green": 0}, {"blue": 0}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "caster-position-spawn": false,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 1.00,
+        "critical-chance": 1,
+        "range": 150,
+        "speed": 1200,
+        "scale": 1,
+        "damage-reduction": 0.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": true,
+        "motion-trail": false,
+        "prop-destroy": false,
+        "texture": "missile/blood-wave",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 125}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 1.00,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

@@ -133,6 +133,7 @@
                 {"value": "weapons/bomb", "minimum": 1, "maximum": 1},
                 {"value": "weapons/diamond-pickaxe", "minimum": 1, "maximum": 1},
                 {"value": "weapons/crystal-bow", "minimum": 1, "maximum": 1},
+                {"value": "weapons/staff-of-lifedraining", "minimum": 1, "maximum": 1},
                 {"value": "foods/ale", "minimum": 10, "maximum": 10},
                 {"value": "foods/apple", "minimum": 10, "maximum": 10},
                 {"value": "foods/bread", "minimum": 10, "maximum": 10},

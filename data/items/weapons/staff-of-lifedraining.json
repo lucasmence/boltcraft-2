@@ -1,0 +1,23 @@
+{
+    "caption": "STAFF-OF-LIFEDRAINING-CAPTION",
+    "description": "STAFF-OF-LIFEDRAINING-DESCRIPTION",
+    "name": "staff-of-lifedraining",
+    "icon": "icon/item/staff-of-lifedraining",
+    "texture": "items/staff-of-lifedraining",
+    "level": 4,
+    "buy-value": 6400,
+    "sell-value": 640,
+    "adrenaline-cost": 250,
+    "ability": "weapons/staff-of-lifedraining/blood-bath",
+    "ability-weapon": "weapons/staff-of-lifedraining/staff-of-lifedraining",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/staff-of-lifedraining"
+        }
+    ]
+}
