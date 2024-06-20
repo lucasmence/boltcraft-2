@@ -6,7 +6,7 @@
     "texture": "items/fire-staff",
     "level": 3,
     "buy-value": 2500,
-    "sell-value": 500,
+    "sell-value": 250,
     "adrenaline-cost": 8,
     "ability": "weapons/fire-staff/firestar",
     "ability-weapon": "weapons/fire-staff/fire-staff",
