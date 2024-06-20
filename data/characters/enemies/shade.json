@@ -3,8 +3,8 @@
     "name": "shade",
     "intelligence": "shade",
     "icon": "",
-    "health": 300,
-    "health-regeneration": 0.50,
+    "health": 500,
+    "health-regeneration": 4.00,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
@@ -21,7 +21,9 @@
     ],
     "passives":
     [
-        {"value": "units/shade/blink-force"}
+        {"value": "units/ghoul/invisibility"},
+        {"value": "units/ghoul/ghost"},
+        {"value": "units/shade/dash-force"}
     ],
     "mode-challenge":
     {
@@ -29,7 +31,9 @@
         [
             {"value": "units/ghoul/invisibility"},
             {"value": "units/ghoul/ghost"},
-            {"value": "units/shade/blink-force"}
+            {"value": "units/shade/dash-force"},
+            {"value": "units/skeleton-knight/haste"},
+            {"value": "units/skeleton-knight/haste-seal"}
         ]
     },
     "level": 12,

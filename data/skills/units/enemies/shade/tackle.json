@@ -11,7 +11,7 @@
     "critical-chance": 0,
     "damage-type": 1,
     "energy-cost": 0,
-    "cooldown": 0.80,
+    "cooldown": 0.40,
     "cast-time": 0.30,
     "cast-time-show": true,
     "allow-collide": false,
@@ -29,7 +29,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.19}
+                {"key": "damage", "coefficient": 0.34}
             ]
         }
     ]
