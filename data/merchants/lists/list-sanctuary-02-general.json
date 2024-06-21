@@ -1,0 +1,26 @@
+{
+    "type": "item",
+    "items":
+    [
+        {
+            "rarity": 1, 
+            "items": 
+            [
+                {"value": "permanents/archmage-cloak", "minimum": 1, "maximum": 1},
+                {"value": "permanents/crystal-armor", "minimum": 1, "maximum": 1},
+                {"value": "permanents/blackwood-armor", "minimum": 1, "maximum": 1},
+                {"value": "permanents/mask-of-water-god", "minimum": 1, "maximum": 1},
+                {"value": "permanents/tome-of-time", "minimum": 1, "maximum": 1},
+                {"value": "permanents/shadowmoon-cloak", "minimum": 1, "maximum": 1},
+                {"value": "consumibles/divine-potion", "minimum": 1, "maximum": 1},
+                {"value": "weapons/scythe", "minimum": 1, "maximum": 1},
+                {"value": "weapons/staff-of-lifedraining", "minimum": 1, "maximum": 1},
+                {"value": "weapons/crystal-bow", "minimum": 1, "maximum": 1},
+                {"value": "foods/cabbage", "minimum": 1, "maximum": 3},
+                {"value": "foods/cream-pie", "minimum": 1, "maximum": 2},
+                {"value": "foods/cookie", "minimum": 1, "maximum": 3},
+                {"value": "foods/pepper", "minimum": 1, "maximum": 2}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "type": "item",
+    "name": "store-sanctuary-01-general",
+    "models":
+    [
+        {"value": "unit/merchant"}
+    ],
+    "gold": {"minimum": 3000, "maximum": 5000},
+    "stock": {"minimum": 4, "maximum": 8},
+    "list": "list-sanctuary-01-general"
+    
+}
