@@ -1,0 +1,23 @@
+{
+    "caption": "SCYTHE-CAPTION",
+    "description": "SCYTHE-DESCRIPTION",
+    "name": "scythe",
+    "icon": "icon/item/scythe",
+    "texture": "items/scythe",
+    "level": 4,
+    "buy-value": 6600,
+    "sell-value": 660,
+    "adrenaline-cost": 10,
+    "ability": "weapons/scythe/vorpal-blade",
+    "ability-weapon": "weapons/scythe/scythe",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": false, "y": true},
+            "weapon-sfx": "weapons/scythe"
+        }
+    ]
+}

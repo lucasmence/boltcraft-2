@@ -1,7 +1,7 @@
 {
     "type": "buff",
     "buff-type": "debuff",
-    "name": "damage-staff-of-life-draining",
+    "name": "damage-staff-of-lifedraining",
     "caption": "PIERCING-STRIKE-CAPTION",
     "description": "PIERCING-STRIKE-DESCRIPTION",
     "icon": "icon/passive/mega-critical",

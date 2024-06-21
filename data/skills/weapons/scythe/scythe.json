@@ -1,0 +1,21 @@
+{
+    "type": "multi-skill",
+    "name": "scythe",
+    "caption": "SCYTHE-CAPTION",
+    "description": "SCYTHE-DESCRIPTION",
+    "icon": "icon/skill/scythe",
+    "energy-cost": 0,
+    "duration": 1.00,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "is-combo": true,
+    "lock-casting": true,
+    "keyword": "scythe",
+    "abilities": [
+        {"value": "weapons/scythe/attack-cone-1"},
+        {"value": "weapons/scythe/attack-cone-2"},
+        {"value": "weapons/scythe/attack-spin"}
+    ],
+    "animation": "attack"
+}

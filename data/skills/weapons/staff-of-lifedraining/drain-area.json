@@ -1,6 +1,6 @@
 {
     "type": "aoe-damage",
-    "name": "drain",
+    "name": "drain-area",
     "caption": "STAFF-OF-LIFEDRAINING-CAPTION",
     "description": "STAFF-OF-LIFEDRAINING-DESCRIPTION",
     "icon": "icon/skill/staff-of-lifedraining",

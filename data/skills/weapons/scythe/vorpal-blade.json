@@ -1,0 +1,76 @@
+{
+    "type": "linear-boomerang",
+    "name": "vorpal-blade",
+    "caption": "VORPAL-BLADE-CAPTION",
+    "description": "VORPAL-BLADE-DESCRIPTION",
+    "icon": "icon/skill/scythe",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "cast-time": 0.50,
+    "cast-time-show": true,
+    "stop-movement": false, 
+    "sound-name": "special-effects/impact",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff": 
+    [
+        {"value": "weapons/scythe/knockback"},
+        {"value": "weapons/scythe/execute"}
+    ],
+    "debuff-second": 
+    [
+        {"value": "weapons/scythe/pullback"},
+        {"value": "weapons/scythe/execute"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 3.0, "max": 6.0},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 100, "green": 255, "blue": 200, "alpha": 100}, "max":{"red": 100, "green": 255, "blue": 200, "alpha": 150}},
+            "speed": {"min": 200.0, "max": 200.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.03
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 100}, {"green": 255}, {"blue": 200}, {"alpha": 150}],
+        "particles-count": 12,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-boomerang": 1,
+        "damage-type": 0,
+        "delay-boomerang": 0.0,
+        "grab-items": true,
+        "lifesteal": 0.20,
+        "critical-chance": 1,
+        "range": 500,
+        "speed": 1500,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "smooth": true,
+        "motion-trail": true,
+        "auto-rotate": true,
+        "self-angle": true,
+        "prop-collide-edge": false,
+        "prop-collide": false,
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "texture": "missile/scythe-spin",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.50,
+                "damage-boomerang": 0.50,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

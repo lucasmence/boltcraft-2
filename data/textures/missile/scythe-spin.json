@@ -1,0 +1,26 @@
+{
+    "texturename" : "missiles/scythe-spin",
+    "motion-trail-frequency": 0.02,
+
+    "animation" :
+    [
+        {
+            "divided" : false,
+            "divided-count" : 0,
+            "divided-x" : 0,
+            "divided-y" : 0,
+            "sprite-direction-left" : 0,
+            "sprite-direction-top" : 0,
+            "sprite-direction-width" : 256,
+            "sprite-direction-height" : 256, 
+            "sprite-limit" : 768,
+            "sprite-range" : 256,
+            "animated" : true,
+            "reverse-mode" : false,
+            "side-flip" : false,
+            "speed" : 0.02,
+            "loop" : true,
+            "name" : "stand"           
+        }
+    ]
+}

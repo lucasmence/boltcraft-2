@@ -1,0 +1,43 @@
+{
+    "type": "weapon",
+    "name": "scythe-spin",
+    "caption": "SCYTHE-CAPTION",
+    "description": "SCYTHE-PIERCING-DESCRIPTION",
+    "icon": "icon/skill/scythe",
+    "energy-cost": 0,
+    "cooldown": 0.30,
+    "cast-time": 0.05,
+    "trigger-ability-on-cast": true,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "special-effects/cleave",
+    "animation": "attack",
+    "animation-weapon": "attack-3",
+    "duration": 0.10,
+    "camera-shake-damage": 0.10,
+    "clash": false,
+    "buff": 
+    [
+        {"value": "weapons/scythe/knockback"},  
+        {"value": "buff/adrenaline"}
+    ],
+    "abilities": 
+    [
+        {"value": "weapons/scythe/charge-spin"}
+    ],
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "count": 12, "duration": 0.8, "size": 40.0, "speed": 8.0},
+    "damage": 1,
+    "damage-type": 0.10,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.40}
+            ]
+        }
+    ]
+}
