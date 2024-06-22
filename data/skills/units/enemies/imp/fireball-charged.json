@@ -1,0 +1,18 @@
+{
+    "type": "charged",
+    "name": "fireball-charged",
+    "caption": "BEAR-TRAP-CAPTION",
+    "description": "BEAR-TRAP-DESCRIPTION",
+    "icon": "icon/skill/bear-trap",
+    "energy-cost": 0,
+    "expiration": 0.00,
+    "cooldown": 3.00,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "charges": 3,
+    "initial-charges": 3,
+    "ability": "units/enemies/imp/fireball-cast",
+    "animation": "",
+    "animation-weapon": ""
+}

@@ -1,0 +1,47 @@
+{
+    "caption": "IMP-CAPTION",
+    "name": "imp",
+    "intelligence": "imp",
+    "icon": "",
+    "health": 600,
+    "health-regeneration": 1.00,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 300,
+    "wanderer": "wanderer-free",
+    "texture": "unit/imp",
+    "abilities":
+    [
+        {"value": "units/enemies/imp/fireball"},
+        {"value": "units/enemies/imp/bounce"},
+        {"value": "units/enemies/imp/polymorph"}
+    ],
+    "mode-challenge":
+    {
+        "intelligence": "imp-challenge",
+        "abilities":
+        [
+            {"value": "units/enemies/imp/fireball-charged"},
+            {"value": "units/enemies/imp/bounce"},
+            {"value": "units/enemies/imp/polymorph"}
+        ]
+    },
+    "level": 21,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
