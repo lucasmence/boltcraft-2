@@ -2,7 +2,7 @@
     "type": "ability-cast",
     "name": "shadowstep",
     "caption": "SHADOWSTEP-CAPTION",
-    "description": "MANA-COST-REDUCTION-DESCRIPTION",
+    "description": "SHADOWSTEP-DESCRIPTION",
     "icon": "icon/passive/shadowstep",
     "cooldown": 0.00,
     "auto-cast-loop": 1.00,
