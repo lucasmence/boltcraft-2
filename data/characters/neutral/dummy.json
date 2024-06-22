@@ -3,19 +3,15 @@
     "name": "dummy",
     "intelligence": "none",
     "icon": "",
-    "health": 300,
-    "health-regeneration": 300.00,
+    "health": 1000,
+    "health-regeneration": 0.00,
     "energy": 1000,
-    "energy-regeneration": 100.00,
+    "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 0,
     "texture": "unit/dummy",
     "level": 0,
-    "passives":
-    [
-        {"value": "units/misc/dummy"}
-    ],
     "attributes":
     [
         {
