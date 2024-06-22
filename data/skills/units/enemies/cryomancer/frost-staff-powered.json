@@ -1,0 +1,77 @@
+{
+    "type": "linear",
+    "name": "coldwave",
+    "caption": "FROST-STAFF-CAPTION",
+    "description": "FROST-STAFF-DESCRIPTION",
+    "icon": "icon/skill/frost-staff",
+    "energy-cost": 0,
+    "cooldown": 3.00,
+    "cast-time": 0.05,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sound-name": "special-effects/fireball",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "weapon-damage": true,
+    "buff": 
+    [
+        {"value": "units/enemies/cryomancer/knockback-lesser"},
+        {"value": "units/enemies/cryomancer/frostbite"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/enemies/cryomancer/coldwave-blast"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 0.5, "max": 1.5},
+            "time": {"min": 2.0, "max": 2.0},
+            "color": {"min":{"red": 0, "green": 100, "blue": 200, "alpha": 150}, "max":{"red": 0, "green": 150, "blue": 255, "alpha": 220}},
+            "speed": {"min": 75.0, "max": 150.0},
+            "fade-time": {"min": 0.2, "max": 0.2},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.50
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 0}, {"green": 150}, {"blue": 255}, {"alpha": 100}],
+        "particles-count": 2,
+        "particles-duration": 1.0,
+        "particles-size": 30.0,
+        "ability-recast-loop": 0.20,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 600,
+        "speed": 400,
+        "scale": 1,
+        "camera-shake-damage": 0.10,
+        "auto-rotate": true,
+        "rotate-once": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": false,
+        "bounce-wall-reset-range": false,
+        "bounce-wall-limit": 4,
+        "prop-collide-edge": false,
+        "texture": "missile/frostbolt",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.14,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

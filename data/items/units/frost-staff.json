@@ -1,0 +1,23 @@
+{
+    "caption": "FROST-STAFF-CAPTION",
+    "description": "FROST-STAFF-DESCRIPTION",
+    "name": "frost-staff",
+    "icon": "icon/item/frost-staff",
+    "texture": "items/frost-staff",
+    "level": 3,
+    "buy-value": 2500,
+    "sell-value": 250,
+    "adrenaline-cost": 999,
+    "ability": "weapons/frost-staff/coldwave",
+    "ability-weapon": "units/enemies/cryomancer/frost-staff",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/frost-staff"
+        }
+    ]
+}

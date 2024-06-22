@@ -1,0 +1,54 @@
+{
+    "caption": "CRYOMANCER-CAPTION",
+    "name": "cryomancer",
+    "intelligence": "cryomancer",
+    "icon": "",
+    "health": 700,
+    "health-regeneration": 2.50,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 280,
+    "wanderer": "wanderer-free",
+    "texture": "unit/cryomancer",
+    "weapon": "mobility/punch/punch",
+    "mode-challenge":
+    {
+        "items-starter":
+        [
+            {"value": "units/frost-staff-powered"}
+        ],
+        "intelligence": "cryomancer-challenge"
+    },
+    "items-starter":
+    [
+        {"value": "units/frost-staff"}
+    ],
+    "level": 22,
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/frost-staff"}
+            ]
+        }
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
