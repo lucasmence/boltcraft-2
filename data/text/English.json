@@ -321,7 +321,12 @@
     "DAPA-CAPTION" : "Dapa",
     "FROST-GOLEM-CAPTION" : "Frost Golem",
     "MECH-SPIDER-CAPTION" : "Mech-Spider",
-    "ROCK-GOLEM-CAPTION" : "Rock Golem"
+    "ROCK-GOLEM-CAPTION" : "Rock Golem",
+    "IMP-CAPTION" : "Imp",
+    "GUNSLINGER-CAPTION" : "Gunslinger",
+    "BLACK-KNIGHT-CAPTION" : "Black Knight",
+    "CRYOMANCER-CAPTION" : "Cryomancer",
+    "NINJA-CAPTION" : "Ninja"
   },
   "ITEMS" :
   {
