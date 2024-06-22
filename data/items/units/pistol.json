@@ -1,0 +1,23 @@
+{
+    "caption": "PISTOL-CAPTION",
+    "description": "PISTOL-DESCRIPTION",
+    "name": "pistol",
+    "icon": "icon/item/pistol",
+    "texture": "items/pistol",
+    "level": 3,
+    "buy-value": 1900,
+    "sell-value": 190,
+    "adrenaline-cost": 9999,
+    "ability": "weapons/pistol/showdown",
+    "ability-weapon": "units/enemies/gunslinger/pistol",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/pistol"
+        }
+    ]
+}

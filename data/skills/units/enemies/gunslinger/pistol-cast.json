@@ -1,0 +1,64 @@
+{
+    "type": "linear",
+    "name": "pistol",
+    "caption": "PISTOL-CAPTION",
+    "description": "PISTOL-DESCRIPTION",
+    "icon": "icon/skill/PISTOL",  
+    "energy-cost": 0,
+    "cooldown": 0.20,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "sound-name": "special-effects/gun-shot",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "weapon-damage": true,
+    "buff":
+    [
+        {"value": "units/enemies/gunslinger/knockback"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 1.0, "max": 2.0},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 50, "green": 50, "blue": 50, "alpha": 100}, "max":{"red": 100, "green": 100, "blue": 100, "alpha": 150}},
+            "speed": {"min": 100.0, "max": 200.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.05
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 100}, {"green": 100}, {"blue": 100}, {"alpha": 150}],
+        "particles-count": 6,
+        "particles-duration": 0.4,
+        "particles-size": 25.0,
+        "damage": 1,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 800,
+        "range-pos-hit": 30,
+        "speed": 1200,
+        "camera-shake-damage": 0.10,
+        "single-target": true,
+        "wave": true,
+        "center": true,
+        "motion-trail": false,
+        "death-effect": true,
+        "texture": "missile/bullet",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.20,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.00
+            }
+        ]
+    }
+}

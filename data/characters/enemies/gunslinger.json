@@ -1,0 +1,53 @@
+{
+    "caption": "GUNSLINGER-CAPTION",
+    "name": "gunslinger",
+    "intelligence": "gunslinger",
+    "icon": "",
+    "health": 600,
+    "health-regeneration": 2.00,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 350,
+    "wanderer": "wanderer-free-random",
+    "texture": "unit/gunslinger",
+    "weapon": "mobility/punch/punch",
+    "mode-challenge":
+    {
+        "abilities":
+        [
+            {"value": "units/enemies/gunslinger/rollout"}
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/pistol"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/pistol"}
+            ]
+        }
+    ],
+    "level": 21,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

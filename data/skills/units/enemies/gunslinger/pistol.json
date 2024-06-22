@@ -1,0 +1,17 @@
+{
+    "type": "charged",
+    "name": "pistol",
+    "caption": "PISTOL-CAPTION",
+    "description": "PISTOL-DESCRIPTION",
+    "icon": "icon/skill/pistol",
+    "energy-cost": 0,
+    "expiration": 0.00,
+    "cooldown": 1.25,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "charges": 3,
+    "ability": "units/enemies/gunslinger/pistol-cast",
+    "animation": "",
+    "animation-weapon": ""
+}
