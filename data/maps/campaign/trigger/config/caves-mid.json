@@ -26,10 +26,8 @@
             [
                 {"value": "weapons/greatsword"},
                 {"value": "permanents/soulcatcher"},
-                {"value": "permanents/soulcatcher"},
                 {"value": "permanents/golden-ring"},
                 {"value": "permanents/book-of-doom"},
-                {"value": "permanents/soulcatcher"},
                 {"value": "permanents/orb-of-blood"},
                 {"value": "permanents/orb-of-mana"},
                 {"value": "permanents/orb-of-power"},
