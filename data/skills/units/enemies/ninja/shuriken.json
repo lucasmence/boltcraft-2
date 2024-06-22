@@ -1,0 +1,64 @@
+{
+    "type": "linear",
+    "name": "shuriken",
+    "caption": "SHURIKEN-CAPTION",
+    "description": "SHURIKEN-DESCRIPTION",
+    "icon": "icon/skill/shuriken",
+    "energy-cost": 0,
+    "cooldown": 2.00,
+    "cast-time": 0.05,
+    "stop-movement": false,
+    "sound-name": "special-effects/shuriken",
+    "animation": "attack",
+    "buff": 
+    [
+        {"value": "units/enemies/ninja/knockback"}
+    ],
+    "missile":
+    {
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 120}],
+        "particles-count": 8,
+        "particles-duration": 2.0,
+        "particles-size": 40.0,
+        "damage": 1,
+        "bounce": false,
+        "bounce-reduction-percent": 25,
+        "bounce-reduction-max": 50,
+        "bounce-targets": 0,
+        "bounce-range": 300,
+        "bounce-single-target-energy-reduction": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 5,
+        "range": 800,
+        "speed": 800,
+        "camera-shake-damage": 0.10,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "motion-trail": true,
+        "auto-rotate": true,
+        "self-angle": true,
+        "bounce-wall": true,
+        "bounce-wall-reset": true,
+        "bounce-wall-reset-range": true,
+        "bounce-wall-limit": 4,
+        "prop-collide-edge": false,
+        "max-targets": 5,
+        "scale": 1.00,
+        "sound-name-damage": "special-effects/sand",
+        "texture": "missile/shuriken",
+        "attributes":
+        [
+            {
+                "name": "PHYSICAL-POWER",
+                "damage": 0.15,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}

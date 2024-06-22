@@ -1,0 +1,18 @@
+{
+    "type": "multicast",
+    "name": "smokebomb",
+    "caption": "SMOKEBOMB-CAPTION",
+    "description": "SMOKEBOMB-DESCRIPTION",
+    "icon": "icon/skill/smokebomb",
+    "energy-cost": 0,
+    "cooldown": 10.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "abilities":
+    [
+        {"value": "units/enemies/ninja/smokebomb-self"},
+        {"value": "units/enemies/ninja/smokebomb-enemy"}
+    ]        
+}

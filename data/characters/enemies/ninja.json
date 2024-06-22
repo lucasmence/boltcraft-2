@@ -1,0 +1,43 @@
+{
+    "caption": "NINJA-CAPTION",
+    "name": "ninja",
+    "intelligence": "ninja",
+    "icon": "",
+    "health": 750,
+    "health-regeneration": 2.00,
+    "energy": 100,
+    "energy-regeneration": 2.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 350,
+    "wanderer": "wanderer-free",
+    "texture": "unit/ninja",
+    "abilities":
+    [
+        {"value": "units/enemies/ninja/shuriken"},
+        {"value": "units/enemies/ninja/smokebomb"}
+    ],
+    "mode-challenge":
+    {
+        "passives":
+        [
+            {"value": "units/shade/dash-force"}
+        ]
+    },
+    "level": 22,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
