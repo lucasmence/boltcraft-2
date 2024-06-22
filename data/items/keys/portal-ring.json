@@ -1,0 +1,11 @@
+{
+    "caption": "PORTAL-RING-CAPTION",
+    "description": "PORTAL-RING-DESCRIPTION",
+    "name": "portal-ring",
+    "icon": "icon/item/portal-ring",
+    "texture": "items/portal-ring",
+    "level": 1,
+    "buy-value": 0,
+    "sell-value": 0,
+    "type": "power-up"
+}

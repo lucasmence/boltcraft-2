@@ -1,15 +1,20 @@
 {
     "config":"campaign/trigger/config/sanctuary-early",
+    "quest-get-item": "portal-ring",
+    "quest-item-caption": "PORTAL-RING-CAPTION",
+    "quest-item-data": "keys/portal-ring",
+    "quest-item-total": 4,
     "procedural": true,
     "procedural-list": "campaign/sanctuary",
     "procedural-exit-door": "environment/portal",
-    "procedural-room-size": 6,
+    "procedural-room-size": 4,
     "unit-spawn-range": 500.00,
-    "unit-spawn-limit": 8,
+    "unit-spawn-limit": 6,
     "unit-spawn":
     [
-        {"value": "enemies/zombie"},
-        {"value": "enemies/skeleton"}     
+        {"value": "enemies/imp"},
+        {"value": "enemies/gunslinger"},
+        {"value": "enemies/black-knight"}      
     ],
     "exit": "campaign/sanctuary-02"
 }

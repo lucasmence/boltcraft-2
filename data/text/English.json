@@ -146,7 +146,14 @@
     "CAVES-MERCHANT": "Caves Merchant",
     "CAVES-ELSEWHERE": "The Caves",
     "CAVES-SHRINE": "Caves Shrine",
-    "CAVES-VILLAGE": "Caves Village"
+    "CAVES-VILLAGE": "Caves Village",
+    "SANCTUARY-00": "The Black Gate",
+    "SANCTUARY-01": "The Sanctuary",
+    "SANCTUARY-02": "The Sanctuary",
+    "SANCTUARY-03": "The Sanctuary",
+    "SANCTUARY-04": "The Sanctuary",
+    "SANCTUARY-05": "The Sanctuary",
+    "SANCTUARY-MERCHANT": "The Sanctuary Merchant"
   },
   "LOADING" :
   {
@@ -483,6 +490,7 @@
     "RUINED-KEY-CAPTION": "Ruins Key",
     "EMERALD-KEY-CAPTION": "Cave Key",
     "CRYSTAL-KEY-CAPTION": "Sanctuary Key",
+    "PORTAL-RING-CAPTION": "Portal Ring",
 
     "GOLD-COIN-CAPTION": "Gold Coin",
     "DISASSEMBLER-CAPTION": "Disassembler",

@@ -1,0 +1,1 @@
+{"enemies":[],"environment":null,"item":null,"map":{"name":"sanctuary","version":"1.00"},"map-size-x":320,"map-size-y":320,"merchant":null,"music":"sanctuary","particles":"sanctuary","portal":[],"procedural":true,"prop":[],"terrain":[],"terrain-default":null,"trigger":[{"script":"campaign/trigger/sanctuary-02"}],"unit":null}
