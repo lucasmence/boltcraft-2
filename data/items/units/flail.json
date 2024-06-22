@@ -1,0 +1,23 @@
+{
+    "caption": "FLAIL-CAPTION",
+    "description": "FLAIL-DESCRIPTION",
+    "name": "flail",
+    "icon": "icon/item/flail",
+    "texture": "items/flail",
+    "level": 3,
+    "buy-value": 1700,
+    "sell-value": 170,
+    "adrenaline-cost": 999,
+    "ability": "weapons/flail/power-swing",
+    "ability-weapon": "units/enemies/black-knight/flail",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/flail" 
+        }
+    ]
+}

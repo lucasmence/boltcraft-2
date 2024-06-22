@@ -1,0 +1,58 @@
+{
+    "caption": "BLACK-KNIGHT-CAPTION",
+    "name": "black-knight",
+    "intelligence": "black-knight",
+    "icon": "",
+    "health": 850,
+    "health-regeneration": 3.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "movement-speed": 300,
+    "wanderer": "wanderer-free-random",
+    "texture": "unit/black-knight",
+    "weapon": "mobility/punch/punch",
+    "abilities":
+    [
+        
+    ],
+    "mode-challenge":
+    {
+        "items-starter":
+        [
+            {"value": "units/flail-powered"}
+        ]    
+    },
+    "items-starter":
+    [
+        {"value": "units/flail"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 2,
+            "drops":
+            [
+                {"value": "weapons/flail"}
+            ]
+        }
+    ],
+    "level": 21,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
