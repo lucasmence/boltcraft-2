@@ -44,7 +44,7 @@
         "damage-boomerang": 1,
         "damage-type": 0,
         "delay-boomerang": 0.0,
-        "grab-items": true,
+        "grab-items": false,
         "lifesteal": 0.20,
         "critical-chance": 1,
         "range": 500,
