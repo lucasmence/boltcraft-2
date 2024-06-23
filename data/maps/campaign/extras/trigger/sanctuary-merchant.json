@@ -1,4 +1,46 @@
 {  
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then":
+            [  
+                {"action" : "minimap-disable"},
+                {"action" : "trigger-reset"}  
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 30, "unitName" : "hero"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [
+                {"action" : "unit-pause", "strings": [{"value" : "hero"}], "floats": [{"value" : 20.0}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "play-animation", "strings": [{"value": "hero"}, {"value": "stand"}]},  
+                {"action" : "spawn-unit-region", "integers": [{"value": 31}], "strings": [{"value" : "characters/special/shadow-presence"}, {"value": "neutral"}, {"value": "shadow-presence"}], "booleans": [{"value": false}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "unit-cast-skill-region", "strings": [{"value" : "shadow-presence"}, {"value": "gift"}], "integers": [{"value": 31}]},
+                {"action" : "system-sleep", "floatValue": 7.0},
+                {"action" : "unit-remove", "strings": [{"value": "shadow-presence"}]},
+                {"action" : "unit-unpause", "strings": [{"value" : "hero"}]}
+
+                
+            ]        
+        }
+    ],
     "environments-drop": 
     [
         {

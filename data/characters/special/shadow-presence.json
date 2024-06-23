@@ -1,0 +1,36 @@
+{
+    "caption": "?",
+    "name": "?",
+    "intelligence": "none",
+    "icon": "",
+    "health": 10,
+    "health-regeneration": 0.00,
+    "energy": 10,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 0,
+    "texture": "unit/shadow-presence",
+    "tenacity": 100,
+    "aggro-priority": 1,
+    "abilities":
+    [
+        {"value": "units/special/shadow-presence/gift"}
+    ],
+    "level": 0,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
