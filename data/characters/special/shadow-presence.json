@@ -13,6 +13,8 @@
     "texture": "unit/shadow-presence",
     "tenacity": 100,
     "aggro-priority": 1,
+    "invincible": true,
+    "ethereal": true,
     "abilities":
     [
         {"value": "units/special/shadow-presence/gift"}
