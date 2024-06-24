@@ -1,0 +1,63 @@
+{
+    "type": "linear",
+    "name": "lightning-orb",
+    "caption": "LIGHTNING-ORB-CAPTION",
+    "description": "LIGHTNING-ORB-DESCRIPTION",
+    "icon": "icon/skill/lightning-orb",
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.00,
+    "camera-shake": 0.30,
+    "stop-movement": false,
+    "sound-name": "special-effects/spark",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "buff": 
+    [
+        {"value": "units/bosses/lich/staff-1/lightning-orb-knockback"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/bosses/lich/staff-1/lightning-orb-blast"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 1.5, "max": 3.5},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 200, "green": 200, "blue": 0, "alpha": 100}, "max":{"red": 255, "green": 255, "blue": 100, "alpha": 150}},
+            "speed": {"min": 150.0, "max": 150.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.03
+        },
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0,
+        "critical-chance": 1,
+        "range": 900,
+        "speed": 600,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "cast-ability-end": true,
+        "point-area": true,
+        "motion-trail": true,
+        "texture": "missile/lightning-orb",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 150}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.49,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
