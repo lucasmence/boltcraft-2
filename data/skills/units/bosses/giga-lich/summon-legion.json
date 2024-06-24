@@ -1,0 +1,32 @@
+{
+    "type": "summon",
+    "name": "summon-legion",
+    "caption": "SUMMON-LEGION-CAPTION",
+    "description": "SUMMON-LEGION-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "units": 
+    [
+        {"value": "characters/special/lich-black-knight"},
+        {"value": "characters/special/lich-royal-guard"},
+        {"value": "characters/special/lich-huntsman"}
+    ],
+    "duration": 0.00,
+    "range": 64,
+    "distance-spawn": 128,
+    "energy-cost": 0,
+    "cooldown": 20.00,
+    "cast-time": 0.00,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "scale": 1,
+    "particles": {"red": 200, "green": 50, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "sound-name": "special-effects/fire-impact",
+    "animation": "attack",
+    "limit": 1,
+    "follower": false,
+    "give-rewards": false,
+    "random": true,
+    "limit-cast": 0,
+    "attribute-percent": 0.00
+}
