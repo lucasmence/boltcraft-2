@@ -1,0 +1,22 @@
+{
+    "type": "random-cast",
+    "name": "lich-staff",
+    "caption": "LICH-STAFF-CAPTION",
+    "description": "LICH-STAFF-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 6.00,
+    "cast-time": 0.75,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "",
+    "sfx-casting" : "",
+    "animation": "",
+    "camera-shake": 0.30,
+    "abilities":
+    [
+        {"value": "units/bosses/giga-lich/staff-4/cinderstorm"},
+        {"value": "units/bosses/giga-lich/staff-4/pulse"},
+        {"value": "units/bosses/giga-lich/staff-4/icestar"}
+    ]        
+}
