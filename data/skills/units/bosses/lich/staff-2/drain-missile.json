@@ -32,10 +32,10 @@
         "spawn-point": true,
         "caster-position-spawn": false,
         "auto-rotate": true,
-        "motion-trail": false,
+        "motion-trail": true,
         "prop-collide": false,
         "environments-destroy": false,
-        "texture": "missile/blood-wave",
+        "texture": "missile/dark-wave-path",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}]
     }
 }
