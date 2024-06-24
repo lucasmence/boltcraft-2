@@ -1,0 +1,173 @@
+{
+    "trigger":
+    [
+        {"events":
+            [
+                {"event": "unit-kill", "unitName": "giga-lich"}
+            ], 
+            "conditions":
+            [ 
+
+            ],
+            "then": 
+            [
+                {"action" : "music-pause"},
+                {"action" : "system-sleep", "floatValue": 3.0},
+                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "game-event-change", "integerValue": 3}, 
+                {"action" : "music-pause"},
+                {"action" : "camera-move-region", "integers": [{"value": 31}], "floats": [{"value" : 3.0}]},
+                {"action" : "system-sleep", "floatValue": 5.0},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "game-event-change", "integerValue": 1}, 
+                {"action" : "music-change", "strings": [{"value" : "sanctuary"}]},
+                {"action" : "portal-enable", "integers": [{"value": 10}], "booleans": [{"value": true}]}    
+            ]
+        },
+        {   
+            "events":
+            [
+                {"event": "call-event"}
+            ], 
+            "conditions":
+            [
+                {"condition": "get-game-context", "strings": [{"value": "fissure"}]}        
+            ],
+            "then": 
+            [
+                {"action" : "play-sound", "strings": [{"value" : "special-effects/explosion-5"}]},
+                {"action" : "region-terrain-remove", "integers": [{"value" : 20}]},
+                {"action" : "region-terrain-remove", "integers": [{"value" : 21}]},
+                {"action" : "region-terrain-remove", "integers": [{"value" : 22}]},
+                {"action" : "add-wall", "integers": [{"value": 20 }]},
+                {"action" : "add-wall", "integers": [{"value": 21 }]},
+                {"action" : "add-wall", "integers": [{"value": 22 }]}                
+            ]
+        },
+        {"events":
+            [
+                {"event": "unit-kill", "unitName": "boss"}
+            ], 
+            "conditions":
+            [ 
+
+            ],
+            "then": 
+            [
+                {"action" : "music-change", "strings": [{"value" : "sanctuary"}]},
+                {"action" : "music-pause"},
+                {"action" : "unit-kill", "strings": [{"value" : "skeleton-guard-a"}]},
+                {"action" : "unit-kill", "strings": [{"value" : "skeleton-guard-b"}]},
+                {"action" : "system-sleep", "floatValue": 3.0},
+                {"action" : "game-event-change", "integerValue": 3}, 
+                {"action" : "camera-move-region", "integers": [{"value": 32}], "floats": [{"value" : 3.0}]},
+                {"action" : "system-sleep", "floatValue": 3.0},
+                {"action" : "play-sound", "strings": [{"value" : "events/suspense"}]},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "spawn-unit-region", "integers": [{"value": 30}], "strings": [{"value" : "characters/bosses/giga-lich"}, {"value": "enemy"}, {"value": "giga-lich"}], "booleans": [{"value": false}]},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "music-change", "strings": [{"value" : "final-boss"}]}
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 5, "unitName" : "hero"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [  
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "music-pause"}, 
+                {"action" : "camera-move-unit", "unitName": "boss", "floats": [{"value" : 2.0}]},
+                {"action" : "system-sleep", "floatValue": 2.5},
+                {"action" : "play-intro-sound"},
+                {"action" : "camera-shake", "floats": [{"value" : 3.5}]}, 
+                {"action" : "system-sleep", "floatValue": 3.5},
+                {"action" : "camera-move-unit", "unitName": "hero", "floats": [{"value" : 1.0}]},
+                {"action" : "system-sleep", "floatValue": 1.5},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "boss", "floatValue": 5000.0},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "skeleton-guard-a", "floatValue": 5000.0},
+                {"action" : "unit-intelligence-range-min-change", "unitName": "skeleton-guard-b", "floatValue": 5000.0},
+                {"action" : "unit-move-unit", "strings": [{"value" : "skeleton-guard-a"}, {"value": "hero"}]},
+                {"action" : "unit-move-unit", "strings": [{"value" : "skeleton-guard-b"}, {"value": "hero"}]},
+                {"action" : "unit-unpause", "strings": [{"value" : "boss"}]},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "music-change", "strings": [{"value" : "boss"}]}
+            ]
+        },
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [
+                {"action" : "system-sleep", "floatValue": 0.5},
+                {"action" : "portal-enable", "integers": [{"value": 10}], "booleans": [{"value": false}]},
+                {"action" : "minimap-disable"},
+                {"action" : "add-intro-sound", 
+                 "strings": 
+                [
+                    {"value" : "units/demon-laugh-2"}
+                ]}
+            ]
+        }
+    ],
+    "item-drop":
+    [
+        
+    ],
+    "item-drop-list":
+    [
+          
+    ],  
+    "min-food-spawn": 4,
+    "max-food-spawn": 5,
+    "list-food-spawn":
+    [
+        {"value": "foods/carrot"},
+        {"value": "foods/cheese"},
+        {"value": "foods/cookie"}
+    ],
+    "procedural": false,
+    "procedural-list": "",
+    "procedural-exit-door": "",
+    "procedural-room-size": 0,
+    "unit-spawn-range": 200,
+    "unit-spawn-limit": 1,
+    "unit-spawn":
+    [
+        {"value": "bosses/lich"}  
+    ],
+    "merchant-spawn-chance": 0.0,
+    "merchant-spawn":
+    [
+
+    ],
+    "exit": "",
+    "special-exits-chance": 0.0,
+    "special-exits":
+    [
+
+    ]
+
+}
