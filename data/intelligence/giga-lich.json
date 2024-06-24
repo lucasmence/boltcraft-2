@@ -1,0 +1,16 @@
+{
+    "min-range": 3000,
+    "max-range": 0,
+    "default-range": 3000,
+    "follower-range": 200,
+    "chase-time": 10,
+    "reset-time": 4,
+    "reset-chase-when-attacks": true,
+    "skill-range": 
+    [
+        {"value": 3000},
+        {"value": 3000, "health-lesser-than": 85},
+        {"value": 3000, "health-lesser-than": 75},
+        {"value": 3000, "health-lesser-than": 50}
+    ]
+}

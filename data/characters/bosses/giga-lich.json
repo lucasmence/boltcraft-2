@@ -1,0 +1,48 @@
+{
+    "caption": "GIGA-LICH-CAPTION",
+    "name": "giga-lich",
+    "intelligence": "giga-lich",
+    "icon": "",
+    "health": 11000,
+    "health-regeneration": 9.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 0,
+    "sight-radius": 3000.0,
+    "tenacity": 100,
+    "texture": "unit/giga-lich",
+    "elite": true,   
+    "silent": true,
+    "abilities":
+    [
+        {"value": "units/bosses/giga-lich/shadow-beam"},
+        {"value": "units/bosses/giga-lich/lich-staff"},
+        {"value": "units/bosses/giga-lich/summon-legion"},
+        {"value": "units/bosses/giga-lich/fissure"}                    
+    ],
+    "mode-challenge":
+    {   
+        "passives":
+        [
+            {"value": "units/lich/power-boost"}   
+        ]
+    },
+    "level": 25,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

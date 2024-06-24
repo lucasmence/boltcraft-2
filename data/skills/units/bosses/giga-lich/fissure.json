@@ -1,0 +1,18 @@
+{
+    "type": "trigger-event",
+    "name": "fissure",
+    "caption": "FISSURE-CAPTION",
+    "description": "FISSURE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 10.00,
+    "cast-time": 2.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "sound-name": "",
+    "sfx-casting" : "",
+    "animation": "",
+    "camera-shake": 5.00,
+    "limit": 1,
+    "game-context": "fissure"
+}
