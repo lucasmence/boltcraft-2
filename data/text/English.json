@@ -144,16 +144,17 @@
     "CAVES-BOSS": "The Death Pit",
     "CAVES-MIST": "The Mist Caves",
     "CAVES-MERCHANT": "Caves Merchant",
-    "CAVES-ELSEWHERE": "The Caves",
+    "CAVES-ELSEWHERE": "Caves Elsewhere",
     "CAVES-SHRINE": "Caves Shrine",
     "CAVES-VILLAGE": "Caves Village",
     "SANCTUARY-00": "The Black Gate",
-    "SANCTUARY-01": "The Sanctuary",
+    "SANCTUARY-01": "The Sanctuary Entrance",
     "SANCTUARY-02": "The Sanctuary",
     "SANCTUARY-03": "The Sanctuary",
-    "SANCTUARY-04": "The Sanctuary",
-    "SANCTUARY-05": "The Sanctuary",
-    "SANCTUARY-MERCHANT": "The Sanctuary Merchant"
+    "SANCTUARY-04": "The Inner Sanctuary",
+    "SANCTUARY-05": "The Inner Sanctuary",
+    "SANCTUARY-MERCHANT": "The Lobby Chamber",
+    "SANCTUARY-BOSS": "The Throne Room"
   },
   "LOADING" :
   {
@@ -333,7 +334,10 @@
     "GUNSLINGER-CAPTION" : "Gunslinger",
     "BLACK-KNIGHT-CAPTION" : "Black Knight",
     "CRYOMANCER-CAPTION" : "Cryomancer",
-    "NINJA-CAPTION" : "Ninja"
+    "NINJA-CAPTION" : "Ninja",
+    "LICH-CAPTION" : "Lich",
+    "GIGA-LICH-CAPTION" : "Giga Lich",
+    "LICH-STAFF-CAPTION" : "Lich Staff"
   },
   "ITEMS" :
   {
