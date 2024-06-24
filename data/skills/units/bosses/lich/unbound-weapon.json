@@ -1,0 +1,22 @@
+{
+    "type": "multicast",
+    "name": "unbound-weapon",
+    "caption": "UNBOUND-WEAPON-CAPTION",
+    "description": "UNBOUND-WEAPON-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 20.00,
+    "cast-time": 0.00,
+    "camera-shake": 1.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "attack",
+    "animation-weapon": "attack",
+    "limit": 1,
+    "particles": {"red": 255, "green": 100, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "abilities":
+    [
+        {"value": "units/bosses/lich/unbound-weapon-summon"},
+        {"value": "units/bosses/lich/unbound-weapon-disarm"}
+    ]        
+}

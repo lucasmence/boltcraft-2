@@ -1,0 +1,46 @@
+{
+    "caption": "LICH-STAFF-CAPTION",
+    "name": "lich-staff",
+    "intelligence": "lich-staff",
+    "icon": "",
+    "health": 1000,
+    "health-regeneration": 100.00,
+    "energy": 100,
+    "energy-regeneration": 10.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 450,
+    "wanderer": "wanderer-free-random",
+    "texture": "unit/lich-staff",
+    "level": 0,
+    "shadow-position": 0.10,
+    "silent": true,
+    "invincible": true,
+    "ethereal": true,
+    "motion-trail": true,
+    "terrain-immune": true,
+    "abilities":
+    [
+        {"value": "units/bosses/lich/lich-staff"},
+        {"value": "units/bosses/lich/staff-3/firewall"}           
+    ],
+    "passives":
+    [
+        {"value": "units/lich/power-boost"}   
+    ],
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

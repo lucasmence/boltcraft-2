@@ -1,0 +1,49 @@
+{
+    "type": "cone-damage",
+    "name": "firewall-shatter-left",
+    "caption": "FIREWALL-SHATTER-CAPTION",
+    "description": "FIREWALL-SHATTER-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "buy-value": 0,
+    "level": 0,
+    "energy-cost": 0,
+    "missiles": 1,
+    "angle": 180,
+    "angle-initial": 90,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "range": 99999,
+    "stop-movement": false,
+    "damage-once": true,
+    "cast-point": true,
+    "caster-angle": true,
+    "sound-name": "",
+    "animation": "",
+    "buff":
+    [
+        {"value": "units/bosses/lich/staff-3/firewall-shatter-damage"}
+    ],
+    "abilities": 
+    [
+        {"value": "units/bosses/lich/staff-3/firewall-smoke"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": false,
+        "ability-recast-loop": 0.05,
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 300,
+        "speed": 500,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": true,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}]
+    }
+}

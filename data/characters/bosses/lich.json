@@ -1,0 +1,52 @@
+{
+    "caption": "LICH-CAPTION",
+    "name": "lich",
+    "intelligence": "lich",
+    "icon": "",
+    "health": 8000,
+    "health-regeneration": 8.00,
+    "energy": 100,
+    "energy-regeneration": 5.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 280,
+    "sight-radius": 800.0,
+    "tenacity": 0,
+    "texture": "unit/lich",
+    "weapon": "linear/firebolt/firebolt",
+    "elite": true,   
+    "silent": true,
+    "motion-trail": true,
+    "abilities":
+    [
+        {"value": "units/bosses/lich/lich-staff-2"},
+        {"value": "units/bosses/lich/unbound-weapon"}                  
+    ],
+    "mode-challenge":
+    {   
+        "passives":
+        [
+            {"value": "units/lich/power-boost"}   
+        ]
+    },
+    "items-starter":
+    [
+        {"value": "units/lich-staff"}
+    ],
+    "level": 25,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

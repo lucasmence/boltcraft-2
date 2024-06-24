@@ -3,7 +3,7 @@
     "light-color": {"red": 125, "green": 50, "blue": 255, "alpha": 128},
     "light-range": 200,
     "light-intensity": 0.5,
-    "motion-trail-frequency": 0.02,
+    "motion-trail-frequency": 0.10,
     "animation" :
     [
         {

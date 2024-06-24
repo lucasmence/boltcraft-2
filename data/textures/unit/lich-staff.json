@@ -4,6 +4,8 @@
     "light-range": 64,
     "light-distance": 64,
     "light-intensity": 0.5,
+    "shadow-scale": 0.30,
+    "motion-trail-frequency": 0.10,
     "animation" :
     [
         {
