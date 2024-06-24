@@ -15,7 +15,8 @@
     "weapon-damage": true,
     "buff": 
     [
-        {"value": "units/bosses/lich/staff-2/cinderstorm-knockback"}
+        {"value": "units/bosses/lich/staff-2/cinderstorm-knockback"},
+        {"value": "units/bosses/lich/staff-2/cinderstorm-burn"}
     ],
     "missile":
     {
