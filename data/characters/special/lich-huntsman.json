@@ -1,0 +1,49 @@
+{
+    "caption": "HUNTSMAN-CAPTION",
+    "name": "huntsman",
+    "intelligence": "huntsman",
+    "icon": "",
+    "health": 2400,
+    "health-regeneration": 2.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 280,
+    "texture": "unit/huntsman",
+    "weapon": "mobility/punch/punch",
+    "silent": true,
+    "passives":
+    [
+        {"value": "units/huntsman/invisibility"},
+        {"value": "units/huntsman/ghost"}
+    ],
+    "mode-challenge":
+    {
+        "items-starter":
+        [
+            {"value": "units/crossbow-faster"}
+        ],
+        "intelligence": "huntsman-challenge"    
+    },
+    "items-starter":
+    [
+        {"value": "units/crossbow"}
+    ],
+    "level": 10,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 150
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

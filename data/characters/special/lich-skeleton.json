@@ -1,0 +1,54 @@
+{
+    "caption": "SKELETON-CAPTION",
+    "name": "skeleton",
+    "intelligence": "skeleton",
+    "icon": "",
+    "health": 29000,
+    "health-regeneration": 2.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 0,
+    "armor-magical": 0,
+    "movement-speed": 260,
+    "texture": "unit/skeleton",
+    "weapon": "mobility/punch/punch",
+    "silent": true,
+    "mode-challenge":
+    {
+        "intelligence": "skeleton-challenge",
+        "items-starter":
+        [
+            {"value": "units/rusty-bow-faster"}
+        ]    
+    },
+    "items-starter":
+    [
+        {"value": "units/rusty-bow"}
+    ],
+    "item-drop":
+    [
+        {
+            "chance": 100,
+            "drops":
+            [
+                {"value": "weapons/rusty-bow"}
+            ]
+        }
+    ],
+    "level": 10,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 300
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 100
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
