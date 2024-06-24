@@ -1,0 +1,23 @@
+{
+    "caption": "LICH-STAFF-CAPTION",
+    "description": "LICH-STAFF-DESCRIPTION",
+    "name": "lich-staff",
+    "icon": "icon/item/frost-staff",
+    "texture": "items/frost-staff",
+    "level": 5,
+    "buy-value": 0,
+    "sell-value": 0,
+    "adrenaline-cost": 999,
+    "ability": "weapons/frost-staff/coldwave",
+    "ability-weapon": "units/bosses/lich/lich-staff",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": false,
+            "weapon-sfx-flip": {"x": false, "y": false},
+            "weapon-sfx": "weapons/lich-staff"
+        }
+    ]
+}
