@@ -41,7 +41,7 @@
         "lifesteal": 0,
         "critical-chance": 1,
         "range": 1200,
-        "speed": 600,
+        "speed": 400,
         "scale": 1,
         "range-pos-hit": 50,
         "camera-shake-damage": 0.10,

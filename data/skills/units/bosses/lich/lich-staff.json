@@ -1,6 +1,6 @@
 {
     "type": "random-cast",
-    "name": "lich-staff",
+    "name": "lich-staff-ability",
     "caption": "LICH-STAFF-CAPTION",
     "description": "LICH-STAFF-DESCRIPTION",
     "icon": "icon/skill/attack",

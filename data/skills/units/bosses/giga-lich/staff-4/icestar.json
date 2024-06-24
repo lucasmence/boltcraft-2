@@ -50,7 +50,7 @@
         "lifesteal": 0,
         "critical-chance": 1,
         "range": 800,
-        "speed": 800,
+        "speed": 1200,
         "scale": 1,
         "camera-shake-damage": 0.10,
         "auto-rotate": true,
