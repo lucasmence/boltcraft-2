@@ -17,6 +17,6 @@
     "max-targets": 4,
     "missile": "aoe/cyclone/cyclone-missile",
     "animation": "",
-    "sound-name-active": "shuriken"
+    "sound-name-active": "special-effects/shuriken"
     
 }
