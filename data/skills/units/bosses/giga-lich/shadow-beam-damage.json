@@ -1,0 +1,46 @@
+{
+    "type": "beam",
+    "name": "freezing-beam",
+    "caption": "FREEZING-BEAM-CAPTION",
+    "description": "FREEZING-BEAM-DESCRIPTION",
+    "icon": "icon/skill/freezing-beam",
+    "damage": 1,
+    "lifesteal": 0,
+    "critical-chance": 1,
+    "energy-cost": 0,
+    "range": 1600,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "delay": 1.00,
+    "rgba-delay-model": [{"red": 150}, {"green": 100}, {"blue": 200}, {"alpha": 150}],
+    "size-delay-model": [{"width": 64}, {"height": 64}],
+    "stop-movement": true,
+    "missile-center": true,
+    "environment-destroy": true,
+    "scale": 1.0,
+    "special-effect-texture": "beams/shadow-beam",
+    "sound-name": "special-effects/beam",
+    "sound-name-cast": "",
+    "animation": "stand",
+    "angle" : true,
+    "damage-type": 1,
+    "sfx-casting" : "cast/shadow-beam-cast",
+    "sfx-cast-bound" : false,
+    "sfx-damage" : "",
+    "sfx-damage-scale": 1.00,
+    "camera-shake-beam": 0.20,
+    "buff": 
+    [
+        {"value": "units/bosses/giga-lich/shadow-beam-knockback"}
+    ],
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "damage", "coefficient": 0.39}
+            ]
+        }
+    ]
+}

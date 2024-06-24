@@ -1,0 +1,17 @@
+{
+    "type": "multicast",
+    "name": "shadow-beam",
+    "caption": "FREEZING-BEAM-CAPTION",
+    "description": "FREEZING-BEAM-DESCRIPTION",
+    "icon": "icon/skill/freezing-beam",
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "sound-name": "",
+    "animation": "spell",
+    "abilities":
+    [
+        {"value": "units/bosses/giga-lich/shadow-beam-damage"}
+    ]        
+}
