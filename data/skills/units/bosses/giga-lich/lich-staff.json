@@ -4,7 +4,7 @@
     "caption": "LICH-STAFF-CAPTION",
     "description": "LICH-STAFF-DESCRIPTION",
     "icon": "icon/skill/attack",
-    "energy-cost": 1,
+    "energy-cost": 0,
     "cooldown": 6.00,
     "cast-time": 0.75,
     "cast-time-show": true,
