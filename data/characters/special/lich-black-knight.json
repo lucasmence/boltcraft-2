@@ -10,7 +10,7 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "tenacity": 0,
-    "movement-speed": 300,
+    "movement-speed": 320,
     "texture": "unit/black-knight",
     "weapon": "mobility/punch/punch",
     "silent": true,

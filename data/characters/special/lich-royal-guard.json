@@ -10,7 +10,7 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "tenacity": 0,
-    "movement-speed": 250,
+    "movement-speed": 240,
     "texture": "unit/royal-guard",
     "weapon": "mobility/punch/punch",
     "silent": true,
