@@ -12,7 +12,6 @@
     "kite-cooldown-max": 0.05,
     "skill-range": 
     [
-        {"value": 1000},
         {"value": 1000}
     ]
 }

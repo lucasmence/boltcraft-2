@@ -21,8 +21,7 @@
     "terrain-immune": true,
     "abilities":
     [
-        {"value": "units/bosses/lich/lich-staff"},
-        {"value": "units/bosses/lich/staff-3/firewall"}           
+        {"value": "units/bosses/lich/lich-staff"}         
     ],
     "passives":
     [
