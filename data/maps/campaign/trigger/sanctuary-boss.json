@@ -60,10 +60,12 @@
             [
                 {"action" : "music-change", "strings": [{"value" : "sanctuary"}]},
                 {"action" : "music-pause"},
+                {"action" : "system-sleep", "floatValue": 2.0},
                 {"action" : "unit-kill", "strings": [{"value" : "skeleton-guard-a"}]},
                 {"action" : "unit-kill", "strings": [{"value" : "skeleton-guard-b"}]},
                 {"action" : "system-sleep", "floatValue": 3.0},
                 {"action" : "game-event-change", "integerValue": 3}, 
+                {"action" : "music-pause"},
                 {"action" : "camera-move-region", "integers": [{"value": 32}], "floats": [{"value" : 3.0}]},
                 {"action" : "system-sleep", "floatValue": 3.0},
                 {"action" : "play-sound", "strings": [{"value" : "events/suspense"}]},
