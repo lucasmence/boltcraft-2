@@ -5,7 +5,7 @@
     "description": "AMBUSH-DESCRIPTION",
     "icon": "icon/skill/ambush",
     "range": 500,
-    "energy-cost": 32,
+    "energy-cost": 40,
     "cooldown": 13.00,
     "cast-time": 0.00,
     "stop-movement": true,
@@ -22,17 +22,8 @@
     "buff": 
     [
         {"value": "mobility/ambush/damage"},
+        {"value": "mobility/ambush/stun"},
         {"value": "mobility/ambush/silence"},
         {"value": "mobility/ambush/knockback"}
-    ],
-    "attributes":
-    [
-        {
-            "name": "MAGICAL-POWER",
-            "fields":
-            [
-                {"key": "energy-cost", "coefficient": -0.05}
-            ]
-        }
     ]
 }

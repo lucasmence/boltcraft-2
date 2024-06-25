@@ -10,7 +10,7 @@
     "lifesteal": 0,
     "critical-chance": 0,
     "damage-type": 0,
-    "energy-cost": 20,
+    "energy-cost": 35,
     "camera-shake": 0.20,
     "cooldown": 6.00,
     "cast-time": 0.0,
@@ -24,7 +24,8 @@
     "buff": 
     [
         {"value": "mobility/pounce/knockback"},
-        {"value": "mobility/pounce/disarm"}
+        {"value": "mobility/pounce/disarm"},
+        {"value": "mobility/pounce/stun"}
     ],
     "sound-name": "special-effects/knife",
     "animation": "dash",
