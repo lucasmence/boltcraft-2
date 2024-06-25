@@ -14,13 +14,11 @@
     "animation-weapon": "attack",
     "buff": 
     [
-        {"value": "weapons/scythe/knockback"},
-        {"value": "weapons/scythe/execute"}
+        {"value": "weapons/scythe/knockback"}
     ],
     "debuff-second": 
     [
-        {"value": "weapons/scythe/pullback"},
-        {"value": "weapons/scythe/execute"}
+        {"value": "weapons/scythe/pullback"}
     ],
     "missile":
     {
@@ -45,7 +43,7 @@
         "damage-type": 0,
         "delay-boomerang": 0.0,
         "grab-items": false,
-        "lifesteal": 0.20,
+        "lifesteal": 0.25,
         "critical-chance": 1,
         "range": 500,
         "speed": 1500,
@@ -64,7 +62,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 0.50,
+                "damage": 0.80,
                 "damage-boomerang": 0.50,
                 "critical-chance": 0.00,
                 "speed": 0.00,

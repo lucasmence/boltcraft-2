@@ -5,8 +5,8 @@
     "icon": "icon/item/iron-chestplate",
     "texture": "items/iron-chestplate",
     "level": 4,
-    "buy-value": 6100,
+    "buy-value": 6800,
     "sell-value": 2100,
     "health": 250,
-    "armor-physical": 5
+    "armor-physical": 7
 }

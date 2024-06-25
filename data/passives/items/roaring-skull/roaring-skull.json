@@ -4,7 +4,7 @@
     "caption": "ROARING-SKULL-CAPTION",
     "description": "ROARING-SKULL-DESCRIPTION",
     "icon": "icon/passive/shattershield",
-    "cooldown": 1.00,
+    "cooldown": 2.00,
     "abilities": [{"value" : "items/roaring-skull/roaring-skull"}],
     "target-self": false,
     "target-ally": false,

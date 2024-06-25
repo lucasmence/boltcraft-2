@@ -7,7 +7,7 @@
     "icon": "icon/status/shield",
     "caption-status": "SHIELD-VALUE-CAPTION",
     "description-status": "SHIELD-VALUE-DESCRIPTION",
-    "duration": 3.00,
+    "duration": 1.50,
     "damage": 0,
     "damage-instant": 0,
     "damage-instant-percentage": false,

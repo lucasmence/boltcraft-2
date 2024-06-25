@@ -5,7 +5,7 @@
     "description": "SCYTHE-DESCRIPTION",
     "icon": "icon/skill/scythe",
     "energy-cost": 0,
-    "cooldown": 0.30,
+    "cooldown": 0.45,
     "cast-time": 0.05,
     "trigger-ability-on-cast": true,
     "cast-time-show": true,
@@ -43,7 +43,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.40}
+                {"key": "damage", "coefficient": 0.35}
             ]
         }
     ]

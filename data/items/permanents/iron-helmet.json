@@ -7,6 +7,6 @@
     "level": 4,
     "buy-value": 5900,
     "sell-value": 1900,
-    "health-regeneration": 3.0,
-    "armor-physical": 3
+    "health-regeneration": 1.5,
+    "armor-physical": 5
 }

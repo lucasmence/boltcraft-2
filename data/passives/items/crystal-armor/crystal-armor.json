@@ -4,7 +4,7 @@
     "caption": "CRYSTAL-ARMOR-CAPTION",
     "description": "CRYSTAL-ARMOR-DESCRIPTION",
     "icon": "icon/passive/thornmail",
-    "cooldown": 0.00,
+    "cooldown": 0.75,
     "buff": [{"value" : "items/crystal-armor/crystal-armor"}],
     "target-self": false,
     "target-ally": false,
