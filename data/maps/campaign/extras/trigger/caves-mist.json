@@ -136,7 +136,7 @@
     "slider-sfx": "status/minecart",
     "procedural": true,
     "procedural-list": "campaign/caves",
-    "procedural-exit-door": "environment/trapdoor",
+    "procedural-exit-door": "environment/trapdoor-open",
     "procedural-room-size": 3,
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 6,
