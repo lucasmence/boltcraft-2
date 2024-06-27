@@ -66,6 +66,7 @@
                 {"action" : "change-map-particles", "strings": [{"value": "mist-low"}]},
                 {"action" : "camera-move-region", "integers": [{"value": 18}], "floats": [{"value" : 0.0}]},
                 {"action" : "unit-move-region", "strings": [{"value": "boat-mini"}], "integers": [{"value": 19}]},
+                {"action" : "show-credits-label", "strings": [{"value": "the-end"}], "integers": [{"value": 20}]},
                 {"action" : "system-sleep", "floatValue": 12.0},
                 {"action" : "music-change", "strings": [{"value" : "mysterious-place"}]},
                 {"action" : "environment-play-animation", "strings": [{"value" : "shadow"}, {"value" : "awaken"}]},
