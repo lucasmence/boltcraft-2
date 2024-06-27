@@ -8,7 +8,7 @@
     "buy-value": 500,
     "sell-value": 50,
     "adrenaline-cost": 4,
-    "ability": "weapons/sparkling-gloves/zap-bolt",
+    "ability": "weapons/sparkling-gloves/trap-circle",
     "ability-weapon": "weapons/sparkling-gloves/sparkling-gloves",
     "active-tooltip": false,
 

@@ -1,0 +1,70 @@
+{
+    "type": "cone-damage",
+    "name": "sparkling-gloves-blast",
+    "caption": "LIGHTNING-ORB-CAPTION",
+    "description": "LIGHTNING-ORB-DESCRIPTION",
+    "icon": "icon/skill/lightning-orb",
+    "energy-cost": 0,
+    "missiles": 40,
+    "angle": 9.0,
+    "depth": 600,
+    "range": 99999,
+    "cooldown": 0.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "damage-once": true,
+    "sound-name": "special-effects/zap-3",
+    "animation": "attack",
+    "animation-weapon": "",
+    "weapon-damage": true,
+    "buff": 
+    [
+        {"value": "weapons/sparkling-gloves/knockback"}
+    ],
+    "missile":
+    {
+        "shaders":
+        {
+            "shape": "circle",
+            "size": {"min": 0.5, "max": 1.5},
+            "time": {"min": 1.0, "max": 2.0},
+            "color": {"min":{"red": 200, "green": 200, "blue": 0, "alpha": 100}, "max":{"red": 255, "green": 255, "blue": 100, "alpha": 150}},
+            "speed": {"min": 75.0, "max": 150.0},
+            "fade-time": {"min": 1.0, "max": 3.0},
+            "radius": {"min": 16.0, "max": 32.0},
+            "frequency": 0.05
+        },
+        "particles": true,
+        "particles-rgba": [{"red": 255}, {"green": 255}, {"blue": 50}, {"alpha": 125}],
+        "particles-count": 6,
+        "particles-duration": 2.0,
+        "particles-size": 25.0,
+        "caster-position-spawn": false,
+        "damage": 1,
+        "damage-type": 1,
+        "lifesteal": 0.00,
+        "critical-chance": 1,
+        "range": 120,
+        "speed": 1200,
+        "scale": 1,
+        "damage-reduction": 0.00,
+        "auto-rotate": true,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": true,
+        "texture": "missile/spark",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 100}],
+        "attributes":
+        [
+            {
+                "name": "MAGICAL-POWER",
+                "damage": 0.20,
+                "critical-chance": 0.00,
+                "speed": 0.00,
+                "range": 0.00,
+                "scale": 0.0
+            }
+        ]
+    }
+}
