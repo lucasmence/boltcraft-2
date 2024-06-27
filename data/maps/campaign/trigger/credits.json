@@ -1,0 +1,131 @@
+{
+    "trigger":
+    [
+        {
+            "events":
+            [
+                {"event": "initialization"}
+            ],
+            "conditions":
+            [
+
+            ],
+            "then": 
+            [       
+                {"action" : "system-sleep", "floatValue": 0.10},  
+                {"action" : "minimap-disable"},
+                {"action" : "delete-save"},
+                {"action" : "game-event-change", "integerValue": 3},
+                {"action" : "system-sleep", "floatValue": 0.10}, 
+                {"action" : "toggle-control", "booleans": [{"value": false}]},
+                {"action" : "game-event-change", "integerValue": 1},
+                {"action" : "system-sleep", "floatValue": 2.0},
+         
+                {"action" : "unit-move-region", "strings": [{"value": "hero"}], "integers": [{"value": 2}]},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "show-credits-label", "strings": [{"value": "boltcraft-version"}], "integers": [{"value": 1}]},
+                {"action" : "system-sleep", "floatValue": 4.0},
+
+                {"action" : "change-map-particles", "strings": [{"value": "caves"}]},
+                {"action" : "unit-teleport-region", "integers": [{"value" : 3}], "strings": [{"value" : "hero"}]},
+                {"action" : "system-sleep", "floatValue": 0.4},
+                {"action" : "show-credits-label", "strings": [{"value": "testers"}], "integers": [{"value": 5}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "unit-move-region", "strings": [{"value": "hero"}], "integers": [{"value": 4}]},
+                {"action" : "system-sleep", "floatValue": 4.0},
+                {"action" : "show-credits-label", "strings": [{"value": "gameplay-feedback"}], "integers": [{"value": 6}]},
+                {"action" : "system-sleep", "floatValue": 3.0},
+
+                {"action" : "change-map-particles", "strings": [{"value": "ruins"}]},
+                {"action" : "unit-teleport-region", "integers": [{"value" : 7}], "strings": [{"value" : "hero"}]},
+                {"action" : "system-sleep", "floatValue": 0.4},
+                {"action" : "show-credits-label", "strings": [{"value": "features-feedback"}], "integers": [{"value": 9}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "unit-move-region", "strings": [{"value": "hero"}], "integers": [{"value": 8}]},
+                {"action" : "system-sleep", "floatValue": 4.0},
+                {"action" : "show-credits-label", "strings": [{"value": "art-feedback"}], "integers": [{"value": 10}]},
+                {"action" : "system-sleep", "floatValue": 3.0},
+
+                {"action" : "change-map-particles", "strings": [{"value": "woods"}]},
+                {"action" : "unit-teleport-region", "integers": [{"value" : 11}], "strings": [{"value" : "hero"}]},
+                {"action" : "system-sleep", "floatValue": 0.4},
+                {"action" : "show-credits-label", "strings": [{"value": "music-feedback"}], "integers": [{"value": 13}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "unit-move-region", "strings": [{"value": "hero"}], "integers": [{"value": 12}]},
+                {"action" : "system-sleep", "floatValue": 5.0},
+                {"action" : "show-credits-label", "strings": [{"value": "created-by"}], "integers": [{"value": 14}]},
+                {"action" : "camera-move-region", "integers": [{"value": 15}], "floats": [{"value" : 3.0}]},
+                {"action" : "system-sleep", "floatValue": 7.0},
+
+                {"action" : "camera-move-region", "integers": [{"value": 16}], "floats": [{"value" : 0.0}]},
+                {"action" : "unit-move-region", "strings": [{"value": "boat"}], "integers": [{"value": 17}]},
+                {"action" : "system-sleep", "floatValue": 0.4},
+                {"action" : "show-credits-label", "strings": [{"value": "thank-you"}], "integers": [{"value": 21}]},
+                {"action" : "system-sleep", "floatValue": 8.0},
+
+                {"action" : "change-map-particles", "strings": [{"value": "mist-low"}]},
+                {"action" : "camera-move-region", "integers": [{"value": 18}], "floats": [{"value" : 0.0}]},
+                {"action" : "unit-move-region", "strings": [{"value": "boat-mini"}], "integers": [{"value": 19}]},
+                {"action" : "system-sleep", "floatValue": 12.0},
+                {"action" : "music-change", "strings": [{"value" : "mysterious-place"}]},
+                {"action" : "environment-play-animation", "strings": [{"value" : "shadow"}, {"value" : "awaken"}]},
+                {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "play-sound", "strings": [{"value" : "special-effects/evil-laugh-1"}]},
+                {"action" : "system-sleep", "floatValue": 4.0},
+                {"action" : "unit-hide", "floatValue": 9999.0, "strings": [{"value": "hero"}]},
+                {"action" : "unit-teleport-region", "integers": [{"value" : 20}], "strings": [{"value" : "hero"}]},
+                {"action" : "break-map-fog"},
+                {"action" : "apply-map-fog", "integers": [{"value": 500}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "break-map-fog"},
+                {"action" : "apply-map-fog", "integers": [{"value": 400}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "break-map-fog"},
+                {"action" : "apply-map-fog", "integers": [{"value": 300}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "break-map-fog"},
+                {"action" : "apply-map-fog", "integers": [{"value": 200}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "break-map-fog"},
+                {"action" : "apply-map-fog", "integers": [{"value": 100}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
+                {"action" : "break-map-fog"},
+                {"action" : "apply-map-fog", "integers": [{"value": 50}]},
+                {"action" : "system-sleep", "floatValue": 3.0},
+                {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "toggle-control", "booleans": [{"value": true}]},
+                {"action" : "menu-show", "booleans": [{"value": true}]}              
+            ]
+        }
+    ],
+    "item-drop":
+    [
+        
+    ],
+    "item-drop-list":
+    [
+        
+    ],
+    "procedural": false,
+    "procedural-list": "",
+    "procedural-room-size": 0,
+    "procedural-exit-door": "environment/ladder-down",
+    "unit-spawn-range": 0,
+    "unit-spawn-limit": 0,
+    "unit-spawn":
+    [
+        
+    ],
+    "merchant-spawn-chance": 0.0,
+    "merchant-spawn":
+    [
+
+    ],
+    "exit": "",
+    "special-exits-chance": 0.0,
+    "special-exits":
+    [
+
+    ]
+
+}

@@ -83,7 +83,7 @@
     "TRANSLATION-BY" : "Translated by",
     "TRANSLATION-AUTHOR" : "",
     "VERSION" : "Version",
-    "CREATED-BY" : "By",
+    "CREATED-BY" : "Created by",
     "TESTERS" : "Testers",
     "GAMEPLAY-FEEDBACK" : "Gameplay Feedback",
     "FEATURES-FEEDBACK" : "Features Feedback",
@@ -94,7 +94,8 @@
     "TOOLS" : "Tools",
     "WEBSITES" : "Websites",
     "SPECIAL-THANKS-TO" : "Special thanks to",
-    "YOU" : "You"
+    "YOU" : "You",
+    "THANK-YOU" : "Thank you for playing!"
   },
   "MAP" :
   {
@@ -154,7 +155,8 @@
     "SANCTUARY-04": "The Inner Sanctuary",
     "SANCTUARY-05": "The Inner Sanctuary",
     "SANCTUARY-MERCHANT": "The Lobby Chamber",
-    "SANCTUARY-BOSS": "The Throne Room"
+    "SANCTUARY-BOSS": "The Throne Room",
+    "CREDITS": "Credits"
   },
   "LOADING" :
   {
