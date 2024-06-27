@@ -1,9 +1,9 @@
 {
     "type": "attribute-boost",
     "name": "mana-points-regeneration",
-    "caption": "MANA-POINTS-REGENERATION-CAPTION",
-    "description": "MANA-POINTS-REGENERATION-DESCRIPTION",
-    "icon": "icon/passive/super-stats-mana-points-regeneration",
+    "caption": "MANA-POINTS-CAPTION",
+    "description": "MANA-POINTS-DESCRIPTION",
+    "icon": "icon/passive/super-stats-mana-points",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,
@@ -20,6 +20,6 @@
     },
     "stats":
     {
-        "energy-regeneration": 0.50
+        "energy-regeneration": 0.20
     }
 }

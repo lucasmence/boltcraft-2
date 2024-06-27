@@ -21,6 +21,7 @@
     },
     "stats":
     {
-        "health": 100
+        "health": 100,
+        "health-regeneration": 0.40
     }
 }

@@ -952,8 +952,8 @@
     "SECRET-MENU-CAPTION": "Secret Menu",
     "BLACK-OPS-CAPTION": "Black Ops",
 
-    "HEALTH-POINTS-DESCRIPTION": "{info}Health:@ [health]",
-    "MANA-POINTS-DESCRIPTION": "{info}Mana:@ [energy]",
+    "HEALTH-POINTS-DESCRIPTION": "{info}Health:@ [health] \n{info}Health Regeneration:@ [health-regeneration]",
+    "MANA-POINTS-DESCRIPTION": "{info}Mana:@ [energy] \n{info}Mana regeneration:@ [energy-regeneration]",
     "HEALTH-POINTS-REGENERATION-DESCRIPTION": "{info}Health Regeneration:@ [health-regeneration]",
     "MANA-POINTS-REGENERATION-DESCRIPTION": "{info}Mana regeneration:@ [energy-regeneration]",
     "PHYSICAL-POWER-DESCRIPTION": "{info}[PHYSICAL-POWER-CAPTION]:@ [PHYSICAL-POWER]",

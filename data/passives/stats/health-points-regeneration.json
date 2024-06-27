@@ -1,9 +1,9 @@
 {
     "type": "attribute-boost",
     "name": "health-points-regeneration",
-    "caption": "HEALTH-POINTS-REGENERATION-CAPTION",
-    "description": "HEALTH-POINTS-REGENERATION-DESCRIPTION",
-    "icon": "icon/passive/stats-health-points-regeneration",
+    "caption": "HEALTH-POINTS-CAPTION",
+    "description": "HEALTH-POINTS-DESCRIPTION",
+    "icon": "icon/passive/stats-health-points",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,
@@ -20,6 +20,7 @@
     },
     "stats":
     {
-        "health-regeneration": 0.30
+        "health": 50,
+        "health-regeneration": 0.10
     }
 }

@@ -21,6 +21,7 @@
     },
     "stats":
     {
-        "energy": 60
+        "energy": 60,
+        "energy-regeneration": 0.20
     }
 }
