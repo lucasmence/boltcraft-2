@@ -990,7 +990,7 @@
     "EXTRA-SHOT-DESCRIPTION": "When dealing damage, fire an extra projectile. \n{info}Trigger count:@ [trigger-count] \n{info}Damage:@ [<extra-shot>damage] \n{info}Damage type:@ [<extra-shot>damage-type]",
     "FREEZING-FEET-DESCRIPTION": "Dealing damage to a chilled target causes it to become frozen. \n{info}Freeze - duration:@ [<freeze>duration] second(s)",
     "INCINERATE-DESCRIPTION": "Dealing damage causes the target to burn. \n{info}Burning - damage:@ [<burn-incinerate>damage] \n{info}Burning - damage type:@ [<burn-incinerate>damage-type] \n{info}Burning - duration:@ [<burn-incinerate>duration] second(s)",
-    "INK-SHOT-DESCRIPTION": "When dealing damage at a minimum distance, it generates a cloud of ink around the target. \n{info}Slowness:@ [<ink-shot><slow-ink-shot>movement-speed]% \n{info}Slowness - duration:@ [<ink-shot><slow-ink-shot>duration] second(s)",
+    "INK-SHOT-DESCRIPTION": "When dealing damage, it generates a cloud of ink around the target that snares enemies. \n{info}Snare - duration:@ [<ink-shot><snare-ink-shot>duration] second(s)",
     "PIERCING-STRIKE-DESCRIPTION": "Deals extra damage against enemies at long ranges. \n{info}Extra damage:@ [trigger-value-damage-instant]% \n{info}Damage type:@ [<damage-piercing-strike>damage-type] \n{info}Range minimum:@ [<damage-piercing-strike>distance-minimum]",
     "SHARPEYE-DESCRIPTION": "When casting a skill, it reduces the cooldown of other skills. \n{info}Value:@ [cooldown-reduction-value] second(s)",
     "STEAM-DESCRIPTION": "Damaging enemies too close will push them further away. \n{info}Knockback - duration:@ [<knockback>duration] second(s) \n{info}Range maximum:@ [range-check-enemy]",

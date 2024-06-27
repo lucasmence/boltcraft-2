@@ -18,7 +18,7 @@
     "animation-weapon": "",
     "buff": 
     [
-        {"value": "passives/ink-shot/slow"}
+        {"value": "passives/ink-shot/snare"}
     ],
     "abilities": 
     [
@@ -37,7 +37,7 @@
         "damage-type": 1,
         "lifesteal": 0.00,
         "critical-chance": 1,
-        "range": 70,
+        "range": 100,
         "speed": 1200,
         "scale": 1,
         "damage-reduction": 0.00,
