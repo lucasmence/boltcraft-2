@@ -714,7 +714,7 @@
     "TRIDENT-MISSILE-DESCRIPTION": "{info}Damage:@ [<trident-missile>damage] \n{info}Damage type:@ [<trident-missile>damage-type] \n{info}Slowness:@ [<trident-missile><slow>movement-speed]% \n{info}Slowness - duration:@ [<trident-missile><slow>duration] second(s)",
     "ARBALEST-DESCRIPTION": "",
     "GREATSWORD-DESCRIPTION": "",
-    "ARCANE-GREATSTAFF-DESCRIPTION": "{info}Damage:@ [<telekinesis-cast><damage-telekinesis>damage-instant] \n{info}Damage type:@ [<telekinesis-cast><damage-telekinesis>damage-type]",
+    "ARCANE-GREATSTAFF-DESCRIPTION": "{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type]",
     "STAFF-OF-THE-STORMLANDS-DESCRIPTION": "{info}Damage:@ [<spark-direction><spark-missile><spark-effect>damage] \n{info}Damage Type:@ [<spark-direction><spark-missile><spark-effect>damage-type] \n{info}Interval:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s)",
     "PICKAXE-DESCRIPTION": "{info}Damage:@ [<pickaxe-cone>damage] \n{info}Damage type:@ [<pickaxe-cone>damage-type]",
     "FLAME-BOW-DESCRIPTION": "{info}Damage - Min.:@ [<missile>damage,empty] \n{info}Damage - Max.:@ [<missile>damage,full] \n{info}Damage type:@ [<missile>damage-type] \n{info}Charging time:@ [load-time] second(s)  \n{info}Damage - burning:@ [<missile><burning>damage] \n{info}Duration - burning:@ [<missile><burning>duration] second(s)",

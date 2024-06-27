@@ -1,0 +1,19 @@
+{
+    "type": "multi-skill",
+    "name": "arcane-greatstaff",
+    "caption": "ARCANE-GREATSTAFF-CAPTION",
+    "description": "ARCANE-GREATSTAFF-DESCRIPTION",
+    "icon": "icon/skill/arcane-greatstaff",
+    "energy-cost": 0,
+    "duration": 2.00,
+    "cooldown": 2.00,
+    "cast-time": 0.00,
+    "stop-movement": false,
+    "abilities": 
+    [
+        {"value": "weapons/arcane-greatstaff/telekinesis-direction"},
+        {"value": "weapons/arcane-greatstaff/telekinesis-cast"}
+    ],
+    "animation": "attack",
+    "animation-weapon": "attack"
+}
