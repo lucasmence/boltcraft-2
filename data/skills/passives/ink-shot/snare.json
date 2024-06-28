@@ -21,9 +21,11 @@
     "armor-magical": 0,
     "distance": 99999,
     "stop-movement": false,
-    "target-ally": true,
+    "target-ally": false,
     "target-enemy": true,
-    "target-self": true,
+    "target-self": false,
+    "snare": true,
+
     "special-effect-texture": "",
     "rgba": [{"red": 255}, {"green": 50}, {"blue": 125}, {"alpha": 255}],
     "particles": {"red": 255, "green": 50, "blue": 125, "alpha": 100},
