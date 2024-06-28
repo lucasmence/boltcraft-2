@@ -62,6 +62,7 @@
     "sound-volume-general":3,
     "sound-volume-music":1,
     "video-fullscreen":false,
+    "extra-modes":false,
     "video-resolution-height":720,
     "video-resolution-width":1280
  }
