@@ -2,16 +2,16 @@
     "type": "cone-damage",
     "name": "arcane-greatstaff",
     "caption": "ARCANE-GREATSTAFF-CAPTION",
-    "description": "ARCANE-GREATSTAFF-WEAPON-DESCRIPTION",
+    "description": "ARCANE-GREATSTAFF-DESCRIPTION",
     "icon": "icon/skill/arcane-greatstaff",
     "energy-cost": 0,
     "missiles": 6,
     "angle": 4.0,
     "depth": 600,
     "cooldown": 1.50,
-    "cast-time": 0.50,
+    "cast-time": 0.25,
     "cast-time-show": true,
-    "stop-movement": true,
+    "stop-movement": false,
     "damage-once": true,
     "weapon-damage": true,
     "sound-name": "special-effects/faerie-wind",
@@ -19,7 +19,8 @@
     "animation-weapon": "attack",
     "buff": 
     [
-        {"value": "weapons/arcane-greatstaff/knockback-arcane-greatstaff"}
+        {"value": "weapons/arcane-greatstaff/knockback-arcane-greatstaff"},
+        {"value": "buff/adrenaline"}
     ],
     "missile":
     {
