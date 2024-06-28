@@ -14,6 +14,7 @@
             [       
                 {"action" : "system-sleep", "floatValue": 0.10},  
                 {"action" : "minimap-disable"},
+                {"action" : "toggle-extra-modes", "booleans": [{"value": true}]},
                 {"action" : "delete-save"},
                 {"action" : "game-event-change", "integerValue": 3},
                 {"action" : "system-sleep", "floatValue": 0.10}, 
@@ -94,7 +95,10 @@
                 {"action" : "apply-map-fog", "integers": [{"value": 50}]},
                 {"action" : "system-sleep", "floatValue": 3.0},
                 {"action" : "camera-lock-hero", "activated": true},
+                {"action" : "apply-map-fog", "integers": [{"value": 5}]},
+                {"action" : "system-sleep", "floatValue": 1.0},
                 {"action" : "toggle-control", "booleans": [{"value": true}]},
+                {"action" : "extra-modes-info"},
                 {"action" : "menu-show", "booleans": [{"value": true}]}              
             ]
         }
