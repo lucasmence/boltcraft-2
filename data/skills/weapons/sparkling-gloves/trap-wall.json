@@ -1,0 +1,41 @@
+{
+    "type": "linear",
+    "name": "trap-wall",
+    "caption": "TRAP-WALL-CAPTION",
+    "description": "TRAP-WALL-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "energy-cost": 0,
+    "cooldown": 0.50,
+    "camera-shake": 0.50,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "sfx-casting" : "",
+    "sound-name": "special-effects/fire-4",
+    "animation": "spell",
+    "animation-weapon": "spell",
+    "abilities": 
+    [
+        {"value": "weapons/sparkling-gloves/trap-wall-shatter-left"},
+        {"value": "weapons/sparkling-gloves/trap-wall-shatter-right"},
+        {"value": "weapons/sparkling-gloves/trap-wall-trap"}
+    ],
+    "missile":
+    {
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 64,
+        "speed": 1200,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "cast-ability-end": true,
+        "prop-collide": true,
+        "prop-collide-center": true,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}]
+    }
+}
