@@ -246,7 +246,8 @@
     "NONE": "None",
     "SPELL-STEAL-FAILED": "Failed!",
     "NOT-ENOUGH-GOLD" : "Not enough gold!",
-    "MERCHANT-NO-GOLD" : "The merchant doesn't\nhave the gold for that!"
+    "MERCHANT-NO-GOLD" : "The merchant doesn't\nhave the gold for that!",
+    "EXTRA-MODES-INFO" : "You have now unlocked the Challenge Mode and Permadeath Mode!"
   },
   "HELP":
   {
