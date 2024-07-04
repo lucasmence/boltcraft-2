@@ -1,5 +1,6 @@
 {
     "texturename" : "terrain/magma-bubbles",
+    "random-tick": 2.0,
     "animation" :
     [
         {
