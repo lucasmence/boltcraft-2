@@ -105,921 +105,921 @@
     <ClCompile Include="source\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\manager.cpp">
+    <ClCompile Include="source\engine\manager.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\ai\intelligence.cpp">
+    <ClCompile Include="source\engine\ai\intelligence.cpp">
       <Filter>ai</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\combat\damage.cpp">
+    <ClCompile Include="source\engine\combat\damage.cpp">
       <Filter>combat</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\combat\stats.cpp">
+    <ClCompile Include="source\engine\combat\stats.cpp">
       <Filter>combat</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\control\keyboard.cpp">
+    <ClCompile Include="source\engine\control\keyboard.cpp">
       <Filter>control</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\control\control.cpp">
+    <ClCompile Include="source\engine\control\control.cpp">
       <Filter>control</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\RichText\RichText.cpp">
+    <ClCompile Include="source\engine\external\RichText\RichText.cpp">
       <Filter>external\RichText</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\SimpleCollisionDetection\Collision.cpp">
+    <ClCompile Include="source\engine\external\SimpleCollisionDetection\Collision.cpp">
       <Filter>external\SimpleCollisionDetection</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\hud\hud.cpp">
+    <ClCompile Include="source\engine\hud\hud.cpp">
       <Filter>hud</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\item\item.cpp">
+    <ClCompile Include="source\engine\item\item.cpp">
       <Filter>item</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\item\inventory.cpp">
+    <ClCompile Include="source\engine\item\inventory.cpp">
       <Filter>item</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\json.cpp">
+    <ClCompile Include="source\engine\library\json.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\log.cpp">
+    <ClCompile Include="source\engine\library\log.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\missileLib.cpp">
+    <ClCompile Include="source\engine\library\missileLib.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\searchLib.cpp">
+    <ClCompile Include="source\engine\library\searchLib.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\textLib.cpp">
+    <ClCompile Include="source\engine\library\textLib.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\constant.cpp">
+    <ClCompile Include="source\engine\library\constant.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\memory\mapSave.cpp">
+    <ClCompile Include="source\engine\memory\mapSave.cpp">
       <Filter>memory</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\menu\menu.cpp">
+    <ClCompile Include="source\engine\menu\menu.cpp">
       <Filter>menu</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\model\textureLoader.cpp">
+    <ClCompile Include="source\engine\model\textureLoader.cpp">
       <Filter>model</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\model\texturepack.cpp">
+    <ClCompile Include="source\engine\model\texturepack.cpp">
       <Filter>model</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\model\model.cpp">
+    <ClCompile Include="source\engine\model\model.cpp">
       <Filter>model</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\movement\movement.cpp">
+    <ClCompile Include="source\engine\movement\movement.cpp">
       <Filter>movement</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\object\object.cpp">
+    <ClCompile Include="source\engine\object\object.cpp">
       <Filter>object</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\player\player.cpp">
+    <ClCompile Include="source\engine\player\player.cpp">
       <Filter>player</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\portal\portal.cpp">
+    <ClCompile Include="source\engine\portal\portal.cpp">
       <Filter>portal</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\sfx\specialEffect.cpp">
+    <ClCompile Include="source\engine\sfx\specialEffect.cpp">
       <Filter>sfx</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\debug-tool\debugWand.cpp">
+    <ClCompile Include="source\engine\skill\debug-tool\debugWand.cpp">
       <Filter>skill\debug-tool</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\ability.cpp">
+    <ClCompile Include="source\engine\skill\ability.cpp">
       <Filter>skill</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\abilityActive.cpp">
+    <ClCompile Include="source\engine\skill\abilityActive.cpp">
       <Filter>skill</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\buff.cpp">
+    <ClCompile Include="source\engine\skill\buff.cpp">
       <Filter>skill</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\missile.cpp">
+    <ClCompile Include="source\engine\skill\missile.cpp">
       <Filter>skill</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\skillpack.cpp">
+    <ClCompile Include="source\engine\skill\skillpack.cpp">
       <Filter>skill</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\skillSelectUnit.cpp">
+    <ClCompile Include="source\engine\skill\skillSelectUnit.cpp">
       <Filter>skill</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\text\dialog.cpp">
+    <ClCompile Include="source\engine\text\dialog.cpp">
       <Filter>text</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\text\floatingText.cpp">
+    <ClCompile Include="source\engine\text\floatingText.cpp">
       <Filter>text</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\text\language.cpp">
+    <ClCompile Include="source\engine\text\language.cpp">
       <Filter>text</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\trigger\action.cpp">
+    <ClCompile Include="source\engine\trigger\action.cpp">
       <Filter>trigger</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\trigger\condition.cpp">
+    <ClCompile Include="source\engine\trigger\condition.cpp">
       <Filter>trigger</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\trigger\event.cpp">
+    <ClCompile Include="source\engine\trigger\event.cpp">
       <Filter>trigger</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\trigger\trigger.cpp">
+    <ClCompile Include="source\engine\trigger\trigger.cpp">
       <Filter>trigger</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\unit\unit.cpp">
+    <ClCompile Include="source\engine\unit\unit.cpp">
       <Filter>unit</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\world\environment.cpp">
+    <ClCompile Include="source\engine\world\environment.cpp">
       <Filter>world</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\world\map.cpp">
+    <ClCompile Include="source\engine\world\map.cpp">
       <Filter>world</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\world\prop.cpp">
+    <ClCompile Include="source\engine\world\prop.cpp">
       <Filter>world</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\world\terrain.cpp">
+    <ClCompile Include="source\engine\world\terrain.cpp">
       <Filter>world</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\mapLib.cpp">
+    <ClCompile Include="source\engine\library\mapLib.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\world\weather.cpp">
+    <ClCompile Include="source\engine\world\weather.cpp">
       <Filter>world</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\movement\path.cpp">
+    <ClCompile Include="source\engine\movement\path.cpp">
       <Filter>movement</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\mathLib.cpp">
+    <ClCompile Include="source\engine\library\mathLib.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\player\message.cpp">
+    <ClCompile Include="source\engine\player\message.cpp">
       <Filter>player</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\trigger\finder.cpp">
+    <ClCompile Include="source\engine\trigger\finder.cpp">
       <Filter>trigger</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\trigger\script.cpp">
+    <ClCompile Include="source\engine\trigger\script.cpp">
       <Filter>trigger</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\sfxLib.cpp">
+    <ClCompile Include="source\engine\library\sfxLib.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\memory\datafileLoader.cpp">
+    <ClCompile Include="source\engine\memory\datafileLoader.cpp">
       <Filter>memory</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\passive.cpp">
+    <ClCompile Include="source\engine\passive\passive.cpp">
       <Filter>passive</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\passivepack.cpp">
+    <ClCompile Include="source\engine\passive\passivepack.cpp">
       <Filter>passive</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\passivepath.cpp">
+    <ClCompile Include="source\engine\passive\passivepath.cpp">
       <Filter>passive</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveCooldownReduction.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveCooldownReduction.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveAbilityCast.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveAbilityCast.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveRecover.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveRecover.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveAttributeStack.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveAttributeStack.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\memory\listener.cpp">
+    <ClCompile Include="source\engine\memory\listener.cpp">
       <Filter>memory</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\item\merchant.cpp">
+    <ClCompile Include="source\engine\item\merchant.cpp">
       <Filter>item</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\playerLib.cpp">
+    <ClCompile Include="source\engine\library\playerLib.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\memory\save.cpp">
+    <ClCompile Include="source\engine\memory\save.cpp">
       <Filter>memory</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\skillpath.cpp">
+    <ClCompile Include="source\engine\skill\skillpath.cpp">
       <Filter>skill</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillAoeDamage.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillAoeDamage.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillAoeDamageOverTime.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillAoeDamageOverTime.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillAoeTarget.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillAoeTarget.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillBeam.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillBeam.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillBidirecional.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillBidirecional.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillCharged.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillCharged.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillCircular.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillCircular.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillConeDamage.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillConeDamage.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillCycle.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillCycle.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillDash.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillDash.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillLinear.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillLinear.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillLinearBoomerang.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillLinearBoomerang.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillMagicWall.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillMagicWall.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillMultiSkill.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillMultiSkill.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillRest.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillRest.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillSkyfall.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillSkyfall.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillSteelstorm.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillSteelstorm.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillSummon.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillSummon.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillTeleport.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillTeleport.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillTrap.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillTrap.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillWanderer.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillWanderer.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillWormHole.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillWormHole.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\text\messageBox.cpp">
+    <ClCompile Include="source\engine\text\messageBox.cpp">
       <Filter>text</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\text\dialogBox.cpp">
+    <ClCompile Include="source\engine\text\dialogBox.cpp">
       <Filter>text</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\triggerLib.cpp">
+    <ClCompile Include="source\engine\library\triggerLib.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\player\storage.cpp">
+    <ClCompile Include="source\engine\player\storage.cpp">
       <Filter>player</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\Candle\Color.cpp">
+    <ClCompile Include="source\engine\external\Candle\Color.cpp">
       <Filter>external\Candle</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\Candle\Constants.cpp">
+    <ClCompile Include="source\engine\external\Candle\Constants.cpp">
       <Filter>external\Candle</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\Candle\DirectedLight.cpp">
+    <ClCompile Include="source\engine\external\Candle\DirectedLight.cpp">
       <Filter>external\Candle</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\Candle\LightingArea.cpp">
+    <ClCompile Include="source\engine\external\Candle\LightingArea.cpp">
       <Filter>external\Candle</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\Candle\LightSource.cpp">
+    <ClCompile Include="source\engine\external\Candle\LightSource.cpp">
       <Filter>external\Candle</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\Candle\Line.cpp">
+    <ClCompile Include="source\engine\external\Candle\Line.cpp">
       <Filter>external\Candle</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\Candle\Polygon.cpp">
+    <ClCompile Include="source\engine\external\Candle\Polygon.cpp">
       <Filter>external\Candle</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\Candle\RadialLight.cpp">
+    <ClCompile Include="source\engine\external\Candle\RadialLight.cpp">
       <Filter>external\Candle</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\external\Candle\VertexArray.cpp">
+    <ClCompile Include="source\engine\external\Candle\VertexArray.cpp">
       <Filter>external\Candle</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillLoadAbility.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillLoadAbility.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillSpellSteal.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillSpellSteal.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillPassive.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillPassive.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillMulticast.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillMulticast.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\hud\sourceBar.cpp">
+    <ClCompile Include="source\engine\hud\sourceBar.cpp">
       <Filter>hud</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillSacrifice.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillSacrifice.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveSmartBag.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveSmartBag.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillMerchantTravel.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillMerchantTravel.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillRandomCast.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillRandomCast.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillSimulcast.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillSimulcast.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\library\achievements.cpp">
+    <ClCompile Include="source\engine\library\achievements.cpp">
       <Filter>library</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillMetamorphosis.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillMetamorphosis.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\sfx\sight.cpp">
+    <ClCompile Include="source\engine\sfx\sight.cpp">
       <Filter>sfx</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillWeapon.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillWeapon.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillAdaptiveCast.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillAdaptiveCast.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillStackableCast.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillStackableCast.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveAttributeBoost.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveAttributeBoost.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveChestKey.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveChestKey.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveChestAlarm.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveChestAlarm.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillAnimateDead.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillAnimateDead.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\hud\minimap.cpp">
+    <ClCompile Include="source\engine\hud\minimap.cpp">
       <Filter>hud</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveShrine.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveShrine.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillConsecutiveCast.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillConsecutiveCast.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillLockpicking.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillLockpicking.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillAmbush.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillAmbush.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillSubstitution.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillSubstitution.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveAbilityChange.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveAbilityChange.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillSummonMove.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillSummonMove.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\passive\subclass\passiveSecretMenu.cpp">
+    <ClCompile Include="source\engine\passive\subclass\passiveSecretMenu.cpp">
       <Filter>passive\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillItemSpawn.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillItemSpawn.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillStealWeapon.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillStealWeapon.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
-    <ClCompile Include="source\game-core-system\skill\subclass\skillTriggerEvent.cpp">
+    <ClCompile Include="source\engine\skill\subclass\skillTriggerEvent.cpp">
       <Filter>skill\subclass</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="source\game-core-system\manager.hpp">
+    <ClInclude Include="source\engine\manager.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\ai\intelligence.hpp">
+    <ClInclude Include="source\engine\ai\intelligence.hpp">
       <Filter>ai</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\combat\damage.hpp">
+    <ClInclude Include="source\engine\combat\damage.hpp">
       <Filter>combat</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\combat\stats.hpp">
+    <ClInclude Include="source\engine\combat\stats.hpp">
       <Filter>combat</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\control\control.hpp">
+    <ClInclude Include="source\engine\control\control.hpp">
       <Filter>control</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\control\keyboard.hpp">
+    <ClInclude Include="source\engine\control\keyboard.hpp">
       <Filter>control</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\nlohmann\json.hpp">
+    <ClInclude Include="source\engine\external\nlohmann\json.hpp">
       <Filter>external\nlohmann</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\RichText\RichText.hpp">
+    <ClInclude Include="source\engine\external\RichText\RichText.hpp">
       <Filter>external\RichText</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\SimpleCollisionDetection\Collision.h">
+    <ClInclude Include="source\engine\external\SimpleCollisionDetection\Collision.h">
       <Filter>external\SimpleCollisionDetection</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\hud\hud.hpp">
+    <ClInclude Include="source\engine\hud\hud.hpp">
       <Filter>hud</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\item\inventory.hpp">
+    <ClInclude Include="source\engine\item\inventory.hpp">
       <Filter>item</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\item\item.hpp">
+    <ClInclude Include="source\engine\item\item.hpp">
       <Filter>item</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\json.hpp">
+    <ClInclude Include="source\engine\library\json.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\log.hpp">
+    <ClInclude Include="source\engine\library\log.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\missileLib.hpp">
+    <ClInclude Include="source\engine\library\missileLib.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\searchLib.hpp">
+    <ClInclude Include="source\engine\library\searchLib.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\textLib.hpp">
+    <ClInclude Include="source\engine\library\textLib.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\constant.hpp">
+    <ClInclude Include="source\engine\library\constant.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\memory\mapSave.hpp">
+    <ClInclude Include="source\engine\memory\mapSave.hpp">
       <Filter>memory</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\menu\menu.hpp">
+    <ClInclude Include="source\engine\menu\menu.hpp">
       <Filter>menu</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\model\textureLoader.hpp">
+    <ClInclude Include="source\engine\model\textureLoader.hpp">
       <Filter>model</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\model\texturepack.hpp">
+    <ClInclude Include="source\engine\model\texturepack.hpp">
       <Filter>model</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\model\model.hpp">
+    <ClInclude Include="source\engine\model\model.hpp">
       <Filter>model</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\movement\movement.hpp">
+    <ClInclude Include="source\engine\movement\movement.hpp">
       <Filter>movement</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\object\object.hpp">
+    <ClInclude Include="source\engine\object\object.hpp">
       <Filter>object</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\player\player.hpp">
+    <ClInclude Include="source\engine\player\player.hpp">
       <Filter>player</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\portal\portal.hpp">
+    <ClInclude Include="source\engine\portal\portal.hpp">
       <Filter>portal</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\sfx\specialEffect.hpp">
+    <ClInclude Include="source\engine\sfx\specialEffect.hpp">
       <Filter>sfx</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\debug-tool\debugWand.hpp">
+    <ClInclude Include="source\engine\skill\debug-tool\debugWand.hpp">
       <Filter>skill\debug-tool</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\ability.hpp">
+    <ClInclude Include="source\engine\skill\ability.hpp">
       <Filter>skill</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\abilityActive.hpp">
+    <ClInclude Include="source\engine\skill\abilityActive.hpp">
       <Filter>skill</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\buff.hpp">
+    <ClInclude Include="source\engine\skill\buff.hpp">
       <Filter>skill</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\missile.hpp">
+    <ClInclude Include="source\engine\skill\missile.hpp">
       <Filter>skill</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\skillpack.hpp">
+    <ClInclude Include="source\engine\skill\skillpack.hpp">
       <Filter>skill</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\skillSelectUnit.hpp">
+    <ClInclude Include="source\engine\skill\skillSelectUnit.hpp">
       <Filter>skill</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\text\dialog.hpp">
+    <ClInclude Include="source\engine\text\dialog.hpp">
       <Filter>text</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\text\floatingText.hpp">
+    <ClInclude Include="source\engine\text\floatingText.hpp">
       <Filter>text</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\text\language.hpp">
+    <ClInclude Include="source\engine\text\language.hpp">
       <Filter>text</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\trigger\action.hpp">
+    <ClInclude Include="source\engine\trigger\action.hpp">
       <Filter>trigger</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\trigger\condition.hpp">
+    <ClInclude Include="source\engine\trigger\condition.hpp">
       <Filter>trigger</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\trigger\event.hpp">
+    <ClInclude Include="source\engine\trigger\event.hpp">
       <Filter>trigger</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\trigger\trigger.hpp">
+    <ClInclude Include="source\engine\trigger\trigger.hpp">
       <Filter>trigger</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\unit\unit.hpp">
+    <ClInclude Include="source\engine\unit\unit.hpp">
       <Filter>unit</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\world\environment.hpp">
+    <ClInclude Include="source\engine\world\environment.hpp">
       <Filter>world</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\world\map.hpp">
+    <ClInclude Include="source\engine\world\map.hpp">
       <Filter>world</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\world\prop.hpp">
+    <ClInclude Include="source\engine\world\prop.hpp">
       <Filter>world</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\world\terrain.hpp">
+    <ClInclude Include="source\engine\world\terrain.hpp">
       <Filter>world</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\mapLib.hpp">
+    <ClInclude Include="source\engine\library\mapLib.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\world\weather.hpp">
+    <ClInclude Include="source\engine\world\weather.hpp">
       <Filter>world</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\movement\path.hpp">
+    <ClInclude Include="source\engine\movement\path.hpp">
       <Filter>movement</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\mathLib.hpp">
+    <ClInclude Include="source\engine\library\mathLib.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\player\message.hpp">
+    <ClInclude Include="source\engine\player\message.hpp">
       <Filter>player</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\trigger\finder.hpp">
+    <ClInclude Include="source\engine\trigger\finder.hpp">
       <Filter>trigger</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\trigger\script.hpp">
+    <ClInclude Include="source\engine\trigger\script.hpp">
       <Filter>trigger</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\sfxLib.hpp">
+    <ClInclude Include="source\engine\library\sfxLib.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\memory\datafileLoader.hpp">
+    <ClInclude Include="source\engine\memory\datafileLoader.hpp">
       <Filter>memory</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\passive.hpp">
+    <ClInclude Include="source\engine\passive\passive.hpp">
       <Filter>passive</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\passivepack.hpp">
+    <ClInclude Include="source\engine\passive\passivepack.hpp">
       <Filter>passive</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\passivepath.hpp">
+    <ClInclude Include="source\engine\passive\passivepath.hpp">
       <Filter>passive</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveCooldownReduction.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveCooldownReduction.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveAbilityCast.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveAbilityCast.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveRecover.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveRecover.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveAttributeStack.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveAttributeStack.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\memory\listener.hpp">
+    <ClInclude Include="source\engine\memory\listener.hpp">
       <Filter>memory</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\item\merchant.hpp">
+    <ClInclude Include="source\engine\item\merchant.hpp">
       <Filter>item</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\playerLib.hpp">
+    <ClInclude Include="source\engine\library\playerLib.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\memory\save.hpp">
+    <ClInclude Include="source\engine\memory\save.hpp">
       <Filter>memory</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\skillpath.hpp">
+    <ClInclude Include="source\engine\skill\skillpath.hpp">
       <Filter>skill</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillAoeDamage.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillAoeDamage.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillAoeDamageOverTime.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillAoeDamageOverTime.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillAoeTarget.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillAoeTarget.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillBeam.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillBeam.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillBidirecional.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillBidirecional.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillCharged.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillCharged.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillCircular.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillCircular.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillConeDamage.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillConeDamage.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillCycle.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillCycle.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillDash.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillDash.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillLinear.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillLinear.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillLinearBoomerang.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillLinearBoomerang.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillMagicWall.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillMagicWall.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillMultiSkill.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillMultiSkill.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillRest.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillRest.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillSkyfall.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillSkyfall.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillSteelstorm.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillSteelstorm.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillSummon.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillSummon.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillTeleport.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillTeleport.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillTrap.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillTrap.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillWanderer.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillWanderer.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillWormHole.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillWormHole.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\text\messageBox.hpp">
+    <ClInclude Include="source\engine\text\messageBox.hpp">
       <Filter>text</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\text\dialogBox.hpp">
+    <ClInclude Include="source\engine\text\dialogBox.hpp">
       <Filter>text</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\triggerLib.hpp">
+    <ClInclude Include="source\engine\library\triggerLib.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\player\storage.hpp">
+    <ClInclude Include="source\engine\player\storage.hpp">
       <Filter>player</Filter>
     </ClInclude>
     <ClInclude Include="resource.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillLoadAbility.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillLoadAbility.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillSpellSteal.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillSpellSteal.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillPassive.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillPassive.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillMulticast.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillMulticast.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\hud\sourceBar.hpp">
+    <ClInclude Include="source\engine\hud\sourceBar.hpp">
       <Filter>hud</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillSacrifice.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillSacrifice.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveSmartBag.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveSmartBag.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillMerchantTravel.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillMerchantTravel.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillRandomCast.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillRandomCast.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillSimulcast.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillSimulcast.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamapplist.h">
+    <ClInclude Include="source\engine\external\steam\isteamapplist.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamapps.h">
+    <ClInclude Include="source\engine\external\steam\isteamapps.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamappticket.h">
+    <ClInclude Include="source\engine\external\steam\isteamappticket.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamclient.h">
+    <ClInclude Include="source\engine\external\steam\isteamclient.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamcontroller.h">
+    <ClInclude Include="source\engine\external\steam\isteamcontroller.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamfriends.h">
+    <ClInclude Include="source\engine\external\steam\isteamfriends.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamgamecoordinator.h">
+    <ClInclude Include="source\engine\external\steam\isteamgamecoordinator.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamgameserver.h">
+    <ClInclude Include="source\engine\external\steam\isteamgameserver.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamgameserverstats.h">
+    <ClInclude Include="source\engine\external\steam\isteamgameserverstats.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamhtmlsurface.h">
+    <ClInclude Include="source\engine\external\steam\isteamhtmlsurface.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamhttp.h">
+    <ClInclude Include="source\engine\external\steam\isteamhttp.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteaminput.h">
+    <ClInclude Include="source\engine\external\steam\isteaminput.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteaminventory.h">
+    <ClInclude Include="source\engine\external\steam\isteaminventory.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteammatchmaking.h">
+    <ClInclude Include="source\engine\external\steam\isteammatchmaking.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteammusic.h">
+    <ClInclude Include="source\engine\external\steam\isteammusic.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteammusicremote.h">
+    <ClInclude Include="source\engine\external\steam\isteammusicremote.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamnetworking.h">
+    <ClInclude Include="source\engine\external\steam\isteamnetworking.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamnetworkingmessages.h">
+    <ClInclude Include="source\engine\external\steam\isteamnetworkingmessages.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamnetworkingsockets.h">
+    <ClInclude Include="source\engine\external\steam\isteamnetworkingsockets.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamnetworkingutils.h">
+    <ClInclude Include="source\engine\external\steam\isteamnetworkingutils.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamparentalsettings.h">
+    <ClInclude Include="source\engine\external\steam\isteamparentalsettings.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamps3overlayrenderer.h">
+    <ClInclude Include="source\engine\external\steam\isteamps3overlayrenderer.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamremoteplay.h">
+    <ClInclude Include="source\engine\external\steam\isteamremoteplay.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamremotestorage.h">
+    <ClInclude Include="source\engine\external\steam\isteamremotestorage.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamscreenshots.h">
+    <ClInclude Include="source\engine\external\steam\isteamscreenshots.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamugc.h">
+    <ClInclude Include="source\engine\external\steam\isteamugc.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamuser.h">
+    <ClInclude Include="source\engine\external\steam\isteamuser.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamuserstats.h">
+    <ClInclude Include="source\engine\external\steam\isteamuserstats.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamutils.h">
+    <ClInclude Include="source\engine\external\steam\isteamutils.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\isteamvideo.h">
+    <ClInclude Include="source\engine\external\steam\isteamvideo.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\matchmakingtypes.h">
+    <ClInclude Include="source\engine\external\steam\matchmakingtypes.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steam_api.h">
+    <ClInclude Include="source\engine\external\steam\steam_api.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steam_api_common.h">
+    <ClInclude Include="source\engine\external\steam\steam_api_common.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steam_api_flat.h">
+    <ClInclude Include="source\engine\external\steam\steam_api_flat.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steam_api_internal.h">
+    <ClInclude Include="source\engine\external\steam\steam_api_internal.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steam_gameserver.h">
+    <ClInclude Include="source\engine\external\steam\steam_gameserver.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steamclientpublic.h">
+    <ClInclude Include="source\engine\external\steam\steamclientpublic.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steamencryptedappticket.h">
+    <ClInclude Include="source\engine\external\steam\steamencryptedappticket.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steamhttpenums.h">
+    <ClInclude Include="source\engine\external\steam\steamhttpenums.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steamnetworkingfakeip.h">
+    <ClInclude Include="source\engine\external\steam\steamnetworkingfakeip.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steamnetworkingtypes.h">
+    <ClInclude Include="source\engine\external\steam\steamnetworkingtypes.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steamps3params.h">
+    <ClInclude Include="source\engine\external\steam\steamps3params.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steamtypes.h">
+    <ClInclude Include="source\engine\external\steam\steamtypes.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\external\steam\steamuniverse.h">
+    <ClInclude Include="source\engine\external\steam\steamuniverse.h">
       <Filter>external\steam</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\library\achievements.hpp">
+    <ClInclude Include="source\engine\library\achievements.hpp">
       <Filter>library</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillMetamorphosis.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillMetamorphosis.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\sfx\sight.hpp">
+    <ClInclude Include="source\engine\sfx\sight.hpp">
       <Filter>sfx</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillWeapon.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillWeapon.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillAdaptiveCast.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillAdaptiveCast.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillStackableCast.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillStackableCast.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveAttributeBoost.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveAttributeBoost.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveChestKey.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveChestKey.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveChestAlarm.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveChestAlarm.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillAnimateDead.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillAnimateDead.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\hud\minimap.hpp">
+    <ClInclude Include="source\engine\hud\minimap.hpp">
       <Filter>hud</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveShrine.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveShrine.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillConsecutiveCast.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillConsecutiveCast.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillLockpicking.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillLockpicking.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillAmbush.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillAmbush.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillSubstitution.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillSubstitution.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveAbilityChange.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveAbilityChange.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillSummonMove.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillSummonMove.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\passive\subclass\passiveSecretMenu.hpp">
+    <ClInclude Include="source\engine\passive\subclass\passiveSecretMenu.hpp">
       <Filter>passive\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillItemSpawn.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillItemSpawn.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillStealWeapon.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillStealWeapon.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
-    <ClInclude Include="source\game-core-system\skill\subclass\skillTriggerEvent.hpp">
+    <ClInclude Include="source\engine\skill\subclass\skillTriggerEvent.hpp">
       <Filter>skill\subclass</Filter>
     </ClInclude>
   </ItemGroup>
@@ -1029,7 +1029,7 @@
     </ResourceCompile>
   </ItemGroup>
   <ItemGroup>
-    <None Include="source\game-core-system\external\steam\steam_api.json">
+    <None Include="source\engine\external\steam\steam_api.json">
       <Filter>external\steam</Filter>
     </None>
   </ItemGroup>

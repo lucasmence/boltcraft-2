@@ -4,8 +4,8 @@
 	<iostream>
 	<stdlib.h>
 	<vector>
-	"game-core-system/manager.hpp"
-	"game-core-system/library/save.hpp"
+	"engine/manager.hpp"
+	"engine/library/save.hpp"
 
 1525812018 d:\programacao\codeblocks\sfml-2.5.1\include\sfml\graphics.hpp
 	<SFML/Window.hpp>
@@ -416,7 +416,7 @@
 	<SFML/Graphics/Drawable.hpp>
 	<SFML/Window/GlResource.hpp>
 
-1603711835 d:\programacao\boltcraft-classic\source\game-core-system\manager.hpp
+1603711835 d:\programacao\boltcraft-classic\source\engine\manager.hpp
 	<list>
 	<vector>
 	<iostream>
@@ -4404,7 +4404,7 @@
 	<SFML/Audio/Export.hpp>
 	<string>
 
-1602637641 d:\programacao\boltcraft-classic\source\game-core-system\unit\unit.hpp
+1602637641 d:\programacao\boltcraft-classic\source\engine\unit\unit.hpp
 	<vector>
 	"../object/object.hpp"
 	"../model/texturepack.hpp"
@@ -4417,17 +4417,17 @@
 	"../item/inventory.hpp"
 	"../library/json.hpp"
 
-1587837456 d:\programacao\boltcraft-classic\source\game-core-system\object\object.hpp
+1587837456 d:\programacao\boltcraft-classic\source\engine\object\object.hpp
 	<string>
 	<SFML/Graphics.hpp>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\model\texturepack.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\model\texturepack.hpp
 	<SFML/Graphics.hpp>
 	<string.h>
 	<list>
 	"../library/json.hpp"
 
-1587683302 d:\programacao\boltcraft-classic\source\game-core-system\library\json.hpp
+1587683302 d:\programacao\boltcraft-classic\source\engine\library\json.hpp
 	<iostream>
 	<fstream>
 	<string>
@@ -5264,7 +5264,7 @@
 	<boost/algorithm/string/finder.hpp>
 	<boost/algorithm/string/formatter.hpp>
 
-1575197604 d:\programacao\boltcraft-classic\source\game-core-system\external\nlohmann\json.hpp
+1575197604 d:\programacao\boltcraft-classic\source\engine\external\nlohmann\json.hpp
 	<algorithm>
 	<cassert>
 	<ciso646>
@@ -5432,67 +5432,67 @@
 	<limits>
 	<type_traits>
 
-1602704492 d:\programacao\boltcraft-classic\source\game-core-system\movement\movement.hpp
+1602704492 d:\programacao\boltcraft-classic\source\engine\movement\movement.hpp
 	<cmath>
 	"../object/object.hpp"
 	"path.hpp"
 	<iostream>
 
-1587837102 d:\programacao\boltcraft-classic\source\game-core-system\movement\path.hpp
+1587837102 d:\programacao\boltcraft-classic\source\engine\movement\path.hpp
 	"../object/object.hpp"
 	<list>
 
-1602987236 d:\programacao\boltcraft-classic\source\game-core-system\combat\stats.hpp
+1602987236 d:\programacao\boltcraft-classic\source\engine\combat\stats.hpp
 	<string>
 	<vector>
 
-1602849026 d:\programacao\boltcraft-classic\source\game-core-system\skill\ability.hpp
+1602849026 d:\programacao\boltcraft-classic\source\engine\skill\ability.hpp
 	"../object/object.hpp"
 	"../library/json.hpp"
 	"../library/textLib.hpp"
 	<iostream>
 	<boost/lexical_cast.hpp>
 
-1603452450 d:\programacao\boltcraft-classic\source\game-core-system\library\textlib.hpp
+1603452450 d:\programacao\boltcraft-classic\source\engine\library\textlib.hpp
 	<string>
 
-1592763842 d:\programacao\boltcraft-classic\source\game-core-system\ai\intelligence.hpp
+1592763842 d:\programacao\boltcraft-classic\source\engine\ai\intelligence.hpp
 	<SFML/Graphics.hpp>
 	<vector>
 
-1593222957 d:\programacao\boltcraft-classic\source\game-core-system\text\dialog.hpp
+1593222957 d:\programacao\boltcraft-classic\source\engine\text\dialog.hpp
 	"../library/json.hpp"
 	<vector>
 
-1587832685 d:\programacao\boltcraft-classic\source\game-core-system\item\inventory.hpp
+1587832685 d:\programacao\boltcraft-classic\source\engine\item\inventory.hpp
 	<list>
 	"item.hpp"
 
-1602985112 d:\programacao\boltcraft-classic\source\game-core-system\item\item.hpp
+1602985112 d:\programacao\boltcraft-classic\source\engine\item\item.hpp
 	<vector>
 	"../object/object.hpp"
 	"../model/model.hpp"
 	"../combat/stats.hpp"
 	"../skill/ability.hpp"
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\model\model.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\model\model.hpp
 	"../object/object.hpp"
 	"texturepack.hpp"
 	<memory>
 
-1588728335 d:\programacao\boltcraft-classic\source\game-core-system\world\prop.hpp
+1588728335 d:\programacao\boltcraft-classic\source\engine\world\prop.hpp
 	"../object/object.hpp"
 	"../model/model.hpp"
 
-1588728235 d:\programacao\boltcraft-classic\source\game-core-system\world\environment.hpp
+1588728235 d:\programacao\boltcraft-classic\source\engine\world\environment.hpp
 	"../object/object.hpp"
 	"../model/model.hpp"
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\sfx\specialeffect.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\sfx\specialeffect.hpp
 	"../object/object.hpp"
 	"../model/model.hpp"
 
-1603215920 d:\programacao\boltcraft-classic\source\game-core-system\skill\missile.hpp
+1603215920 d:\programacao\boltcraft-classic\source\engine\skill\missile.hpp
 	"../object/object.hpp"
 	"../model/model.hpp"
 	"../movement/movement.hpp"
@@ -5501,15 +5501,15 @@
 	"../library/missileLib.hpp"
 	<vector>
 
-1603126443 d:\programacao\boltcraft-classic\source\game-core-system\combat\damage.hpp
+1603126443 d:\programacao\boltcraft-classic\source\engine\combat\damage.hpp
 	<SFML/Graphics.hpp>
 	"../text/floatingText.hpp"
 	"stats.hpp"
 
-1603106288 d:\programacao\boltcraft-classic\source\game-core-system\text\floatingtext.hpp
+1603106288 d:\programacao\boltcraft-classic\source\engine\text\floatingtext.hpp
 	"../object/object.hpp"
 
-1602810434 d:\programacao\boltcraft-classic\source\game-core-system\library\missilelib.hpp
+1602810434 d:\programacao\boltcraft-classic\source\engine\library\missilelib.hpp
 	<iostream>
 	<string>
 	<vector>
@@ -5518,14 +5518,14 @@
 	"../combat/damage.hpp"
 	"../combat/stats.hpp"
 
-1602209880 d:\programacao\boltcraft-classic\source\game-core-system\menu\menu.hpp
+1602209880 d:\programacao\boltcraft-classic\source\engine\menu\menu.hpp
 	<vector>
 	<string>
 	<SFML/Graphics.hpp>
 	"../model/model.hpp"
 	"../library/json.hpp"
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\skillpath.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\skillpath.hpp
 	"skillAoeDamage.hpp"
 	"skillAoeDamageOverTime.hpp"
 	"skillDash.hpp"
@@ -5552,45 +5552,45 @@
 	"../buff.hpp"
 	"../debug-tool/debugWand.hpp"
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillaoedamage.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillaoedamage.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../buff.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1602849082 d:\programacao\boltcraft-classic\source\game-core-system\skill\abilityactive.hpp
+1602849082 d:\programacao\boltcraft-classic\source\engine\skill\abilityactive.hpp
 	"ability.hpp"
 	"buff.hpp"
 
-1602511423 d:\programacao\boltcraft-classic\source\game-core-system\skill\buff.hpp
+1602511423 d:\programacao\boltcraft-classic\source\engine\skill\buff.hpp
 	"missile.hpp"
 	"skillSelectUnit.hpp"
 	"../sfx/specialEffect.hpp"
 	"../library/json.hpp"
 	<iostream>
 
-1602716540 d:\programacao\boltcraft-classic\source\game-core-system\skill\skillselectunit.hpp
+1602716540 d:\programacao\boltcraft-classic\source\engine\skill\skillselectunit.hpp
 	"ability.hpp"
 	"missile.hpp"
 	"../sfx/specialEffect.hpp"
 	"../library/json.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillaoedamageovertime.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillaoedamageovertime.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../buff.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skilldash.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skilldash.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skilllinear.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skilllinear.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../buff.hpp"
@@ -5598,17 +5598,17 @@
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skilllinearboomerang.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skilllinearboomerang.hpp
 	"skillLinear.hpp"
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillsteelstorm.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillsteelstorm.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../../library/missileLib.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillconedamage.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillconedamage.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../buff.hpp"
@@ -5616,47 +5616,47 @@
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillbeam.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillbeam.hpp
 	"../abilityActive.hpp"
 	"../buff.hpp"
 	"../../movement/movement.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillteleport.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillteleport.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillsummon.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillsummon.hpp
 	"../abilityActive.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1596573993 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillwanderer.hpp
+1596573993 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillwanderer.hpp
 	"../abilityActive.hpp"
 	"../../library/json.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillrest.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillrest.hpp
 	"../abilityActive.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillcharged.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillcharged.hpp
 	"../abilityActive.hpp"
 	"../../library/json.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skilltrap.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skilltrap.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../buff.hpp"
 	"../../library/missileLib.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillpursuit.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillpursuit.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../buff.hpp"
@@ -5665,7 +5665,7 @@
 	<iostream>
 	<vector>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillmultiskill.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillmultiskill.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../buff.hpp"
@@ -5673,7 +5673,7 @@
 	<iostream>
 	<vector>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillmagicwall.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillmagicwall.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../buff.hpp"
@@ -5681,17 +5681,17 @@
 	"../../library/missileLib.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillskyfall.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillskyfall.hpp
 	"../abilityActive.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillbidirecional.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillbidirecional.hpp
 	"../abilityActive.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillaoetarget.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillaoetarget.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../buff.hpp"
@@ -5699,41 +5699,41 @@
 	"../../library/missileLib.hpp"
 	<iostream>
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillwormhole.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillwormhole.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1603313905 d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillcircular.hpp
+1603313905 d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillcircular.hpp
 	"../abilityActive.hpp"
 	"../missile.hpp"
 	"../../sfx/specialEffect.hpp"
 	<iostream>
 
-1594237700 d:\programacao\boltcraft-classic\source\game-core-system\skill\debug-tool\debugwand.hpp
+1594237700 d:\programacao\boltcraft-classic\source\engine\skill\debug-tool\debugwand.hpp
 	"../skillSelectUnit.hpp"
 	"../../library/json.hpp"
 	<iostream>
 
-1587686058 d:\programacao\boltcraft-classic\source\game-core-system\sound\soundtrack.hpp
+1587686058 d:\programacao\boltcraft-classic\source\engine\sound\soundtrack.hpp
 	<SFML/Audio.hpp>
 	"../object/object.hpp"
 
-1587837506 d:\programacao\boltcraft-classic\source\game-core-system\player\player.hpp
+1587837506 d:\programacao\boltcraft-classic\source\engine\player\player.hpp
 	<string>
 	"../control/control.hpp"
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\control\control.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\control\control.hpp
 	<string>
 	<list>
 	<SFML/Graphics.hpp>
 
-1603040322 d:\programacao\boltcraft-classic\source\game-core-system\hud\hud.hpp
+1603040322 d:\programacao\boltcraft-classic\source\engine\hud\hud.hpp
 	"../unit/unit.hpp"
 	"../external/RichText/RichText.hpp"
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\external\richtext\richtext.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\external\richtext\richtext.hpp
 	<vector>
 	<SFML/Graphics/Transformable.hpp>
 	<SFML/Graphics/Drawable.hpp>
@@ -5741,72 +5741,72 @@
 	<SFML/Graphics/Text.hpp>
 	<SFML/System/Vector2.hpp>
 
-1593268280 d:\programacao\boltcraft-classic\source\game-core-system\world\map.hpp
+1593268280 d:\programacao\boltcraft-classic\source\engine\world\map.hpp
 	<SFML/Graphics.hpp>
 	<string>
 	<vector>
 	"../library/json.hpp"
 
-1592826661 d:\programacao\boltcraft-classic\source\game-core-system\portal\portal.hpp
+1592826661 d:\programacao\boltcraft-classic\source\engine\portal\portal.hpp
 	"../object/object.hpp"
 
-1588122399 d:\programacao\boltcraft-classic\source\game-core-system\text\language.hpp
+1588122399 d:\programacao\boltcraft-classic\source\engine\text\language.hpp
 	"../library/json.hpp"
 
-1590517014 d:\programacao\boltcraft-classic\source\game-core-system\world\terrain.hpp
+1590517014 d:\programacao\boltcraft-classic\source\engine\world\terrain.hpp
 	"../model/model.hpp"
 
-1597973306 d:\programacao\boltcraft-classic\source\game-core-system\memory\mapsave.hpp
+1597973306 d:\programacao\boltcraft-classic\source\engine\memory\mapsave.hpp
 	<SFML/Graphics.hpp>
 	<string>
 	<list>
 	"../combat/stats.hpp"
 
-1587686094 d:\programacao\boltcraft-classic\source\game-core-system\trigger\trigger.hpp
+1587686094 d:\programacao\boltcraft-classic\source\engine\trigger\trigger.hpp
 	"../object/object.hpp"
 	"event.hpp"
 	"condition.hpp"
 	"action.hpp"
 	<vector>
 
-1588122486 d:\programacao\boltcraft-classic\source\game-core-system\trigger\event.hpp
+1588122486 d:\programacao\boltcraft-classic\source\engine\trigger\event.hpp
 	<string>
 
-1588122458 d:\programacao\boltcraft-classic\source\game-core-system\trigger\condition.hpp
+1588122458 d:\programacao\boltcraft-classic\source\engine\trigger\condition.hpp
 	<string>
 
-1601517402 d:\programacao\boltcraft-classic\source\game-core-system\trigger\action.hpp
+1601517402 d:\programacao\boltcraft-classic\source\engine\trigger\action.hpp
 	<string>
 	<vector>
 
-1603452208 d:\programacao\boltcraft-classic\source\game-core-system\library\log.hpp
+1603452208 d:\programacao\boltcraft-classic\source\engine\library\log.hpp
 	<string>
 	<ctime>
 
-1603191698 d:\programacao\boltcraft-classic\source\game-core-system\library\constant.hpp
+1603191698 d:\programacao\boltcraft-classic\source\engine\library\constant.hpp
 	<iostream>
 	<string>
 	<vector>
 	"json.hpp"
 
-1603907643 d:\programacao\boltcraft-classic\source\game-core-system\library\save.hpp
+1603907643 d:\programacao\boltcraft-classic\source\engine\library\save.hpp
 	<iostream>
 	<string>
 	<vector>
 	"json.hpp"
 
-1601248395 d:\programacao\boltcraft-classic\source\game-core-system\model\textureloader.hpp
+1601248395 d:\programacao\boltcraft-classic\source\engine\model\textureloader.hpp
 	<SFML/Graphics.hpp>
 	<string.h>
 
-1602515247 source:d:\programacao\boltcraft-classic\source\game-core-system\ai\intelligence.cpp
+1602515247 source:d:\programacao\boltcraft-classic\source\engine\ai\intelligence.cpp
 	"intelligence.hpp"
 	"../unit/unit.hpp"
 	"../library/json.hpp"
 	"../manager.hpp"
 	<cmath>
 
-1603192306 source:d:\programacao\boltcraft-classic\source\game-core-system\combat\damage.cpp
+1603192306 source:d:\programacao\boltcraft-classic\source\engine\combat\damage.cpp
 	<boost/lexical_cast.hpp>
 	<math.h>
 	<time.h>
@@ -5815,25 +5815,25 @@
 	"../unit/unit.hpp"
 	"../library/constant.hpp"
 
-1602987255 source:d:\programacao\boltcraft-classic\source\game-core-system\combat\stats.cpp
+1602987255 source:d:\programacao\boltcraft-classic\source\engine\combat\stats.cpp
 	"stats.hpp"
 	<cmath>
 	<iostream>
 
-1602440414 source:d:\programacao\boltcraft-classic\source\game-core-system\control\control.cpp
+1602440414 source:d:\programacao\boltcraft-classic\source\engine\control\control.cpp
 	"control.hpp"
 	"../library/json.hpp"
 	"keyboard.hpp"
 
-1581452488 d:\programacao\boltcraft-classic\source\game-core-system\control\keyboard.hpp
+1581452488 d:\programacao\boltcraft-classic\source\engine\control\keyboard.hpp
 	<string>
 	<list>
 	<SFML/Graphics.hpp>
 
-1581452488 source:d:\programacao\boltcraft-classic\source\game-core-system\control\keyboard.cpp
+1581452488 source:d:\programacao\boltcraft-classic\source\engine\control\keyboard.cpp
 	"keyboard.hpp"
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\external\richtext\richtext.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\external\richtext\richtext.cpp
 	<cassert>
 	<cmath>
 	"RichText.hpp"
@@ -5842,15 +5842,15 @@
 	<SFML/Graphics/RenderTarget.hpp>
 	<SFML/System/String.hpp>
 
-1602071696 source:d:\programacao\boltcraft-classic\source\game-core-system\external\simplecollisiondetection\collision.cpp
+1602071696 source:d:\programacao\boltcraft-classic\source\engine\external\simplecollisiondetection\collision.cpp
 	<SFML/Graphics.hpp>
 	<map>
 	"Collision.h"
 
-1602071686 d:\programacao\boltcraft-classic\source\game-core-system\external\simplecollisiondetection\collision.h
+1602071686 d:\programacao\boltcraft-classic\source\engine\external\simplecollisiondetection\collision.h
 	<SFML/Graphics.hpp>
 
-1603192868 source:d:\programacao\boltcraft-classic\source\game-core-system\hud\hud.cpp
+1603192868 source:d:\programacao\boltcraft-classic\source\engine\hud\hud.cpp
 	"hud.hpp"
 	"../manager.hpp"
 	"../text/language.hpp"
@@ -5862,60 +5862,60 @@
 	<sstream>
 	<type_traits>
 
-1591406144 source:d:\programacao\boltcraft-classic\source\game-core-system\item\inventory.cpp
+1591406144 source:d:\programacao\boltcraft-classic\source\engine\item\inventory.cpp
 	"inventory.hpp"
 	"../manager.hpp"
 
-1602987222 source:d:\programacao\boltcraft-classic\source\game-core-system\item\item.cpp
+1602987222 source:d:\programacao\boltcraft-classic\source\engine\item\item.cpp
 	<iostream>
 	"item.hpp"
 	"../manager.hpp"
 	"../library/json.hpp"
 	"../skill/skillpack.hpp"
 
-1578402826 d:\programacao\boltcraft-classic\source\game-core-system\skill\skillpack.hpp
+1578402826 d:\programacao\boltcraft-classic\source\engine\skill\skillpack.hpp
 	<SFML/Graphics.hpp>
 	<string>
 
-1603191973 source:d:\programacao\boltcraft-classic\source\game-core-system\library\constant.cpp
+1603191973 source:d:\programacao\boltcraft-classic\source\engine\library\constant.cpp
 	"constant.hpp"
 	<fstream>
 	<boost/algorithm/string.hpp>
 
-1600428375 source:d:\programacao\boltcraft-classic\source\game-core-system\library\json.cpp
+1600428375 source:d:\programacao\boltcraft-classic\source\engine\library\json.cpp
 	"json.hpp"
 
-1603452428 source:d:\programacao\boltcraft-classic\source\game-core-system\library\log.cpp
+1603452428 source:d:\programacao\boltcraft-classic\source\engine\library\log.cpp
 	"log.hpp"
 	"textLib.hpp"
 	<iostream>
 	<fstream>
 	<sstream>
 
-1602865817 source:d:\programacao\boltcraft-classic\source\game-core-system\library\missilelib.cpp
+1602865817 source:d:\programacao\boltcraft-classic\source\engine\library\missilelib.cpp
 	"missileLib.hpp"
 	"textLib.hpp"
 	"../manager.hpp"
 	<boost/lexical_cast.hpp>
 
-1604080734 source:d:\programacao\boltcraft-classic\source\game-core-system\library\save.cpp
+1604080734 source:d:\programacao\boltcraft-classic\source\engine\library\save.cpp
 	"save.hpp"
 	"textLib.hpp"
 	"../manager.hpp"
 	<fstream>
 	<boost/algorithm/string.hpp>
 
-1581452488 source:d:\programacao\boltcraft-classic\source\game-core-system\library\searchlib.cpp
+1581452488 source:d:\programacao\boltcraft-classic\source\engine\library\searchlib.cpp
 	<sys/stat.h>
 	<unistd.h>
 	<string>
 	<fstream>
 	"searchLib.hpp"
 
-1581452488 d:\programacao\boltcraft-classic\source\game-core-system\library\searchlib.hpp
+1581452488 d:\programacao\boltcraft-classic\source\engine\library\searchlib.hpp
 	<string>
 
-1603452452 source:d:\programacao\boltcraft-classic\source\game-core-system\library\textlib.cpp
+1603452452 source:d:\programacao\boltcraft-classic\source\engine\library\textlib.cpp
 	<cstring>
 	<iostream>
 	<iomanip>
@@ -5925,76 +5925,76 @@
 	"../text/language.hpp"
 	<SFML/Graphics.hpp>
 
-1603934827 source:d:\programacao\boltcraft-classic\source\game-core-system\manager.cpp
+1603934827 source:d:\programacao\boltcraft-classic\source\engine\manager.cpp
 	"manager.hpp"
 
-1597973306 source:d:\programacao\boltcraft-classic\source\game-core-system\memory\mapsave.cpp
+1597973306 source:d:\programacao\boltcraft-classic\source\engine\memory\mapsave.cpp
 	"mapSave.hpp"
 	<iostream>
 
-1603881931 source:d:\programacao\boltcraft-classic\source\game-core-system\menu\menu.cpp
+1603881931 source:d:\programacao\boltcraft-classic\source\engine\menu\menu.cpp
 	"menu.hpp"
 	"../manager.hpp"
 	"../text/language.hpp"
 	"../control/keyboard.hpp"
 	<fstream>
 
-1603307521 source:d:\programacao\boltcraft-classic\source\game-core-system\model\model.cpp
+1603307521 source:d:\programacao\boltcraft-classic\source\engine\model\model.cpp
 	"model.hpp"
 	<iostream>
 	"../manager.hpp"
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\model\textureloader.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\model\textureloader.cpp
 	"textureLoader.hpp"
 	"texturepack.hpp"
 	"../manager.hpp"
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\model\texturepack.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\model\texturepack.cpp
 	"texturepack.hpp"
 	"../manager.hpp"
 	<boost/lexical_cast.hpp>
 	<string>
 
-1603311897 source:d:\programacao\boltcraft-classic\source\game-core-system\movement\movement.cpp
+1603311897 source:d:\programacao\boltcraft-classic\source\engine\movement\movement.cpp
 	"movement.hpp"
 	"path.hpp"
 	"../combat/stats.hpp"
 	"../unit/unit.hpp"
 
-1594325585 source:d:\programacao\boltcraft-classic\source\game-core-system\movement\path.cpp
+1594325585 source:d:\programacao\boltcraft-classic\source\engine\movement\path.cpp
 	"path.hpp"
 	"../manager.hpp"
 	<iostream>
 
-1590963865 source:d:\programacao\boltcraft-classic\source\game-core-system\object\object.cpp
+1590963865 source:d:\programacao\boltcraft-classic\source\engine\object\object.cpp
 	"object.hpp"
 	<iostream>
 
-1590964126 source:d:\programacao\boltcraft-classic\source\game-core-system\player\player.cpp
+1590964126 source:d:\programacao\boltcraft-classic\source\engine\player\player.cpp
 	"player.hpp"
 	<iostream>
 
-1592826749 source:d:\programacao\boltcraft-classic\source\game-core-system\portal\portal.cpp
+1592826749 source:d:\programacao\boltcraft-classic\source\engine\portal\portal.cpp
 	"portal.hpp"
 	"../manager.hpp"
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\sfx\specialeffect.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\sfx\specialeffect.cpp
 	"specialEffect.hpp"
 	"../manager.hpp"
 	"../unit/unit.hpp"
 
-1602933793 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\ability.cpp
+1602933793 source:d:\programacao\boltcraft-classic\source\engine\skill\ability.cpp
 	"ability.hpp"
 	"../library/textLib.hpp"
 	"../manager.hpp"
 	"../unit/unit.hpp"
 
-1602849173 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\abilityactive.cpp
+1602849173 source:d:\programacao\boltcraft-classic\source\engine\skill\abilityactive.cpp
 	"abilityActive.hpp"
 	"../manager.hpp"
 	"skillpack.hpp"
 
-1602785151 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillaoedamage.cpp
+1602785151 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillaoedamage.cpp
 	"skillAoeDamage.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6002,7 +6002,7 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1602809011 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillaoedamageovertime.cpp
+1602809011 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillaoedamageovertime.cpp
 	"skillAoeDamageOverTime.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6010,7 +6010,7 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1602762641 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillaoetarget.cpp
+1602762641 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillaoetarget.cpp
 	"skillAoeTarget.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6018,7 +6018,7 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1602805237 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillbeam.cpp
+1602805237 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillbeam.cpp
 	"skillBeam.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6028,7 +6028,7 @@
 	"../../external/SimpleCollisionDetection/Collision.h"
 	<math.h>
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillbidirecional.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillbidirecional.cpp
 	"SkillBidirecional.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6036,13 +6036,13 @@
 	"../../library/json.hpp"
 	"../skillpack.hpp"
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillcharged.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillcharged.cpp
 	"skillCharged.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
 	"../skillpack.hpp"
 
-1603313953 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillcircular.cpp
+1603313953 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillcircular.cpp
 	"skillSteelstorm.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6050,7 +6050,7 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1602762670 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillconedamage.cpp
+1602762670 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillconedamage.cpp
 	"skillConeDamage.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6059,7 +6059,7 @@
 	"../../combat/damage.hpp"
 	<math.h>
 
-1602848478 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skilldash.cpp
+1602848478 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skilldash.cpp
 	"skillDash.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6067,7 +6067,7 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1602762680 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skilllinear.cpp
+1602762680 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skilllinear.cpp
 	"skillLinear.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6075,7 +6075,7 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1602188103 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skilllinearboomerang.cpp
+1602188103 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skilllinearboomerang.cpp
 	"skillLinearBoomerang.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6083,7 +6083,7 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1602762702 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillmagicwall.cpp
+1602762702 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillmagicwall.cpp
 	"skillMagicWall.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6091,15 +6091,15 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillmultiskill.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillmultiskill.cpp
 	"skillMultiSKill.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
 	"../../library/json.hpp"
 
-1578402826 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\skillpath.cpp
+1578402826 source:d:\programacao\boltcraft-classic\source\engine\skill\skillpath.cpp
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillpursuit.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillpursuit.cpp
 	"skillPursuit.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6107,14 +6107,14 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillrest.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillrest.cpp
 	"skillRest.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillskyfall.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillskyfall.cpp
 	"SkillSkyfall.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6122,7 +6122,7 @@
 	"../../library/json.hpp"
 	"../skillpack.hpp"
 
-1602762691 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillsteelstorm.cpp
+1602762691 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillsteelstorm.cpp
 	"skillSteelstorm.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6130,13 +6130,13 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1602936740 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillsummon.cpp
+1602936740 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillsummon.cpp
 	"skillSummon.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
 	"../../library/json.hpp"
 
-1602805324 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillteleport.cpp
+1602805324 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillteleport.cpp
 	"skillTeleport.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6144,7 +6144,7 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1602762713 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skilltrap.cpp
+1602762713 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skilltrap.cpp
 	"skillTrap.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6152,13 +6152,13 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1597973306 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillwanderer.cpp
+1597973306 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillwanderer.cpp
 	"skillWanderer.hpp"
 	<time.h>
 	"../../manager.hpp"
 	"../../library/json.hpp"
 
-1602935918 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\alpha\skillwormhole.cpp
+1602935918 source:d:\programacao\boltcraft-classic\source\engine\skill\alpha\skillwormhole.cpp
 	"skillTeleport.hpp"
 	"../../manager.hpp"
 	"../../unit/unit.hpp"
@@ -6166,39 +6166,39 @@
 	"../../library/json.hpp"
 	"../../combat/damage.hpp"
 
-1602895283 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\buff.cpp
+1602895283 source:d:\programacao\boltcraft-classic\source\engine\skill\buff.cpp
 	"buff.hpp"
 	"../manager.hpp"
 	"../combat/damage.hpp"
 
-1594256310 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\debug-tool\debugwand.cpp
+1594256310 source:d:\programacao\boltcraft-classic\source\engine\skill\debug-tool\debugwand.cpp
 	"debugWand.hpp"
 	"../../manager.hpp"
 
-1603216099 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\missile.cpp
+1603216099 source:d:\programacao\boltcraft-classic\source\engine\skill\missile.cpp
 	"missile.hpp"
 	"buff.hpp"
 	"abilityActive.hpp"
 	"../manager.hpp"
 	"../world/prop.hpp"
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\skillpack.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\skill\skillpack.cpp
 	"skillpack.hpp"
 	"skillpath.hpp"
 	"../library/json.hpp"
 
-1602870989 source:d:\programacao\boltcraft-classic\source\game-core-system\skill\skillselectunit.cpp
+1602870989 source:d:\programacao\boltcraft-classic\source\engine\skill\skillselectunit.cpp
 	"skillSelectUnit.hpp"
 	"../manager.hpp"
 	"../unit/unit.hpp"
 	"../movement/movement.hpp"
 	"../combat/damage.hpp"
 
-1590965013 source:d:\programacao\boltcraft-classic\source\game-core-system\sound\soundtrack.cpp
+1590965013 source:d:\programacao\boltcraft-classic\source\engine\sound\soundtrack.cpp
 	"soundtrack.hpp"
 	<iostream>
 
-1601248395 source:d:\programacao\boltcraft-classic\source\game-core-system\text\dialog.cpp
+1601248395 source:d:\programacao\boltcraft-classic\source\engine\text\dialog.cpp
 	"dialog.hpp"
 	"floatingText.hpp"
 	"../unit/unit.hpp"
@@ -6206,7 +6206,7 @@
 	"../library/searchLib.hpp"
 	<boost/algorithm/string.hpp>
 
-1603192973 source:d:\programacao\boltcraft-classic\source\game-core-system\text\floatingtext.cpp
+1603192973 source:d:\programacao\boltcraft-classic\source\engine\text\floatingtext.cpp
 	"floatingText.hpp"
 	"../manager.hpp"
 	"../library/constant.hpp"
@@ -6214,27 +6214,27 @@
 	<math.h>
 	<iostream>
 
-1603192153 source:d:\programacao\boltcraft-classic\source\game-core-system\text\language.cpp
+1603192153 source:d:\programacao\boltcraft-classic\source\engine\text\language.cpp
 	"language.hpp"
 
-1601517499 source:d:\programacao\boltcraft-classic\source\game-core-system\trigger\action.cpp
+1601517499 source:d:\programacao\boltcraft-classic\source\engine\trigger\action.cpp
 	"action.hpp"
 	"../manager.hpp"
 
-1597973306 source:d:\programacao\boltcraft-classic\source\game-core-system\trigger\condition.cpp
+1597973306 source:d:\programacao\boltcraft-classic\source\engine\trigger\condition.cpp
 	"condition.hpp"
 	"../manager.hpp"
 
-1597973306 source:d:\programacao\boltcraft-classic\source\game-core-system\trigger\event.cpp
+1597973306 source:d:\programacao\boltcraft-classic\source\engine\trigger\event.cpp
 	"event.hpp"
 	"../manager.hpp"
 
-1597973306 source:d:\programacao\boltcraft-classic\source\game-core-system\trigger\trigger.cpp
+1597973306 source:d:\programacao\boltcraft-classic\source\engine\trigger\trigger.cpp
 	"trigger.hpp"
 	"../manager.hpp"
 	<iostream>
 
-1603972356 source:d:\programacao\boltcraft-classic\source\game-core-system\unit\unit.cpp
+1603972356 source:d:\programacao\boltcraft-classic\source\engine\unit\unit.cpp
 	<iostream>
 	"unit.hpp"
 	"../manager.hpp"
@@ -6243,19 +6243,19 @@
 	"../combat/damage.hpp"
 	"../library/searchLib.hpp"
 
-1597973306 source:d:\programacao\boltcraft-classic\source\game-core-system\world\environment.cpp
+1597973306 source:d:\programacao\boltcraft-classic\source\engine\world\environment.cpp
 	"environment.hpp"
 	"../manager.hpp"
 
-1603819025 source:d:\programacao\boltcraft-classic\source\game-core-system\world\map.cpp
+1603819025 source:d:\programacao\boltcraft-classic\source\engine\world\map.cpp
 	"map.hpp"
 	"../manager.hpp"
 
-1597973306 source:d:\programacao\boltcraft-classic\source\game-core-system\world\prop.cpp
+1597973306 source:d:\programacao\boltcraft-classic\source\engine\world\prop.cpp
 	"prop.hpp"
 	"../manager.hpp"
 
-1597973306 source:d:\programacao\boltcraft-classic\source\game-core-system\world\terrain.cpp
+1597973306 source:d:\programacao\boltcraft-classic\source\engine\world\terrain.cpp
 	"terrain.hpp"
 	"../manager.hpp"
 
