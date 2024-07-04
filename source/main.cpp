@@ -4,8 +4,8 @@
 #include <vector>
 #include <windows.h>
 
-#include "game-core-system/manager.hpp"
-#include "game-core-system/external/steam/steam_api.h"
+#include "engine/manager.hpp"
+#include "engine/external/steam/steam_api.h"
 
 #pragma comment(lib, "steam_api")
 
@@ -21,8 +21,8 @@ extern "C" void __cdecl SteamAPIDebugTextHook(int nSeverity, const char* pchDebu
 int main()
 {
     GlobalSettings settings;
-    settings.caption = "boltcraft-2.41-beta";
-    settings.version = "2.41-beta";
+    settings.caption = "boltcraft-2.42";
+    settings.version = "2.42";
     settings.author = "Mence, 2024";
     settings.steam = false;
     settings.multiplayer = false;
