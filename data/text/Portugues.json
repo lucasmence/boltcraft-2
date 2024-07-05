@@ -81,20 +81,22 @@
   "CREDITS":
   {
     "TRANSLATION-BY" : "Traduzido por",
-    "TRANSLATION-AUTHOR" : "",
+    "TRANSLATION-AUTHOR" : "Mence",
     "VERSION" : "Versão",
     "CREATED-BY" : "Criado por",
     "TESTERS" : "Testadores",
-    "GAMEPLAY-FEEDBACK" : "Feedback de Jogo",
-    "FEATURES-FEEDBACK" : "Feedback de Mecânicas",
+    "GAMEPLAY-FEEDBACK" : "Feedback de Gameplay",
+    "FEATURES-FEEDBACK" : "Feedback de Recursos",
     "ART-FEEDBACK" : "Feedback de Arte",
-    "MUSIC-FEEDBACK" : "Feedback de Musica",
-    "LEGACY-TESTERS" : "Testadores - versão Legado",
+    "MUSIC-FEEDBACK" : "Feedback de Música",
+    "LEGACY-TESTERS" : "Testadores da versão legado",
     "LIBRARIES" : "Bibliotecas",
     "TOOLS" : "Ferramentas",
     "WEBSITES" : "Websites",
-    "SPECIAL-THANKS-TO" : "Agradecimento especial para",
-    "YOU" : "Você"
+    "SPECIAL-THANKS-TO" : "Obrigado especial para",
+    "YOU" : "Você",
+    "THANK-YOU" : "Obrigado por jogar!",
+    "THE-END" : "Fim"
   },
   "MAP" :
   {
@@ -146,7 +148,16 @@
     "CAVES-MERCHANT": "Mercado das Cavernas",
     "CAVES-ELSEWHERE": "Algum lugar",
     "CAVES-SHRINE": "Relicário das Cavernas",
-    "CAVES-VILLAGE": "Vila Subterrânea"
+    "CAVES-VILLAGE": "Vila Subterrânea",
+    "SANCTUARY-00": "O Portão Negro",
+    "SANCTUARY-01": "Entrada do Santuário",
+    "SANCTUARY-02": "O Santuário",
+    "SANCTUARY-03": "O Santuário",
+    "SANCTUARY-04": "O Santuário Interno",
+    "SANCTUARY-05": "O Santuário Interno",
+    "SANCTUARY-MERCHANT": "A Câmara de Espera",
+    "SANCTUARY-BOSS": "A Sala do Trono",
+    "CREDITS": "Creditos"
   },
   "LOADING" :
   {
@@ -233,7 +244,8 @@
     "NONE": "Nenhum",
     "SPELL-STEAL-FAILED": "Falhou!",
     "NOT-ENOUGH-GOLD" : "Ouro insuficiente!",
-    "MERCHANT-NO-GOLD" : "O comerciante\nnão tem ouro para isso!"
+    "MERCHANT-NO-GOLD" : "O comerciante\nnão tem ouro para isso!",
+    "EXTRA-MODES-INFO" : "Você desbloqueou os modos Desafio e Morte Permanente!"
   },
   "HELP":
   {
@@ -315,7 +327,14 @@
     "DAPA-CAPTION" : "Dapa",
     "FROST-GOLEM-CAPTION" : "Golem de Gelo",
     "MECH-SPIDER-CAPTION" : "Meca-Aranha",
-    "ROCK-GOLEM-CAPTION" : "Golem de Pedra"
+    "IMP-CAPTION" : "Diabrete",
+    "GUNSLINGER-CAPTION" : "Pistoleiro",
+    "BLACK-KNIGHT-CAPTION" : "Cavaleiro Negro",
+    "CRYOMANCER-CAPTION" : "Criomante",
+    "NINJA-CAPTION" : "Ninja",
+    "LICH-CAPTION" : "Lich",
+    "GIGA-LICH-CAPTION" : "Giga Lich",
+    "LICH-STAFF-CAPTION" : "Cajado do Lich"
   },
   "ITEMS" :
   {
@@ -327,10 +346,10 @@
     "REFRESH-POTION-CAPTION": "Poção Purificante",
     "RESTORATION-POTION-CAPTION": "Poção de Restauração",
     "INVISIBILITY-POTION-CAPTION": "Poção de Invisibilidade",
-    
     "ROYAL-BLOOD-POTION-CAPTION": "Poção de Sangue Real",
     "SIREN-TEARS-POTION-CAPTION": "Poção de Lágrimas de Sereia",
     "PHASE-POTION-CAPTION": "Poção Fásica",
+    "DIVINE-POTION-CAPTION": "Poção Divina",
 
     "ALE-CAPTION": "Cerveja",
     "APPLE-CAPTION": "Maçã",
@@ -340,10 +359,10 @@
     "ROTTEN-FLESH-CAPTION": "Carne Apodrecida",
     "COOKIE-CAPTION": "Bolacha",
     "MEAT-CAPTION": "Carne",
-    
     "BANANA-CAPTION": "Banana",
     "CABBAGE-CAPTION": "Repolho",
     "CREAM-PIE-CAPTION": "Torta",
+    "PEPPER-CAPTION": "Pimenta",
 
     "BONE-HELMET-CAPTION": "Capacete de Osso",
     "DRACONOMICON-CAPTION": "Draconomicon",
@@ -401,6 +420,12 @@
     "SOULCATCHER-CAPTION": "Coletor de Almas",
     "ORB-OF-BLOOD-CAPTION": "Orbe de Sangue",
     "ORB-OF-MANA-CAPTION": "Orbe de Mana",
+    "ARCHMAGE-CLOAK-CAPTION": "Manto do Arquimago",
+    "CRYSTAL-ARMOR-CAPTION": "Armadura de Cristal",
+    "BLACKWOOD-ARMOR-CAPTION": "Armadura de Madeira Negra",
+    "SHADOWMOON-CLOAK-CAPTION": "Capa da Sombra Lunar",
+    "MASK-OF-WATER-GOD-CAPTION": "Máscara do Deus da Água",
+    "TOME-OF-TIME-CAPTION": "Tomo do Tempo",
 
     "PHILOSOFICAL-STONE-CAPTION": "Pedra Filosofal",
     "ROARING-SKULL-CAPTION": "Caveira Uivante",
@@ -454,17 +479,22 @@
     "GREATSWORD-CAPTION": "Espada Longa",
     "ARCANE-GREATSTAFF-CAPTION": "Grão-Cajado Arcano",
     "STAFF-OF-THE-STORMLANDS-CAPTION": "Cajado das Terras Tempestuosas",
-    "DISASSEMBLER-CAPTION": "Desmontador",
+    "CRYSTAL-BOW-CAPTION": "Arco de Cristal",
+    "STAFF-OF-LIFEDRAINING-CAPTION": "Cajado de Drenagem de Vida",
+    "SCYTHE-CAPTION": "Foice",
 
     "KEY-CAPTION": "Chave",
     "GOLDEN-KEY-CAPTION": "Chave Dourada",
-    "SILVER-KEY-CAPTION": "Chave Prateada",
+    "SILVER-KEY-CAPTION": "Chave da Floresta",
     "BOSS-KEY-CAPTION": "Chave de Chefe",
     "IRON-KEY-CAPTION": "Chave de Ferro",
-    "RUINED-KEY-CAPTION": "Chave Antiga",
-    "EMERALD-KEY-CAPTION": "Chave Esmeralda",
+    "RUINED-KEY-CAPTION": "Chave das Ruinas",
+    "EMERALD-KEY-CAPTION": "Chave da Caverna",
+    "CRYSTAL-KEY-CAPTION": "Chave do Santuário",
+    "PORTAL-RING-CAPTION": "Anél de Portal",
 
     "GOLD-COIN-CAPTION": "Moeda de Ouro",
+    "DISASSEMBLER-CAPTION": "Desmontador",
 
     "GOLDEN-RING-DESCRIPTION": "Isso vale muito ouro.",
     "EMERALD-GEM-DESCRIPTION": "Revela inimigos invisíveis próximos.",
@@ -505,7 +535,11 @@
     "ARBALEST-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {red}Muito Difícil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Muito Alto \n{info}Frequência de ataque:@ Muito Lento \n{info}Investida:@ Sim \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Necessário carregar no primeiro lançamento. Empurra o usuário para trás ao atirar.",
     "GREATSWORD-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Baixo\n{info}Frequência de ataque:@ Médio \n{info}Investida:@ Sim \n{info}Turnos:@ 3 \n{info}Tipo de dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ É uma espada... grande.",
     "ARCANE-GREATSTAFF-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Alto \n{info}Frequência de ataque:@ Médio \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Dispara um feixe de laser em linha reta.",
-    "STAFF-OF-THE-STORMLANDS-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Causa lentidão nos inimigos antigidos."
+    "STAFF-OF-THE-STORMLANDS-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Médio@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Frequência de ataque:@ Lento \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Causa lentidão nos inimigos antigidos.",
+    "CRYSTAL-BOW-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {green}Fácil@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Taxa de Ataque:@ Lenta \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de Dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Acerta múltiplos alvos.",
+    "STAFF-OF-LIFEDRAINING-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Média@ \n{info}Tipo:@ Longo-alcançe \n{info}Dano:@ Médio \n{info}Taxa de Ataque:@ Muito Rápida \n{info}Investida:@ Não \n{info}Turnos:@ 1 \n{info}Tipo de Dano:@ Mágico \n{info}Escala:@ Poder Mágico \n{info}Efeitos especiais:@ Efeito de drenagem de vida.",
+    "SCYTHE-DESCRIPTION": "{cyan}Arma@ \n{info}Dificuldade:@ {yellow}Média@ \n{info}Tipo:@ Corpo-a-corpo \n{info}Dano:@ Alto\n{info}Taxa de Ataque:@ Rápida \n{info}Investida:@ Sim \n{info}Turnos:@ 3 \n{info}Tipo de Dano:@ Físico \n{info}Escala:@ Poder Físico \n{info}Efeitos especiais:@ Efeito de drenagem de vida."
+
   },
   "SKILLS" :
   {
@@ -545,6 +579,23 @@
     "DUAL-POISON-DAGGERS-CAPTION": "Adagas Venenosas Duplas",
     "CHAOS-ROD-CAPTION": "Vara do Caos",
     "CROSSBOW-CAPTION": "Besta",
+    "TRIDENT-CAPTION": "Tridente",
+    "TRIDENT-MISSILE-CAPTION": "Atirar Tridente",
+    "ARBALEST-CAPTION": "Balestra",
+    "GREATSWORD-CAPTION": "Espada Longa",
+    "STAFF-OF-THE-STORMLANDS-CAPTION": "Cajado das Terras Tempestuosas",
+    "ARCANE-GREATSTAFF-CAPTION": "Grão-Cajado Arcano",
+    "PICKAXE-CAPTION": "Picareta",
+    "FLAME-BOW-CAPTION": "Arco Flamejante",
+    "WHIP-CAPTION": "Chicote",
+    "HEAT-ROD-CAPTION": "Vara do Calor",
+    "POWER-POLE-CAPTION": "Bastão do Poder",
+    "DYNAMITE-CAPTION": "Dinamite",
+    "BOMB-CAPTION": "Bomba",
+    "BATTLEHAMMER-CAPTION": "Martelo de Guerra",
+    "CRYSTAL-BOW-CAPTION": "Arco de Cristal",
+    "STAFF-OF-LIFEDRAINING-CAPTION": "Cajado de Drenagem de Vida",
+    "SCYTHE-CAPTION": "Foice",
 
     "CAMPFIRE-CAPTION": "Fogueira",
     "CLEAVE-CAPTION": "Cutilada",
@@ -618,7 +669,18 @@
     "MECH-SPIDER-CAPTION": "Meca-Aranha",
     "FAKE-BUSH-CAPTION": "Arbusto Falso",
     "HOP-CAPTION": "Saltar",
+    "EARTHQUAKE-CAPTION": "Terremoto",
+    "BLADESTORM-CAPTION": "Tempestade de Laminas",
+    "AVATAR-CAPTION": "Avatar",
     "WILDFIRE-CAPTION": "Fogo Descontrolado",
+    "ICE-AGE-CAPTION": "Era do Gelo",
+    "THUNDERSTORM-CAPTION": "Tempestade de Raios",
+    "CYCLONE-CAPTION": "Ciclone",
+    "OMEGA-SHOT-CAPTION": "Tiro Omega",
+    "RELOAD-CAPTION": "Recarregar",
+    "EXECUTE-CAPTION": "Executar",
+    "BIG-SHOT-CAPTION": "Mandachuva",
+    "SHADOW-CAPTION": "Sombra",
 
     "BOW-DESCRIPTION": "{info}Dano - Min.:@ [<missile>damage,empty] \n{info}Dano - Max.:@ [<missile>damage,full] \n{info}Tipo de dano:@ [<missile>damage-type] \n{info}Tempo de carregamento:@ [load-time] segundo(s) ",
     "BOW-ACTIVE-DESCRIPTION": "{info}Dano:@ [<missile>damage] \n{info}Tipo de dano:@ [<missile>damage-type]",
@@ -650,6 +712,22 @@
     "KATANA-DESCRIPTION": "{info}Dano:@ [<katana-cone>damage] \n{info}Tipo de dano:@ [<katana-cone>damage-type]",
     "PISTOL-DESCRIPTION": "{info}Dano:@ [<pistol>damage] \n{info}Tipo de dano:@ [<pistol>damage-type]",
     "VINE-BOW-DESCRIPTION": "{info}Dano - Min.:@ [<missile>damage,empty] \n{info}Dano - Max.:@ [<missile>damage,full] \n{info}Tipo de dano:@ [<missile>damage-type] \n{info}Dano - veneno:@ [<missile><poison>damage] \n{info}Duração - veneno:@ [<missile><poison>duration] segundo(s) ",
+    "TRIDENT-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de Dano:@ [damage-type]",
+    "TRIDENT-MISSILE-DESCRIPTION": "{info}Dano:@ [<trident-missile>damage] \n{info}Tipo de Dano:@ [<trident-missile>damage-type] \n{info}Redução de Velocidade:@ [<trident-missile><slow>movement-speed]% \n{info}Redução de Velocidade - duração:@ [<trident-missile><slow>duration] segundo(s)",
+    "ARBALEST-DESCRIPTION": "",
+    "GREATSWORD-DESCRIPTION": "",
+    "ARCANE-GREATSTAFF-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de Dano:@ [damage-type]",
+    "STAFF-OF-THE-STORMLANDS-DESCRIPTION": "{info}Dano:@ [<spark-direction><spark-missile><spark-effect>damage] \n{info}Tipo de Dano:@ [<spark-direction><spark-missile><spark-effect>damage-type] \n{info}Intervalo:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s)",
+    "PICKAXE-DESCRIPTION": "{info}Dano:@ [<pickaxe-cone>damage] \n{info}Tipo de Dano:@ [<pickaxe-cone>damage-type]",
+    "FLAME-BOW-DESCRIPTION": "{info}Dano - Mín.:@ [<missile>damage,empty] \n{info}Dano - Máx.:@ [<missile>damage,full] \n{info}Tipo de Dano:@ [<missile>damage-type] \n{info}Tempo de Carregamento:@ [load-time] segundo(s)  \n{info}Dano - queimadura:@ [<missile><burning>damage] \n{info}Duração - queimadura:@ [<missile><burning>duration] segundo(s)",
+    "FLAME-BOW-ACTIVE-DESCRIPTION": "{info}Dano:@ [<missile>damage] \n{info}Tipo de Dano:@ [<missile>damage-type] \n{info}Dano - queimadura:@ [<missile><burning>damage] \n{info}Duração - queimadura:@ [<missile><burning>duration] segundo(s)",
+    "WHIP-DESCRIPTION": "{info}Dano:@ [<whip-cone>damage] \n{info}Tipo de Dano:@ [<whip-cone>damage-type] \n{info}Dano - sangramento:@ [<whip-cone><bleeding-whip>damage] \n{info}Duração - sangramento:@ [<whip-cone><bleeding-whip>duration] segundo(s) ",
+    "HEAT-ROD-DESCRIPTION": "{info}Dano:@ [<heat-rod>damage] \n{info}Tipo de Dano:@ [<heat-rod>damage-type] \n{info}Frequência:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s) \n{info}Dano - queimadura:@ [<heat-rod><burning>damage] \n{info}Duração - queimadura:@ [<heat-rod><burning>duration] segundo(s) ",
+    "POWER-POLE-DESCRIPTION": "{info}Dano:@ [damage] \n{info}Tipo de Dano:@ [damage-type] \n{info}Duração - atordoamento:@ [<stun>duration] segundo(s)",
+    "DYNAMITE-DESCRIPTION": "{info}Dano:@ [<dynamite-area><dynamite-effect>damage] \n{info}Tipo de Dano:@ [<dynamite-area><dynamite-effect>damage-type] \n{info}Duração - atordoamento:@ [<dynamite-area><dynamite-effect><stun>duration] segundo(s)",
+    "BATTLEHAMMER-DESCRIPTION": "{info}Dano:@ [<battlehammer-cone>damage] \n{info}Tipo de Dano:@ [<battlehammer-cone>damage-type] \n{info}Duração - atordoamento:@ [<stun>duration] segundo(s)",
+    "SCYTHE-DESCRIPTION": "{info}Dano:@ [<scythe-cone>damage] \n{info}Tipo de Dano:@ [<scythe-cone>damage-type] \n{info}Lifesteal:@ [<scythe-cone>lifesteal]x ",
+    "STAFF-OF-LIFEDRAINING-DESCRIPTION": "{info}Dano:@ [<drain-area><drain><damage-staff-of-lifedraining>damage-instant] \n{info}Tipo de Dano:@ [<drain-area><drain><damage-staff-of-lifedraining>damage-type] \n{info}Frequência:@ [<drain-area><drain><damage-staff-of-lifedraining>duration] segundo(s) \n{info}Duração:@ [duration] segundo(s) \n{info}Lifesteal:@ [<drain-area><drain><damage-staff-of-lifedraining>lifesteal]x",
 
     "CAMPFIRE-DESCRIPTION": "Aplica efeito de regeneração de vida no local indicado temporariamente. \n{info}Cura por segundo:@ [damage] \n{info}Duração:@ [duration] segundo(s) ",
     "CLEAVE-DESCRIPTION": "Cause dano ao redor do usuario. \n{info}Dano:@ [<cleave-damage>damage] \n{info}Tipo de dano:@ [<cleave-damage>damage-type] \n{info}Escala de roubo de vida:@ [<cleave-damage>lifesteal]x ",
@@ -728,7 +806,18 @@
     "FAKE-BUSH-DESCRIPTION": "Cria um arbusto falso que concede invisibilidade e persiste até ser destruido.",
     "HOP-DESCRIPTION": "Salta na direção indicada, caso acerte algum inimigo ao aterrizar, causa dano e atordoamento e repete este efeito por mais uma vez.",
 
-    "WILDFIRE-DESCRIPTION": "Gera uma área de chamas no local indicado que causa dano por segundo. \n{info}Dano - Inicial:@ [damage] \n{info}Dano:@ [<smoke><wildfire-damage>damage-instant] \n{info}Tipo de dano:@ [<smoke><wildfire-damage>damage-type] \n{info}Intervalo:@ [<smoke><wildfire-damage>duration] segundo(s). \n{info}Duração:@ [<smoke>duration] segundo(s).",
+    "EARTHQUAKE-DESCRIPTION": "Libera uma onda de choque que causa dano e atordoa os inimigos. \n{info}Dano:@ [damage] \n{info}Tipo de Dano:@ [damage-type] \n{info}Atordoamento:@ [<stun>duration] segundo(s).",
+    "BLADESTORM-DESCRIPTION": "Causa dano por segundo ao redor do usuário. Também concede velocidade de movimento bônus. \n{info}Dano:@ [<bladestorm>damage] \n{info}Tipo de Dano:@ [<bladestorm>damage-type] \n{info}Roubo de Vida:@ [<bladestorm>lifesteal]x \n{info}Apressar:@ [<bladestorm-protection>movement-speed]% \n{info}Frequência:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s).",
+    "AVATAR-DESCRIPTION": "Concede ao usuário um escudo temporário, bônus de Armadura Física, Armadura Mágica, imunidade a debuffs e Poder Físico. \n{info}Poder Físico:@ [PHYSICAL-POWER] \n{info}Escudo:@ [shield-value] \n{info}Armadura Mágica:@ [armor-magical] \n{info}Armadura Física:@ [armor-physical] \n{info}Duração:@ [duration] segundo(s).",
+    "WILDFIRE-DESCRIPTION": "Cria uma área de chamas no local indicado que causa dano por segundo. \n{info}Dano - inicial:@ [damage] \n{info}Dano:@ [<smoke><wildfire-damage>damage-instant] \n{info}Tipo de Dano:@ [<smoke><wildfire-damage>damage-type] \n{info}Intervalo:@ [<smoke><wildfire-damage>duration] segundo(s) \n{info}Duração:@ [<smoke>duration] segundo(s)",
+    "ICE-AGE-DESCRIPTION": "Invoca uma onda de gelo ao redor do usuário, causando dano e congelando os inimigos. \n{info}Dano:@ [damage] \n{info}Tipo de Dano:@ [damage-type] \n{info}Congelamento:@ [<freeze>duration] segundo(s).",
+    "THUNDERSTORM-DESCRIPTION": "Chama uma tempestade na área selecionada, causando dano periodicamente a uma unidade inimiga aleatória e atordoando-a. \n{info}Dano:@ [damage] \n{info}Tipo de Dano:@ [damage-type] \n{info}Frequência:@ [interval-damage] segundo(s) \n{info}Atordoamento:@ [<stun>duration] segundo(s) \n{info}Duração:@ [duration] segundo(s).",
+    "CYCLONE-DESCRIPTION": "Dispara uma rajada de flechas contra inimigos próximos ao redor do usuário. Também concede velocidade de movimento bônus. \n{info}Dano:@ [<cyclone><cyclone-missile>damage] \n{info}Tipo de Dano:@ [<cyclone><cyclone-missile>damage-type] \n{info}Apressar:@ [<cyclone-protection>movement-speed]% \n{info}Frequência:@ [ability-cast-loop] segundo(s) \n{info}Duração:@ [duration] segundo(s).",
+    "OMEGA-SHOT-DESCRIPTION": "Dispara uma flecha que gera uma grande explosão se colidir com uma parede. \n{info}Dano:@ [<omega-shot-blast>damage] \n{info}Tipo de Dano:@ [<omega-shot-blast>damage-type] \n{info}Atordoamento:@ [<omega-shot-blast><stun>duration] segundo(s).",
+    "RELOAD-DESCRIPTION": "Redefine o tempo de recarga de TODAS as outras habilidades.",
+    "EXECUTE-DESCRIPTION": "Causa dano massivo em um único alvo em alcance corpo a corpo. Se matar, reduz drasticamente o tempo de recarga desta habilidade. \n{info}Dano:@ [damage-instant] + [damage-instant-percentage-missing-health]% da vida perdida do alvo \n{info}Tipo de Dano:@ [damage-type]",
+    "BIG-SHOT-DESCRIPTION": "Recebe adrenalina máxima, reduz o tempo de recarga de TODAS as habilidades e concede o efeito de uma poção aleatória. \n{info}Redução de recarga:@ [<reload>cooldown-reduction] segundo(s).",
+    "SHADOW-DESCRIPTION": "Invoca uma sombra invulnerável que imita as habilidades do usuário com eficiência reduzida. Recaste para mover a unidade invocada. \n{info}Eficiência de Dano:@ [damage-percent]% \n{info}Duração:@ [duration] segundo(s).",
 
     "ADRENALINE-POTION-DESCRIPTION": "\n{info}Disponibiliza o uso da habilidade especial da arma (não use enquanto a habilidade especial estiver em espera).@",
     "CONE-OF-FIRE-DESCRIPTION": "\n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Queimadura - dano:@ [<burning>damage] \n{info}Queimadura - Tipo de dano:@ [<burning>damage-type] \n{info}Queimadura - duração:@ [<burning>duration] segundo(s) ",
@@ -746,6 +835,14 @@
     "COOKIE-DESCRIPTION": "\n{info}Comida:@ [<food-cookie>food-instant] \n{info}Restauração de Mana:@ [<cookie-mana-restore>energy-restore-instant]% " ,
     "MEAT-DESCRIPTION": "\n{info}Comida:@ [<food-meat>food-instant] \n{info}Cura:@ [<heal-meat>damage-instant]%",
     "ROTTEN-FLESH-DESCRIPTION": "\n{info}Comida:@ [<food-rotten-flesh>food-instant] \n{info}Dano:@ [<damage-rotten-flesh>damage-instant]% ",
+    "BANANA-DESCRIPTION": "\n{info}Comida:@ [<food-banana>food-instant] \n{info}Armadilha - duração:@ [<banana-peel>duration] segundo(s)",
+    "CABBAGE-DESCRIPTION": "\n{info}Comida:@ [<food-cabbage>food-instant] \n{info}Bônus Crítico - Valor:@ [<critical-boost-cabbage>critical-chance-bonus]% \n{info}Bônus Crítico - duração:@ [<critical-boost-cabbage>duration] segundo(s)",
+    "ROYAL-BLOOD-POTION-DESCRIPTION": "\n{info}Poder Físico:@ [PHYSICAL-POWER] \n{info}Duração:@ [duration] segundo(s)",
+    "SIREN-TEARS-POTION-DESCRIPTION": "\n{info}Poder Mágico:@ [MAGICAL-POWER] \n{info}Duração:@ [duration] segundo(s)",
+    "PHASE-POTION-DESCRIPTION": "\n{info}Banimento - Duração:@ [duration] segundo(s)",
+    "PEPPER-DESCRIPTION": "\n{info}Comida:@ [<food-pepper>food-instant] \n{info}Eficiência da Comida:@ [<food-efficiency-pepper>food-efficiency]x \n{info}Eficiência - duração:@ [<food-efficiency-pepper>duration] segundo(s)",
+    "DIVINE-POTION-DESCRIPTION": "\n{info}Invulnerável - Duração:@ [duration] segundo(s)",
+
     
     "DISASSEMBLER-DESCRIPTION": "Sacrifica o aliado selecionado {cyan}Dummy@/{cyan}Torreta@/{cyan}mMca-Aranha@ para restaurar metade do {purple}custo de mana@ para o usuário.",
     "SCROLL-OF-BARRICADE-DESCRIPTION": "\n{info}Duração:@ [<barricade><wall>duration] segundo(s)",
@@ -932,56 +1029,56 @@
     "DISCOUNT-DESCRIPTION": "Recebe desconto de itens dos Comerciantes. \n{info}Valor:@ [merchant-discount]%",
     "STALKER-DESCRIPTION": "Restaura mana por segundo ao ficar perto de paredes. \n{info}Valor:@ [<stalker>energy-restore-instant]",
     
-    "THORNMAIL-DESCRIPTION": "Devolve parte do dano causado contra um inimigo corpo-a-corpo.",
-    "MASOCHISM-DESCRIPTION": "Reduz o tempo de recarga das habilidade ao receber dano.",
-    "DEVOTION-DESCRIPTION": "Restaura vida ao utilizar uma habilidade que não seja de arma.",
-    "MAUL-DESCRIPTION": "Realiza uma investida ao ficar próximo de um inimigo.",
-    "IMMOLATION-DESCRIPTION": "Causa dano por segundo em inimigos próximos.",
+    "THORNMAIL-DESCRIPTION": "Retorna parte do dano causado por um inimigo corpo a corpo. \n{info}Valor:@ [trigger-value-damage-instant]%",
+    "IMMOLATION-DESCRIPTION": "Causa dano a cada {yellow}0.5@ segundo aos inimigos próximos. \n{info}Dano:@ [<immolation>damage] \n{info}Tipo de Dano:@ [<immolation>damage-type]",
+    "DEVOTION-DESCRIPTION": "Restaura saúde ao usar uma habilidade que não seja de arma. \n{info}Cura:@ [<devotion>damage-instant]%", 
+    "WARM-UP-DESCRIPTION": "Aumenta o poder mágico ao causar dano. \n{info}Valor:@ [<boost-warm-up>MAGICAL-POWER] \n{info}Duração:@ [<boost-warm-up>duration] segundo(s)",
+    "SHARD-ARMOR-DESCRIPTION": "Ganha um escudo temporário com base no dano causado. \n{info}Valor:@ [trigger-value-shield-value]% \n{info}Escudo - duração:@ [<shard-armor>duration] segundo(s).",
+    "SIPHON-MANA-DESCRIPTION": "Restaura mana com base no dano causado. \n{info}Valor:@ [trigger-value-energy-restore-instant]% ",
+    "ARTILLERY-DESCRIPTION": "Ao causar dano de longo alcance, desarma os inimigos. \n{info}Desarme - duração:@ [<artillery>duration] segundo(s). \n{info}Tempo de recarga por alvo:@ [<seal-artillery>duration] segundo(s).",
+    "TAKE-COVER-DESCRIPTION": "Recebe bônus de {orange}Dano Físico@ enquanto estiver próximo a uma parede. \n{info}Valor:@ [<boost-take-cover>PHYSICAL-POWER]",
+    "TRACKING-DESCRIPTION": "Rastreia inimigos pelo mapa e revela inimigos invisíveis próximos.", 
+    "BITTERSTEEL-DESCRIPTION": "Aumenta o dano causado por qualquer fonte. \n{info}Valor:@ [trigger-value-damage-instant]%",
+    "COMBO-DESCRIPTION": "Ao usar uma poção, recebe o efeito de uma poção aleatória.",
+    "SHADOWSTEP-DESCRIPTION": "Reduz o custo de mana de todas as habilidades. \n{info}Redução de custo de mana:@ [<shadowstep-mana-cost-reduction>energy-cost-reduction]",
+    
+    "CHEAT-DEATH-DESCRIPTION": "Anula dano fatal. \n{info}Invulnerabilidade:@ [<cheat-death>duration] segundo(s).",
+    "GLADIATOR-DESCRIPTION": "{info}Roubo de Vida:@ [trigger-value-damage-instant]x.",
     "DISCIPLINE-DESCRIPTION": "Remove o consumo de comida.",
-    "WARM-UP-DESCRIPTION": "Aumenta o poder mágico ao causar dano.",
-    "SHARD-ARMOR-DESCRIPTION": "Ganha escudo temporário baseado no dano causado.",
-    "SIPHON-MANA-DESCRIPTION": "Restaura mana baseado no dano causado.",
-    "BLAZE-TRAIL-DESCRIPTION": "Deixa um rastro de chamas no chão que causa dano a inimigos que passarem por cima.",
-    "ARCTIC-ORB-DESCRIPTION": "Gera uma orbe permanente que orbita o usuário, causando dano e empurrando inimigos próximos.",
-    "STATIC-FIELD-DESCRIPTION": "A cada segundo, causa dano em um inimigo aleatorio próximo.",
-    "TAKE-COVER-DESCRIPTION": "Causa mais dano e recebe menos dano ao ficar próximo de uma parede.",
-    "ARTILLERY-DESCRIPTION": "Causar dano a longa distância disarma inimigos.",
-    "TRACKING-DESCRIPTION": "Rastreia inimigos pelo mapa e quebra invisibilidade de inimigos próximos.",
-    "CALTROP-DESCRIPTION": "Periodicamente, solta uma armadilha no chão. ",
-    "HEADSHOT-DESCRIPTION": "",
-    "CYBORG-DESCRIPTION": "Remove o consumo de comida e aumenta permanentemente a tenacidade.",
-    "BITTERSTEEL-DESCRIPTION": "Aumenta o dano causado por qualquer fonte.",
-    "COMBO-DESCRIPTION": "Ao utilizar uma poção, receba o efeito de outra poção aleatória.",
-    "SHADOWSTEP-DESCRIPTION": "Reduz o custo de mana de todas as habilidades.",
-    "CAMOUFLAGE-DESCRIPTION": "Torna o usuário permanentemente invisível enquanto fora de combate, ao causar ou receber dano, esse efeito é cortado. Este efeito também é cancelado quando o usuário se apróximar demais de um inimigo.",
-    "SECRET-MENU-DESCRIPTION": "Os mercadores passam a vender mais itens.",
-    "BLACK-OPS-DESCRIPTION": "Aumenta a velocidade de movimento e reduz o tempo de recarga das habilidades enquanto estiver fora de combate.",
-
-    "CHEAT-DEATH-DESCRIPTION": "",
-    "GLADIATOR-DESCRIPTION": "",
-    "FORTRESS-DESCRIPTION": "",
-    "LIVING-FLAME-DESCRIPTION": "",
-    "FROSTLORD-DESCRIPTION": "",
+    "LIVING-FLAME-DESCRIPTION": "{info}Bônus de [MAGICAL-POWER-CAPTION]:@ [MAGICAL-POWER]",
+    "WINTERLORD-DESCRIPTION": "Reduz o tempo de recarga de TODAS as habilidades em {cyan}100%@.",
     "MISTRULER-DESCRIPTION": "",
-    "SABOTAGE-DESCRIPTION": "",
-    "MARKSMANSHIP-DESCRIPTION": "",
-    "JAMMER-DESCRIPTION": "",
-    "PAINKILLER-DESCRIPTION": "",
-    "BREWMASTER-DESCRIPTION": "",
-    "NINJUTSU-DESCRIPTION": "",
+    "CALTROP-DESCRIPTION": "Periodicamente lança uma armadilha no chão. \n{info}Dano:@ [<caltrop>damage] \n{info}Tipo de Dano:@ [<caltrop>damage-type]",
+    "HEADSHOT-DESCRIPTION": "Aumenta a chance crítica e atordoa inimigos ao causar {red}dano crítico de longe@. \n{info}Chance crítica bônus:@ 10% \n{info}Atordoamento - duração:@ [<stun>duration] segundo(s).",
+    "CYBORG-DESCRIPTION": "Remove o consumo de comida e aumenta permanentemente a tenacidade.",
+    "TENACITY-DESCRIPTION": "{info}Tenacidade:@ [tenacity]",
+    "PAINKILLER-DESCRIPTION": "Executa inimigos com pouca saúde, valor reduzido contra chefes. \n{info}Porcentagem de Vida:@ [<painkiller>execute-health-below]x",
+    "SECRET-MENU-DESCRIPTION": "Mercadores começam a vender mais itens.",
+    "BLACK-OPS-DESCRIPTION": "Reduz o tempo de recarga de TODAS as habilidades em {cyan}50%@.",  
 
-    "ROARING-SKULL-DESCRIPTION": "Causar dano libera um crânio explosivo. \n{info}Contagem para gatilho:@ [trigger-count] \n{info}Dano:@ [<skull-blast><skull-blast-damage>damage] \n{info}Tipo de dano:@ [<skull-blast><skull-blast-damage>damage-type].",
-    "DREAD-ROBES-DESCRIPTION": "Ganha saturação ao receber dano. \n{info}Saturação - duração:@ [<dread-robes>duration] segundo(s).",
+    "ETHEREAL-BOOTS-DESCRIPTION": "Concede imunidade ao dano de {orange}lava@ e {orange}espinhos@.",
+    "FLAME-CLOAK-DESCRIPTION": "Concede imunidade ao efeito de {orange}queimadura@.",
+    "SOULCATCHER-DESCRIPTION": "Restaura saúde após matar um inimigo.\n{info}Cura:@ [<soulcatcher>damage-instant]%",
+    "ORB-OF-BLOOD-DESCRIPTION": "{info}Lifesteal:@ [trigger-value-damage-instant]%",
+    "ORB-OF-MANA-DESCRIPTION": "{info}Restauração de mana:@ [trigger-value-energy-restore-instant]% do dano causado",
+    "ANSKA-HELMET-DESCRIPTION": "Concede regeneração de saúde acumulável após causar dano. \n{info}Cura por segundo:@ [<anska-helmet>damage] \n{info}Duração:@ [<anska-helmet>duration] segundo(s).",
+    "BOOK-OF-DOOM-DESCRIPTION": "Executa inimigos com pouca saúde. \n{info}Porcentagem de Vida:@ [<book-of-doom>execute-health-below]x",
+    "LUCKY-BONE-DESCRIPTION": "Recebe ouro extra ao acertar um golpe crítico. \n{info}Ouro:@ [<lucky-bone>gold-gain]",
+    "ROARING-SKULL-DESCRIPTION": "Causa dano e libera uma onda de choque. \n{info}Dano:@ [<roaring-skull>damage] \n{info}Tipo de Dano:@ [<roaring-skull>damage-type].",
+    "DREAD-ROBES-DESCRIPTION": "Concede saturação ao receber dano. \n{info}Saturação - duração:@ [<dread-robes>duration] segundo(s).",
     "ASSIMILATE-DESCRIPTION": "{info}Conversão de dano causado:@ [trigger-value-shield-value]% \n{info}Escudo - duração:@ [<assimilate>duration] segundo(s).",
     "BLOCK-DESCRIPTION": "{info}Dano absorvido:@ [trigger-value-damage-instant]%",
-    "WEAKNESS-DESCRIPTION": "{info}Redução de [<weakness-ebony-gauntlet>PHYSICAL-POWER-CAPTION]:@ [<weakness-ebony-gauntlet>PHYSICAL-POWER] \n{info}Duração:@ [<weakness-ebony-gauntlet>duration] segundo(s)",
+    "WEAKNESS-DESCRIPTION": "{info}[<weakness-ebony-gauntlet>PHYSICAL-POWER-CAPTION] redução:@ [<weakness-ebony-gauntlet>PHYSICAL-POWER] \n{info}Duração:@ [<weakness-ebony-gauntlet>duration] segundo(s)",
     "GRIMOIRE-OF-SOULS-DESCRIPTION": "{info}Unidade:@ [<grimoire-of-souls>unit-name] \n{info}Duração:@ [<grimoire-of-souls>duration] segundo(s)",
     "MANA-COST-REDUCTION-DESCRIPTION": "{info}Redução de custo de mana:@ [<mana-cost-reduction>energy-cost-reduction]",
-    "DAMAGE-INCREASE-MELEE-DESCRIPTION": "{info}Dano extra:@ [trigger-value-damage-instant]% \n{info}Tipo de dano:@ [<damage-increase-melee>damage-type] \n{info}Alcançe máximo:@ [<damage-increase-melee>distance]",
-    "DRACONOMICON-DESCRIPTION": "Causar dano libera periodicamente um sopro de fogo. \n{info}Dano:@ [<draconomicon>damage] \n{info}Tipo de dano:@ [<draconomicon>damage-type] \n{info}Dano - Queima:@ [<draconomicon><burn-draconomicon>damage] \n{info}Queima - duração:@ [<draconomicon><burn-draconomicon>duration] segundo(s).",
+    "DAMAGE-INCREASE-MELEE-DESCRIPTION": "{info}Dano extra:@ [trigger-value-damage-instant]% \n{info}Tipo de Dano:@ [<damage-increase-melee>damage-type] \n{info}Alcance máximo:@ [<damage-increase-melee>distance]",
+    "DRACONOMICON-DESCRIPTION": "Libera um sopro de fogo que causa dano periodicamente. \n{info}Dano:@ [<draconomicon>damage] \n{info}Tipo de Dano:@ [<draconomicon>damage-type] \n{info}Dano - Queimadura:@ [<draconomicon><burn-draconomicon>damage] \n{info}Queimadura - duração:@ [<draconomicon><burn-draconomicon>duration] segundo(s).",
     "RING-OF-STARVATION-DESCRIPTION": "{info}Comida por segundo:@ [<food-resplish-ring>food-instant-decimal]",
     "RING-OF-GUARDIAN-DESCRIPTION": "{info}Bônus de tenacidade:@ [<tenacity>tenacity]",
-    "SPIKED-HELMET-DESCRIPTION": "Inflige sangramento a atacantes corpo a corpo. \n{info}Dano:@ [<bleeding>damage] - [<bleeding>damage-type] \n{info}Duração:@ [<bleeding>duração] segundo(s)."
+    "SPIKED-HELMET-DESCRIPTION": "Causa sangramento aos atacantes corpo a corpo. \n{info}Dano:@ [<bleeding>damage] - [<bleeding>damage-type] \n{info}Duração:@ [<bleeding>duration] segundo(s).",
+    "SHADOWMOON-CLOAK-DESCRIPTION": "Ao matar um inimigo, concede haste e invisibilidade ao usuário. \n{info}Haste:@ [<shadowmoon-cloak>movement-speed]% \n{info}Duração:@ [<shadowmoon-cloak>duration] segundo(s).",
+    "MASK-OF-WATER-GOD-DESCRIPTION": "Ao receber dano, remove todos os efeitos negativos do usuário após um curto período de atraso. \n{info}Período de espera:@ [<mask-of-water-god>delay] segundo(s).",
+    "CRYSTAL-ARMOR-DESCRIPTION": "Absorve o dano recebido. \n{info}Dano absorvido por golpe:@ [<crystal-armor>shield-value]"
   },
   "STATUS":
   {
@@ -1082,6 +1179,228 @@
   },
   "DIALOGUES" :
   {
-    
+    "DAPA" :
+    {
+      "QUESTS":
+      [
+        {
+          "NAME": "DAPA-1",
+          "TEXT": "Senhoras e senhores, temos um novo participante!"
+        },
+        {
+          "NAME": "DAPA-2",
+          "TEXT": "Aqui, você responderá as perguntas que eu te mandar e para cada resposta que você dizer, uma CONSEQUÊNCIA ocorrerá! Gostou disto?"
+        },
+        {
+          "NAME": "QUIZ-TIME",
+          "TEXT": "Então vamos se preparar porque vai começar o {red}QUIZ!@"
+        },
+
+        {
+          "NAME": "QUIZ-1",
+          "TEXT": "Valendo uma chupetinha! Quem é esta pessoa da foto em que lhe mostro?",
+          "OPTIONS":
+          [
+            {"TEXT": "Tobi"},
+            {"TEXT": "Jorge Menes"},
+            {"TEXT": "SenhorDino"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-1-A",
+          "TEXT": "Um excelente chute, você claramente tem medo de arriscar. Meus parabéns!"
+        },
+        {
+          "NAME": "QUIZ-1-B",
+          "TEXT": "Pelo visto, você quer ver as coisas esquentarem por aqui! Mais sorte da próxima vez!"
+        },
+        {
+          "NAME": "QUIZ-1-C",
+          "TEXT": "Ficou pensando demais em uma resposta certa não é mesmo?! Pois aqui a única coisa que é certa é o seu {red}FRACASSO@!"
+        },
+        
+        {
+          "NAME": "QUIZ-1-A2",
+          "TEXT": "Recebi a arma {cyan}Burning d!ck!@"
+        },
+        {
+          "NAME": "QUIZ-1-B2",
+          "TEXT": "Agora eu ganhei a arma {red}Deadly Minigun!!!@"
+        },
+        {
+          "NAME": "QUIZ-1-C2",
+          "TEXT": "Agora possuo a arma {yellow}A** Kicker?!@"
+        },
+        {
+          "NAME": "QUIZ-1-END",
+          "TEXT": "Vamos agora para a segunda pergunta do nosso programa!"
+        },
+        {
+          "NAME": "QUIZ-2",
+          "TEXT": "Agora apostando no meu julgamento mano, o quanto você vai doar para minha streamer?",
+          "OPTIONS":
+          [
+            {"TEXT": "Sim, tome 100 de gold!"},
+            {"TEXT": "AdBlock..."},
+            {"TEXT": "Não, nunca!"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-2-A",
+          "TEXT": "É isso ai! Você juntou esse dinheiro clicando em anúncios não é mesmo!?"
+        },
+        {
+          "NAME": "QUIZ-2-B",
+          "TEXT": "Eu to vendo que você gosta mesmo é de vira-lata tlg? _|_"
+        },
+        {
+          "NAME": "QUIZ-2-C",
+          "TEXT": "É PRA ISSO QUE VOCÊ TEM QUE TRABALHAR P*RR@!"
+        },
+        {
+          "NAME": "QUIZ-2-A2",
+          "TEXT": "Recebi a habilidade {cyan}Super Flamethrower!@"
+        },
+        {
+          "NAME": "QUIZ-2-B2",
+          "TEXT": "Agora tenho {red}Ultra LaserBeam!!!@"
+        },
+        {
+          "NAME": "QUIZ-2-C2",
+          "TEXT": "Minha nova habilidade recebida: {yellow}Dentures? Dentures!@"
+        },
+        {
+          "NAME": "QUIZ-2-END",
+          "TEXT": "Vamos agora para a pergunta de numero 3 do nosso programa!"
+        },
+        {
+          "NAME": "QUIZ-3",
+          "TEXT": "Valendoo uma coxinha! Você já se {purple}saciou@ hoje?",
+          "OPTIONS":
+          [
+            {"TEXT": "Sempre..."}, 
+            {"TEXT": "Sim."},
+            {"TEXT": "Estou fazendo isso agora mesmo!"}         
+          ]
+        },
+        {
+          "NAME": "QUIZ-3-A",
+          "TEXT": "Isso que é fazer parte do bonde tlg!"
+        },
+        {
+          "NAME": "QUIZ-3-B",
+          "TEXT": "Mais você fez isso sem o bonde? Taquepariu heim!"
+        },
+        {
+          "NAME": "QUIZ-3-C",
+          "TEXT": "É só isso? Sim? Ah, ta bom... Estou vendo que vou te ensinar a falar com jeitinho."
+        },
+        {
+          "NAME": "QUIZ-3-A2",
+          "TEXT": "Recebi a habilidade {cyan}My Balls ! xD@"
+        },
+        {
+          "NAME": "QUIZ-3-B2",
+          "TEXT": "Agora tenho {red}BiG Airstrike!!!@"
+        },
+        {
+          "NAME": "QUIZ-3-C2",
+          "TEXT": "Ganhei a habilidade {purple}Seduction? s2@."
+        },
+        {
+          "NAME": "QUIZ-3-END",
+          "TEXT": "Vamos agora para a quarta pergunta do nosso programa!"
+        },
+        {
+          "NAME": "QUIZ-4",
+          "TEXT": "Funsho, sim ou não?",
+          "OPTIONS":
+          [
+            {"TEXT": "Sim!!"},
+            {"TEXT": "Não >:D"},
+            {"TEXT": "Tanto faz..."}   
+          ]
+        },
+        {
+          "NAME": "QUIZ-4-A",
+          "TEXT": "tlg"
+        },
+        {
+          "NAME": "QUIZ-4-B",
+          "TEXT": "Crl, falasse não que ia ser menos podre tlg."
+        },
+        {
+          "NAME": "QUIZ-4-C",
+          "TEXT": "Essa é só a SUA opinião tlg."
+        },
+        {
+          "NAME": "QUIZ-4-A2",
+          "TEXT": "Recebi a habilidade {cyan}Square Dance!@"
+        },
+        {
+          "NAME": "QUIZ-4-B2",
+          "TEXT": "Agora tenho {red}OMEGA SQUAD!!!!!!@"
+        },
+        {
+          "NAME": "QUIZ-4-C2",
+          "TEXT": "Ganhei a habilidade {yellow}Welcome to my room! u.u@"
+        },
+        {
+          "NAME": "QUIZ-4-END",
+          "TEXT": "Vamos agora para a ÚLTIMA pergunta do nosso programa!"
+        },
+
+        {
+          "NAME": "QUIZ-5",
+          "TEXT": "QUE HORA É AGORA????????????????????",
+          "OPTIONS":
+          [
+            {"TEXT": "De lutar!"},
+            {"TEXT": "De f*d3r!"},
+            {"TEXT": "De se saciar?!"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-5-A",
+          "TEXT": "Que assim seja mano!"
+        },
+        {
+          "NAME": "QUIZ-5-B",
+          "TEXT": "É ISSO AE!!! VOCÊ ESCOLHEU A DIFICULDADE MÁXIMAAA!"
+        },
+        {
+          "NAME": "QUIZ-5-C",
+          "TEXT": "Se prepara que EU TO CHEGANDOOO!"
+        },
+        {
+          "NAME": "QUIZ-5-A2",
+          "TEXT": "Recebi a habilidade {cyan}Crash to Desktop!@ Que tal?"
+        },
+        {
+          "NAME": "QUIZ-5-B2",
+          "TEXT": "Agora tenho {red}GIANT FIREBALL OF INSTAKILL!!!!!!@ GG"
+        },
+        {
+          "NAME": "QUIZ-5-C2",
+          "TEXT": "Ganhei a habilidade {yellow}eXtreme Satiation :P@"
+        },
+        {
+          "NAME": "QUIZ-5-END",
+          "TEXT": "Parabéns, você terminou o nosso QUIZ."
+        },
+        {
+          "NAME": "CHALLENGE-MODE-WARNING",
+          "TEXT": "Como você esta no modo {red}Desafio@, eu tenho uma {green}coisinha especial@ aqui pra você..."
+        },
+        {
+          "NAME": "QUIZ-END-1",
+          "TEXT": "Agora vamos para a melhor parte do nosso show!"
+        },
+        {
+          "NAME": "QUIZ-END-2",
+          "TEXT": "Agora vamos para a parte onde {red}eu me sacio com base nas suas escolhas@ tlg..."
+        }
+      ]   
+    }    
   }
 }
