@@ -1,4 +1,4 @@
-# boltcraft 2 project
+# Boltcraft II project
 
 
 **Project Stages**
@@ -6,5 +6,5 @@
 - [X] Fog of War
 - [X] Game Content
 - [X] Alpha
-- [ ] Beta -> Current Development
-- [ ] Final release
+- [X] Beta
+- [ ] Final release -> Current Development
