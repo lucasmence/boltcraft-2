@@ -1923,7 +1923,8 @@ void Manager::updateHud(float timer, sf::Vector2f position)
         }
 
         this->hud->sellConfirmationIcon->sprite->setPosition(this->hud->sellConfirmationPoint ? this->hud->sellConfirmationPoint->sprite->getPosition() : sf::Vector2f(-1.f, 1.f));
-        this->draw(*this->hud->sellConfirmationIcon);
+        if (this->hud->sellConfirmationPoint && this->hud->checkActiveMerchant())
+            this->draw(*this->hud->sellConfirmationIcon);
 
         if (this->hud->unitTooltip)
             if (this->hud->unitTooltip->elite)
