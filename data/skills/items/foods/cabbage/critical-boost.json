@@ -33,5 +33,5 @@
     "animation": "",
     "particles": {"red": 200, "green": 150, "blue": 0, "alpha": 100},
     "particles-frequency": 0.50,
-    "critical-chance-bonus": 5.00
+    "critical-chance-bonus": 10.00
 }
