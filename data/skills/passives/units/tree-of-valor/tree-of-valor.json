@@ -19,6 +19,7 @@
         {"value": "passives/units/tree-of-valor/abilities/heal"},
         {"value": "passives/units/tree-of-valor/abilities/mana-restore"},
         {"value": "passives/units/tree-of-valor/abilities/food-restore"},
-        {"value": "passives/units/tree-of-valor/abilities/summon-guardian"}
+        {"value": "passives/units/tree-of-valor/abilities/summon-guardian"},
+        {"value": "passives/units/tree-of-valor/abilities/gift"}
     ]        
 }

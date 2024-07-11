@@ -1,0 +1,27 @@
+{
+    "type": "item-spawn",
+    "name": "gift",
+    "caption": "GIFT-CAPTION",
+    "description": "GIFT-DESCRIPTION",
+    "icon": "icon/skill/attack", 
+    "energy-cost": 0,
+    "cooldown": 0.0,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "animation": "",
+    "animation-weapon": "",
+    "sound-name": "special-effects/fire-impact",
+    "items": 
+    [
+        {"value": "foods/cookie"},
+        {"value": "foods/meat"},
+        {"value": "consumibles/mana-potion"},
+        {"value": "consumibles/healing-potion"},
+        {"value": "consumibles/adrenaline-potion"},
+        {"value": "consumibles/protection-potion"},
+        {"value": "consumibles/speed-potion"},
+        {"value": "consumibles/refresh-potion"},
+        {"value": "power-ups/gold-coin-level-2"}
+    ]
+}

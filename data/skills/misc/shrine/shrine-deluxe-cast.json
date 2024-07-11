@@ -20,7 +20,8 @@
         {"value": "misc/shrine/health-regeneration-cast"},
         {"value": "misc/shrine/invisibility-cast"},
         {"value": "misc/shrine/shield-cast"},
-        {"value": "misc/shrine/boost-cast"}
+        {"value": "misc/shrine/boost-cast"},
+        {"value": "misc/shrine/gift-cast"}
     ],
     "labels":
     [
@@ -30,6 +31,7 @@
         {"value": "SHRINE-HEALTH-REGENERATION-CAPTION"},
         {"value": "SHRINE-INVISIBILITY-CAPTION"},
         {"value": "SHRINE-SHIELD-CAPTION"},
-        {"value": "SHRINE-BOOST-CAPTION"}      
+        {"value": "SHRINE-BOOST-CAPTION"},
+        {"value": "SHRINE-SUMMON-CAPTION"}      
     ]        
 }
