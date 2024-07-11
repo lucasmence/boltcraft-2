@@ -961,7 +961,7 @@
     "MAGICAL-POWER-DESCRIPTION": "{info}[MAGICAL-POWER-CAPTION]:@ [MAGICAL-POWER]",
     "PHYSICAL-ARMOR-DESCRIPTION": "{info}Armadura Física:@ [armor-physical]",
     "MAGICAL-ARMOR-DESCRIPTION": "{info}Armadura Mágica:@ [armor-magical]",
-    "CRITICAL-CHANCE-DESCRIPTION": "{info}Acerto Crítico:@ [critical-chance]%",
+    "CRITICAL-CHANCE-DESCRIPTION": "{info}Acerto Crítico:@ [critical-chance]% \n{info}Velocidade de Movimento:@ [movement-speed]",
     "MOVEMENT-SPEED-DESCRIPTION": "{info}Velocidade de Movimento:@ [movement-speed]",
 
     "BERSERKER-DESCRIPTION": "{info}Bônus de [PHYSICAL-POWER-CAPTION]:@ [PHYSICAL-POWER]",

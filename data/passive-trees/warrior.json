@@ -9,8 +9,7 @@
                 {"value": "stats/health-points"},
                 {"value": "stats/physical-power"},
                 {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/magical-armor"}
             ]
         },
         {
@@ -30,8 +29,7 @@
                 {"value": "stats/health-points"},
                 {"value": "stats/physical-power"},
                 {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/magical-armor"}
             ]
         },
         {
@@ -51,8 +49,7 @@
                 {"value": "stats/health-points"},
                 {"value": "stats/physical-power"},
                 {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/magical-armor"}
             ]
         },
         {
@@ -63,8 +60,7 @@
                 {"value": "stats/health-points"},
                 {"value": "stats/physical-power"},
                 {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/magical-armor"}
             ]
         },
         {
@@ -84,8 +80,7 @@
                 {"value": "stats/health-points"},
                 {"value": "stats/physical-power"},
                 {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/magical-armor"}
             ]
         },
         {
@@ -105,8 +100,7 @@
                 {"value": "stats/health-points"},
                 {"value": "stats/physical-power"},
                 {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/magical-armor"}
             ]
         },
         {
@@ -117,8 +111,7 @@
                 {"value": "stats/health-points"},
                 {"value": "stats/physical-power"},
                 {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/magical-armor"}
             ]
         },
         {
@@ -129,8 +122,7 @@
                 {"value": "stats/health-points"},
                 {"value": "stats/physical-power"},
                 {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/magical-armor"}
             ]
         },
         {
@@ -141,8 +133,7 @@
                 {"value": "stats/health-points"},
                 {"value": "stats/physical-power"},
                 {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/magical-armor"}
             ]
         },
         {
@@ -162,8 +153,7 @@
                 {"value": "stats/health-points"},
                 {"value": "stats/physical-power"},
                 {"value": "stats/physical-armor"},
-                {"value": "stats/magical-armor"},
-                {"value": "stats/movement-speed"}
+                {"value": "stats/magical-armor"}
             ]
         },
         {
@@ -183,8 +173,7 @@
                 {"value": "stats/health-points-super"},
                 {"value": "stats/physical-power-super"},
                 {"value": "stats/physical-armor-super"},
-                {"value": "stats/magical-armor-super"},
-                {"value": "stats/movement-speed-super"}
+                {"value": "stats/magical-armor-super"}
             ]
         },
         {
@@ -195,8 +184,7 @@
                 {"value": "stats/health-points-super"},
                 {"value": "stats/physical-power-super"},
                 {"value": "stats/physical-armor-super"},
-                {"value": "stats/magical-armor-super"},
-                {"value": "stats/movement-speed-super"}
+                {"value": "stats/magical-armor-super"}
             ]
         },
         {

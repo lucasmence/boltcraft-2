@@ -20,6 +20,7 @@
     },
     "stats":
     {
-        "critical-chance": 2.00
+        "critical-chance": 4.00,
+        "movement-speed": 15.00
     }
 }

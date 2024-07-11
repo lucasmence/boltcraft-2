@@ -1,9 +1,9 @@
 {
     "type": "attribute-boost",
     "name": "movement-speed",
-    "caption": "MOVEMENT-SPEED-CAPTION",
-    "description": "MOVEMENT-SPEED-DESCRIPTION",
-    "icon": "icon/passive/super-stats-movement-speed",
+    "caption": "CRITICAL-CHANCE-CAPTION",
+    "description": "CRITICAL-CHANCE-DESCRIPTION",
+    "icon": "icon/passive/super-stats-critical-chance",
     "cooldown": 0.00,
     "hidden": true,
     "stackable": true,
@@ -20,6 +20,7 @@
     },
     "stats":
     {
+        "critical-chance": 8.00,
         "movement-speed": 30.00
     }
 }
