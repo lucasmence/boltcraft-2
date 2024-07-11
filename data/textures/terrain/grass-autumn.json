@@ -1,7 +1,7 @@
 {
     "texturename" : "terrain/grass-autumn",
     "texture-original-chance": 15,
-
+    "random-tick": 2.0,
     "animation" :
     [
         {

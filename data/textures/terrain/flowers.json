@@ -1,7 +1,7 @@
 {
     "texturename" : "terrain/flowers",
     "texture-original-chance": 14,
-
+    "random-tick": 2.0,
     "animation" :
     [
         {
