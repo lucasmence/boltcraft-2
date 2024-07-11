@@ -10,6 +10,7 @@
     "duration": 7.00,
     "stop-movement": true,
     "hud-passive-after": true,
+    "silent-cast": true,
     "sound-name": "special-effects/reverse",
     "animation": "spell",
     "passives":

@@ -9,6 +9,7 @@
     "cast-time": 0.50,
     "cast-time-show": true,
     "stop-movement": false,
+    "silent-cast": true,
     "sound-name": "",
     "animation": "attack",
     "abilities":

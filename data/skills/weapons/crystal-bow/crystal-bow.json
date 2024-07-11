@@ -13,6 +13,7 @@
     "stop-movement": false,
     "key-pressing": true,
     "silence": true,
+    "silent-cast": true,
     "animation": "attack-channel",
     "animation-weapon": "attack-channel",
     "attribute-load": "CHARGED-POWER",

@@ -9,6 +9,7 @@
     "cast-time": 0.20,
     "cast-time-show": true,
     "stop-movement": true,
+    "silent-cast": true,
     "animation": "spell",
     "sound-name": "special-effects/lockpicking",
     "chests": 

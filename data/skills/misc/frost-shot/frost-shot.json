@@ -10,6 +10,7 @@
     "duration": 15.00,
     "stop-movement": true,
     "hud-passive-after": true,
+    "silent-cast": true,
     "sound-name": "special-effects/glass-breaking",
     "animation": "spell",
     "passives":

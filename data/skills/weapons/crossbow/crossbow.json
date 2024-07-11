@@ -11,6 +11,7 @@
     "stop-movement": true,
     "lock-casting": true,
     "cast-time-show": true,
+    "silent-cast": true,
     "abilities": [
         {"value": "weapons/crossbow/crossbow-load"},
         {"value": "weapons/crossbow/crossbow-shot"}

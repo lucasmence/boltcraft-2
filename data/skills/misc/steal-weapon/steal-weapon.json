@@ -10,6 +10,7 @@
     "cast-time": 0.0,
     "cast-time-show": false,
     "stop-movement": false,
+    "silent-cast": true,
     "sound-name": "special-effects/lighting-spell",
     "animation": "attack",
     "particles": {"red": 255, "green": 255, "blue": 0, "alpha": 100, "duration": 2.00, "count": 24, "size": 40}
