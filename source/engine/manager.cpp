@@ -306,8 +306,8 @@ void Manager::event(sf::Event &event)
 
         if (event.type == sf::Event::KeyPressed && this->getCanControl())
         {
-            if (event.key.code == sf::Keyboard::F11 && !this->message.isTyping)
-                this->toggleVideoMode();
+            /*if (event.key.code == sf::Keyboard::F11 && !this->message.isTyping)
+                this->toggleVideoMode();*/
 
             if (event.key.code == sf::Keyboard::Return && this->globalSettings.debugMode && this->currentGameEvent == CurrentGameEvent::cgeStage && !this->stageLoading && !this->checkMessageBox() && !this->checkDialogBox())
             {
