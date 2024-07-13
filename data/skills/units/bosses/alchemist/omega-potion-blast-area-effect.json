@@ -15,7 +15,7 @@
     "cooldown": 0,
     "cooldown-reduction": 0,
     "cast-time": 0.00,
-    "delay": 0.30,
+    "delay": 0.90,
     "duration": 0.0,
     "interval-damage": 0.0,
     "stop-movement": false, 
