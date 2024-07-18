@@ -1,0 +1,46 @@
+{
+    "type": "cone-damage",
+    "name": "missile",
+    "caption": "BARRICADE-CAPTION",
+    "description": "BARRICADE-DESCRIPTION",
+    "icon": "icon/skill/barricade",
+    "energy-cost": 0,
+    "missiles": 11,
+    "angle": 36,
+    "angle-initial": 0,
+    "depth": 600,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "range": 0,
+    "stop-movement": true,
+    "damage-once": true,
+    "cast-point": true,
+    "caster-angle": true,
+    "camera-shake": 0.0,
+    "sound-name": "",
+    "animation": "",
+    "abilities": 
+    [
+        {"value": "summon/fake-bush/fake-bush-cast-missile"}
+    ],
+    "missile":
+    {
+        "caster-position-spawn": true,
+        "damage": 0,
+        "damage-type": 0,
+        "lifesteal": 0,
+        "critical-chance": 0,
+        "range": 40,
+        "speed": 600,
+		"scale": 1,
+        "single-target": false,
+        "wave": true,
+        "center": true,
+        "prop-collide": false,
+        "prop-collide-center": false,
+        "cast-ability-end": true,
+        "environments-destroy": false,
+        "texture": "missile/projectile",
+        "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 0}]
+    }
+}
