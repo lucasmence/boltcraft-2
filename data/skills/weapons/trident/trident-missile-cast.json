@@ -15,8 +15,8 @@
     "weapon-damage": true,
     "buff":
     [
-        {"value": "weapons/trident/knockback-missile"}, 
         {"value": "weapons/trident/slow-missile"}, 
+        {"value": "weapons/trident/pullback"}, 
         {"value": "buff/adrenaline"}
     ],
     "missile":
@@ -30,15 +30,21 @@
         "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 1,
-        "range": 400,
-        "range-pos-hit": 150,
-        "speed": 1200,
+        "range": 200,
+        "range-pos-hit": 50,
+        "speed": 1500,
         "camera-shake-damage": 0.10,
         "single-target": true,
         "wave": true,
         "center": true,
         "motion-trail": true,
         "death-effect": true,
+        "duration-beam": 0.50,
+        "prop-collide": true,
+        "beam-bind-limit": 2,
+        "prop-collide-edge": true,
+        "prop-collide-center": true,
+        "texture-chain": "",
         "texture": "missile/trident",
         "attributes":
         [
