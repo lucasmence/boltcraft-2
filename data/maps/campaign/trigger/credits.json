@@ -12,7 +12,8 @@
             ],
             "then": 
             [       
-                {"action" : "system-sleep", "floatValue": 0.10},  
+                {"action" : "system-sleep", "floatValue": 0.01},  
+                {"action" : "reset-unit", "strings": [{"value" : "hero"}]},
                 {"action" : "minimap-disable"},
                 {"action" : "toggle-extra-modes", "booleans": [{"value": true}]},
                 {"action" : "delete-save"},
@@ -21,6 +22,7 @@
                 {"action" : "toggle-control", "booleans": [{"value": false}]},
                 {"action" : "game-event-change", "integerValue": 1},
                 {"action" : "system-sleep", "floatValue": 2.0},
+                {"action" : "reset-unit", "strings": [{"value" : "hero"}]},
          
                 {"action" : "unit-move-region", "strings": [{"value": "hero"}], "integers": [{"value": 2}]},
                 {"action" : "system-sleep", "floatValue": 2.0},
