@@ -299,7 +299,7 @@ void Manager::event(sf::Event &event)
 
         if (event.type == sf::Event::Closed)
             this->closeGame();
-        else if(event.type == sf::Event::LostFocus && this->currentGameEvent == CurrentGameEvent::cgeStage)
+        else if(event.type == sf::Event::LostFocus && this->currentGameEvent == CurrentGameEvent::cgeStage && this->getCanControl())
             this->pauseGame();
 
         bool ignoreMessageBox = !this->checkMessageBox();
@@ -424,7 +424,7 @@ void Manager::event(sf::Event &event)
             else if (this->currentGameEvent == CurrentGameEvent::cgeMenu && !this->checkMessageBox())
                 this->menu->keyPress(event.key.code, *this);
 
-            if (this->currentGameEvent == CurrentGameEvent::cgeStage && event.key.code == sf::Keyboard::Escape && this->hud->owner->alive)
+            if (this->currentGameEvent == CurrentGameEvent::cgeStage && event.key.code == sf::Keyboard::Escape && this->hud->owner->alive && this->getCanControl())
             {
                 if (this->hud->storageEnabled)
                     this->hud->closeStorage();
