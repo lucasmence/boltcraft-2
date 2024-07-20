@@ -21,8 +21,7 @@
         {"value": "units/bosses/troll/boulder"},
         {"value": "units/bosses/troll/shockwave"},
         {"value": "units/bosses/troll/bounce"},
-        {"value": "units/bosses/troll/slam"},
-        {"value": "units/bosses/troll/boulder-extra"}              
+        {"value": "units/bosses/troll/slam"}            
     ],
     
     "mode-challenge":
