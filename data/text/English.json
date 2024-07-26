@@ -244,6 +244,7 @@
     "LOCKPICKING-NO-ENERGY": "Requires more mana!",
     "LOCKPICKING-NO-CHEST": "Chest not found!",
     "NONE": "None",
+    "YES": "Yes",
     "SPELL-STEAL-FAILED": "Failed!",
     "NOT-ENOUGH-GOLD" : "Not enough gold!",
     "MERCHANT-NO-GOLD" : "The merchant doesn't\nhave the gold for that!",

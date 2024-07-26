@@ -51,9 +51,9 @@ std::string SkillAoeDamageOverTime::getField(std::string fieldName)
 {
 
     if (fieldName == "damage")
-        return TextLib::floatToString(this->damage + this->getAttributesValue("damage"), 0);
+        return TextLib::floatToStringDamage(this->damage + this->getAttributesValue("damage"), 0, true, this->manager);
     if (fieldName == "damage-bonus-single-target")
-        return boost::lexical_cast<std::string>(this->damageBonusSingleTarget);
+        return TextLib::floatToStringDamage(this->damageBonusSingleTarget, 0, true, this->manager);
     if (fieldName == "damage-type")
         return TextLib::getDamageType(this->damageType, this->manager->language);
     if (fieldName == "lifesteal")

@@ -113,7 +113,7 @@ std::string SkillAoeDamage::getField(std::string fieldName)
 {
 
     if (fieldName == "damage")
-        return TextLib::floatToString(this->damage + this->getAttributesValue("damage"), 0);
+        return TextLib::floatToStringDamage(this->damage + this->getAttributesValue("damage"), 0, true, this->manager);
     if (fieldName == "interval-damage")
         return TextLib::floatToString(this->intervalDamage, 2);
     if (fieldName == "duration")

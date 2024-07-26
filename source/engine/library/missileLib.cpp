@@ -351,13 +351,13 @@ namespace missiles
         }      
 
         if (fieldName == "damage")
-            return TextLib::floatToString(getFieldAttribute(missileData, stats, MissileAttributeType::matDamage, fullCharge), 0);
+            return TextLib::floatToStringDamage(getFieldAttribute(missileData, stats, MissileAttributeType::matDamage, fullCharge), 0, true, manager);
         if (fieldName == "damage-base")
-            return boost::lexical_cast<std::string>(missileData.damage);
+            return TextLib::floatToStringDamage(missileData.damage, 0, true, manager);
         if (fieldName == "damage-boomerang")
-            return TextLib::floatToString(getFieldAttribute(missileData, stats, MissileAttributeType::matDamageBoomerang, fullCharge), 0);
+            return TextLib::floatToStringDamage(getFieldAttribute(missileData, stats, MissileAttributeType::matDamageBoomerang, fullCharge), 0, true, manager);
         if (fieldName == "damage-reduction")
-            return TextLib::floatToString(missileData.damageReduction, 2);
+            return TextLib::floatToStringDamage(missileData.damageReduction, 2, true, manager);
         if (fieldName == "ability-recast-loop")
             return TextLib::floatToString(missileData.abilityRecastLoop, 2);
         if (fieldName == "delay-boomerang")

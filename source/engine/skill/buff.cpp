@@ -118,9 +118,9 @@ std::string Buff::getField(std::string fieldName)
     this->attributeUpdate = true;
 
     if (fieldName == "damage")
-        return TextLib::floatToString(this->damage + this->getAttributesValue("damage", chargeValue), 0);
+        return TextLib::floatToStringDamage(this->damage + this->getAttributesValue("damage", chargeValue), 0, true, this->manager);
     if (fieldName == "damage-currency")
-        return TextLib::floatToString(this->damage + this->getAttributesValue("damage", chargeValue), 2);
+        return TextLib::floatToStringDamage(this->damage + this->getAttributesValue("damage", chargeValue), 2, true, this->manager);
     if (fieldName == "ability-efficiency")
         return TextLib::floatToString(this->abilityEfficiency, 2);
     if (fieldName == "energy-restore")
@@ -142,13 +142,13 @@ std::string Buff::getField(std::string fieldName)
     if (fieldName == "invisible")
         return TextLib::floatToString(this->invisible + this->getAttributesValue("invisible"), 2);
     if (fieldName == "damage-instant")
-        return TextLib::floatToString(this->damageInstant + this->getAttributesValue("damage-instant"), 0);
+        return TextLib::floatToStringDamage(this->damageInstant + this->getAttributesValue("damage-instant"), 0, true, this->manager);
     if (fieldName == "damage-instant-stack")
-        return TextLib::floatToString(this->damageInstantStack + this->getAttributesValue("damage-instant-stack"), 0);
+        return TextLib::floatToStringDamage(this->damageInstantStack + this->getAttributesValue("damage-instant-stack"), 0, true, this->manager);
     if (fieldName == "damage-instant-currency")
-        return TextLib::floatToString(this->damageInstant + this->getAttributesValue("damage-instant"), 2);
+        return TextLib::floatToStringDamage(this->damageInstant + this->getAttributesValue("damage-instant"), 2, true, this->manager);
     if (fieldName == "damage-instant-stack-currency")
-        return TextLib::floatToString(this->damageInstantStack + this->getAttributesValue("damage-instant-stack"), 2);
+        return TextLib::floatToStringDamage(this->damageInstantStack + this->getAttributesValue("damage-instant-stack"), 2, true, this->manager);
     if (fieldName == "adrenaline-restore")
         return boost::lexical_cast<std::string>(this->adrenalineRestore);
     if (fieldName == "adrenaline-restore-instant")
@@ -211,9 +211,9 @@ std::string Buff::getField(std::string fieldName)
     }
 
     if (fieldName == "damage-instant-percentage-current-health")
-        return boost::lexical_cast<std::string>(this->damageInstantPercentageCurrentHealth);
+        return TextLib::floatToStringDamage(this->damageInstantPercentageCurrentHealth, 2, true, this->manager);
     if (fieldName == "damage-instant-percentage-missing-health")
-        return TextLib::floatToString(this->damageInstantPercentageMissingHealth + this->getAttributesValue("damage-instant-percentage-missing-health"), 2);
+        return TextLib::floatToStringDamage(this->damageInstantPercentageMissingHealth + this->getAttributesValue("damage-instant-percentage-missing-health"), 2, true, this->manager);
     if (fieldName == "target-kill-cooldown-reduction-percentage")
         return boost::lexical_cast<std::string>(this->targetKillCooldownReductionPercentage);
 

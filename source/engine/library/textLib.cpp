@@ -182,6 +182,20 @@ namespace TextLib
         return streamText.str();
     }
 
+    std::string floatToStringDamage(float value, int decimal, bool truncate, Manager *manager)
+    {
+        value = (truncate && decimal == 0) ? std::trunc(value) : value;
+        
+        if (value > 5.f || !manager)
+        {
+            std::stringstream streamText;
+            streamText << std::fixed << std::setprecision(decimal) << value;
+            return streamText.str();
+        }
+        
+        return constant::getField(manager->constantList, "YES", "HUD");
+    }
+
     std::string getCurrentDateTime()
     {
         tm *localTimeData = getCurrentTimeData();

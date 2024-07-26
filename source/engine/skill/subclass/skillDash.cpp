@@ -73,7 +73,7 @@ std::string SkillDash::getField(std::string fieldName)
     this->getFieldChargeValue(fieldName, chargeValue);
 
     if (fieldName == "damage")
-        return TextLib::floatToString(this->damage + this->getAttributesValue("damage", chargeValue), 0);
+        return TextLib::floatToStringDamage(this->damage + this->getAttributesValue("damage", chargeValue), 0, true, this->manager);
     if (fieldName == "damage-type")
         return TextLib::getDamageType(this->damageType, this->manager->language);
     if (fieldName == "critical-chance")

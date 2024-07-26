@@ -74,9 +74,9 @@ std::string SkillSteelstorm::getField(std::string fieldName)
 {
 
     if (fieldName == "damage-first-time")
-        return TextLib::floatToString(this->damageFirstTime + +this->getAttributesValue("damage-first-time"), 0);
+        return TextLib::floatToStringDamage(this->damageFirstTime + +this->getAttributesValue("damage-first-time"), 0, true, this->manager);
     if (fieldName == "damage-second-time")
-        return TextLib::floatToString(this->damageSecondTime + +this->getAttributesValue("damage-second-time"), 0);
+        return TextLib::floatToStringDamage(this->damageSecondTime + +this->getAttributesValue("damage-second-time"), 0, true, this->manager);
     if (fieldName == "missiles-count")
         return boost::lexical_cast<std::string>(this->missilesCount);
     if (fieldName == "missile-speed-circular")

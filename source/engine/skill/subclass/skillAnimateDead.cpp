@@ -47,7 +47,7 @@ std::string SkillAnimateDead::getField(std::string fieldName)
     if (fieldName == "attribute-percent")
         return TextLib::floatToString(this->attributePercent + this->getAttributesValue("attribute-percent"), 2);
     if (fieldName == "damage-percent")
-        return TextLib::floatToString(this->damagePercent + this->getAttributesValue("damage-percent"), 2);
+        return TextLib::floatToStringDamage(this->damagePercent + this->getAttributesValue("damage-percent"), 2, true, this->manager);
     if (fieldName == "energy-cost-limit")
         return TextLib::floatToString(this->energyCostLimit + this->getAttributesValue("energy-cost-limit"), 0);
     if (fieldName == "armor-reduction")

@@ -19,6 +19,7 @@ namespace TextLib
     std::string removeAllKeywords(const std::string text);
     std::string getDamageType (const int value, Language *language);
     std::string floatToString(float value, int decimal, bool truncate = true);
+    std::string floatToStringDamage(float value, int decimal, bool truncate = true, Manager* manager = nullptr);
     std::string getCurrentDateTime();
     std::string getCurrentTime();
     std::string getString(std::string value);
