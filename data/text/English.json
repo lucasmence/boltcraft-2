@@ -1180,6 +1180,225 @@
   },
   "DIALOGUES" :
   {
-    
+    "DAPA":
+    {
+      "QUESTS":
+      [
+        {
+          "NAME": "DAPA-1",
+          "TEXT": "Ladies and gentlemen, we have a new participant!"
+        },
+        {
+          "NAME": "DAPA-2",
+          "TEXT": "Here, you will answer the questions I send you and for each answer you give, a CONSEQUENCE will occur! Do you like this?"
+        },
+        {
+          "NAME": "QUIZ-TIME",
+          "TEXT": "So let's get ready because the {red}QUIZ!@ is about to start!"
+        },
+        {
+          "NAME": "QUIZ-1",
+          "TEXT": "Worth a little lollipop! Who is this person in the photo I show you?",
+          "OPTIONS":
+          [
+            {"TEXT": "Tobi"},
+            {"TEXT": "Jorge Menes"},
+            {"TEXT": "SenhorDino"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-1-A",
+          "TEXT": "An excellent guess, you clearly are afraid to take risks. Congratulations!"
+        },
+        {
+          "NAME": "QUIZ-1-B",
+          "TEXT": "It seems you want to see things heat up here! Better luck next time!"
+        },
+        {
+          "NAME": "QUIZ-1-C",
+          "TEXT": "Thinking too much about a correct answer, aren't you?! Here, the only thing that is certain is your {red}FAILURE@!"
+        },
+        {
+          "NAME": "QUIZ-1-A2",
+          "TEXT": "I received the weapon {cyan}Burning d!ck!@"
+        },
+        {
+          "NAME": "QUIZ-1-B2",
+          "TEXT": "Now I have the weapon {red}Deadly Minigun!!!@"
+        },
+        {
+          "NAME": "QUIZ-1-C2",
+          "TEXT": "Now I possess the weapon {yellow}A** Kicker?!@"
+        },
+        {
+          "NAME": "QUIZ-1-END",
+          "TEXT": "Let's move on to the second question of our show!"
+        },
+        {
+          "NAME": "QUIZ-2",
+          "TEXT": "Now betting on my judgment, bro, how much will you donate to my streamer?",
+          "OPTIONS":
+          [
+            {"TEXT": "Yes, take 100 gold!"},
+            {"TEXT": "AdBlock..."},
+            {"TEXT": "No, never!"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-2-A",
+          "TEXT": "That's it! You saved up this money by clicking on ads, didn't you!?"
+        },
+        {
+          "NAME": "QUIZ-2-B",
+          "TEXT": "I see you really like being a stray dog, huh? |"
+        },
+        {
+          "NAME": "QUIZ-2-C",
+          "TEXT": "THIS IS WHY YOU HAVE TO WORK, DAMN IT!"
+        },
+        {
+          "NAME": "QUIZ-2-A2",
+          "TEXT": "I received the ability {cyan}Super Flamethrower!@"
+        },
+        {
+          "NAME": "QUIZ-2-B2",
+          "TEXT": "Now I have {red}Ultra LaserBeam!!!@"
+        },
+        {
+          "NAME": "QUIZ-2-C2",
+          "TEXT": "My new ability received: {yellow}Dentures? Dentures!@"
+        },
+        {
+          "NAME": "QUIZ-2-END",
+          "TEXT": "Let's move on to the third question of our show!"
+        },
+        {
+          "NAME": "QUIZ-3",
+          "TEXT": "Worth a coxinha! Have you {purple}satisfied yourself@ today?",
+          "OPTIONS":
+          [
+            {"TEXT": "Always..."},
+            {"TEXT": "Yes."},
+            {"TEXT": "I'm doing it right now!"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-3-A",
+          "TEXT": "That's being part of the crew, huh!"
+        },
+        {
+          "NAME": "QUIZ-3-B",
+          "TEXT": "But you did this without the crew? Damn it, huh!"
+        },
+        {
+          "NAME": "QUIZ-3-C",
+          "TEXT": "Is that all? Yes? Ah, okay... I see I'll have to teach you to speak with more style."
+        },
+        {
+          "NAME": "QUIZ-3-A2",
+          "TEXT": "I received the ability {cyan}My Balls ! xD@"
+        },
+        {
+          "NAME": "QUIZ-3-B2",
+          "TEXT": "Now I have {red}BiG Airstrike!!!@"
+        },
+        {
+          "NAME": "QUIZ-3-C2",
+          "TEXT": "I gained the ability {purple}Seduction? s2@."
+        },
+        {
+          "NAME": "QUIZ-3-END",
+          "TEXT": "Let's move on to the fourth question of our show!"
+        },
+        {
+          "NAME": "QUIZ-4",
+          "TEXT": "Funsho, yes or no?",
+          "OPTIONS":
+          [
+            {"TEXT": "Yes!!"},
+            {"TEXT": "No >:D"},
+            {"TEXT": "Whatever..."}
+          ]
+        },
+        {
+          "NAME": "QUIZ-4-A",
+          "TEXT": "ya know?"
+        },
+        {
+          "NAME": "QUIZ-4-B",
+          "TEXT": "Damn, you said no, it would have been less crappy, huh."
+        },
+        {
+          "NAME": "QUIZ-4-C",
+          "TEXT": "That's just YOUR opinion, huh."
+        },
+        {
+          "NAME": "QUIZ-4-A2",
+          "TEXT": "I received the ability {cyan}Square Dance!@"
+        },
+        {
+          "NAME": "QUIZ-4-B2",
+          "TEXT": "Now I have {red}OMEGA SQUAD!!!!!!@"
+        },
+        {
+          "NAME": "QUIZ-4-C2",
+          "TEXT": "I gained the ability {yellow}Welcome to my room! u.u@"
+        },
+        {
+          "NAME": "QUIZ-4-END",
+          "TEXT": "Let's move on to the FINAL question of our show!"
+        },
+        {
+          "NAME": "QUIZ-5",
+          "TEXT": "WHAT TIME IS IT NOW????????????????????",
+          "OPTIONS":
+          [
+            {"TEXT": "To fight!"},
+            {"TEXT": "To f**k!"},
+            {"TEXT": "To satisfy?!"}
+          ]
+        },
+        {
+          "NAME": "QUIZ-5-A",
+          "TEXT": "So be it, bro!"
+        },
+        {
+          "NAME": "QUIZ-5-B",
+          "TEXT": "THAT'S RIGHT!!! YOU CHOSE THE MAXIMUM DIFFICULTY!"
+        },
+        {
+          "NAME": "QUIZ-5-C",
+          "TEXT": "Get ready because I'M COMING!"
+        },
+        {
+          "NAME": "QUIZ-5-A2",
+          "TEXT": "I received the ability {cyan}Crash to Desktop!@ How about that?"
+        },
+        {
+          "NAME": "QUIZ-5-B2",
+          "TEXT": "Now I have {red}GIANT FIREBALL OF INSTAKILL!!!!!!@ GG"
+        },
+        {
+          "NAME": "QUIZ-5-C2",
+          "TEXT": "I gained the ability {yellow}eXtreme Satiation@"
+        },
+        {
+          "NAME": "QUIZ-5-END",
+          "TEXT": "Congratulations, you finished our QUIZ."
+        },
+        {
+          "NAME": "CHALLENGE-MODE-WARNING",
+          "TEXT": "Since you are in {red}Challenge mode@, I have a {green}special little thing@ here for you..."
+        },
+        {
+          "NAME": "QUIZ-END-1",
+          "TEXT": "Now let's move on to the best part of our show!"
+        },
+        {
+          "NAME": "QUIZ-END-2",
+          "TEXT": "Now let's move on to the part where {red}I satisfy myself based on your choices@ huh..."
+        }
+      ]
+    } 
   }
 }
