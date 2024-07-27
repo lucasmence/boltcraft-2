@@ -12,6 +12,7 @@ class SkillStealWeapon: public AbilityActive
     public:
         float range;
         std::string soundName;
+        bool worthless;
 
         SkillStealWeapon();
         ~SkillStealWeapon();

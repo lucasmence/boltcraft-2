@@ -780,6 +780,7 @@
     "MIRROR-IMAGE-DESCRIPTION": "Evoca clones que causam dano reduzido. \n{info}Dano original:@ [damage-percent] \n{info}Duração:@ [duration] segundo(s)",
     "WALL-JUMP-DESCRIPTION": "Se lança na direção oposta do cursor, se colidir com uma parede então salta na direção indicada. \n{info}Distância inicial:@ [distance] \n{info}Distância do pulo:@ [<leap>distance]",
     "SPELL-STEAL-DESCRIPTION": "Copia a última habilidade {red}que não seja de armas@ do inimigo alvejado. \n{info}Alvo atual:@ {green}[target-name]@",
+    "STEAL-WEAPON-DESCRIPTION": "Adiciona uma cópia da arma de um inimigo não-chefe ao seu inventário (se houver espaço). {red}Lançamento em alcance corpo a corpo@.",    
     
     "HOWL-OF-TERROR-DESCRIPTION": "Causa dano ao redor do usuário e amedrontamento em inimigos. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Duração - amedrontamento:@  segundo(s).",
     "SCREAM-DESCRIPTION": "Causa dano em area cônica e fraqueza em inimigos. \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Duração - enfraquecimento:@ [<weakness>duration] segundo(s).",

@@ -10,6 +10,7 @@ SkillStealWeapon::SkillStealWeapon()
     this->range = 0.f;
     this->soundName = "";
     this->iconDefault = "";
+    this->worthless = true;
 }
 
 SkillStealWeapon::~SkillStealWeapon()
@@ -29,6 +30,7 @@ bool SkillStealWeapon::load(json& jsonFile)
 
     this->range = jsonFile.value("range", 0.f);
     this->soundName = jsonFile.value("sound-name", "");
+    this->worthless = jsonFile.value("worthless", true);
     
     return true;
 }
@@ -73,8 +75,12 @@ bool SkillStealWeapon::update(float timer)
 
                         item->pick(this->unit->inventory);
                         item->stack = 1;
-                        item->storageAllowed = false;
-                        item->setWorthless();
+
+                        if (this->worthless)
+                        {
+                            item->storageAllowed = false;
+                            item->setWorthless();
+                        }
 
                         this->manager->addItem(*item);
                         this->manager->playSound(this->soundName);
