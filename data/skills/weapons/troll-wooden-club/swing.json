@@ -24,6 +24,7 @@
     [
         {"value": "weapons/troll-wooden-club/stun-swing"},
         {"value": "weapons/troll-wooden-club/knockback-swing"},
+        {"value": "weapons/troll-wooden-club/airborne"},
         {"value": "buff/adrenaline"}
     ],
     "abilities": 
