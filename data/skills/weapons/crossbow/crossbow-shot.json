@@ -10,6 +10,7 @@
     "cast-time-show": true,
     "stop-movement": true,
     "weapon": true,
+    "loud-cast": true,
     "sound-name": "special-effects/crossbow-shot",  
     "animation": "attack",
     "animation-weapon": "attack",

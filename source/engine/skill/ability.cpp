@@ -41,6 +41,7 @@ Ability::Ability()
     this->permanent = false;
     this->hudPassiveAfter = false;
     this->silentCast = false;
+    this->loudCast = false;
 
     this->available = true;
     this->blocked = false;
@@ -131,6 +132,7 @@ bool Ability::load(json& jsonFile)
     this->weapon = jsonFile.value("weapon", false);
     this->weaponDamage = jsonFile.value("weapon-damage", false);
     this->silentCast = jsonFile.value("silent-cast", false);
+    this->loudCast = !this->silentCast ? jsonFile.value("loud-cast", false) : false;
     this->ignoreWeaponAnimation = jsonFile.value("ignore-weapon-animation", false);
     this->soundNameCast = Json::getString(jsonFile.value("sound-name-cast", ""));
     this->limit = jsonFile.value("limit", -1);
@@ -407,6 +409,9 @@ bool Ability::update(float timer)
 
             if (this->active)
             {
+                if (this->loudCast)
+                    this->unit->setInvisibility(false);
+
                 this->manager->shakeCameraSet(this->cameraShake);
 
                 this->createSfx(this->sfxCasted, this->sfxCastedTime);

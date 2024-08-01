@@ -106,6 +106,7 @@ class Ability: public Object
         bool ignoreWeaponAnimation = false;
         bool saveOnFile = true;
         bool silentCast = false;
+        bool loudCast = false;
 
         int hotkey = 1;
         int stage = 0;
