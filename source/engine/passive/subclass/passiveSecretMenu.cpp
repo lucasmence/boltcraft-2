@@ -20,7 +20,7 @@ bool PassiveSecretMenu::update(float timer)
         this->effectTriggered = true;
 
         for (auto& merchantIndex : this->manager->merchants)
-            merchantIndex->loadItemList(merchantIndex->maximum, merchantIndex->list);
+            merchantIndex->loadItemList(999, merchantIndex->list);
     }
 
     return true;
