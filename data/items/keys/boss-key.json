@@ -7,6 +7,6 @@
     "level": 1,
     "buy-value": 0,
     "sell-value": 0,
-    "save-allowed": false,
+    "priority": 6,
     "inventory-allowed": false
 }
