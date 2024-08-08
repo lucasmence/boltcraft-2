@@ -19,16 +19,16 @@
     "passives":
     [
         {"value": "items/keys/ruined-key"},
-        {"value": "items/keys/boss-key"},
-        {"value": "items/keys/golden-key"}
+        {"value": "items/keys/boss-key-silent"},
+        {"value": "items/keys/golden-key-silent"}
     ],
     "mode-challenge":
     {
         "passives":
         [
             {"value": "items/keys/ruined-key"},
-            {"value": "items/keys/boss-key"},
-            {"value": "items/keys/golden-key"},
+            {"value": "items/keys/boss-key-silent"},
+            {"value": "items/keys/golden-key-silent"},
             {"value": "units/misc/chest-alarm-challenge"}
         ]
     }

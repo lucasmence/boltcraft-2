@@ -19,14 +19,14 @@
     "passives":
     [
         {"value": "items/keys/crystal-key"},
-        {"value": "items/keys/boss-key"}
+        {"value": "items/keys/boss-key-silent"}
     ],
     "mode-challenge":
     {
         "passives":
         [
             {"value": "items/keys/crystal-key"},
-            {"value": "items/keys/boss-key"},
+            {"value": "items/keys/boss-key-silent"},
             {"value": "units/misc/chest-alarm-challenge"}
         ]
     }
