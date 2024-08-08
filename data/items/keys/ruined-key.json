@@ -7,5 +7,6 @@
     "level": 2,
     "buy-value": 600,
     "sell-value": 300,
+    "priority": 2,
     "inventory-allowed": false
 }

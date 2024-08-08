@@ -7,5 +7,6 @@
     "level": 1,
     "buy-value": 50,
     "sell-value": 0,
+    "priority": 0,
     "save-allowed": false
 }
