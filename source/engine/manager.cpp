@@ -1024,6 +1024,7 @@ void Manager::gameOver()
 
     if (this->globalSettings.hardcore)
     {
+        this->screenBackground = sf::Color(0,0,0,255);
         save::deleteSave(this->savefile);
         this->menu->name = "game-over-hardcore";
     }
