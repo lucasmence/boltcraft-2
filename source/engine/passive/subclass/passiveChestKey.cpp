@@ -4,6 +4,7 @@
 PassiveChestKey::PassiveChestKey()
 {
     this->key = "";
+    this->silent = false;
 }
 PassiveChestKey::~PassiveChestKey()
 {
@@ -20,6 +21,7 @@ bool PassiveChestKey::load(json& jsonFile)
     Passive::load(jsonFile);
 
     this->key = jsonFile.value("key", "");
+    this->silent = jsonFile.value("silent", false);
     
     return true;
 }
@@ -91,7 +93,7 @@ bool PassiveChestKey::update(float timer)
                 this->unit->eventListener(UnitListenerEvent::uleFatalDamage, target, 0, 0.f, "");
             }                 
         }
-        else if (target && target->hero)
+        else if (target && target->hero && !this->silent)
             Damage::addFloatingText(this->manager,
                                     constant::getField(this->manager->constantList, "CHEST-KEY-INFO", "HUD"),
                                     this->unit->model->getPosition(PositionRegion::prCenter),

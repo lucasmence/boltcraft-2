@@ -11,6 +11,7 @@ class PassiveChestKey : public Passive
 {
     public:
         std::string key;
+        bool silent;
 
         PassiveChestKey();
         ~PassiveChestKey();
