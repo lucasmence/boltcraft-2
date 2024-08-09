@@ -267,6 +267,7 @@ Hud::Hud(Manager *manager)
     this->storageLabelPassives = nullptr;
     this->storageLabelClose = nullptr;
     this->foodIcon = nullptr;
+    this->keyIcon = nullptr;
     this->adrenalineIcon = nullptr;
     this->skillTreeChooseIcon = nullptr;
     this->skillTreeIcon = nullptr;
@@ -527,6 +528,8 @@ Hud::~Hud()
         delete this->itemIconCurrentFood;
     if (this->foodIcon != nullptr)
         delete this->foodIcon;
+    if (this->keyIcon != nullptr)
+        delete this->keyIcon;
     if (this->adrenalineIcon != nullptr)
         delete this->adrenalineIcon;
     if (this->skillTreeChooseIcon != nullptr)
@@ -3029,6 +3032,9 @@ bool Hud::updateHeroHudBar(float timer, sf::Vector2f position)
                           Stats::getAttribute(Stats::AttributeType::atFoodMax, this->owner->stats));
 
     this->foodIcon->sprite->setPosition(sf::Vector2f(position.x + this->layoutPosition.foodBar.x + 6.f, position.y - this->layoutPosition.foodBar.y - 32.f));
+
+    if (this->keyIcon)
+        this->keyIcon->sprite->setPosition(sf::Vector2f(position.x + this->layoutPosition.item.x + 280.f, position.y - this->layoutPosition.item.y - 0.f));
 
     if (this->showAdrenalineIcon)
     {
@@ -6146,5 +6152,31 @@ bool Hud::eat()
 bool Hud::setSellConfirmationPosition(Model* model)
 {
     this->sellConfirmationPoint = model;
+    return true;
+}
+
+bool Hud::showAvailableKey()
+{
+    int currentPriority = -1;
+    std::string currentTexture = "";
+
+    for (auto& itemIndex : this->owner->player->storage->listItems)
+        if (itemIndex->itemType == "key" && itemIndex->priority > currentPriority)
+        {
+            currentPriority = itemIndex->priority;
+            currentTexture = itemIndex->model->filename;
+        }
+
+    if (this->keyIcon)
+        delete this->keyIcon;
+    this->keyIcon = nullptr;
+
+    if (currentPriority > -1 && currentTexture != "")
+    {
+        this->keyIcon = new Model(this->manager);
+        this->keyIcon->load(currentTexture, sf::Vector2f(0.f, 0.f));
+        this->keyIcon->sprite->setScale(this->layoutScale.item, this->layoutScale.item);
+    }
+
     return true;
 }

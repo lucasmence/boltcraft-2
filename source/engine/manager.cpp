@@ -1649,8 +1649,6 @@ void Manager::updateHud(float timer, sf::Vector2f position)
             this->draw(*this->hud->labelHealthRegeneration);
         }
         
-        
-
         if (this->globalSettings.food && this->hud->layoutVisibility.foodBar)
         {
             this->hud->foodBar->draw();
@@ -1733,6 +1731,9 @@ void Manager::updateHud(float timer, sf::Vector2f position)
 
         if (this->hud->layoutVisibility.item)
         {
+            if (this->hud->keyIcon)
+                this->draw(*this->hud->keyIcon->sprite);
+
             if (!this->hud->storageEnabled && !this->hud->merchant && this->hud->itemIconsWeaponSwapHint.size() >= 2)
             {
                 for (auto& itemIcon : this->hud->itemIconsWeaponSwapHint)

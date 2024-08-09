@@ -374,6 +374,7 @@ class Hud
         Model* helpIcon;
         Model* sellConfirmationIcon;
         Model* sellConfirmationPoint;
+        Model* keyIcon;
         
         GameLabel* gLabelInteract;
         GameLabel* gLabelStorageHotkey;
@@ -509,6 +510,7 @@ class Hud
         bool eat();
 
         bool setSellConfirmationPosition(Model* model);
+        bool showAvailableKey();
 
         Hud(Manager *manager);
         ~Hud();

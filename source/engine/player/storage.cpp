@@ -89,6 +89,7 @@ bool Storage::updateHud()
 	if (this->manager->hud->owner->player->storage != this)
 		return false;
 
+	this->manager->hud->showAvailableKey();
 	this->manager->hud->updateStorageList();
 
 	return true;
