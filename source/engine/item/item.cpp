@@ -55,6 +55,7 @@ Item::Item(std::string filename, sf::Vector2f position, Manager *manager, ItemTy
     this->potionType = "";
     this->abilityWeapon = "";
     this->abilityWeaponSecondary = "";
+    this->itemType = "";
     this->sfxPosition = "ground";
     this->filename = filename;
     this->stack = 1;
@@ -127,6 +128,7 @@ bool Item::load(std::string filename, sf::Vector2f position)
     this->filename = filename;
 
     this->icon = jsonFile.value("icon", "");
+    this->itemType = jsonFile.value("item-type", "");
     this->stats->level = jsonFile.value("level", 1);
     this->buyValue = jsonFile.value("buy-value", 0);
     this->sellValue = jsonFile.value("sell-value", 0);

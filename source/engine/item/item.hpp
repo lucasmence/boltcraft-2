@@ -50,6 +50,7 @@ class Item: public Object
     public:
         ItemType type;
         std::string potionType = "";
+        std::string itemType = "";
         bool picked = false;
         bool useAbility = false;
         bool dropped = false;
