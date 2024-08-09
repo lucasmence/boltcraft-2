@@ -8,5 +8,6 @@
     "buy-value": 1200,
     "sell-value": 600,
     "priority": 3,
+    "item-type": "key",
     "inventory-allowed": false
 }
