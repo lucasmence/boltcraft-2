@@ -64,5 +64,6 @@
     "extra-modes":false,
     "video-fullscreen":false,
     "video-resolution-height":720,
-    "video-resolution-width":1280
+    "video-resolution-width":1280,
+    "tutorial-started": false
  }
