@@ -151,8 +151,15 @@ bool Menu::keyPress(sf::Keyboard::Key key, Manager &manager)
 
     if (this->frameId == "intro")
     {
-        this->changeFrame("main-menu");
-        this->manager->crashLogCheck();
+        if (!this->manager->globalSettings.tutorialStarted)
+        {
+            this->openTutorial();
+        } 
+        else 
+        {
+            this->changeFrame("main-menu");
+            this->manager->crashLogCheck();
+        }  
     }
     else if (key == sf::Keyboard::Enter)
     {
@@ -201,7 +208,11 @@ bool Menu::keyPress(sf::Keyboard::Key key, Manager &manager)
             else if (optionMoveTo == "credits")
             {
                 this->openCredits();
-            }            
+            }  
+            else if (optionMoveTo == "tutorial")
+            {
+                this->openTutorial();
+            }
         }
 
         /*VIDEO*/
@@ -675,6 +686,7 @@ bool Menu::saveOptions(std::string frame, Manager *manager)
         file["sound-volume-general"] = manager->volumeGeneral;
         file["sound-volume-music"] = manager->volumeMusic;
         file["extra-modes"] = manager->globalSettings.extraModes;
+        file["tutorial-started"] = manager->globalSettings.tutorialStarted;
     }
 
     if (this->manager->globalSettings.languageChanged)
@@ -2868,6 +2880,23 @@ bool Menu::customMapSelect()
             this->stageName = "custom/" + map.filename;
             break;
         }
+
+    return true;
+}
+
+
+bool Menu::openTutorial()
+{
+    this->manager->globalSettings.tutorialStarted = true;
+    this->manager->worldMap->seed = 0;
+    this->manager->worldMap->generateSeed();
+    this->stageName = constant::getField(this->manager->constantList, "TUTORIAL-MAP");
+    this->manager->globalSettings.gameMode = "NORMAL";
+    this->manager->globalSettings.hardcore = 0;
+    save::newGame(this->manager, this->playerName, constant::getField(this->manager->constantList, "TUTORIAL-HERO"), this->stageName);
+    this->loadPlayers(*this->manager);
+    this->saveOptions("", this->manager);
+    save::loadGameWorld(this->manager);
 
     return true;
 }

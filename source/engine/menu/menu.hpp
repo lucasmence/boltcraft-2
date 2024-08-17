@@ -294,6 +294,7 @@ public:
     bool loadHeroesDescription();
     bool updateLastOptionDescription();
     bool optionSelectUpdate(bool forceUpdate = false);
+    bool openTutorial();
 
     FrameModel& findModel(std::string name);
     FrameText& findLabel(std::string name);

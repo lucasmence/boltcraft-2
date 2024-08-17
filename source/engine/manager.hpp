@@ -89,6 +89,7 @@ struct GlobalSettings
     bool npcDamageOvertimeLethal = false;
     bool goldDrop = true;
     bool hudStatus = true;
+    bool tutorialStarted = false;
     int levelCap = 25;
     int minimapCheckInterval = 0.15f;
     float volumeMusic = 10.f;

@@ -235,6 +235,7 @@ bool Manager::loadOptions()
     this->autoSortActivableItems = file.value("control-auto-sort-activable-items", true); 
     this->globalSettings.debugMode = file.value("debug-mode", false);
     this->globalSettings.extraModes = file.value("extra-modes", false);
+    this->globalSettings.tutorialStarted = file.value("tutorial-started", false);
 
     if (!this->globalSettings.languageChanged)
         this->globalSettings.languageChanged = file.value("misc-language-changed", false);
