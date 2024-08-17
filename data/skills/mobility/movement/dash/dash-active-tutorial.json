@@ -25,5 +25,5 @@
         {"value": "mobility/movement/dash/airborne"}
     ],
     "sound-name": "special-effects/wind-3",
-    "animation": "dash"
+    "animation": "roll"
 }
