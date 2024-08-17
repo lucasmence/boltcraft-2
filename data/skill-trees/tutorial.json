@@ -1,0 +1,14 @@
+{
+    "list":
+    [
+        {
+            "level-required": 1,
+            "skills":
+            [
+                {"value": "linear/flamestream/flamestream"},
+                {"value": "aoe/smashing-strike/smashing-strike"},
+                {"value": "cone/double-strike/double-strike"}
+            ]
+        }
+    ]
+}
