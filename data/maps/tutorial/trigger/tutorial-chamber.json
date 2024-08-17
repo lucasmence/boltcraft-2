@@ -9,6 +9,7 @@
             "then": 
             [ 
                 {"action" : "system-sleep", "floatValue": 0.1}, 
+                {"action" : "delete-save"},
                 {"action" : "enable-skill-tree", "booleans": [{"value": false}]},
                 {"action" : "clear-skill-tree", "strings": [{"value" : "hero"}]},
                 {"action" : "clear-passive-tree", "strings": [{"value" : "hero"}]},
@@ -542,21 +543,30 @@
         
             "events":
             [
-                {"event": "region-entered", "integerValue": 30, "unitName" : "hero"}
+                {"event": "region-entered", "integerValue": 22, "unitName" : "hero"}
             ], 
             "conditions":
-            [          
+            [  
+
             ],
             "then": 
             [
-                {"action" : "system-sleep", "floatValue": 0.3}, 
-                {"action" : "clear-skill-tree", "strings": [{"value" : "hero"}]},
-                {"action" : "clear-passive-tree", "strings": [{"value" : "hero"}]},
-                {"action" : "remove-passive-all", "strings": [{"value" : "hero"}]},
-                {"action" : "enable-skill-tree", "booleans": [{"value": true}]},
-                {"action" : "reset-unit", "strings": [{"value" : "hero"}]},   
-                {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-complete"}]},
-                {"action" : "take-all-items-region", "strings": [{"value" : "hero"}],  "floats": [{"value": 3300.0}, {"value": 225.0}]} 
+                {"action" : "menu-show", "booleans": [{"value": true}]} 
+            ]        
+        },
+        {
+        
+            "events":
+            [
+                {"event": "region-entered", "integerValue": 21, "unitName" : "hero"}
+            ], 
+            "conditions":
+            [  
+                        
+            ],
+            "then": 
+            [
+                {"action" : "menu-show", "booleans": [{"value": true}]} 
             ]        
         }
     ],
