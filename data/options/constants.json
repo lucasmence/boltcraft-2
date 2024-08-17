@@ -32,7 +32,9 @@
         {"key": "SUBCLASS-LINE-DISTANCE", "value": "96"},
         {"key": "SKILLTREE-LINE-LIMIT", "value": "6"},
         {"key": "SKILLTREE-LINE-DISTANCE", "value": "64"},
-        {"key": "CAMPAIGN-START", "value": "campaign/forest-gate"} 
+        {"key": "CAMPAIGN-START", "value": "campaign/forest-gate"}, 
+        {"key": "TUTORIAL-MAP", "value": "tutorial/tutorial-chamber"},
+        {"key": "TUTORIAL-HERO", "value": "characters/heroes/tutorial"}
     ],
     "MENU-MAP":
     [   
@@ -141,9 +143,10 @@
     [
         {"frame": "main-menu", "move-to": "start-select-hero", "category": "MAIN-MENU", "fieldname": "NEW-GAME", "x" : 640.0, "y": 325.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
         {"frame": "main-menu", "move-to": "load-game", "category": "MAIN-MENU", "fieldname": "LOAD-GAME", "x" : 640.0, "y": 425.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
-        {"frame": "main-menu", "move-to": "options", "category": "MAIN-MENU", "fieldname": "OPTIONS", "x" : 640.0, "y": 525.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
-        {"frame": "main-menu", "move-to": "credits",  "category": "MAIN-MENU", "fieldname": "CREDITS", "x" : 640.0, "y": 625.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
-        {"frame": "main-menu", "move-to": "quit",  "category": "MAIN-MENU", "fieldname": "QUIT", "x" : 640.0, "y": 725.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "main-menu", "move-to": "tutorial", "category": "MAIN-MENU", "fieldname": "TUTORIAL", "x" : 640.0, "y": 525.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "main-menu", "move-to": "options", "category": "MAIN-MENU", "fieldname": "OPTIONS", "x" : 640.0, "y": 625.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "main-menu", "move-to": "credits",  "category": "MAIN-MENU", "fieldname": "CREDITS", "x" : 640.0, "y": 725.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+        {"frame": "main-menu", "move-to": "quit",  "category": "MAIN-MENU", "fieldname": "QUIT", "x" : 640.0, "y": 825.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
 
         {"frame": "options", "move-to": "options-language", "category": "MAIN-MENU", "fieldname": "OPTIONS-LANGUAGE", "x" : 640.0, "y": 300.0, "font-size": 36, "name": "language-caption", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
         {"frame": "options", "move-to": "controls-movement", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS", "x" : 640.0, "y": 375.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true, "enabled": false},
