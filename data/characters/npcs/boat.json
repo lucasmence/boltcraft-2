@@ -14,6 +14,7 @@
     "rotation": 0,
     "texture": "unit/boat",
     "level": 0,
+    "ethereal": true,
     "attributes":
     [
         {
