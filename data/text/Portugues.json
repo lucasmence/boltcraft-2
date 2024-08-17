@@ -4,6 +4,7 @@
     "TITLE" : "Boltcraft II",
     "NEW-GAME" : "Novo jogo",
     "LOAD-GAME" : "Carregar jogo",
+    "TUTORIAL" : "Tutorial",
     "OPTIONS" : "Opções",
     "CREDITS" : "Créditos",
     "FEEDBACK-REPORT" : "Feedback / Relatar problema",
@@ -251,7 +252,7 @@
   "HELP":
   {
     "CAPTION": "Ajuda",
-    "DESCRIPTION": "{orange}Controles:@\nW, A, S e D -> {yellow}Mover@\nESPAÇO -> {yellow}Habilidade de Movimento@\nBotão esquerdo do mouse -> {yellow}Atacar@\nBotão do meio do mouse -> {yellow}Ataque secundário da arma (Se houver)@\nBotão direito do mouse -> {yellow}Primeira habilidade@\nE -> {yellow}Segunda habilidade (se houver)@\nR -> {yellow}Terceira habilidade (se houver)@\nT -> {yellow}Utilizar habilidade especial da arma@\nC -> {yellow}Comer@\nY -> {yellow}Trocar de armas@\nG -> {yellow}Abrir mochila@\nJ -> {yellow}Abrir árvore de habilidades@\nK -> {yellow}Abrir árvore de efeitos passivos@\nV -> {yellow}Interagir com o mercador@\n1..8 -> {yellow}Usar itens ativos.@\n\nH -> {cyan}Mostrar esta janela novamente!@"
+    "DESCRIPTION": "{orange}Controles:@\nW, A, S e D -> {yellow}Mover@\nESPAÇO -> {yellow}Habilidade de Movimento@\nBotão esquerdo do mouse -> {yellow}Atacar@\nBotão do meio do mouse -> {yellow}Ataque secundário da arma (Se houver)@\nBotão direito do mouse -> {yellow}Primeira habilidade@\nE -> {yellow}Segunda habilidade (se houver)@\nR -> {yellow}Terceira habilidade (se houver)@\nT -> {yellow}Utilizar habilidade especial da arma@\nY -> {yellow}Comer@\nC -> {yellow}Trocar de armas@\nG -> {yellow}Abrir mochila@\nJ -> {yellow}Abrir árvore de habilidades@\nK -> {yellow}Abrir árvore de efeitos passivos@\nV -> {yellow}Interagir com o mercador@\n1..8 -> {yellow}Usar itens ativos.@\n\nH -> {cyan}Mostrar esta janela novamente!@"
   },
   "SIGNS":
   {
@@ -261,7 +262,7 @@
     "BLACKBOARD-WSAD": "W, S, A e D",
     "BLACKBOARD-MOVE": "  Para mover",
     "BLACKBOARD-FOOD": "Pegue a comida",
-    "BLACKBOARD-FOOD-2": "Aperte\na tecla C",
+    "BLACKBOARD-FOOD-2": "Aperte\na tecla Y",
     "BLACKBOARD-FOOD-3": "Para comer",
     "BLACKBOARD-ATTACK": "Botão\nesquerdo\ndo mouse",
     "BLACKBOARD-ATTACK-2": "Para atacar",
@@ -278,7 +279,7 @@
     "BLACKBOARD-SKILL-2": "Para usar\nhabilidade",
     "BLACKBOARD-SKILL-3": "Aperte\na tecla P",
     "BLACKBOARD-SKILL-4": "Para escolher\nhabilidade",
-    "BLACKBOARD-WEAPON-SWAPPING": "Aperte\na tecla Y",
+    "BLACKBOARD-WEAPON-SWAPPING": "Aperte\na tecla C",
     "BLACKBOARD-WEAPON-SWAPPING-2": "Para trocar\nde armas",
     "BLACKBOARD-WEAPON": "Pegue a arma"
   },
