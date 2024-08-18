@@ -80,7 +80,7 @@ namespace missiles
         data.rotateOnce = jsonFile[missileGroup].value("rotate-once", false);
         data.deflect = jsonFile[missileGroup].value("deflect", false);
         data.propCollide = jsonFile[missileGroup].value("prop-collide", true);
-        data.propCollideEdge = jsonFile[missileGroup].value("prop-collide-edge", false);
+        data.propCollideEdge = jsonFile[missileGroup].value("prop-collide-edge", true);
         data.killEnergyRestore = jsonFile[missileGroup].value("kill-energy-restore", 0.f);
         data.delayBoomerang = jsonFile[missileGroup].value("delay-boomerang", 0.f);
         data.bounce = jsonFile[missileGroup].value("bounce", false);
