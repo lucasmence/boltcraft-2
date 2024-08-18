@@ -492,12 +492,13 @@ bool Missile::behaviorInitialWallCollision()
     if (!this->data.bounceWall)
         return false;
 
-    for (auto& propIndex : this->owner->manager->props)
-        if (this->alive && this->checkCollisionDirect(propIndex->model))
-        {
-            this->bounceWallAvailable = false;
-            return false;
-        }
+    if (this->alive && !this->data.propCollideEdge)
+        for (auto& propIndex : this->owner->manager->props)
+            if (this->checkCollisionDirect(propIndex->model))
+            {
+                this->bounceWallAvailable = false;
+                return false;
+            }
 
     this->bounceWallAvailable = true;
     return true;
