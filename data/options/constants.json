@@ -34,7 +34,7 @@
         {"key": "SKILLTREE-LINE-DISTANCE", "value": "64"},
         {"key": "CAMPAIGN-START", "value": "campaign/forest-gate"}, 
         {"key": "TUTORIAL-MAP", "value": "tutorial/tutorial-chamber"},
-        {"key": "TUTORIAL-HERO", "value": "characters/heroes/tutorial"}
+        {"key": "TUTORIAL-HERO", "value": "characters/special/tutorial-hero"}
     ],
     "MENU-MAP":
     [   
