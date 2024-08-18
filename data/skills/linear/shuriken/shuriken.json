@@ -44,7 +44,7 @@
         "bounce-wall-reset": true,
         "bounce-wall-reset-range": true,
         "bounce-wall-limit": 12,
-        "prop-collide-edge": false,
+        "prop-collide-edge": true,
         "max-targets": 5,
         "scale": 1.00,
         "sound-name-damage": "special-effects/sand",
