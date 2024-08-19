@@ -178,6 +178,7 @@ class Unit: public Object
         bool clash;
         bool companion;
         bool hideHealthBar;
+        bool railActive;
         
         float temporaryTime;
         float temporaryTimeMax;

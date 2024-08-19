@@ -115,6 +115,7 @@ Unit::Unit(std::string filename, sf::Vector2f position, int const owner, Manager
     this->silent = false;
     this->prioritySpawn = false;
     this->foodLowInfo = false;
+    this->railActive = false;
     this->sfxSlider = nullptr;
     this->skillTree.clear();
     this->skillTreeChoosen.clear();
