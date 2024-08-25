@@ -228,6 +228,8 @@ public:
     bool resetMenuOptionValueToDefault(std::string frameId);
     bool resetMenuOptionPosition();
     bool loadCampaign();
+    bool languageOptionChange();
+    bool languageOptionChangeStart();
 
     MenuOption* addOption(std::string frame,
                           std::string description,

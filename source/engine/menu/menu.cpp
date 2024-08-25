@@ -157,9 +157,22 @@ bool Menu::keyPress(sf::Keyboard::Key key, Manager &manager)
         } 
         else 
         {
+            this->manager->music->play();
             this->changeFrame("main-menu");
             this->manager->crashLogCheck();
         }  
+    }
+    else if (this->frameId == "options-start")
+    {
+        if (optionMoveTo == "intro")
+        {
+            this->changeFrame("intro");
+            this->manager->music->pause();
+        }
+        else if (optionMoveTo == "options-language")
+        {
+            this->languageOptionChangeStart();
+        } 
     }
     else if (key == sf::Keyboard::Enter)
     {
@@ -378,19 +391,7 @@ bool Menu::keyPress(sf::Keyboard::Key key, Manager &manager)
             }
             else if (optionMoveTo == "options-language")
             {
-                this->changeOptionValue("options", 0, this->getOptionValue("options", 0) + 1);
-                this->manager->globalSettings.languageChanged = true;
-                this->saveOptions(this->frameId);
-                this->manager->loadOptions();
-                this->resetMenuOptionPosition();
-                this->updateLabelMapping();
-
-                if (this->name == "pause" && !this->languagePauseWarning)
-                {
-                    this->languagePauseWarning = true;
-                    this->manager->addMessageBox(MessageBoxType::mbtWarning, this->manager->language->getField("MAIN-MENU", "WARNING-CAPTION"),
-                        this->manager->language->getField("MAIN-MENU", "WARNING-LANGUAGE-PAUSE"));
-                }
+                this->languageOptionChange();
             }
             else if (optionMoveTo == "controls-movement")
             {
@@ -1532,6 +1533,23 @@ bool Menu::load(std::string menu)
     languageOption->value = this->findOptionValue(languageOption->label->getString(), "language-value");
 
     this->optionCount = 0;
+    indexItem = 0;
+    MenuOption* languageOptionStart = this->addSubOption("options-start", "", "misc-language", sf::Vector2f(screenEdge.x + 640.f, 450.f), file, this->manager->fontSizeMenuVerySmall, OptionType::otString, "language-value-start");
+    for (auto& item : languageList)
+    {
+        optionValue.description = item;
+        optionValue.value = indexItem;
+        optionValue.realValue = indexItem;
+        optionValue.fieldType = "language-value";
+        this->addOptionValue("options-start", 0, optionValue);
+        indexItem++;
+    }
+
+    this->findLabel("language-value-start").center = true;
+
+    languageOptionStart->value = this->findOptionValue(languageOptionStart->label->getString(), "language-value");
+
+    this->optionCount = 0;
     this->addSubOption("controls-mouse", "Mouse-Left", "control-weapon-primary", sf::Vector2f(screenEdge.x, 300.f), file, this->manager->fontSizeMenuTiny, OptionType::otString, "weapon-value");
     this->addSubOption("controls-mouse", "Q", "control-alpha", sf::Vector2f(screenEdge.x, 350.f), file, this->manager->fontSizeMenuVerySmall, OptionType::otString, "alpha-value");
     this->addSubOption("controls-mouse", "W", "control-beta", sf::Vector2f(screenEdge.x, 350.f), file, this->manager->fontSizeMenuVerySmall, OptionType::otString, "beta-value");
@@ -2378,7 +2396,8 @@ bool Menu::update(float timer, sf::Vector2f mousePosition)
             this->resetMenu();
             this->introFade = true;
             this->timeMaxEvent = 0.f;
-            this->changeFrame("intro");
+            this->changeFrame(this->manager->globalSettings.tutorialStarted ? "intro" : "options-start");
+            this->manager->music->pause();
         }
 
         /*if (this->frameId == 9)
@@ -2639,7 +2658,7 @@ bool Menu::resetMenu()
     {
         this->selectedOption = 0;
         this->changeFrame("opening");
-        this->timeMaxEvent = 4.f;
+        this->timeMaxEvent = 4.f;    
     }
 
     return true;
@@ -2897,6 +2916,36 @@ bool Menu::openTutorial()
     this->loadPlayers(*this->manager);
     this->saveOptions("", this->manager);
     save::loadGameWorld(this->manager);
+
+    return true;
+}
+
+bool Menu::languageOptionChange()
+{
+    this->changeOptionValue("options", 0, this->getOptionValue("options", 0) + 1);
+    this->manager->globalSettings.languageChanged = true;
+    this->saveOptions(this->frameId);
+    this->manager->loadOptions();
+    this->resetMenuOptionPosition();
+    this->updateLabelMapping();
+
+    if (this->name == "pause" && !this->languagePauseWarning)
+    {
+        this->languagePauseWarning = true;
+        this->manager->addMessageBox(MessageBoxType::mbtWarning, this->manager->language->getField("MAIN-MENU", "WARNING-CAPTION"), this->manager->language->getField("MAIN-MENU", "WARNING-LANGUAGE-PAUSE"));
+    }
+
+    return true;
+}
+
+bool Menu::languageOptionChangeStart()
+{
+    this->changeOptionValue("options-start", 0, this->getOptionValue("options-start", 0) + 1);
+    this->manager->globalSettings.languageChanged = true;
+    this->saveOptions(this->frameId);
+    this->manager->loadOptions();
+    this->resetMenuOptionPosition();
+    this->updateLabelMapping();
 
     return true;
 }
