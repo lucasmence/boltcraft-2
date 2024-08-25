@@ -319,8 +319,8 @@ bool Movement::checkCollision(float timer)
             this->stuckTime = 0.f;
             unit->model->safePosition = this->manager->findNearestSafePosition(unit);
         }
-
-        unit->knockback(-1024.f, unit->model->safePosition);
+        
+        unit->model->sprite->setPosition(unit->model->safePosition);
     }
     else
     {
