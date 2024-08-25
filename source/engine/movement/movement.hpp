@@ -54,6 +54,7 @@ public:
     float distancePathMinimum;
     float speedFactor;
     float pathBlockCooldown;
+    float pathfindingCooldown;
 
     bool isProjectile = false;
     bool propCollided = false;

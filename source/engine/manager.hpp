@@ -94,6 +94,7 @@ struct GlobalSettings
     int minimapCheckInterval = 0.15f;
     float volumeMusic = 10.f;
     float volumeGeneral = 20.f;
+    float pathfindingCooldown = 0.2f;
 };
 
 struct AchievementData

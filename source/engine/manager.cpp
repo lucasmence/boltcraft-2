@@ -198,6 +198,7 @@ bool Manager::loadOptions()
     this->globalSettings.minimapCheckInterval = file["CONFIGURATION"].value("minimap-check-interval", 0.15f);
     this->globalSettings.volumeMusic = file["CONFIGURATION"].value("volume-music", 10.f);
     this->globalSettings.volumeGeneral = file["CONFIGURATION"].value("volume-general", 20.f);
+    this->globalSettings.pathfindingCooldown = file["CONFIGURATION"].value("pathfinding-cooldown", 0.2f);
     this->pathNodeSize = file["CONFIGURATION"].value("path-node-size", 64.f);
     this->pathNodeMinimapSize = file["CONFIGURATION"].value("path-node-minimap-size", 64.f);
 

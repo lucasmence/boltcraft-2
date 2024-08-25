@@ -1687,6 +1687,7 @@ bool Unit::update(float timer)
  
         this->clockCountValue = 0.f;
         this->movement->pathBlockCooldown = this->movement->pathBlockCooldown > 0.f ? this->movement->pathBlockCooldown - timer : 0.f;
+        this->movement->pathfindingCooldown = this->movement->pathfindingCooldown > 0.f ? this->movement->pathfindingCooldown - timer : 0.f;
 
         bool forcedAnimation = false;
         if (this->animation == "")

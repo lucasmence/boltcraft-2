@@ -29,6 +29,7 @@ Movement::Movement(Unit *unit)
     this->distancePathMinimum = 3.f;
     this->speedFactor = 1.f;
     this->pathBlockCooldown = 0.f;
+    this->pathfindingCooldown = 0.f;
     this->propCollided = false;
     this->isProjectile = false;
     this->pathManager.execute = false;
@@ -128,8 +129,9 @@ void Movement::setPoint(sf::Sprite* sprite, sf::Vector2f point, float speedFacto
 
     if (!this->usePath || (this->usePath && this->getDistance(MathLib::getAreaCenter(sprite->getGlobalBounds()), point) < this->distancePathMinimum))
         this->setDirectPoint(sprite, point);
-    else if (!this->pathManager.execute && this->usePath && (!this->getMoving() || this->checkPathUpdateNeeded(point)))
+    else if (this->pathfindingCooldown <= 0.f && !this->pathManager.execute && this->usePath && (!this->getMoving() || this->checkPathUpdateNeeded(point)))
     {
+        this->pathfindingCooldown = this->manager->globalSettings.pathfindingCooldown;
         sf::Vector2f position(sprite->getPosition().x + (sprite->getGlobalBounds().width / 2.f), sprite->getPosition().y + (sprite->getGlobalBounds().height / 2.f));
         this->finalPointPath = point;
         this->pathManager.execute = true;
