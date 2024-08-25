@@ -6,7 +6,7 @@
 #ifndef PORTAL_HPP
 #define PORTAL_HPP
 
-enum class PortalType {ptLevel, ptSpawner, ptTeleporter, ptGenerator, ptWall, ptRegion, ptSlider, ptCrusher, ptNone, ptConnector, ptTrap, ptExit, ptGuardian, ptWaygate, ptWaygatePoint, ptRail};
+enum class PortalType {ptLevel, ptSpawner, ptTeleporter, ptGenerator, ptWall, ptRegion, ptSlider, ptCrusher, ptNone, ptConnector, ptTrap, ptExit, ptGuardian, ptWaygate, ptWaygatePoint};
 
 class Manager;
 

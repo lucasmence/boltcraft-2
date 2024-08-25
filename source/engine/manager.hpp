@@ -94,7 +94,6 @@ struct GlobalSettings
     int minimapCheckInterval = 0.15f;
     float volumeMusic = 10.f;
     float volumeGeneral = 20.f;
-    float railSpeed = 4.f;
 };
 
 struct AchievementData

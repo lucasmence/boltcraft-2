@@ -669,8 +669,6 @@ bool Map::loadPortal(json& jsonFile, Manager &manager, sf::Vector2f defaultPosit
             type = PortalType::ptTeleporter;
         else if (Json::getString(jsonFile[field][index].value("type", "")) == "slider")
             type = PortalType::ptSlider;
-        else if (Json::getString(jsonFile[field][index].value("type", "")) == "rail")
-            type = PortalType::ptRail;
         else if (Json::getString(jsonFile[field][index].value("type", "")) == "crusher")
             type = PortalType::ptCrusher;
         else if (Json::getString(jsonFile[field][index].value("type", "")) == "connector")
@@ -697,7 +695,7 @@ bool Map::loadPortal(json& jsonFile, Manager &manager, sf::Vector2f defaultPosit
                                                     jsonFile[field][index][dimensionField][dimensionIndex].value("width", 0),
                                                     jsonFile[field][index][dimensionField][dimensionIndex].value("height", 0)));
             portal->type = type;
-            portal->walkable = (portal->type == PortalType::ptGenerator || portal->type == PortalType::ptSpawner || portal->type == PortalType::ptRegion || portal->type == PortalType::ptConnector || portal->type == PortalType::ptWaygatePoint || portal->type == PortalType::ptWaygate || portal->type == PortalType::ptSlider || portal->type == PortalType::ptRail);
+            portal->walkable = (portal->type == PortalType::ptGenerator || portal->type == PortalType::ptSpawner || portal->type == PortalType::ptRegion || portal->type == PortalType::ptConnector || portal->type == PortalType::ptWaygatePoint || portal->type == PortalType::ptWaygate || portal->type == PortalType::ptSlider);
             portal->index = jsonFile[field][index][dimensionField][dimensionIndex].value("index", 0);
             switch (type)
             {

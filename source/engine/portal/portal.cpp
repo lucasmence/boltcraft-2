@@ -58,31 +58,6 @@ bool Portal::update(Manager *manager, float timer)
 
             break;
         }
-
-        case PortalType::ptRail:
-        {
-            for (auto& unitDataIndex : this->unitDataList)
-            {
-                unitDataIndex.duration -= timer;
-                if (unitDataIndex.duration <= 0.f)
-                {
-                    if (unitDataIndex.unit && unitDataIndex.unit->railActive)
-                    {
-                        unitDataIndex.unit->stats->movementSpeedBonus -= manager->globalSettings.railSpeed;
-                        unitDataIndex.unit->railActive = false;
-                    } 
-
-                    unitDataIndex.unit = nullptr;
-                }                    
-            }
-
-            this->unitDataList.erase(std::remove_if(this->unitDataList.begin(),
-                                                    this->unitDataList.end(),
-                                                    [](UnitData unitDataIndex) {return unitDataIndex.duration <= 0.f; }),
-                                                    this->unitDataList.end());
-
-            break;
-        }
     }
 
     return true;
@@ -99,22 +74,6 @@ bool Portal::updateUnitData(Unit* target)
             unitDataIndex.duration = 0.3f;
             return true;
         }
-
-    if (!target->railActive)
-    {
-        this->unitDataList.emplace_back(UnitData{ target, 0.3f });
-
-        switch (this->type)
-        {
-            case PortalType::ptRail:
-            {
-                target->railActive = true;
-                target->stats->movementSpeedBonus += target->manager->globalSettings.railSpeed;
-
-                break;
-            }
-        }
-    } 
 
     return true;
 }

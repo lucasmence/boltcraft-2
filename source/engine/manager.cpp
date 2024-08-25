@@ -184,7 +184,6 @@ bool Manager::loadOptions()
     this->tenacityPercentageDamageReduction = file["CONFIGURATION"].value("tenacity-percentage-damage-reduction", 0.f);
     this->healthRestorePerLevel = file["CONFIGURATION"].value("health-restore-per-level", 0.f);
     this->slideCooldown = file["CONFIGURATION"].value("slide-cooldown", 5.f);
-    this->globalSettings.railSpeed = file["CONFIGURATION"].value("rail-speed", 4.f);
     this->globalSettings.food = file["CONFIGURATION"].value("food", true);
     this->globalSettings.storageAbilityPassive = file["CONFIGURATION"].value("storage-ability-passive", true);
     this->globalSettings.itemsGravity = file["CONFIGURATION"].value("items-gravity", true);
@@ -2722,35 +2721,7 @@ void Manager::updateUnitAfter(float timer)
                             }
 
                             break;
-                        }
-                        case PortalType::ptRail:
-                        {
-                            if (unit->movement->getMoving() && (unit->hero || this->hud->owner->sight->targetSighted(unit, this->hud->owner->model->getPosition(PositionRegion::prSight), true)))
-                            {
-                                portal->updateUnitData(unit);
-
-                                portal->cooldownParticles += timer;
-                                if (portal->cooldownParticlesMax <= portal->cooldownParticles)
-                                {
-                                    portal->cooldownParticles = 0.f;
-                                    unit->model->generateParticles(PositionRegion::prCenter, false, sf::Color(200, 200, 200, 100), 8, 2.0f, 20.f);
-                                }
-
-                                if (!unit->sfxSlider && unit->manager->worldMap->sliderSfx != "")
-                                {
-                                    SpecialEffect* specialEffect = new SpecialEffect(unit->manager, true);
-                                    specialEffect->load(unit->manager->worldMap->sliderSfx, unit->model->getPosition(PositionRegion::prCenter));
-                                    specialEffect->setTarget(unit);
-                                    specialEffect->propertyType = SpecialEffectProperty::sepSlider;
-                                    specialEffect->timeLimitMax = 0.25f;
-                                    specialEffect->model->sprite->setOrigin(sf::Vector2f(0.f, -specialEffect->model->sprite->getGlobalBounds().height * 0.5f));
-                                    unit->sfxSlider = specialEffect;
-                                    unit->manager->addSpecialEffect(*specialEffect);
-                                }   
-                            }
-
-                            break;
-                        }
+                        }                      
                         case PortalType::ptCrusher:
                         {
                             if (!unit->terrainImmune)
