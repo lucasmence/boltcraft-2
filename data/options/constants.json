@@ -154,6 +154,9 @@
         {"frame": "options", "move-to": "controls-sound", "category": "MAIN-MENU", "fieldname": "OPTIONS-SOUND", "x" : 640.0, "y": 375.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
         {"frame": "options", "move-to": "main-menu", "category": "MAIN-MENU", "fieldname": "BACK", "x" : 640.0, "y": 575.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
 
+        {"frame": "options-start", "move-to": "options-language", "category": "MAIN-MENU", "fieldname": "OPTIONS-START-LANGUAGE", "x" : 640.0, "y": 400.0, "font-size": 36, "name": "language-caption", "hover-event": false, "size": 0, "visible": true, "center": true, "reset": true},
+        {"frame": "options-start", "move-to": "intro", "category": "MAIN-MENU", "fieldname": "OK", "x" : 640.0, "y": 550.0, "font-size": 36, "name": "", "hover-event": false, "size": 0, "visible": true, "center": true},
+
         {"frame": "controls-mouse", "move-to": "options-mouse-key", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-WEAPON", "x" : 550.0, "y": 400.0, "font-size": 30, "name": "weapon-caption", "hover-event": false, "size": 16, "reset": true},
         {"frame": "controls-mouse", "move-to": "options-mouse-key", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-SKILL-1", "x" : 900.0, "y": 400.0, "font-size": 20, "name": "alpha-caption", "hover-event": false, "size": 16},
         {"frame": "controls-mouse", "move-to": "options-mouse-key", "category": "MAIN-MENU", "fieldname": "OPTIONS-CONTROLS-SKILL-2", "x" : 900.0, "y": 425.0, "font-size": 20, "name": "beta-caption", "hover-event": false, "size": 16},
