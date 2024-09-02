@@ -1136,7 +1136,7 @@ bool Menu::loadCredits(sf::Vector2f screenEdge)
     this->listCredits = 
     {
         /**/                  "",
-        /*version*/           "2.41-beta",
+        /*version*/           "2.42",
         /*created-by*/        "Mence",
         /*testers*/           "Tobi\nSuco de Fruta\nDaParasite\nMarcosGameDev\nSenhorDino",
         /*gameplay feedback*/ "Tobi\nDaParasite\nMarcosGameDev\nSenhorDino",
@@ -1158,9 +1158,9 @@ bool Menu::loadCredits(sf::Vector2f screenEdge)
     {
         this->addLabelComplete(name,
                                this->manager->fontSizeMenuNormal, sf::Vector2f(screenEdge.x, 500.f), this->creditsFrameList.at(index),
-                               "", 0, "", "", ScreenType::stCredits);
+                               "", 0, "CREDITS", textLib::uppercase(this->creditsFrameList.at(index)), ScreenType::stCredits);
         index++;
-    }    
+    }   
 
     index = 0;
 
