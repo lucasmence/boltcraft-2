@@ -537,7 +537,11 @@ bool SkillSummon::spawnUnit(std::string data, int index, sf::Vector2f position)
     }  
 
     if (this->copyAttributes)
-        Stats::copyAttributes(this->unit->stats, unit->stats, true, this->attributePercent + this->getAttributesValue("attribute-percent"));
+    {
+        float attributePercentValue = this->attributePercent + this->getAttributesValue("attribute-percent");
+        Stats::copyAttributes(this->unit->stats, unit->stats, true, attributePercentValue);
+        unit->stats->criticalChance += this->unit->stats->criticalChance * attributePercentValue;
+    }
 
     unit->stats->healthMax += this->getAttributesValue("health");
     unit->reset();
