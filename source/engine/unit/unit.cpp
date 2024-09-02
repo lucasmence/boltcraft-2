@@ -84,6 +84,8 @@ Unit::Unit(std::string filename, sf::Vector2f position, int const owner, Manager
     this->segmentTotalDamageCooldownMax = 1.f;
     this->sliding = 0.f;
     this->slideCooldown = 0.f;
+    this->periodicCheckoutsCooldownMax = 2.f;
+    this->periodicCheckoutsCooldown = 0.f;
     this->camouflageDetected = false;
     this->summoned = false;
     this->summonedGroupId = "";
@@ -1684,6 +1686,11 @@ bool Unit::update(float timer)
         this->timeInteract += timer;
         if (this->timeInteractLimit < this->timeInteract)
             this->timeInteract = timeInteractLimit;
+
+        if (this->periodicCheckoutsCooldown >= this->periodicCheckoutsCooldownMax)
+            this->periodicCheckouts(timer);
+        else
+            this->periodicCheckoutsCooldown += timer;
  
         this->clockCountValue = 0.f;
         this->movement->pathBlockCooldown = this->movement->pathBlockCooldown > 0.f ? this->movement->pathBlockCooldown - timer : 0.f;
@@ -2330,4 +2337,18 @@ bool Unit::getNearestDialog(sf::Vector2f position)
             }     
 
     return false;
+}
+
+bool Unit::periodicCheckouts(float timer)
+{
+    this->periodicCheckoutsCooldown = 0.f;
+
+    if (this->summoner && (this->companion || this->follower))
+    {
+        Stats::clearBonusAttributes(this->stats);
+        Stats::copyAttributes(this->summoner->stats, this->stats, true, this->attributePercent);
+        this->stats->criticalChance += this->summoner->stats->criticalChance * this->attributePercent;
+    }
+
+    return true;
 }

@@ -191,6 +191,8 @@ class Unit: public Object
         float saturation;
         float segmentTotalDamageCooldown;
         float segmentTotalDamageCooldownMax;
+        float periodicCheckoutsCooldownMax;
+        float periodicCheckoutsCooldown;
         
         std::string textureDust;
         std::string icon;
@@ -297,6 +299,7 @@ class Unit: public Object
         bool updateWeaponRotation(float angleInitial);
 
         bool eventListener(UnitListenerEvent eventType = UnitListenerEvent::uleNone, Unit *unitValue = nullptr, int intValue = 0, float floatValue = 0.f, std::string source = "");
+        bool periodicCheckouts(float timer);
 };
 
 #endif
