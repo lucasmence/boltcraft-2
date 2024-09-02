@@ -619,11 +619,11 @@ bool SkillSummon::checkUnitAlive()
         return false;
 
     for (auto& unitIndex : this->manager->units)
-        if (unitIndex->player == this->unit->player && unitIndex->originFile == this->unitData && unitIndex->summoned && unitIndex->origin == this->getName())
-            {
-                return true;
-                break;
-            }
+        if (unitIndex->player == this->unit->player && unitIndex->originFile == this->unitData && unitIndex->summoned)
+        {   
+            return true;
+            break;
+        }        
 
     return false;
 }

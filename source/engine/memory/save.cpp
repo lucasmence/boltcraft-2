@@ -587,16 +587,15 @@ namespace save
                 unit->movement->usePath = false;
                 unit->movement->pathManager.pathShow = true;
   
-                for (auto &unit : manager->units)
-                    if (unit->owner == hero->owner && (unit->intelligence->follower || unit->companion))
+                for (auto &unitIndex : manager->units)
+                    if (unitIndex->owner == hero->owner && (unitIndex->intelligence->follower || unitIndex->companion))
                     {
-                        unit->attributePercent = file["unit"][fieldIndex].value("attribute-percent", 1.f);
-                        unit->intelligence->follower = unit->intelligence->follower;
-                        unit->intelligence->targetFollow = unit->intelligence->follower ? hero : nullptr;
-                        unit->summoner = hero;
-                        unit->diesWithSummoner = true;
-                        unit->summoned = true;
-                        Stats::copyAttributes(hero->stats, unit->stats);
+                        unitIndex->attributePercent = file["unit"][fieldIndex].value("attribute-percent", 1.f);
+                        unitIndex->intelligence->targetFollow = unitIndex->intelligence->follower ? hero : nullptr;
+                        unitIndex->summoner = hero;
+                        unitIndex->diesWithSummoner = true;
+                        unitIndex->summoned = true;
+                        Stats::copyAttributes(hero->stats, unitIndex->stats);
                     }       
             }
             else
