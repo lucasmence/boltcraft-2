@@ -4,6 +4,7 @@
 #include "../control/keyboard.hpp"
 #include "../library/searchLib.hpp"
 #include "../library/mathLib.hpp"
+#include "../library/textLib.hpp"
 #include <fstream>
 #include <boost/algorithm/string.hpp>
 
@@ -1158,7 +1159,7 @@ bool Menu::loadCredits(sf::Vector2f screenEdge)
     {
         this->addLabelComplete(name,
                                this->manager->fontSizeMenuNormal, sf::Vector2f(screenEdge.x, 500.f), this->creditsFrameList.at(index),
-                               "", 0, "CREDITS", textLib::uppercase(this->creditsFrameList.at(index)), ScreenType::stCredits);
+                               "", 0, "CREDITS", TextLib::uppercase(this->creditsFrameList.at(index)), ScreenType::stCredits);
         index++;
     }   
 
