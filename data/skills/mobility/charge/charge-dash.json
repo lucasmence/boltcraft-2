@@ -19,7 +19,8 @@
     "special-effect-texture": "",
     "buff": 
     [
-        {"value": "mobility/charge/knockback"}
+        {"value": "mobility/charge/knockback"},
+        {"value": "mobility/charge/stun"}
     ],
     "sound-name": "special-effects/punch",
     "animation": "dash",
