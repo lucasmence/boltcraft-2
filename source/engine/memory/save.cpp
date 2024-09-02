@@ -613,6 +613,7 @@ namespace save
                 unit->summoner = hero;
                 unit->diesWithSummoner = true;
                 Stats::copyAttributes(hero->stats, unit->stats, true, unit->attributePercent);
+                unit->stats->criticalChance += hero->stats->criticalChance * unit->attributePercent;
             }
             else if (file["unit"][fieldIndex].value("follower", false))
                 unit->intelligence->follower = true;
