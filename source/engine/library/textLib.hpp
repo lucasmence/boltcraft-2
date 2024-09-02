@@ -43,6 +43,7 @@ namespace TextLib
     std::string removeFileExtension(std::string value);
     bool numbersOnly(std::string value);
     bool openUrl(std::string url);
+    std::string uppercase(std::string value);
     
 }
 

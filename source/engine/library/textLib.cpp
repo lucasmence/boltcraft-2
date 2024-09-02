@@ -610,4 +610,9 @@ namespace TextLib
         return true;
     }
 
+    std::string uppercase(std::string value)
+    {
+        return boost::algorithm::to_upper_copy(value);
+    }
+
 }
