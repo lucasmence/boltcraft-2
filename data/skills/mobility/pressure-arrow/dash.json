@@ -16,6 +16,8 @@
     "allow-collide": false,
     "auto-forward": true,
     "backward": true,
+    "use-ability-on-cast": true,
+    "buff": [{"value": "mobility/pressure-arrow/ethereal"}],
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "",

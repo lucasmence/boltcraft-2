@@ -27,6 +27,7 @@
     "target-self": true,
     "airborne": true,
     "ghost": true,
+    "ethereal": true,
     "special-effect-texture": "",
     "sound-name": "",
     "animation": "",
