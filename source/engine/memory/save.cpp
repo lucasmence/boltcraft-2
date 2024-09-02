@@ -595,6 +595,7 @@ namespace save
                         unit->intelligence->targetFollow = unit->intelligence->follower ? hero : nullptr;
                         unit->summoner = hero;
                         unit->diesWithSummoner = true;
+                        unit->summoned = true;
                         Stats::copyAttributes(hero->stats, unit->stats);
                     }       
             }
@@ -609,6 +610,7 @@ namespace save
                     unit->intelligence->follower = true;
                     unit->intelligence->targetFollow = hero;
                 }
+                unit->summoned = true;
                 unit->summoner = hero;
                 unit->diesWithSummoner = true;
                 Stats::copyAttributes(hero->stats, unit->stats, true, unit->attributePercent);
