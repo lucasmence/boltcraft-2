@@ -116,6 +116,7 @@ namespace Stats
     bool takeAttributes(Stats *statsBase, Stats *statsTarget, bool onlyPositive = true, float percent = 1.f);
     bool updateShield(Stats* stats);
     bool clearAttributes(Stats* stats);
+    bool clearBonusAttributes(Stats* stats);
     bool copyBaseStats(Stats* statsCopy, Stats* statsPaste);
     bool copyCurrentStats(Stats* statsCopy, Stats* statsPaste);
     AttributeType stringToAttribute(std::string attribute);

@@ -250,6 +250,14 @@ namespace Stats
         return true;
     }
 
+    bool clearBonusAttributes(Stats* stats)
+    {
+        for (auto& attributeBase : stats->attributes)
+            attributeBase.bonus = 0.f;
+
+        return true;
+    }
+
     float addOrSetAttribute(AttributeType type, Stats *stats, float value, std::string attributeName, bool add)
     {
         if (value == 0.f)
