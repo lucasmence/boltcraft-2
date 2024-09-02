@@ -588,11 +588,11 @@ namespace save
                 unit->movement->pathManager.pathShow = true;
   
                 for (auto &unit : manager->units)
-                    if (unit->owner == hero->owner && unit->intelligence->follower)
+                    if (unit->owner == hero->owner && (unit->intelligence->follower || unit->companion))
                     {
                         unit->attributePercent = file["unit"][fieldIndex].value("attribute-percent", 1.f);
-                        unit->intelligence->follower = true;
-                        unit->intelligence->targetFollow = hero;
+                        unit->intelligence->follower = unit->intelligence->follower;
+                        unit->intelligence->targetFollow = unit->intelligence->follower ? hero : nullptr;
                         unit->summoner = hero;
                         unit->diesWithSummoner = true;
                         Stats::copyAttributes(hero->stats, unit->stats);
@@ -601,11 +601,14 @@ namespace save
             else
                 unit->stats->healthMax = file["unit"][fieldIndex].value("stats-health-max", unit->stats->healthMax);
 
-            if (file["unit"][fieldIndex].value("follower", false) && hero != nullptr)
+            if ((file["unit"][fieldIndex].value("follower", false) || unit->companion) && hero != nullptr)
             {
                 unit->attributePercent = file["unit"][fieldIndex].value("attribute-percent", 1.f);
-                unit->intelligence->follower = true;
-                unit->intelligence->targetFollow = hero;
+                if (file["unit"][fieldIndex].value("follower", false))
+                {
+                    unit->intelligence->follower = true;
+                    unit->intelligence->targetFollow = hero;
+                }
                 unit->summoner = hero;
                 unit->diesWithSummoner = true;
                 Stats::copyAttributes(hero->stats, unit->stats, true, unit->attributePercent);
