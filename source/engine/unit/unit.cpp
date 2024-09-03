@@ -2343,11 +2343,23 @@ bool Unit::periodicCheckouts(float timer)
 {
     this->periodicCheckoutsCooldown = 0.f;
 
-    if (this->summoner && (this->companion || this->follower))
+    if (this->summoner && this->attributePercent > 0.f)
     {
         Stats::clearBonusAttributes(this->stats);
         Stats::copyAttributes(this->summoner->stats, this->stats, true, this->attributePercent);
         this->stats->criticalChance += this->summoner->stats->criticalChance * this->attributePercent;
+        for (auto& ability : this->abilities)
+        {
+            ability->attributeUpdate = true;
+            ability->updateAttributes();
+        }
+            
+        for (auto& passive : this->passives)
+        {
+            passive->attributeUpdate = true;
+            passive->updateAttributes();
+        }
+            
     }
 
     return true;
