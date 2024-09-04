@@ -1535,7 +1535,7 @@ bool Menu::load(std::string menu)
 
     this->optionCount = 0;
     indexItem = 0;
-    MenuOption* languageOptionStart = this->addSubOption("options-start", "", "misc-language", sf::Vector2f(screenEdge.x + 640.f, 450.f), file, this->manager->fontSizeMenuVerySmall, OptionType::otString, "language-value-start");
+    MenuOption* languageOptionStart = this->addSubOption("options-start", "", "misc-language", sf::Vector2f(screenEdge.x + 640.f, -450.f), file, this->manager->fontSizeMenuVerySmall, OptionType::otString, "language-value-start");
     for (auto& item : languageList)
     {
         optionValue.description = item;
