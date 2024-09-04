@@ -1545,6 +1545,9 @@ bool Map::generateMap(std::string filename)
         {
             if (!portal->generated)
             {
+                if (this->checkAreaWalkable(portal->regionFloat, true))
+                    continue;
+
                 sf::Vector2f positionConnector(portal->regionFloat.left, portal->regionFloat.top);
 
                 Prop* prop = new Prop(propWall, positionConnector, this->manager);
@@ -1625,7 +1628,7 @@ bool Map::generateMap(std::string filename)
                     prop = nullptr;
                     this->manager->delProp(*propFirst);
 
-                    prop = new Prop(propWallVertical, sf::Vector2f(portal->regionFloat.left, portal->regionFloat.top), this->manager);
+                    prop = new Prop(propWallVertical != "" ? propWallVertical : propWall, sf::Vector2f(portal->regionFloat.left, portal->regionFloat.top), this->manager);
                     prop->destructible = false;
                     prop->deathAllowed = false;
 
