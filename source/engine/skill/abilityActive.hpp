@@ -12,6 +12,7 @@ class AbilityActive: public Ability
         Object *objectChild;
         sf::Vector2f objectChildLastPosition;
         bool objectChildCollided;
+        bool firstCast;
         std::vector<Buff*> buffs;
         std::vector<std::string> buffsName;
         std::vector<Ability*> abilities;

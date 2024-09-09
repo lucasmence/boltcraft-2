@@ -12,6 +12,7 @@ AbilityActive::AbilityActive()
     this->objectChildLastPosition = sf::Vector2f(0.f, 0.f);
     this->objectChildCollided = false;
     this->permanent = false;
+    this->firstCast = false;
     this->abilityPreviewName = "";
     this->abilityPreview = nullptr;
 }
@@ -171,6 +172,22 @@ bool AbilityActive::update(float timer)
 
 bool AbilityActive::cast(float& energyMax, sf::Vector2f positionBegin, sf::Vector2f positionEnd)
 {
+    if (!this->firstCast)
+    {
+        this->firstCast = false;
+        for (auto& ability : this->abilities) 
+        {
+            ability->available = true;
+            ability->unit = this->unit;
+            ability->blocked = false;
+        }
+        for (auto& buff : this->buffs)
+        {
+            buff->available = true;
+            buff->unit = this->unit;
+            buff->blocked = false;
+        }
+    }
     bool castSuccessful = Ability::cast(energyMax, positionBegin, positionEnd);
     if (castSuccessful && this->abilityPreview)
         this->abilityPreview->cast(energyMax, positionBegin, positionEnd);
