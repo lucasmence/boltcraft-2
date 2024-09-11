@@ -4669,7 +4669,6 @@ bool Hud::updateStorageClick(sf::Vector2f position, sf::Event::MouseButtonEvent 
             return true;
         }
     }
-    
 
     for (auto& item : this->storageItems)
         if (item->model->sprite->getGlobalBounds().contains(position.x, position.y))
@@ -4700,6 +4699,7 @@ bool Hud::updateStorageClick(sf::Vector2f position, sf::Event::MouseButtonEvent 
                             {   
                                 itemIndex->picked = false;
                                 itemIndex->dropped = false;
+                                itemIndex->pickable = true;
                                 Item* itemDropped = itemIndex;
                                 
                                 bool itemDropGround = !itemIndex->pick(this->owner->inventory);
@@ -4719,7 +4719,7 @@ bool Hud::updateStorageClick(sf::Vector2f position, sf::Event::MouseButtonEvent 
                                         itemIndex->picked = true;
                                     }
                                 }
-                              
+
                                 itemDropped->move(sf::Vector2f(this->owner->model->getPosition(PositionRegion::prCenter)));
 
                                 if (itemDropped == itemIndex)
