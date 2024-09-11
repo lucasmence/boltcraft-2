@@ -56,7 +56,7 @@
         "bounce-wall-reset-range": false,
         "prop-collide-edge": false,
         "bounce-wall-limit": 4,
-        "texture": "missile/arcane-missile",
+        "texture": "missile/arcane-missile-lich",
         "attributes":
         [
             {
