@@ -186,7 +186,7 @@ namespace TextLib
     {
         value = (truncate && decimal == 0) ? std::trunc(value) : value;
         
-        if (value > 5.f || !manager)
+        if (value > 1.f || !manager)
         {
             std::stringstream streamText;
             streamText << std::fixed << std::setprecision(decimal) << value;
