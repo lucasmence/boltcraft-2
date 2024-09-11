@@ -1118,6 +1118,7 @@ bool Menu::loadCredits(sf::Vector2f screenEdge)
     {
         "credits-initialization",
         "boltcraft-version",
+        "engine",
         "created-by",
         "testers",
         "gameplay-feedback",
@@ -1138,6 +1139,7 @@ bool Menu::loadCredits(sf::Vector2f screenEdge)
     {
         /**/                  "",
         /*version*/           "2.42",
+        /*engine*/            "",
         /*created-by*/        "Mence",
         /*testers*/           "Tobi\nSuco de Fruta\nDaParasite\nMarcosGameDev\nSenhorDino",
         /*gameplay feedback*/ "Tobi\nDaParasite\nMarcosGameDev\nSenhorDino",
@@ -1159,7 +1161,7 @@ bool Menu::loadCredits(sf::Vector2f screenEdge)
     {
         this->addLabelComplete(name,
                                this->manager->fontSizeMenuNormal, sf::Vector2f(screenEdge.x, 500.f), this->creditsFrameList.at(index),
-                               "", 0, "CREDITS", TextLib::uppercase(this->creditsFrameList.at(index)), ScreenType::stCredits);
+                               "", 0, "", "", ScreenType::stCredits);
         index++;
     }   
 
@@ -1177,6 +1179,11 @@ bool Menu::loadCredits(sf::Vector2f screenEdge)
     this->listCreditsCaption.emplace_back(this->manager->language->getField("CREDITS", "VERSION"));
 
     this->addModel("environment/portal", sf::Vector2f(screenEdge.x + 700.f, 750.f), 1.f, this->creditsFrameList.at(index), "", "", true, ScreenType::stCredits);
+
+    index++;
+
+    this->addModel("interface/monolith-logo", sf::Vector2f(screenEdge.x + 250.f, 200.f), 1.f, this->creditsFrameList.at(index), "", "", true, ScreenType::stCredits);
+    this->listCreditsCaption.emplace_back("");
 
     index++;
 
