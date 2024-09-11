@@ -707,7 +707,7 @@
     "AXE-DESCRIPTION": "{info}Damage:@ [<axe-cone>damage] \n{info}Damage type:@ [<axe-cone>damage-type] \n{info}Physical armor break :@ [<axe-cone><axe-armor-break>armor-physical] \n{info}Armor break - duration:@ [<axe-cone><axe-armor-break>duration] second(s) ",
     "CHAOS-ROD-DESCRIPTION": "{info}Damage:@ [<chaos-rod-missile>damage] \n{info}Damage type:@ [<chaos-rod-missile>damage-type] \n{info}Interval:@ [ability-cast-loop] second(s) \n{info}Duration:@ [duration] second(s)",
     "CROSSBOW-LOAD-DESCRIPTION": "Loads ammunition into the weapon.",
-    "CROSSBOW-SHOT-DESCRIPTION": "{info}Damage:@ [<crossbow-shot>damage] \n{info}Damage type:@ [<crossbow-shot>damage-type] \n{info}Stun: @ [<crossbow-shot><stun>duration] second(s)",
+    "CROSSBOW-SHOT-DESCRIPTION": "{info}Damage:@ [<crossbow-shot>damage] \n{info}Damage type:@ [<crossbow-shot>damage-type]",
     "DUAL-POISON-DAGGERS-DESCRIPTION": "{info}Damage:@ [<dual-poison-daggers-first>damage] / [<dual-poison-daggers-second>damage] \n{info}Damage type:@ [<dual-poison-daggers-first>damage-type] \n{info}Damage - poison:@ [<dual-poison-daggers-first><poison>damage] \n{info}Duration - poison: @[<dual-poison-daggers-first><poison>duration] second(s)",
     "FLAIL-DESCRIPTION": "{info}Damage when spinning:@ [damage-first-time] \n{info}Damage when throwing:@ [damage-second-time] \n{info}Damage type:@ [damage-type] \n{info}Duration:@ [duration] second(s)",
     "KATANA-DESCRIPTION": "{info}Damage:@ [<katana-cone>damage] \n{info}Damage type:@ [<katana-cone>damage-type]",
