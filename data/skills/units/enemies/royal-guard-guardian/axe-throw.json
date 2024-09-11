@@ -54,7 +54,7 @@
         "bounce-wall-reset": true,
         "bounce-wall-reset-range": true,
         "bounce-wall-limit": 8,
-        "prop-collide-edge": false,
+        "prop-collide-edge": true,
         "texture": "missile/axe-missile",
         "attributes":
         [

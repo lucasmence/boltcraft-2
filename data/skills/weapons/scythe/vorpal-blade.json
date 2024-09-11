@@ -54,7 +54,7 @@
         "motion-trail": true,
         "auto-rotate": true,
         "self-angle": true,
-        "prop-collide-edge": false,
+        "prop-collide-edge": true,
         "prop-collide": false,
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
         "texture": "missile/scythe-spin",

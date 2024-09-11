@@ -52,7 +52,6 @@
         "bounce-wall-reset": false,
         "bounce-wall-reset-range": false,
         "bounce-wall-limit": 4,
-        "prop-collide-edge": false,
         "single-target": true,
         "wave": true,
         "center": true,

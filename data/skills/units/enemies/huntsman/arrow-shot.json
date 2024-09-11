@@ -36,7 +36,7 @@
         "bounce-wall-reset": true,
         "bounce-wall-reset-range": true,
         "bounce-wall-limit": 2,
-        "prop-collide-edge": false,
+        "prop-collide-edge": true,
         "wave": true,
         "center": true,
         "texture": "missile/rusty-bolt",

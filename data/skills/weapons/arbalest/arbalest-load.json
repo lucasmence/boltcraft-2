@@ -1,6 +1,6 @@
 {
     "type": "aoe-damage",
-    "name": "arbalest-load",
+    "name": "crossbow-load",
     "caption": "ARBALEST-CAPTION",
     "description": "CROSSBOW-LOAD-DESCRIPTION",
     "icon": "icon/skill/arbalest",

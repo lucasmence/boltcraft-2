@@ -56,7 +56,7 @@
         "bounce-wall": true,
         "bounce-wall-reset": false,
         "bounce-wall-reset-range": false,
-        "prop-collide-edge": false,
+        "prop-collide-edge": true,
         "bounce-wall-limit": 12,
         "texture": "missile/cave-boulder",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],

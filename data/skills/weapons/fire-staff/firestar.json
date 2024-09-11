@@ -59,7 +59,7 @@
         "bounce-wall-reset": false,
         "bounce-wall-reset-range": false,
         "bounce-wall-limit": 4,
-        "prop-collide-edge": false,
+        "prop-collide-edge": true,
         "texture": "missile/firebolt",
         "rgba": [{"red": 255}, {"green": 255}, {"blue": 255}, {"alpha": 255}],
         "attributes":

@@ -52,7 +52,7 @@
         "bounce-wall": true,
         "bounce-wall-reset": false,
         "bounce-wall-reset-range": false,
-        "prop-collide-edge": false,
+        "prop-collide-edge": true,
         "bounce-wall-limit": 4,
         "texture": "missile/vile-bolt",
         "attributes":

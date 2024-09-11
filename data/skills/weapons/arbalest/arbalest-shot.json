@@ -1,11 +1,11 @@
 {
     "type": "linear",
-    "name": "arbalest-shot",
+    "name": "crossbow-shot",
     "caption": "ARBALEST-CAPTION",
     "description": "CROSSBOW-SHOT-DESCRIPTION",
     "icon": "icon/skill/arbalest",
     "energy-cost": 0,
-    "cooldown": 2.00,
+    "cooldown": 1.50,
     "cast-time": 0.20,
     "cast-time-show": true,
     "stop-movement": true,
