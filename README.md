@@ -1,5 +1,6 @@
 # Boltcraft II project
 
+Itch.io page: https://lucasmence.itch.io/boltcraft-ii
 
 **Project Stages**
 - [X] Procedural Generation
