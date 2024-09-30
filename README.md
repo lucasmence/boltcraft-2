@@ -7,4 +7,4 @@
 - [X] Game Content
 - [X] Alpha
 - [X] Beta
-- [ ] Final release -> Current Development
+- [X] Final release
