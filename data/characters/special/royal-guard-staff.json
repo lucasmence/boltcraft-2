@@ -1,0 +1,38 @@
+{
+    "caption": "ROYAL-GUARD-CAPTION",
+    "name": "royal-guard-staff",
+    "intelligence": "royal-guard",
+    "icon": "",
+    "health": 300,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 5,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "movement-speed": 310,
+    "wanderer": "wanderer-free-companion",
+    "texture": "unit/summoned-royal-guard",
+    "weapon": "mobility/punch/punch",
+    "companion": true,
+    "items-starter":
+    [
+        {"value": "units/axe-staff"}
+    ],
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}

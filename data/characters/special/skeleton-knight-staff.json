@@ -1,0 +1,42 @@
+{
+    "caption": "SKELETON-KNIGHT-CAPTION",
+    "name": "skeleton-knight-staff",
+    "intelligence": "skeleton-knight",
+    "icon": "",
+    "health": 260,
+    "health-regeneration": 0.00,
+    "energy": 0,
+    "energy-regeneration": 0.00,
+    "armor-physical": 3,
+    "armor-magical": 0,
+    "tenacity": 0,
+    "movement-speed": 310,
+    "wanderer": "wanderer-free-companion",
+    "texture": "unit/summoned-skeleton-knight",
+    "weapon": "mobility/punch/punch",
+    "companion": true,
+    "abilities":
+    [
+       
+    ],
+    "items-starter":
+    [
+        {"value": "units/rusty-sword-staff"}
+    ],
+    "level": 1,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "MAGICAL-POWER",
+            "base": 0
+        },
+        {
+            "name": "CHARGED-POWER",
+            "base": 0
+        }
+    ]
+}
