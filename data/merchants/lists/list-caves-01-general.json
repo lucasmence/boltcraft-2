@@ -27,6 +27,7 @@
                 {"value": "weapons/arbalest", "minimum": 1, "maximum": 1},
                 {"value": "weapons/arcane-greatstaff", "minimum": 1, "maximum": 1},
                 {"value": "weapons/staff-of-the-stormlands", "minimum": 1, "maximum": 1},
+                {"value": "weapons/staff-of-the-necromancer", "minimum": 1, "maximum": 1},
                 {"value": "foods/cabbage", "minimum": 1, "maximum": 3},
                 {"value": "foods/cream-pie", "minimum": 1, "maximum": 2},
                 {"value": "foods/cookie", "minimum": 1, "maximum": 3},
