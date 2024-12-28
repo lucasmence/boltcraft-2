@@ -320,7 +320,7 @@ bool Movement::checkCollision(float timer)
             unit->model->safePosition = this->manager->findNearestSafePosition(unit);
         }
         
-        unit->knockback(-10240.f, unit->model->safePosition);
+        unit->knockback(-1024.f, unit->model->safePosition);
     }
     else
     {
