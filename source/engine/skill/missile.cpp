@@ -992,7 +992,7 @@ bool Missile::behaviorBounceWall()
                             collided = true;
 
                         }
-                        if (this->data.propCollide)
+                        if (!collided && this->data.propCollide)
                         {
                             if (this->data.propCollideEdge)
                             {
