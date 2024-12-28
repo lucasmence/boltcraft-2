@@ -963,51 +963,54 @@ bool Missile::behaviorBounceWall()
                 if (this->alive && this->checkCollisionEdge(edgeIndex.positionBegin, edgeIndex.positionEnd))
                 {
                     bool collided = false;
-                    if (this->data.bounceWall && this->bounceWallAvailable)
+                    if (this->ghostTime <= 0.f)
                     {
-                        this->bounceWallTrigger = true;
-
-                        this->model->sprite->setPosition(this->getPreviousPosition(false));
-
-                        sf::Vector2f point(this->getPreviousPosition(true));
-
-                        point = MathLib::getPoint(point, MathLib::getAngle(this->getPreviousPosition(true), this->initialPosition) + 45.f, 64.f);
-                        this->initialPosition = point;
-
-                        this->movement->infiniteRevert = false;
-
-                        this->movement->setLocationPoint(sf::Vector2i((int)point.x, (int)point.y));
-
-                        if (this->data.bounceWallReset && this->data.wave)
+                        if (this->data.bounceWall && this->bounceWallAvailable)
                         {
-                            this->collidedUnits.clear();
-                            if (this->collidedUnitsGroup != nullptr)
-                                this->collidedUnitsGroup->clear();
-                        }
+                            this->bounceWallTrigger = true;
 
-                        this->range = this->data.bounceWallResetRange ? 0.f : this->range;
+                            this->model->sprite->setPosition(this->getPreviousPosition(false));
 
-                        collided = true;
+                            sf::Vector2f point(this->getPreviousPosition(true));
 
-                    }
-                    else if (this->data.propCollide && this->ghostTime <= 0.f)
-                    {
-                        if (this->data.propCollideEdge)
-                        {
-                            this->propCollided = true;
-                            this->alive = false;
+                            point = MathLib::getPoint(point, MathLib::getAngle(this->getPreviousPosition(true), this->initialPosition) + 45.f, 64.f);
+                            this->initialPosition = point;
+
+                            this->movement->infiniteRevert = false;
+
+                            this->movement->setLocationPoint(sf::Vector2i((int)point.x, (int)point.y));
+
+                            if (this->data.bounceWallReset && this->data.wave)
+                            {
+                                this->collidedUnits.clear();
+                                if (this->collidedUnitsGroup != nullptr)
+                                    this->collidedUnitsGroup->clear();
+                            }
+
+                            this->range = this->data.bounceWallResetRange ? 0.f : this->range;
+
                             collided = true;
+
                         }
-                        else for (auto& propEdge : edgeIndex.props)
-                            if (Collision::PixelPerfectTestModel(*propEdge->model, *this->model))
+                        if (this->data.propCollide)
+                        {
+                            if (this->data.propCollideEdge)
                             {
                                 this->propCollided = true;
                                 this->alive = false;
                                 collided = true;
-                                break;
                             }
+                            else for (auto& propEdge : edgeIndex.props)
+                                if (Collision::PixelPerfectTestModel(*propEdge->model, *this->model))
+                                {
+                                    this->propCollided = true;
+                                    this->alive = false;
+                                    collided = true;
+                                    break;
+                                }
+                        }
                     }
-                    
+                                 
                     if (collided)
                     {
                         sf::Vector2f regionCollision = MathLib::getLineCollisionPosition(this->model->sprite->getGlobalBounds(), edgeIndex.positionBegin, edgeIndex.positionEnd);
