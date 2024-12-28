@@ -31,7 +31,7 @@
         "damage-type": 0,
         "lifesteal": 0,
         "critical-chance": 5,
-        "range": 300,
+        "range": 400,
         "speed": 1500,
         "camera-shake-damage": 0.10,
         "single-target": false,
