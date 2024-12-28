@@ -9,7 +9,7 @@
     "angle": 9.0,
     "depth": 600,
     "range": 0,
-    "cooldown": 90.00,
+    "cooldown": 60.00,
     "cast-time": 0.75,
     "cast-time-show": true,
     "camera-shake": 1.50,

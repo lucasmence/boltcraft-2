@@ -29,10 +29,10 @@
         {
             "shape": "circle",
             "size": {"min": 3.0, "max": 7.0},
-            "time": {"min": 5.0, "max": 10.0},
+            "time": {"min": 3.0, "max": 5.0},
             "color": {"min":{"red": 200, "green": 200, "blue": 200, "alpha": 25}, "max":{"red": 255, "green": 200, "blue": 200, "alpha": 100}},
             "speed": {"min": 25.0, "max": 75.0},
-            "fade-time": {"min": 5.0, "max": 10.0},
+            "fade-time": {"min": 3.0, "max": 5.0},
             "radius": {"min": 24.0, "max": 48.0},
             "frequency": 0.05
         },
@@ -47,8 +47,8 @@
         "damage-type": 1,
         "lifesteal": 0.00,
         "critical-chance": 1,
-        "range": 120,
-        "speed": 800,
+        "range": 160,
+        "speed": 400,
         "scale": 1,
         "damage-reduction": 0.00,
         "auto-rotate": false,

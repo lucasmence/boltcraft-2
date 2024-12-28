@@ -5,7 +5,7 @@
     "description": "PLASMA-BEAM-DESCRIPTION",
     "icon": "icon/skill/plasma-beam",
     "energy-cost": 80,
-    "cooldown": 36.00,
+    "cooldown": 18.00,
     "cast-time": 0.00,
     "load-time": 5.00,
     "reset-attribute-time": 0.25,
