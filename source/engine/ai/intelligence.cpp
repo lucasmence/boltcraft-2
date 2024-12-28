@@ -238,7 +238,7 @@ bool Intelligence::update(Manager &manager, float timer)
             if (((!targetSighted || !this->targetDead) && targetDistance > this->defaultRange && !this->noTarget) || (!targetSighted && !this->targetDead))
                 this->unit->movePoint(this->target->model->getPosition(PositionRegion::prCenter));
 
-            if (targetDistance < this->defaultRange && targetSighted)
+            if (this->kiteRange <= 0.f && targetDistance < this->defaultRange && targetSighted)
                 this->unit->movement->setMoving(false);
 
             if (!this->targetDead)
@@ -276,9 +276,9 @@ bool Intelligence::update(Manager &manager, float timer)
                 }
             }
             else if (!this->targetDead)
-            {   
+            {
                 if (!this->unit->disabled && this->target->invulnerabilityTimer <= 0.f)
-                    for (auto &intelligenceAbility : this->intelligenceAbilities)
+                    for (auto& intelligenceAbility : this->intelligenceAbilities)
                     {
                         if (intelligenceAbility.range >= targetDistance && targetSighted &&
                             (intelligenceAbility.minimumRange == -1.f || intelligenceAbility.minimumRange <= targetDistance) &&
@@ -290,27 +290,31 @@ bool Intelligence::update(Manager &manager, float timer)
                             this->chaseTime = (this->resetChaseWhenAttacks) ? 0.f : this->chaseTime;
                         }
                     }
-                if (this->kiteRange > 0.f && !this->unit->movement->getMoving())
-                {
-                    float targetDistance = calculateDistance(this->target->model->getPosition(PositionRegion::prCenter), this->unit->model->getPosition(PositionRegion::prCenter));
-                    if (this->kiteRange >= targetDistance)
-                    {
-                        if (this->kiteInterval > 0.f)
-                            this->kiteInterval -= timer;
-                        else
-                            this->kiteInterval = 0.f;
 
-                        if (this->kiteCooldownMax == 0.f || (this->kiteCooldownMax > 0.f && this->kiteInterval == 0.f))
+                if (this->kiteRange > 0.f)
+                {
+                    if (this->kiteInterval > 0.f)
+                        this->kiteInterval -= timer;
+                    else
+                        this->kiteInterval = 0.f;
+
+                    if (!this->unit->movement->getMoving())
+                    {
+                        float targetDistance = calculateDistance(this->target->model->getPosition(PositionRegion::prCenter), this->unit->model->getPosition(PositionRegion::prCenter));
+                        if (this->kiteRange >= targetDistance)
                         {
-                            this->kiteInterval = this->kiteCooldownMax;
-                            this->kiteAngle = this->unit->movement->calculateAngle(this->target->model->getPosition(PositionRegion::prDefault), this->unit->model->getPosition(PositionRegion::prDefault));
-                            sf::Vector2f kitePositionTargetNew = MathLib::getPoint(this->unit->model->getPosition(PositionRegion::prDefault), this->kiteAngle, this->kiteDistance);
-                            if (targetDistance < calculateDistance(this->target->model->getPosition(PositionRegion::prCenter), kitePositionTargetNew))
-                                this->kitePositionTarget = kitePositionTargetNew;
+                            if (this->kiteCooldownMax == 0.f || (this->kiteCooldownMax > 0.f && this->kiteInterval == 0.f))
+                            {
+                                this->kiteInterval = this->kiteCooldownMax;
+                                this->kiteAngle = this->unit->movement->calculateAngle(this->target->model->getPosition(PositionRegion::prDefault), this->unit->model->getPosition(PositionRegion::prDefault));
+                                sf::Vector2f kitePositionTargetNew = MathLib::getPoint(this->unit->model->getPosition(PositionRegion::prDefault), this->kiteAngle, this->kiteDistance);
+                                if (targetDistance < calculateDistance(this->target->model->getPosition(PositionRegion::prCenter), kitePositionTargetNew))
+                                    this->kitePositionTarget = kitePositionTargetNew;
+                            }
+                            this->unit->movePoint(this->kitePositionTarget);
                         }
-                        this->unit->movePoint(this->kitePositionTarget);
                     }
-                }
+                }    
             }
         }
     }
