@@ -40,7 +40,7 @@
         "bounce-wall": true,
         "bounce-wall-reset": true,
         "bounce-wall-reset-range": true,
-        "bounce-wall-limit": 2,
+        "bounce-wall-limit": 1,
         "prop-collide-edge": true,
         "wave": true,
         "center": true,
