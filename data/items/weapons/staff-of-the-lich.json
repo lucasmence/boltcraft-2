@@ -1,0 +1,24 @@
+{
+    "caption": "STAFF-OF-THE-LICH-CAPTION",
+    "description": "STAFF-OF-SUMMONING-DESCRIPTION",
+    "name": "staff-of-the-lich",
+    "icon": "icon/item/staff-of-the-lich",
+    "texture": "items/staff-of-the-lich",
+    "level": 5,
+    "buy-value": 6800,
+    "sell-value": 680,
+    "adrenaline-cost": 80,
+    "ability": "weapons/staff-of-the-lich/mass-summon",
+    "ability-weapon": "weapons/staff-of-the-lich/staff-of-the-lich",
+    "ability-weapon-secondary": "weapons/staff-of-the-lich/summon-move-royal-guards",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/staff-of-the-lich"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "caption": "STAFF-OF-THE-BONES-CAPTION",
+    "description": "STAFF-OF-SUMMONING-DESCRIPTION",
+    "name": "staff-of-the-bones",
+    "icon": "icon/item/staff-of-the-bones",
+    "texture": "items/staff-of-the-bones",
+    "level": 3,
+    "buy-value": 2800,
+    "sell-value": 280,
+    "adrenaline-cost": 80,
+    "ability": "weapons/staff-of-the-bones/mass-summon",
+    "ability-weapon": "weapons/staff-of-the-bones/staff-of-the-bones",
+    "ability-weapon-secondary": "weapons/staff-of-the-bones/summon-move-skeletons",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/staff-of-the-bones"
+        }
+    ]
+}

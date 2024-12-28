@@ -1,0 +1,24 @@
+{
+    "caption": "STAFF-OF-THE-NECROMANCER-CAPTION",
+    "description": "STAFF-OF-SUMMONING-DESCRIPTION",
+    "name": "staff-of-the-necromancer",
+    "icon": "icon/item/staff-of-the-necromancer",
+    "texture": "items/staff-of-the-necromancer",
+    "level": 4,
+    "buy-value": 5100,
+    "sell-value": 510,
+    "adrenaline-cost": 80,
+    "ability": "weapons/staff-of-the-necromancer/mass-summon",
+    "ability-weapon": "weapons/staff-of-the-necromancer/staff-of-the-necromancer",
+    "ability-weapon-secondary": "weapons/staff-of-the-necromancer/summon-move-skeleton-knights",
+    "active-tooltip": false,
+
+    "weapon-sfx":
+    [
+        {
+            "weapon-sfx-angle": true,
+            "weapon-sfx-flip": {"x": true, "y": true},
+            "weapon-sfx": "weapons/staff-of-the-necromancer"
+        }
+    ]
+}
