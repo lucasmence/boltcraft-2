@@ -956,13 +956,16 @@ bool Buff::update(float timer)
                     {
                         if (this->adrenalineRestore > 0 && session->target->inventory)
                             for (auto& itemIndex : session->target->inventory->items)
-                                if (itemIndex->adrenalineCost > 0 && (itemIndex->getName() == this->adrenalineRestoreWeapon || this->adrenalineRestoreWeapon == ""))
+                            {
+                                if (itemIndex == session->target->inventory->items.front() && itemIndex->adrenalineCost > 0 && (itemIndex->getName() == this->adrenalineRestoreWeapon || this->adrenalineRestoreWeapon == ""))
                                 {
                                     itemIndex->addAdrenalineValue(itemIndex->ability && itemIndex->ability->cooldownTime >= itemIndex->ability->cooldownMax ? this->adrenalineRestore * (session->target->stats->adrenalineReceived + 1.f) : 0.f);
                                     if (session->target == this->manager->hud->owner)
                                         this->manager->hud->adrenalineBarUpdate(itemIndex->adrenalineValue, itemIndex->adrenalineCost);
-                                    break;
+                                    
                                 }
+                                break;
+                            }
 
                         if (energyRestoreValue > 0.f)
                             session->target->stats->energy += energyRestoreValue;
@@ -1165,13 +1168,16 @@ bool Buff::initiate(SkillSelectUnitSession* session)
 
     if (this->adrenalineRestoreInstant > 0 && session->target->inventory)
         for (auto& itemIndex : session->target->inventory->items)
-            if (itemIndex->adrenalineCost > 0 && (itemIndex->getName() == this->adrenalineRestoreWeapon || this->adrenalineRestoreWeapon == ""))
+        {
+            if (itemIndex == session->target->inventory->items.front() && itemIndex->adrenalineCost > 0 && (itemIndex->getName() == this->adrenalineRestoreWeapon || this->adrenalineRestoreWeapon == ""))
             {
                 itemIndex->addAdrenalineValue(itemIndex->ability && itemIndex->ability->cooldownTime >= itemIndex->ability->cooldownMax ? this->adrenalineRestoreInstant * (session->target->stats->adrenalineReceived + 1.f) : 0.f);
                 if (session->target == this->manager->hud->owner)
                     this->manager->hud->adrenalineBarUpdate(itemIndex->adrenalineValue, itemIndex->adrenalineCost);
-                break;
             }
+            break;
+        }
+           
 
     switch (this->buffType)
     {
