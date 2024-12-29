@@ -1,0 +1,30 @@
+{
+    "type": "aoe-damage",
+    "name": "adrenaline-aoe",
+    "caption": "SMASHING-STRIKE-CAPTION",
+    "description": "SMASHING-STRIKE-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "scale": 1.00,
+    "area": 1024,
+    "range": 0,
+    "damage": 0,
+    "lifesteal": 0,
+    "critical-chance": 0,
+    "damage-type": 0,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cooldown-reduction": 0,
+    "cast-time": 0.00,
+    "delay": 0.00,
+    "camera-shake": 0.00,
+    "special-effect-texture": "",
+    "special-effect-texture-delay": "",
+    "heal": true,
+    "use-collide-model": false,
+    "sound-name": "",
+    "animation": "",
+    "buff": 
+    [
+        {"value": "units/special/skeleton-knight-staff/adrenaline"}
+    ]
+}

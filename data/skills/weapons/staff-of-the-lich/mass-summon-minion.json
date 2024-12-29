@@ -1,0 +1,34 @@
+{
+    "type": "summon",
+    "name": "mass-summon-minion",
+    "caption": "MASS-SUMMON-CAPTION",
+    "description": "MASS-SUMMON-DESCRIPTION",
+    "icon": "icon/skill/attack",
+    "unit": "characters/special/royal-guard-staff",
+    "duration": 8.00,
+    "range": 99999,
+    "energy-cost": 0,
+    "cooldown": 0.00,
+    "cast-time": 0.0,
+    "cast-time-show": false,
+    "stop-movement": false,
+    "special-effect-texture": "",
+    "scale": 1,
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "sound-name": "special-effects/fire-impact",
+    "animation": "",
+    "follower": false,
+    "dies-with-summoner": true,
+    "give-rewards": false,
+    "attribute-percent": 1.00,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "health", "coefficient": 0.40}
+            ]
+        }
+    ]
+}

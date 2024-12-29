@@ -1,0 +1,35 @@
+{
+    "type": "summon",
+    "name": "staff-of-the-necromancer",
+    "caption": "STAFF-OF-THE-NECROMANCER-CAPTION",
+    "description": "STAFF-OF-SUMMONING-DESCRIPTION",
+    "icon": "icon/skill/staff-of-the-necromancer",
+    "unit": "characters/special/skeleton-knight-staff",
+    "duration": 0.00,
+    "range": 80,
+    "energy-cost": 0,
+    "cooldown": 5.00,
+    "cast-time": 1.00,
+    "cast-time-show": true,
+    "stop-movement": true,
+    "special-effect-texture": "",
+    "scale": 1,
+    "particles": {"red": 255, "green": 255, "blue": 255, "alpha": 100, "duration": 2.00, "count": 24, "size": 40},
+    "sound-name": "special-effects/fire-impact",
+    "animation": "channel",
+    "animation-weapon": "attack-channel",
+    "follower": false,
+    "give-rewards": false,
+    "limit-cast": 3,
+    "attribute-percent": 1.00,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "fields":
+            [
+                {"key": "health", "coefficient": 0.50}
+            ]
+        }
+    ]
+}

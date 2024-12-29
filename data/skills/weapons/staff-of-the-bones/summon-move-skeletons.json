@@ -1,0 +1,16 @@
+{
+    "type": "summon-move",
+    "name": "summon-move-skeletons",
+    "caption": "STAFF-OF-THE-BONES-CAPTION",
+    "description": "STAFF-OF-SUMMONING-MOVE-DESCRIPTION",
+    "icon": "icon/skill/staff-of-the-bones",
+    "unit": "skeleton-staff",
+    "energy-cost": 0,
+    "cooldown": 1.00,
+    "cast-time": 0.10,
+    "cast-time-show": true,
+    "stop-movement": false,
+    "special-effect-texture": "interface/click",
+    "animation": "attack",
+    "animation-weapon": "attack"
+}
