@@ -2,7 +2,7 @@
     "type": "summon-move",
     "name": "summon-move-zombies",
     "caption": "STAFF-OF-THE-DEAD-CAPTION",
-    "description": "STAFF-OF-THE-DEAD-MOVE-DESCRIPTION",
+    "description": "STAFF-OF-SUMMONING-MOVE-DESCRIPTION",
     "icon": "icon/skill/staff-of-the-dead",
     "unit": "zombie-staff",
     "energy-cost": 0,
