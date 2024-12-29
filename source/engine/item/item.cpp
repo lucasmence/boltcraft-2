@@ -678,7 +678,7 @@ bool Item::pick(Inventory *inventory)
                                              true,
                                              this->sfxPosition);
 
-            if (!this->manager->getLoading())
+            if (!this->manager->getLoading() && this->inventory->unit == this->manager->hud->owner)
                 this->manager->playSound("hud/item-pickup");
             return true;
         }
