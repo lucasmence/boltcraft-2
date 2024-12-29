@@ -2,7 +2,7 @@
     "type": "summon",
     "name": "staff-of-the-dead",
     "caption": "STAFF-OF-THE-DEAD-CAPTION",
-    "description": "STAFF-OF-THE-DEAD-DESCRIPTION",
+    "description": "STAFF-OF-SUMMONING-DESCRIPTION",
     "icon": "icon/skill/staff-of-the-dead",
     "unit": "characters/special/zombie-staff",
     "duration": 0.00,
@@ -28,7 +28,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "health", "coefficient": 0.50}
+                {"key": "health", "coefficient": 0.30}
             ]
         }
     ]

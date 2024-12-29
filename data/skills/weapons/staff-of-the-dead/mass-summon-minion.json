@@ -27,7 +27,7 @@
             "name": "MAGICAL-POWER",
             "fields":
             [
-                {"key": "health", "coefficient": 0.30}
+                {"key": "health", "coefficient": 0.10}
             ]
         }
     ]
