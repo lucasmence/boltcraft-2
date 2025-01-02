@@ -60,6 +60,8 @@
                 {"value": "permanents/ring-of-guardian", "minimum": 10, "maximum": 10},
                 {"value": "permanents/ring-of-regeneration", "minimum": 10, "maximum": 10},
                 {"value": "permanents/ring-of-antidote", "minimum": 10, "maximum": 10},
+                {"value": "permanents/ring-of-vampire", "minimum": 10, "maximum": 10},
+                {"value": "permanents/ring-of-beast", "minimum": 10, "maximum": 10},
                 {"value": "permanents/alchemist-robes", "minimum": 10, "maximum": 10},
                 {"value": "permanents/alchemist-belt", "minimum": 10, "maximum": 10},
                 {"value": "permanents/troll-tribalwear", "minimum": 10, "maximum": 10},

@@ -1,0 +1,24 @@
+{
+    "caption": "RING-OF-BEAST-CAPTION",
+    "description": "RING-OF-BEAST-DESCRIPTION",
+    "name": "ring-of-beast",
+    "icon": "icon/item/ring-of-beast",
+    "texture": "items/ring-of-beast",
+    "level": 5,
+    "buy-value": 6000,
+    "sell-value": 3000,
+    "energy-regeneration": 0.00,
+    "health-regeneration": 8.00,
+    "movement-speed": 100,
+    "attributes":
+    [
+        {
+            "name": "PHYSICAL-POWER",
+            "value": 100
+        }
+    ],
+    "passives":
+    [
+        {"value": "items/ring-of-beast/starvation"}
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "caption": "RING-OF-VAMPIRE-CAPTION",
+    "description": "RING-OF-VAMPIRE-DESCRIPTION",
+    "name": "ring-of-vampire",
+    "icon": "icon/item/ring-of-vampire",
+    "texture": "items/ring-of-vampire",
+    "level": 5,
+    "buy-value": 6000,
+    "sell-value": 3000,
+    "energy-regeneration": 4.00,
+    "health-regeneration": -8.00,
+    "armor-magical": -5,
+    "attributes":
+    [
+        {
+            "name": "MAGICAL-POWER",
+            "value": 100
+        }
+    ],
+    "passives":
+    [
+        {"value": "items/ring-of-vampire/vampirism"},
+        {"value": "items/ring-of-vampire/starvation"}
+    ]
+}

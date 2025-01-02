@@ -405,6 +405,8 @@
     "RING-OF-GUARDIAN-CAPTION": "Ring of Guardian",
     "RING-OF-ANTIDOTE-CAPTION": "Ring of Immunity",
     "RING-OF-STARVATION-CAPTION": "Ring of Saturation",
+    "RING-OF-VAMPIRE-CAPTION": "Ring of Vampire",
+    "RING-OF-BEAST-CAPTION": "Ring of Beast",
     "NOVICE-ROBES-CAPTION": "Novice Robes",
     "GOLDEN-RING-CAPTION": "Golden Ring",
     "FLAME-CLOAK-CAPTION": "Flame Cloak",
@@ -512,6 +514,8 @@
     "GOLDEN-RING-DESCRIPTION": "This item is worth a lot of gold.",
     "EMERALD-GEM-DESCRIPTION": "Reveals nearby invisible enemies.",
     "RING-OF-ANTIDOTE-DESCRIPTION": "Poison immunity.",
+    "RING-OF-VAMPIRE-DESCRIPTION": "\n\nNo longer needs to eat food.",
+    "RING-OF-BEAST-DESCRIPTION": "You feel more hungry...",
 
     "BOW-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {green}Easy@ \n{info}Type:@ Ranged \n{info}Damage:@ Medium \n{info}Attack rate:@ Slow \n{info}Dash:@ False \n{info}Turns:@ 1 \n{info}Damage type:@ {orange}Physical@ \n{info}Scale:@ Physical Power \n{info}Special effects:@ None",
     "DAGGER-DESCRIPTION": "{cyan}Weapon@ \n{info}Difficulty:@ {yellow}Medium@ \n{info}Type:@ Melee \n{info}Damage:@ Very Low \n{info}Attack rate:@ Very Fast \n{info}Dash:@ True \n{info}Turns:@ 2 \n{info}Damage type:@ {orange}Physical@ \n{info}Scale:@ Physical Power \n{info}Special effects:@ High critical hit ratio.",
