@@ -25,7 +25,8 @@
             "drops":
             [
                 {"value": "permanents/flame-cloak"},
-                {"value": "permanents/ethereal-boots"}
+                {"value": "permanents/ring-of-vampire"},
+                {"value": "permanents/ring-of-beast"}
             ]
         }
     ],
