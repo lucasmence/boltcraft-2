@@ -10,6 +10,7 @@
     "scale": 1.0,
     "passives":
     [
-        {"value": "items/flame-cloak/flame-cloak"}
+        {"value": "items/flame-cloak/flame-cloak"},
+        {"value": "items/ethereal-boots/ethereal-boots"}
     ]
 }
