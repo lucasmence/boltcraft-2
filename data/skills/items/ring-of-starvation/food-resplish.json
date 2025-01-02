@@ -15,7 +15,7 @@
     "energy-restore-instant": 0,
     "energy-restore": 0,
     "energy-restore-percentage": false,
-    "food-instant": 0.09,
+    "food-instant": 1.00,
     "movement-speed": 0,
     "attack-speed": 0,
     "attack-damage": 0,
