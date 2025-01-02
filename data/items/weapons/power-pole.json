@@ -9,7 +9,7 @@
     "sell-value": 470,
     "adrenaline-cost": 5,
     "ability": "weapons/power-pole/rock-slide",
-    "ability-weapon": "weapons/power-pole/power-pole",
+    "ability-weapon": "weapons/power-pole/rockstorm",
     "active-tooltip": false,
     "weapon-sfx":
     [

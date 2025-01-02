@@ -9,7 +9,7 @@
     "sell-value": 2350,
     "adrenaline-cost": 999,
     "ability": "weapons/power-pole/rock-slide",
-    "ability-weapon": "units/enemies/geomancer/power-pole",
+    "ability-weapon": "units/enemies/geomancer/rockstorm",
     "active-tooltip": false,
     "weapon-sfx":
     [
