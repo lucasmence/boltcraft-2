@@ -1087,7 +1087,7 @@
     "MANA-COST-REDUCTION-DESCRIPTION": "{info}Mana cost reduction:@ [<mana-cost-reduction>energy-cost-reduction]",
     "DAMAGE-INCREASE-MELEE-DESCRIPTION": "{info}Extra damage:@ [trigger-value-damage-instant]% \n{info}Damage type:@ [<damage-increase-melee>damage-type] \n{info}Range maximum:@ [<damage-increase-melee>distance]",
     "DRACONOMICON-DESCRIPTION": "Dealing damage periodically releases a breath of fire. \n{info}Damage:@ [<draconomicon>damage] \n{info}Damage type:@ [<draconomicon>damage-type] \n{info}Damage - Burning:@ [<draconomicon><burn-draconomicon>damage] \n{info}Burning - duration:@ [<draconomicon><burn-draconomicon>duration] second(s).",
-    "RING-OF-STARVATION-DESCRIPTION": "{info}Food per second:@ [<food-resplish-ring>food-instant-decimal]",
+    "RING-OF-STARVATION-DESCRIPTION": "Removes food consumption.",
     "RING-OF-GUARDIAN-DESCRIPTION": "{info}Tenacity bonus:@ [<tenacity>tenacity]",
     "SPIKED-HELMET-DESCRIPTION": "Inflicts bleeding to melee attackers. \n{info}Damage:@ [<bleeding>damage] - [<bleeding>damage-type] \n{info}Duration:@ [<bleeding>duration] second(s).",
     "SHADOWMOON-CLOAK-DESCRIPTION": "Killing an enemy grants haste and invisibility to user. \n{info}Haste:@ [<shadowmoon-cloak>movement-speed]% \n{info}Duration:@ [<shadowmoon-cloak>duration] second(s).",

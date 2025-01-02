@@ -1095,7 +1095,7 @@
     "MANA-COST-REDUCTION-DESCRIPTION": "{info}Redução de custo de mana:@ [<mana-cost-reduction>energy-cost-reduction]",
     "DAMAGE-INCREASE-MELEE-DESCRIPTION": "{info}Dano extra:@ [trigger-value-damage-instant]% \n{info}Tipo de Dano:@ [<damage-increase-melee>damage-type] \n{info}Alcance máximo:@ [<damage-increase-melee>distance]",
     "DRACONOMICON-DESCRIPTION": "Libera um sopro de fogo que causa dano periodicamente. \n{info}Dano:@ [<draconomicon>damage] \n{info}Tipo de Dano:@ [<draconomicon>damage-type] \n{info}Dano - Queimadura:@ [<draconomicon><burn-draconomicon>damage] \n{info}Queimadura - duração:@ [<draconomicon><burn-draconomicon>duration] segundo(s).",
-    "RING-OF-STARVATION-DESCRIPTION": "{info}Comida por segundo:@ [<food-resplish-ring>food-instant-decimal]",
+    "RING-OF-STARVATION-DESCRIPTION": "Remove a necessidade de se alimentar.",
     "RING-OF-GUARDIAN-DESCRIPTION": "{info}Bônus de tenacidade:@ [<tenacity>tenacity]",
     "SPIKED-HELMET-DESCRIPTION": "Causa sangramento aos atacantes corpo a corpo. \n{info}Dano:@ [<bleeding>damage] - [<bleeding>damage-type] \n{info}Duração:@ [<bleeding>duration] segundo(s).",
     "SHADOWMOON-CLOAK-DESCRIPTION": "Ao matar um inimigo, concede haste e invisibilidade ao usuário. \n{info}Haste:@ [<shadowmoon-cloak>movement-speed]% \n{info}Duração:@ [<shadowmoon-cloak>duration] segundo(s).",
