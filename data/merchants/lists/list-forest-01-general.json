@@ -20,6 +20,7 @@
                 {"value": "permanents/leather-helmet", "minimum": 1, "maximum": 1},
                 {"value": "permanents/leather-hood", "minimum": 1, "maximum": 1},
                 {"value": "permanents/moonstone", "minimum": 1, "maximum": 1},
+                {"value": "permanents/ethereal-boots", "minimum": 1, "maximum": 1},
                 {"value": "permanents/silver-necklace", "minimum": 1, "maximum": 1},
                 {"value": "permanents/silver-ring", "minimum": 1, "maximum": 1},
                 {"value": "permanents/silver-talisman", "minimum": 1, "maximum": 1},
