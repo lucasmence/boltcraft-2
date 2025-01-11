@@ -44,7 +44,7 @@
         "range": 300,
         "speed": 1000,
         "scale": 1,
-        "range-pos-hit": 50,
+        "range-pos-hit": 80,
         "camera-shake-damage": 0.10,
         "auto-rotate": true,
         "rotate-once": true,
