@@ -38,7 +38,7 @@
         "damage-type": 1,
         "lifesteal": 0,
         "critical-chance": 1,
-        "range": 250,
+        "range": 300,
         "speed": 1600,
         "scale": 1.00,
         "auto-rotate": true,
