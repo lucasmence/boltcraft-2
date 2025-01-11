@@ -1138,7 +1138,7 @@ bool Menu::loadCredits(sf::Vector2f screenEdge)
     this->listCredits = 
     {
         /**/                  "",
-        /*version*/           "2.42",
+        /*version*/           "2.44 - Redux Edition",
         /*engine*/            "",
         /*created-by*/        "Mence",
         /*testers*/           "Tobi\nSuco de Fruta\nDaParasite\nMarcosGameDev\nSenhorDino",
@@ -1453,7 +1453,7 @@ bool Menu::load(std::string menu)
     } 
 
 
-    this->addModel("interface/logo", sf::Vector2f(screenEdge.x + 650.f, 64.f), 1.00f, "", "game-model", "", true, ScreenType::stMenu, true);
+    this->addModel("interface/logo", sf::Vector2f(screenEdge.x + 650.f, 34.f), 1.00f, "", "game-model", "", true, ScreenType::stMenu, true);
 
     this->addLabelComplete(this->manager->globalSettings.author + " - " + this->manager->globalSettings.version, 
                            this->manager->fontSizeMenuTiny, 
