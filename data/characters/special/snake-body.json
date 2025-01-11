@@ -12,8 +12,8 @@
     "movement-speed": 100,
     "wanderer": "",
     "tenacity": 100,
-    "scale": 1.0,
-    "texture": "unit/snake-body",
+    "scale": 0.8,
+    "texture": "unit/bone-snake-spine",
     "give-rewards": false,
     "passives":
     [

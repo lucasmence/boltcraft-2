@@ -10,9 +10,9 @@
     "armor-physical": 0,
     "armor-magical": 0,
     "movement-speed": 500,
-    "scale": 1.2,
+    "scale": 0.8,
     "wanderer": "wanderer-free-random",
-    "texture": "unit/snake",
+    "texture": "unit/bone-snake",
     "terrain-immune": true,
     "ethereal": true,
     "abilities":
@@ -28,10 +28,10 @@
     },
     "segments": 
     {
-        "length": 6,
+        "length": 4,
         "unit": "characters/special/snake-body",
         "damage-reduction": 0.35,
-        "distance": 10.0
+        "distance": 5.0
     },    
     "level": 9,
     "attributes":
