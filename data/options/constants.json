@@ -136,7 +136,7 @@
     [
         {"frame": "game-over-hardcore", "category": "GAME-OVER", "fieldname": "TITLE", "x" : 640.0, "y": 300.0, "font-size": 48, "name": "game-over-hardcore-title-caption", "size": 0, "screen-type": "menu","center": true, "red": 120, "green": 0, "blue": 0, "alpha": 255},
         {"frame": "game-over", "category": "GAME-OVER", "fieldname": "TITLE", "x" : 640.0, "y": 300.0, "font-size": 48, "name": "game-over-title-caption", "size": 0, "screen-type": "menu","center": true, "red": 255, "green": 50, "blue": 0, "alpha": 255},
-        {"frame": "start-select-hero", "category": "MAIN-MENU", "fieldname": "SELECT-HERO", "x" : 640.0, "y": 225.0, "font-size": 30, "name": "hero-selection", "size": 0, "screen-type": "menu","center": true, "red": 150, "green": 255, "blue": 50, "alpha": 255},
+        {"frame": "start-select-hero", "category": "MAIN-MENU", "fieldname": "SELECT-HERO", "x" : 640.0, "y": 255.0, "font-size": 30, "name": "hero-selection", "size": 0, "screen-type": "menu","center": true, "red": 150, "green": 255, "blue": 50, "alpha": 255},
         {"frame": "intro", "category": "MAIN-MENU", "fieldname": "PRESS-KEY-INTRO", "x" : 640.0, "y": 500.0, "font-size": 36, "name": "press-key-intro", "size": 0, "screen-type": "menu","center": true, "red": 255, "green": 255, "blue": 0, "alpha": 255}
     ],
     "MENU-BUILD-ITEMS":
