@@ -772,7 +772,7 @@
     "POWER-SHOT-ACTIVE-DESCRIPTION": "{info}Damage:@ [<power-shot>damage] \n{info}Damage type:@ [<power-shot>damage-type] \n{info}Stun - duration:@ [<power-shot><stun>stun] second(s)",
 
     "BLINK-DESCRIPTION": "Teleports to the indicated location and generates an illusion. \n{info}Distance:@ [distance] \n{info}Decoy - duration:@ [<decoy>duration] second(s)",
-    "CHARGE-DESCRIPTION": "After charging, advance in a straight line. \n{info}Charging time:@ [load-time] second(s) \n{info}Range - Min.:@ [<charge>distance,empty] \n{info}Range - Max.:@ [<charge>distance,full] \n{info}Damage:@ [<charge>damage] \n{info}Damage type:@ [<charge>damage-type] \n{info}Stun:@ [<charge><stun>duration] second(s)",
+    "CHARGE-DESCRIPTION": "Advance in a straight line. \n{info}Range:@ [distance] \n{info}Damage:@ [damage] \n{info}Damage type:@ [damage-type] \n{info}Stun:@ [<stun>duration] second(s)",
     "CHARGE-ACTIVE-DESCRIPTION": "{info}Range:@ [<charge>distance] \n{info}Damage:@ [<charge>damage] \n{info}Damage type:@ [<charge>damage-type]",
     "LEAP-DESCRIPTION": "Jump in the indicated direction. \n{info}Distance:@ [distance]",
     "PRESSURE-ARROW-DESCRIPTION": "Shoot an arrow and push yourself back. \n{info}Distance:@ [<dash>distance] \n{info}Damage:@ [<missile>damage] \n{info}Damage type:@ [<missile>damage-type]",

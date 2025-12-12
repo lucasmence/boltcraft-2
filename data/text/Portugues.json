@@ -778,7 +778,7 @@
     "POWER-SHOT-ACTIVE-DESCRIPTION": "{info}Dano:@ [<power-shot>damage] \n{info}Tipo de dano:@ [<power-shot>damage-type] \n{info}Atordoamento - duração:@ [<power-shot><stun>stun] segundo(s)",
 
     "BLINK-DESCRIPTION": "Teleporta no local indicado e gera uma ilusão. \n{info}Distância:@ [distance] \n{info}Ilusão - duração:@ [<decoy>duration] segundo(s)",
-    "CHARGE-DESCRIPTION": "Após carregar, realiza um avanço em linha reta. \n{info}Tempo de carregamento:@ [load-time] segundo(s) \n{info}Alcançe - Min.:@ [<charge>distance,empty] \n{info}Alcançe - Max.:@ [<charge>distance,full] \n{info}Dano:@ [<charge>damage] \n{info}Tipo de dano:@ [<charge>damage-type] \n{info}Atordoamento:@ [<charge><stun>duration] segundo(s)",
+    "CHARGE-DESCRIPTION": "Realiza um avanço em linha reta. \n{info}Alcançe:@ [distance] \n{info}Dano:@ [damage] \n{info}Tipo de dano:@ [damage-type] \n{info}Atordoamento:@ [<stun>duration] segundo(s)",
     "CHARGE-ACTIVE-DESCRIPTION": "{info}Alcançe:@ [<charge>distance] \n{info}Dano:@ [<charge>damage] \n{info}Tipo de dano:@ [<charge>damage-type]",
     "LEAP-DESCRIPTION": "Salta na direção indicada. \n{info}Distância:@ [distance]",
     "PRESSURE-ARROW-DESCRIPTION": "Dispara uma flecha e o empurra para trás. \n{info}Distância:@ [<dash>distance] \n{info}Dano:@ [<missile>damage] \n{info}Tipo de dano:@ [<missile>damage-type]",
