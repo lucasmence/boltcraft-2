@@ -13,14 +13,14 @@
     "critical-chance": 0,
     "damage-type": 1,
     "energy-cost": 0,
-    "cooldown": 12.00,
+    "cooldown": 8.00,
     "cooldown-reduction": 0,
     "cast-time": 0.05,
     "cast-time-show": false,
     "delay": 0.0,
     "continuous": true,
     "sfx-behind": true,
-    "duration": 4.00,
+    "duration": 3.00,
     "interval-damage": 1.00,
     "circle-model-size": [{"x": 256.0}, {"y": 0.0}],
     "rgba-circle-model": [{"red": 100}, {"green": 255}, {"blue": 100}, {"alpha": 10}],
@@ -45,7 +45,7 @@
             "name": "PHYSICAL-POWER",
             "fields":
             [
-                {"key": "damage", "coefficient": 0.50}
+                {"key": "damage", "coefficient": 0.30}
             ]
         }
     ]
