@@ -8,10 +8,10 @@
     "missiles": 72,
     "angle": 5,
     "depth": 600,
-    "cooldown": 120.00,
+    "cooldown": 30.00,
     "cast-time": 0.50,
     "cast-time-show": true,
-    "camera-shake": 1.00,
+    "camera-shake": 3.00,
     "stop-movement": true,
     "damage-once": true,
     "cast-point": true,
@@ -55,7 +55,7 @@
         [
             {
                 "name": "PHYSICAL-POWER",
-                "damage": 1.80,
+                "damage": 1.20,
                 "critical-chance": 0.00,
                 "speed": 0.00,
                 "range": 0.00,
