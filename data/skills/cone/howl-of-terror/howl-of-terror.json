@@ -8,7 +8,7 @@
     "missiles": 40,
     "angle": 9.0,
     "depth": 600,
-    "cooldown": 18.00,
+    "cooldown": 12.00,
     "cast-time": 0.00,
     "camera-shake": 0.50,
     "stop-movement": false,
