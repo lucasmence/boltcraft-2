@@ -5,7 +5,7 @@
     "description": "BLADESTORM-DESCRIPTION",
     "icon": "icon/skill/bladestorm",
     "energy-cost": 0,
-    "cooldown": 120.00,
+    "cooldown": 30.00,
     "cast-time": 0.00,
     "load-time": 5.00,
     "reset-attribute-time": 0.50,
