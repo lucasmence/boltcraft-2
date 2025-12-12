@@ -16,9 +16,9 @@
     "attack-damage": 0,
     "lifesteal": 0,
     "energy-cost": 0,
-    "cooldown": 120.00,
+    "cooldown": 75.00,
     "cast-time": 0.00,
-    "shield-value": 1000,
+    "shield-value": 1200,
     "armor-physical": 15,
     "armor-magical": 15,
     "tenacity": 100,
@@ -37,7 +37,7 @@
     [
         {
             "name": "PHYSICAL-POWER",
-            "value": 45
+            "value": 60
         }
     ]
 }
