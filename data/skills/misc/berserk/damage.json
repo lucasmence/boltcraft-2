@@ -9,7 +9,7 @@
     "icon": "icon/status/heal",
     "duration": 0.20,
     "damage": 0,
-    "damage-instant": 3,
+    "damage-instant": 4,
     "damage-instant-percentage": true,
     "damage-type": 2,
     "movement-speed": 0,
