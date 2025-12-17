@@ -14,10 +14,9 @@
     "sound-name": "special-effects/fire-impact",
     "items": 
     [
-        {"value": "foods/cookie"},
-        {"value": "foods/meat"},
         {"value": "consumibles/mana-potion"},
         {"value": "consumibles/healing-potion"},
+        {"value": "consumibles/healing-salve"},
         {"value": "consumibles/adrenaline-potion"},
         {"value": "consumibles/protection-potion"},
         {"value": "consumibles/speed-potion"},
