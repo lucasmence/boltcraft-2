@@ -1,1 +1,0 @@
-{"enemies":[],"environment":null,"item":null,"map":{"name":"forest","version":"1.00"},"map-size-x":320,"map-size-y":320,"merchant":null,"music":"woods","particles":"woods","portal":[],"procedural":true,"prop":[],"terrain":[],"terrain-default":null,"trigger":[{"script":"campaign/trigger/forest-08"}],"unit":null,"weather":{"chance":50.0,"name":"rainstorm"}}
