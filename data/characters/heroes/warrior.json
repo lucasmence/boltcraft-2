@@ -3,9 +3,9 @@
     "caption-menu": "WARRIOR",
     "name": "hero-warrior",
     "intelligence": "hero",
-    "health": 500,
+    "health": 525,
     "health-per-level": 0.0,
-    "health-regeneration": 1.33,
+    "health-regeneration": 0.00,
     "health-regeneration-per-level": 0.00,
     "energy": 5,
     "energy-per-level": 0.0,
@@ -15,7 +15,7 @@
     "armor-physical-per-level": 0.00,
     "armor-magical": 0,
     "armor-magical-per-level": 0.00,
-    "movement-speed": 330,
+    "movement-speed": 360,
     "dust-frequency": 0.3,
     "sight-radius": 500.0,
     "skill-tree": "warrior",
@@ -24,17 +24,18 @@
     "weapon": "mobility/punch/punch",
     "movement-ability": "mobility/movement/dash/dash",
     "texture-dust": "particles/footprint",
+    "motion-trail": true,
     "level": 1,
     "attributes":
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 50,
+            "base": 120,
             "value-per-level": 0
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 30,
+            "base": 70,
             "value-per-level": 0
         },
         {
@@ -45,7 +46,6 @@
     "items-starter":
     [
         {"value": "weapons/sword"},
-        {"value": "consumibles/healing-potion"},
-        {"value": "foods/apple"}
+        {"value": "consumibles/healing-potion"}
     ]
 }

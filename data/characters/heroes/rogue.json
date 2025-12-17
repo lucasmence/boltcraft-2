@@ -3,17 +3,17 @@
     "caption-menu": "ROGUE",
     "name": "hero-rogue",
     "intelligence": "hero",
-    "health": 360,
+    "health": 420,
     "health-per-level": 0.0,
-    "health-regeneration": 1.00,
+    "health-regeneration": 0.00,
     "health-regeneration-per-level": 0.00,
-    "energy": 240,
+    "energy": 300,
     "energy-per-level": 0.0,
-    "energy-regeneration": 1.00,
+    "energy-regeneration": 0.00,
     "energy-regeneration-per-level": 0.0,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 340,
+    "movement-speed": 380,
     "level": 1,
     "dust-frequency": 0.3,
     "sight-radius": 600.0,
@@ -23,16 +23,17 @@
     "weapon": "mobility/punch/punch",
     "movement-ability": "mobility/movement/leap/leap",
     "texture-dust": "particles/footprint",
+    "motion-trail": true,
     "attributes":
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 50,
+            "base": 100,
             "value-per-level": 0
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 40,
+            "base": 80,
             "value-per-level": 0
         },
         {
@@ -43,7 +44,6 @@
     "items-starter":
     [
         {"value": "weapons/dagger"},
-        {"value": "consumibles/speed-potion"},
-        {"value": "foods/carrot"}
+        {"value": "consumibles/speed-potion"}
     ]
 }
