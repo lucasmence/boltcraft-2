@@ -140,18 +140,7 @@
                 {"value": "weapons/crystal-bow", "minimum": 1, "maximum": 1},
                 {"value": "weapons/staff-of-lifedraining", "minimum": 1, "maximum": 1},
                 {"value": "weapons/scythe", "minimum": 1, "maximum": 1},
-                {"value": "foods/ale", "minimum": 10, "maximum": 10},
-                {"value": "foods/apple", "minimum": 10, "maximum": 10},
-                {"value": "foods/bread", "minimum": 10, "maximum": 10},
-                {"value": "foods/carrot", "minimum": 10, "maximum": 10},
-                {"value": "foods/cheese", "minimum": 10, "maximum": 10},
-                {"value": "foods/cookie", "minimum": 10, "maximum": 10},
-                {"value": "foods/rotten-flesh", "minimum": 10, "maximum": 10},
-                {"value": "foods/meat", "minimum": 10, "maximum": 10},
-                {"value": "foods/cream-pie", "minimum": 10, "maximum": 10},
-                {"value": "foods/cabbage", "minimum": 10, "maximum": 10},
-                {"value": "foods/banana", "minimum": 10, "maximum": 10},
-                {"value": "foods/pepper", "minimum": 10, "maximum": 10}
+                {"value": "consumibles/healing-salve", "minimum": 1, "maximum": 3}
             ]
         }
     ]

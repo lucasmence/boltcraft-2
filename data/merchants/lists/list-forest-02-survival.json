@@ -7,10 +7,7 @@
             "items": 
             [
                 {"value": "keys/silver-key", "minimum": 1, "maximum": 1},
-                {"value": "foods/apple", "minimum": 2, "maximum": 5},
-                {"value": "foods/bread", "minimum": 1, "maximum": 2},
-                {"value": "foods/carrot", "minimum": 1, "maximum": 2},
-                {"value": "foods/cheese", "minimum": 1, "maximum": 2}
+                {"value": "consumibles/healing-salve", "minimum": 1, "maximum": 3}
             ]
         }
     ]
