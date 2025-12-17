@@ -5,7 +5,7 @@
     "icon": "icon/item/arcane-greatstaff",
     "texture": "items/arcane-greatstaff",
     "level": 5,
-    "buy-value": 5600,
+    "buy-value": 2800,
     "sell-value": 280,
     "adrenaline-cost": 8,
     "ability": "weapons/arcane-greatstaff/pulse",

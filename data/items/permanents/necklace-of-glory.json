@@ -5,8 +5,8 @@
     "icon": "icon/item/necklace-of-glory",
     "texture": "items/necklace-of-glory",
     "level": 5,
-    "buy-value": 6800,
-    "sell-value": 2500,
+    "buy-value": 4750,
+    "sell-value": 900,
     "energy-regeneration": 1.0, 
     "armor-magical": 3, 
     "attributes":

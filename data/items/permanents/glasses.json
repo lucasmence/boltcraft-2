@@ -5,7 +5,7 @@
     "icon": "icon/item/glasses",
     "texture": "items/glasses",
     "level": 3,
-    "buy-value": 3000,
+    "buy-value": 2100,
     "sell-value": 400,
     "critical-chance": 5.00,
     "sight-radius": 200,

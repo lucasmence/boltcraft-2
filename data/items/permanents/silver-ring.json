@@ -5,8 +5,8 @@
     "icon": "icon/item/silver-ring",
     "texture": "items/silver-ring",
     "level": 1,
-    "buy-value": 1300,
-    "sell-value": 200,
+    "buy-value": 800,
+    "sell-value": 100,
     "passives":
     [
         {"value": "items/silver-ring/silver-ring"}

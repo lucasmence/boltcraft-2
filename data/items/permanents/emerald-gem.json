@@ -5,8 +5,8 @@
     "icon": "icon/item/emerald-gem",
     "texture": "items/emerald-gem",
     "level": 3,
-    "buy-value": 4000,
-    "sell-value": 600,
+    "buy-value": 2800,
+    "sell-value": 500,
     "sight-radius": 300,
     "passives":
     [

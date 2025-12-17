@@ -6,8 +6,8 @@
     "texture": "items/phase-potion",
     "ability": "items/phase-potion/phase-potion",
     "level": 2,
-    "buy-value": 200,
-    "sell-value": 100,
+    "buy-value": 70,
+    "sell-value": 35,
     "consumible": true,
     "potion": true
 }

@@ -5,7 +5,7 @@
     "icon": "icon/item/leather-hood",
     "texture": "items/leather-hood",
     "level": 1,
-    "buy-value": 1200,
+    "buy-value": 700,
     "sell-value": 100,
     "movement-speed": 10,
     "armor-physical": 1

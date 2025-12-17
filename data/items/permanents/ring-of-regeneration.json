@@ -5,7 +5,7 @@
     "icon": "icon/item/ring-of-regeneration",
     "texture": "items/ring-of-regeneration",
     "level": 3,
-    "buy-value": 4750,
+    "buy-value": 3300,
     "sell-value": 500,
     "health-regeneration": 2.5
 }

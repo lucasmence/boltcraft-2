@@ -5,7 +5,7 @@
     "icon": "icon/item/leather-cape",
     "texture": "items/leather-cape",
     "level": 1,
-    "buy-value": 900,
+    "buy-value": 600,
     "sell-value": 100,
     "armor-magical": 1, 
     "attributes":

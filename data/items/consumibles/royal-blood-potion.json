@@ -6,8 +6,8 @@
     "texture": "items/royal-blood-potion",
     "ability": "items/royal-blood-potion/royal-blood-potion",
     "level": 4,
-    "buy-value": 1000,
-    "sell-value": 500,
+    "buy-value": 300,
+    "sell-value": 150,
     "consumible": true,
     "potion": true
 }

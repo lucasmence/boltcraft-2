@@ -5,8 +5,8 @@
     "icon": "icon/item/silver-key",
     "texture": "items/silver-key",
     "level": 1,
-    "buy-value": 150,
-    "sell-value": 75,
+    "buy-value": 75,
+    "sell-value": 30,
     "priority": 1,
     "item-type": "key",
     "inventory-allowed": false

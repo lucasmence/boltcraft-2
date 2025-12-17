@@ -5,8 +5,8 @@
     "icon": "icon/item/crystal-key",
     "texture": "items/crystal-key",
     "level": 4,
-    "buy-value": 2400,
-    "sell-value": 800,
+    "buy-value": 1200,
+    "sell-value": 400,
     "priority": 5,
     "item-type": "key",
     "inventory-allowed": false

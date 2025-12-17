@@ -5,8 +5,8 @@
     "icon": "icon/item/ethereal-boots",
     "texture": "items/ethereal-boots",
     "level": 2,
-    "buy-value": 1000,
-    "sell-value": 300,
+    "buy-value": 700,
+    "sell-value": 200,
     "scale": 1.0,
     "passives":
     [

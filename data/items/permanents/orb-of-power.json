@@ -5,9 +5,9 @@
     "icon": "icon/item/orb-of-power",
     "texture": "items/orb-of-power",
     "level": 4,
-    "buy-value": 5700,
-    "sell-value": 600,
-    "armor-magical": -15, 
+    "buy-value": 4000,
+    "sell-value": 800,
+    "armor-magical": -10, 
     "attributes":
     [
         {

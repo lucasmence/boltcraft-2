@@ -5,7 +5,7 @@
     "icon": "icon/item/ring-of-agility",
     "texture": "items/ring-of-agility",
     "level": 3,
-    "buy-value": 4500,
+    "buy-value": 3100,
     "sell-value": 500,    
     "passives":
     [

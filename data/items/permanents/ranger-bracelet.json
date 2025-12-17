@@ -5,8 +5,8 @@
     "icon": "icon/item/ranger-bracelet",
     "texture": "items/ranger-bracelet",
     "level": 4,
-    "buy-value": 5400,
-    "sell-value": 1800,
+    "buy-value": 3600,
+    "sell-value": 700,
     "critical-chance": 5.00,
     "attributes":
     [

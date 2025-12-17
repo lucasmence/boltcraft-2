@@ -5,7 +5,7 @@
     "icon": "icon/item/ring-of-guardian",
     "texture": "items/ring-of-guardian",
     "level": 3,
-    "buy-value": 5200,
+    "buy-value": 3600,
     "sell-value": 700,
     "passives":
     [

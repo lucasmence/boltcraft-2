@@ -5,9 +5,9 @@
     "icon": "icon/item/orb-of-mighty",
     "texture": "items/orb-of-mighty",
     "level": 4,
-    "buy-value": 5700,
-    "sell-value": 600,
-    "armor-physical": -15, 
+    "buy-value": 4000,
+    "sell-value": 800,
+    "armor-physical": -10, 
     "attributes":
     [
         {

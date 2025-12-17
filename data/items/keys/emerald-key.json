@@ -5,8 +5,8 @@
     "icon": "icon/item/emerald-key",
     "texture": "items/emerald-key",
     "level": 3,
-    "buy-value": 1200,
-    "sell-value": 600,
+    "buy-value": 600,
+    "sell-value": 300,
     "priority": 3,
     "item-type": "key",
     "inventory-allowed": false

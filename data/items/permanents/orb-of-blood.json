@@ -5,7 +5,7 @@
     "icon": "icon/item/orb-of-blood",
     "texture": "items/orb-of-blood",
     "level": 3,
-    "buy-value": 5000,
+    "buy-value": 3500,
     "sell-value": 600,
     "scale": 1.0,
     "passives":

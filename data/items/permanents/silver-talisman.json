@@ -5,8 +5,8 @@
     "icon": "icon/item/silver-talisman",
     "texture": "items/silver-talisman",
     "level": 1,
-    "buy-value": 1200,
-    "sell-value": 150,
+    "buy-value": 800,
+    "sell-value": 100,
     "armor-magical": 1.00, 
     "critical-chance": 5.00
 }

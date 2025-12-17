@@ -5,8 +5,8 @@
     "icon": "icon/item/flame-cloak",
     "texture": "items/flame-cloak",
     "level": 4,
-    "buy-value": 5000,
-    "sell-value": 800,
+    "buy-value": 3800,
+    "sell-value": 600,
     "scale": 1.0,
     "passives":
     [

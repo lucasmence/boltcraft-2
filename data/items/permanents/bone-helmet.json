@@ -5,7 +5,7 @@
     "icon": "icon/item/bone-helmet",
     "texture": "items/bone-helmet",
     "level": 2,
-    "buy-value": 800,
+    "buy-value": 560,
     "sell-value": 150,
     "scale": 1.0,
     "passives":

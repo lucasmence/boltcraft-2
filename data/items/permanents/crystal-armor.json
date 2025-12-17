@@ -5,8 +5,8 @@
     "icon": "icon/item/crystal-armor",
     "texture": "items/crystal-armor",
     "level": 5,
-    "buy-value": 8000,
-    "sell-value": 1000,
+    "buy-value": 5000,
+    "sell-value": 800,
     "health": 300,
     "passives":
     [

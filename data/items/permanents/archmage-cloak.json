@@ -5,8 +5,8 @@
     "icon": "icon/item/archmage-cloak",
     "texture": "items/archmage-cloak",
     "level": 5,
-    "buy-value": 9999,
-    "sell-value": 1500,
+    "buy-value": 6000,
+    "sell-value": 1000,
     "passives":
     [
         {"value": "items/archmage-cloak/archmage-cloak"}

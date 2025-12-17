@@ -6,8 +6,8 @@
     "texture": "items/refresh-potion",
     "ability": "items/refresh-potion/refresh-potion",
     "level": 3,
-    "buy-value": 500,
-    "sell-value": 250,
+    "buy-value": 250,
+    "sell-value": 125,
     "consumible": true,
     "potion": true
 }

@@ -5,8 +5,8 @@
     "icon": "icon/item/anska-helmet",
     "texture": "items/anska-helmet",
     "level": 3,
-    "buy-value": 4600,
-    "sell-value": 1800,
+    "buy-value": 3200,
+    "sell-value": 800,
     "scale": 1.0,
     "passives":
     [

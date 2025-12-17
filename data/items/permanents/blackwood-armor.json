@@ -5,7 +5,7 @@
     "icon": "icon/item/blackwood-armor",
     "texture": "items/blackwood-armor",
     "level": 5,
-    "buy-value": 8000,
+    "buy-value": 5600,
     "sell-value": 1000,
     "health": 400,
     "passives":
