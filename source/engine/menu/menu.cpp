@@ -1138,7 +1138,7 @@ bool Menu::loadCredits(sf::Vector2f screenEdge)
     this->listCredits = 
     {
         /**/                  "",
-        /*version*/           "2.44 - Redux Edition",
+        /*version*/           "build 1",
         /*engine*/            "",
         /*created-by*/        "Mence",
         /*testers*/           "Tobi\nSuco de Fruta\nDaParasite\nMarcosGameDev\nSenhorDino",

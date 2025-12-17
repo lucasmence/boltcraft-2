@@ -21,14 +21,14 @@ extern "C" void __cdecl SteamAPIDebugTextHook(int nSeverity, const char* pchDebu
 int main()
 {
     GlobalSettings settings;
-    settings.caption = "Boltcraft II Redux Edition";
-    settings.version = "2.44";
+    settings.caption = "Heroes of Mushroom Village";
+    settings.version = "build 1";
     settings.author = "Mence, 2025";
     settings.steam = false;
     settings.multiplayer = false;
     settings.fog = true;
     settings.useRest = false;
-    settings.food = true;
+    settings.food = false;
     settings.deathParticle = true;
 
     if (settings.steam)

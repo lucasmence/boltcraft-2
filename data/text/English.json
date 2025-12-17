@@ -1,7 +1,7 @@
 {
   "MAIN-MENU" :
   {
-    "TITLE" : "Boltcraft II",
+    "TITLE" : "Heroes of Mushroom Village",
     "NEW-GAME" : "New game",
     "LOAD-GAME" : "Load game",
     "TUTORIAL" : "Tutorial",
@@ -350,6 +350,7 @@
   {
     "ADRENALINE-POTION-CAPTION": "Adrenaline Potion",
     "HEALING-POTION-CAPTION": "Healing Potion",
+    "HEALING-SALVE-CAPTION": "Healing Salve",
     "MANA-POTION-CAPTION": "Mana Potion",
     "PROTECTION-POTION-CAPTION": "Protection Potion",
     "SPEED-POTION-CAPTION": "Speed Potion",

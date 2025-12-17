@@ -1,7 +1,7 @@
 {
   "MAIN-MENU" :
   {
-    "TITLE" : "Boltcraft II",
+    "TITLE" : "Heróis da Vila Cogumelo",
     "NEW-GAME" : "Novo jogo",
     "LOAD-GAME" : "Carregar jogo",
     "TUTORIAL" : "Tutorial",
@@ -348,6 +348,7 @@
   {
     "ADRENALINE-POTION-CAPTION": "Poção de Adrenalina",
     "HEALING-POTION-CAPTION": "Poção de Cura",
+    "HEALING-SALVE-CAPTION": "Seiva de Cura",
     "MANA-POTION-CAPTION": "Poção de Mana",
     "PROTECTION-POTION-CAPTION": "Poção de Proteção",
     "SPEED-POTION-CAPTION": "Poção de Velocidade",
