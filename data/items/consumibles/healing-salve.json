@@ -1,0 +1,14 @@
+{
+    "caption": "HEALING-SALVE-CAPTION",
+    "description": "HEALING-POTION-DESCRIPTION",
+    "name": "healing-potion",
+    "icon": "icon/item/healing-potion",
+    "texture": "items/healing-potion",
+    "ability": "items/healing-potion/heal-healing-salve",
+    "level": 1,
+    "buy-value": 50,
+    "sell-value": 25,
+    "potion-type": "health",
+    "consumible": true,
+    "potion": true
+}
