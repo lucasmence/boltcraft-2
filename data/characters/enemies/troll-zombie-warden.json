@@ -3,17 +3,17 @@
     "name": "troll-zombie-warden",
     "intelligence": "troll-zombie",
     "icon": "",
-    "health": 1000,
+    "health": 600,
     "health-regeneration": 8.00,
-    "shield": 1000,
+    "shield": 400,
     "shield-regeneration": 0.00,
     "energy": 100,
     "energy-regeneration": 5.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 320,
+    "movement-speed": 260,
     "sight-radius": 800.0,
-    "tenacity": 90,
+    "tenacity": 50,
     "texture": "unit/troll-zombie-warden",
     "weapon": "mobility/punch/punch",
     "elite": true,    
@@ -43,7 +43,7 @@
     [
         
     ],
-    "level": 21,
+    "level": 30,
     "attributes":
     [
         {

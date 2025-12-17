@@ -3,13 +3,13 @@
     "name": "zombie",
     "intelligence": "zombie",
     "icon": "",
-    "health": 90,
+    "health": 50,
     "health-regeneration": 5.00,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 260,
+    "movement-speed": 220,
     "wanderer": "wanderer-free",
     "texture": "unit/spectral-zombie",
     "motion-trail": true,
@@ -26,7 +26,7 @@
             {"value": "units/enemies/zombie/bounce"}
         ]
     },
-    "level": 1,
+    "level": 5,
     "attributes":
     [
         {

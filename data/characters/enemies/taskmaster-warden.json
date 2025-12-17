@@ -3,16 +3,16 @@
     "name": "taskmaster-warden",
     "intelligence": "taskmaster-warden",
     "icon": "",
-    "health": 575,
+    "health": 350,
     "health-regeneration": 0.50,
-    "shield": 500,
+    "shield": 150,
     "shield-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
     "tenacity": 0,
-    "movement-speed": 310,
+    "movement-speed": 270,
     "wanderer": "wanderer-free",
     "texture": "unit/taskmaster-warden",
     "weapon": "mobility/punch/punch",
@@ -36,7 +36,7 @@
     [
         
     ],
-    "level": 17,
+    "level": 30,
     "attributes":
     [
         {

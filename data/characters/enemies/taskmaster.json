@@ -3,14 +3,14 @@
     "name": "taskmaster",
     "intelligence": "taskmaster",
     "icon": "",
-    "health": 575,
+    "health": 350,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
     "tenacity": 0,
-    "movement-speed": 300,
+    "movement-speed": 270,
     "wanderer": "wanderer-free",
     "texture": "unit/taskmaster",
     "weapon": "mobility/punch/punch",
@@ -35,7 +35,7 @@
             ]
         }
     ],
-    "level": 17,
+    "level": 20,
     "attributes":
     [
         {

@@ -3,13 +3,13 @@
     "name": "ninja",
     "intelligence": "ninja",
     "icon": "",
-    "health": 750,
+    "health": 500,
     "health-regeneration": 2.00,
     "energy": 100,
     "energy-regeneration": 2.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 350,
+    "movement-speed": 300,
     "wanderer": "wanderer-free",
     "texture": "unit/ninja",
     "abilities":
@@ -24,7 +24,7 @@
             {"value": "units/shade/dash-force"}
         ]
     },
-    "level": 22,
+    "level": 25,
     "attributes":
     [
         {

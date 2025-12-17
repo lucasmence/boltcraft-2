@@ -3,7 +3,7 @@
     "name": "troll-zombie",
     "intelligence": "troll-zombie",
     "icon": "",
-    "health": 1000,
+    "health": 600,
     "health-regeneration": 8.00,
     "energy": 100,
     "energy-regeneration": 5.00,
@@ -11,7 +11,7 @@
     "armor-magical": 0,
     "movement-speed": 310,
     "sight-radius": 800.0,
-    "tenacity": 90,
+    "tenacity": 50,
     "texture": "unit/troll-zombie",
     "weapon": "mobility/punch/punch",
     "elite": false,    
@@ -46,7 +46,7 @@
             ]
         }
     ],
-    "level": 21,
+    "level": 27,
     "attributes":
     [
         {

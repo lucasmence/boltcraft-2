@@ -3,7 +3,7 @@
     "name": "huntsman",
     "intelligence": "huntsman",
     "icon": "",
-    "health": 155,
+    "health": 90,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -40,7 +40,7 @@
             ]
         }
     ],
-    "level": 8,
+    "level": 11,
     "attributes":
     [
         {

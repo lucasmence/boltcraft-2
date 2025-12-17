@@ -3,9 +3,9 @@
     "name": "geomancer-warden",
     "intelligence": "geomancer-warden",
     "icon": "",
-    "health": 650,
+    "health": 400,
     "health-regeneration": 1.00,
-    "shield": 500,
+    "shield": 300,
     "shield-regeneration": 0.00,
     "energy": 100,
     "energy-regeneration": 2.00,
@@ -35,7 +35,7 @@
     [
         {"value": "units/power-pole"}
     ],
-    "level": 20,
+    "level": 30,
     "item-drop":
     [
        

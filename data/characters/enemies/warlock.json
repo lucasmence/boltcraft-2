@@ -3,13 +3,13 @@
     "name": "warlock",
     "intelligence": "warlock",
     "icon": "",
-    "health": 275,
+    "health": 120,
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 2.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 260,
+    "movement-speed": 220,
     "wanderer": "wanderer-free-random",
     "texture": "unit/warlock",
     "weapon": "mobility/punch/punch",
@@ -31,7 +31,7 @@
     [
         {"value": "units/chaos-rod"}
     ],
-    "level": 14,
+    "level": 17,
     "item-drop":
     [
         {
@@ -50,7 +50,7 @@
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 100
+            "base": 60
         },
         {
             "name": "CHARGED-POWER",

@@ -3,7 +3,7 @@
     "name": "cryomancer",
     "intelligence": "cryomancer",
     "icon": "",
-    "health": 700,
+    "health": 550,
     "health-regeneration": 2.50,
     "energy": 100,
     "energy-regeneration": 2.00,
@@ -25,7 +25,7 @@
     [
         {"value": "units/frost-staff"}
     ],
-    "level": 22,
+    "level": 25,
     "item-drop":
     [
         {

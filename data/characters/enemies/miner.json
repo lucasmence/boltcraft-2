@@ -3,14 +3,14 @@
     "name": "miner",
     "intelligence": "miner",
     "icon": "",
-    "health": 420,
+    "health": 240,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
     "tenacity": 0,
-    "movement-speed": 300,
+    "movement-speed": 270,
     "wanderer": "wanderer-free-random",
     "texture": "unit/miner",
     "weapon": "mobility/punch/punch",
@@ -40,7 +40,7 @@
             ]
         }
     ],
-    "level": 15,
+    "level": 18,
     "attributes":
     [
         {

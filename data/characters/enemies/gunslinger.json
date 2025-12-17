@@ -3,13 +3,13 @@
     "name": "gunslinger",
     "intelligence": "gunslinger",
     "icon": "",
-    "health": 600,
+    "health": 450,
     "health-regeneration": 2.00,
     "energy": 100,
     "energy-regeneration": 2.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 350,
+    "movement-speed": 290,
     "wanderer": "wanderer-free-random",
     "texture": "unit/gunslinger",
     "weapon": "mobility/punch/punch",
@@ -34,7 +34,7 @@
             ]
         }
     ],
-    "level": 21,
+    "level": 24,
     "attributes":
     [
         {

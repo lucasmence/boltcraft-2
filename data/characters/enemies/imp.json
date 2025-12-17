@@ -3,7 +3,7 @@
     "name": "imp",
     "intelligence": "imp",
     "icon": "",
-    "health": 600,
+    "health": 400,
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 2.00,
@@ -28,7 +28,7 @@
             {"value": "units/enemies/imp/polymorph"}
         ]
     },
-    "level": 21,
+    "level": 24,
     "attributes":
     [
         {

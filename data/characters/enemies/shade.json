@@ -3,13 +3,13 @@
     "name": "shade",
     "intelligence": "shade",
     "icon": "",
-    "health": 300,
+    "health": 100,
     "health-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 400,
+    "movement-speed": 250,
     "wanderer": "wanderer-free-random",
     "texture": "unit/shade",
     "terrain-immune": true,
@@ -35,7 +35,7 @@
             {"value": "units/skeleton-knight/haste-seal"}
         ]
     },
-    "level": 12,
+    "level": 15,
     "attributes":
     [
         {

@@ -3,7 +3,7 @@
     "name": "geomancer",
     "intelligence": "geomancer",
     "icon": "",
-    "health": 650,
+    "health": 300,
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 2.00,
@@ -31,7 +31,7 @@
     [
         {"value": "units/power-pole"}
     ],
-    "level": 20,
+    "level": 23,
     "item-drop":
     [
         {

@@ -3,7 +3,7 @@
     "name": "beetle-spitter",
     "intelligence": "beetle-spitter",
     "icon": "",
-    "health": 100,
+    "health": 70,
     "health-regeneration": 0.30,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -24,7 +24,7 @@
         ],
         "intelligence": "beetle-spitter-challenge"
     },
-    "level": 3,
+    "level": 6,
     "attributes":
     [
         {

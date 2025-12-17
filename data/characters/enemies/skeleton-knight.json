@@ -3,14 +3,14 @@
     "name": "skeleton-knight",
     "intelligence": "skeleton-knight",
     "icon": "",
-    "health": 225,
+    "health": 120,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
     "tenacity": 0,
-    "movement-speed": 270,
+    "movement-speed": 210,
     "wanderer": "wanderer-free",
     "texture": "unit/skeleton-knight",
     "weapon": "mobility/punch/punch",
@@ -45,7 +45,7 @@
             ]
         }
     ],
-    "level": 6,
+    "level": 9,
     "attributes":
     [
         {

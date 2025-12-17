@@ -3,9 +3,9 @@
     "name": "pyromancer-warden",
     "intelligence": "pyromancer-warden",
     "icon": "",
-    "health": 500,
+    "health": 300,
     "health-regeneration": 1.00,
-    "shield": 500,
+    "shield": 200,
     "shield-regeneration": 0.00,
     "energy": 100,
     "energy-regeneration": 2.00,
@@ -35,7 +35,7 @@
     [
         {"value": "units/heat-rod"}
     ],
-    "level": 18,
+    "level": 30,
     "item-drop":
     [
         

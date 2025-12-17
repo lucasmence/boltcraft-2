@@ -3,7 +3,7 @@
     "name": "royal-guard-guardian",
     "intelligence": "royal-guard-guardian",
     "icon": "",
-    "health": 1000,
+    "health": 700,
     "health-regeneration": 1.00,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -40,7 +40,7 @@
             ]
         }
     ],
-    "level": 20,
+    "level": 30,
     "attributes":
     [
         {

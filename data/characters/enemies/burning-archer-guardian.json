@@ -3,7 +3,7 @@
     "name": "burning-archer",
     "intelligence": "burning-archer",
     "icon": "",
-    "health": 1500,
+    "health": 1000,
     "health-regeneration": 8.00,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -35,7 +35,7 @@
             ]
         }
     ],
-    "level": 23,
+    "level": 30,
     "attributes":
     [
         {

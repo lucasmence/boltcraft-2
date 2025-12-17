@@ -3,13 +3,13 @@
     "name": "necromancer",
     "intelligence": "necromancer",
     "icon": "",
-    "health": 140,
+    "health": 80,
     "health-regeneration": 0.50,
     "energy": 100,
     "energy-regeneration": 2.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 240,
+    "movement-speed": 190,
     "wanderer": "wanderer-free",
     "texture": "unit/necromancer",
     "weapon": "mobility/punch/punch",
@@ -30,7 +30,7 @@
     [
         {"value": "units/necromancer-staff"}
     ],
-    "level": 7,
+    "level": 10,
     "item-drop":
     [
         {

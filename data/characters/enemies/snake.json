@@ -3,13 +3,13 @@
     "name": "snake",
     "intelligence": "snake",
     "icon": "",
-    "health": 250,
+    "health": 110,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 500,
+    "movement-speed": 300,
     "scale": 0.8,
     "wanderer": "wanderer-free-random",
     "texture": "unit/bone-snake",
@@ -33,7 +33,7 @@
         "damage-reduction": 0.35,
         "distance": 5.0
     },    
-    "level": 9,
+    "level": 12,
     "attributes":
     [
         {

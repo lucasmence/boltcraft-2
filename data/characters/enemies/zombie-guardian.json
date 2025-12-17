@@ -3,7 +3,7 @@
     "name": "zombie-guardian",
     "intelligence": "zombie-guardian",
     "icon": "",
-    "health": 400,
+    "health": 220,
     "health-regeneration": 1.00,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -39,7 +39,7 @@
             ]
         }
     ],
-    "level": 10,
+    "level": 30,
     "attributes":
     [
         {

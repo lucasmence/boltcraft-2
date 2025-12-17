@@ -3,7 +3,7 @@
     "name": "skeleton-guardian",
     "intelligence": "skeleton-guardian",
     "icon": "",
-    "health": 350,
+    "health": 200,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -40,7 +40,7 @@
             ]
         }
     ],
-    "level": 10,
+    "level": 13,
     "attributes":
     [
         {

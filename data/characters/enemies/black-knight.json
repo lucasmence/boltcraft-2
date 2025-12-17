@@ -3,7 +3,7 @@
     "name": "black-knight",
     "intelligence": "black-knight",
     "icon": "",
-    "health": 850,
+    "health": 700,
     "health-regeneration": 3.00,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -39,7 +39,7 @@
             ]
         }
     ],
-    "level": 22,
+    "level": 25,
     "attributes":
     [
         {

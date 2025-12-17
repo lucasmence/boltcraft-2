@@ -3,14 +3,14 @@
     "name": "miner",
     "intelligence": "miner",
     "icon": "",
-    "health": 1500,
+    "health": 700,
     "health-regeneration": 1.00,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
     "tenacity": 0,
-    "movement-speed": 315,
+    "movement-speed": 260,
     "texture": "unit/miner-guardian",
     "weapon": "mobility/punch/punch",
     "elite": true,
@@ -44,7 +44,7 @@
             ]
         }
     ],
-    "level": 23,
+    "level": 30,
     "attributes":
     [
         {

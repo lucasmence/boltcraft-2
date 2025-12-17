@@ -3,13 +3,13 @@
     "name": "skeleton",
     "intelligence": "skeleton",
     "icon": "",
-    "health": 70,
+    "health": 50,
     "health-regeneration": 0.20,
     "energy": 0,
     "energy-regeneration": 0.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 260,
+    "movement-speed": 220,
     "wanderer": "wanderer",
     "texture": "unit/skeleton",
     "weapon": "mobility/punch/punch",
@@ -35,7 +35,7 @@
             ]
         }
     ],
-    "level": 2,
+    "level": 5,
     "attributes":
     [
         {

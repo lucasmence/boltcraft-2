@@ -3,7 +3,7 @@
     "name": "deadeye",
     "intelligence": "deadeye",
     "icon": "",
-    "health": 180,
+    "health": 110,
     "health-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -35,7 +35,7 @@
             ]
         }
     ],
-    "level": 10,
+    "level": 13,
     "attributes":
     [
         {

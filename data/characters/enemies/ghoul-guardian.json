@@ -3,7 +3,7 @@
     "name": "ghoul-guardian",
     "intelligence": "ghoul-guardian",
     "icon": "",
-    "health": 400,
+    "health": 250,
     "health-regeneration": 0.50,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -29,7 +29,7 @@
             {"value": "units/ghoul-guardian/ghost"}
         ]
     },
-    "level": 10,
+    "level": 30,
     "attributes":
     [
         {

@@ -3,7 +3,7 @@
     "name": "deadeye",
     "intelligence": "deadeye",
     "icon": "",
-    "health": 200,
+    "health": 140,
     "health-regeneration": 0.00,
     "energy": 0,
     "energy-regeneration": 0.00,
@@ -25,7 +25,7 @@
     [
         {"value": "units/vine-bow"}
     ],
-    "level": 0,
+    "level": 13,
     "attributes":
     [
         {
