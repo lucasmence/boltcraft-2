@@ -14,24 +14,10 @@
     "camera-shake": 0.50,
     "abilities":
     [
-        {"value": "misc/shrine/heal-cast"},
-        {"value": "misc/shrine/mana-cast"},
-        {"value": "misc/shrine/haste-cast"},
-        {"value": "misc/shrine/health-regeneration-cast"},
-        {"value": "misc/shrine/invisibility-cast"},
-        {"value": "misc/shrine/shield-cast"},
-        {"value": "misc/shrine/boost-cast"},
-        {"value": "misc/shrine/gift-cast"}
+        {"value": "misc/shrine/heal-cast"}
     ],
     "labels":
     [
-        {"value": "SHRINE-HEAL-CAPTION"},
-        {"value": "SHRINE-MANA-CAPTION"},
-        {"value": "SHRINE-HASTE-CAPTION"},
-        {"value": "SHRINE-HEALTH-REGENERATION-CAPTION"},
-        {"value": "SHRINE-INVISIBILITY-CAPTION"},
-        {"value": "SHRINE-SHIELD-CAPTION"},
-        {"value": "SHRINE-BOOST-CAPTION"},
-        {"value": "SHRINE-SUMMON-CAPTION"}      
+        {"value": "SHRINE-HEAL-CAPTION"}     
     ]        
 }
