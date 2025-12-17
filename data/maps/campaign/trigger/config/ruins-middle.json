@@ -95,7 +95,7 @@
     [
         {"value": "special/ruined-chest"}
     ],
-    "shrine-chance": 45,
+    "shrine-chance": 100,
     "min-shrines-spawn": 2,
     "max-shrines-spawn": 3,
     "list-shrines-spawn":

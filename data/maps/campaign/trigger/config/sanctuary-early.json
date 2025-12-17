@@ -84,7 +84,7 @@
     [
         {"value": "special/crystal-chest"}
     ],
-    "shrine-chance": 75,
+    "shrine-chance": 100,
     "min-shrines-spawn": 2,
     "max-shrines-spawn": 4,
     "list-shrines-spawn":

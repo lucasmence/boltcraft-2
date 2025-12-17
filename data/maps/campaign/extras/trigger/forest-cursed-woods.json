@@ -116,7 +116,7 @@
     [
         {"value": "special/silver-chest"}
     ],
-    "shrine-chance": 50,
+    "shrine-chance": 100,
     "min-shrines-spawn": 0,
     "max-shrines-spawn": 2,
     "list-shrines-spawn":
