@@ -12,17 +12,16 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/rotten-flesh"},
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"}
             ] 
         }     
     ],
-    "min-food-spawn": 1,
-    "max-food-spawn": 2,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/rotten-flesh"}
+
     ], 
     "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255}
 }

@@ -48,8 +48,6 @@
             [
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"},
-                {"value": "foods/rotten-flesh"},
-                {"value": "foods/ale"},
                 {"value": "power-ups/gold-coin-level-1"},
                 {"value": "keys/emerald-key"}
             ]
@@ -63,19 +61,7 @@
             [
                 {"value": "power-ups/gold-coin-enviroment"}
             ] 
-        },
-        {
-            "chance": 5, 
-            "drops":
-            [
-                {"value": "foods/rotten-flesh"},
-                {"value": "foods/banana"},
-                {"value": "foods/ale"},
-                {"value": "consumibles/healing-potion"},
-                {"value": "consumibles/mana-potion"},
-                {"value": "permanents/golden-ring"}
-            ] 
-        }   
+        }  
     ],
     "environments-drop-hit": 
     [
@@ -83,7 +69,6 @@
             "chance": 2, 
             "drops":
             [
-                {"value": "foods/rotten-flesh"},
                 {"value": "keys/emerald-key"}
             ] 
         }       
@@ -94,22 +79,17 @@
     [
         {"value": "special/emerald-chest"}
     ],
-    "min-items-spawn": 6,
-    "max-items-spawn": 8,
+    "min-items-spawn": 0,
+    "max-items-spawn": 1,
     "list-items-spawn":
     [
-        {"value": "foods/banana"},
-        {"value": "foods/ale"},
-        {"value": "foods/rotten-flesh"},
         {"value": "keys/emerald-key"}
     ],
-    "min-food-spawn": 2,
-    "max-food-spawn": 4,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/banana"},
-        {"value": "foods/ale"},
-        {"value": "foods/rotten-flesh"}
+        
     ],
     "shrine-chance": 100,
     "min-shrines-spawn": 0,

@@ -25,15 +25,15 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/apple"}
+                {"value": "consumibles/healing-salve"}
             ] 
         }       
     ],
-    "min-food-spawn": 4,
-    "max-food-spawn": 8,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/apple"}
+        
     ], 
     "min-chests-spawn": 0,
     "max-chests-spawn": 0,

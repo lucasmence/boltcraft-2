@@ -56,11 +56,6 @@
             "level-maximum": 30,
             "drops": 
             [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"},
-                {"value": "foods/ale"},
-                {"value": "foods/bread"},
-                {"value": "foods/carrot"},
                 {"value": "permanents/leather-helmet"},
                 {"value": "permanents/leather-boots"},
                 {"value": "permanents/leather-bracelet"},
@@ -80,15 +75,11 @@
         {"value": "consumibles/mana-potion"},
         {"value": "power-ups/gold-coin-level-1"}
     ],
-    "min-food-spawn": 3,
-    "max-food-spawn": 5,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"}
+
     ],    
     "environments-drop": 
     [
@@ -103,9 +94,6 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"},
-                {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"}
             ] 
@@ -118,7 +106,6 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/apple"},
                 {"value": "keys/silver-key"}
             ] 
         }       

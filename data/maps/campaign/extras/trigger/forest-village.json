@@ -49,9 +49,6 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"},
-                {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"}
             ] 
@@ -63,7 +60,6 @@
             "chance": 2, 
             "drops":
             [
-                {"value": "foods/apple"},
                 {"value": "keys/silver-key"}
             ] 
         }       
@@ -78,23 +74,14 @@
     "max-items-spawn": 12,
     "list-items-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"},
         {"value": "keys/silver-key"},
         {"value": "power-ups/gold-coin-level-1"}
     ],
-    "min-food-spawn": 1,
-    "max-food-spawn": 2,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"}
+
     ], 
     "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255}
 

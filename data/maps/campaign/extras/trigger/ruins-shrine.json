@@ -40,9 +40,6 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/apple"},
-                {"value": "foods/rotten-flesh"},
-                {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"}
             ] 
@@ -54,20 +51,15 @@
             "chance": 1, 
             "drops":
             [
-                {"value": "foods/apple"},
                 {"value": "keys/ruined-key"}
             ] 
         }       
     ],
-    "min-food-spawn": 1,
-    "max-food-spawn": 3,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/rotten-flesh"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"}
+        
     ], 
     "min-chests-spawn": 0,
     "max-chests-spawn": 0,

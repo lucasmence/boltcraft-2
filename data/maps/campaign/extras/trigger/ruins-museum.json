@@ -18,7 +18,6 @@
                 {"value": "permanents/golden-ring"},
                 {"value": "permanents/spiked-helmet"},
                 {"value": "permanents/violet-amulet"},
-                {"value": "foods/meat"},
                 {"value": "permanents/leather-chestplate"},
                 {"value": "weapons/katana"},
                 {"value": "weapons/pistol"},
@@ -41,13 +40,11 @@
     [
               
     ],
-    "min-food-spawn": 1,
-    "max-food-spawn": 4,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/rotten-flesh"},
-        {"value": "foods/ale"}
+
     ], 
     "min-chests-spawn": 0,
     "max-chests-spawn": 0,

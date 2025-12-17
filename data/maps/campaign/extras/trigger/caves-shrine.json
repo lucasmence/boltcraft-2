@@ -50,25 +50,13 @@
             [
                 {"value": "power-ups/gold-coin-enviroment"}
             ] 
-        },
-        {
-            "chance": 5, 
-            "drops":
-            [
-                {"value": "foods/banana"},
-                {"value": "foods/ale"},
-                {"value": "consumibles/healing-potion"},
-                {"value": "consumibles/mana-potion"}
-            ] 
-        }       
+        }      
     ],
-    "min-food-spawn": 1,
-    "max-food-spawn": 3,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/rotten-flesh"},
-        {"value": "foods/banana"},
-        {"value": "foods/ale"}
+
     ], 
     "min-chests-spawn": 0,
     "max-chests-spawn": 0,

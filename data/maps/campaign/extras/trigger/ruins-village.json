@@ -18,7 +18,6 @@
                 {"value": "permanents/golden-ring"},
                 {"value": "permanents/spiked-helmet"},
                 {"value": "permanents/violet-amulet"},
-                {"value": "foods/meat"},
                 {"value": "permanents/leather-chestplate"},
                 {"value": "weapons/katana"},
                 {"value": "weapons/pistol"},
@@ -46,8 +45,6 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/rotten-flesh"},
-                {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"}
             ] 
@@ -59,7 +56,6 @@
             "chance": 2, 
             "drops":
             [
-                {"value": "foods/apple"},
                 {"value": "keys/ruined-key"}
             ] 
         }       
@@ -70,29 +66,18 @@
     [
         {"value": "special/ruined-chest"}
     ],
-    "min-items-spawn": 6,
-    "max-items-spawn": 8,
+    "min-items-spawn": 1,
+    "max-items-spawn": 3,
     "list-items-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/rotten-flesh"},
-        {"value": "foods/rotten-flesh"},
-        {"value": "foods/rotten-flesh"},
         {"value": "keys/ruined-key"},
         {"value": "power-ups/gold-coin-level-1"}
     ],
-    "min-food-spawn": 1,
-    "max-food-spawn": 2,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/rotten-flesh"}
+        
     ]
 
 }

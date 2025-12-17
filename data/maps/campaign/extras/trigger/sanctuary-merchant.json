@@ -54,18 +54,6 @@
             "chance": 12, 
             "drops":
             [
-                {"value": "foods/ale"},
-                {"value": "foods/apple"},
-                {"value": "foods/bread"},
-                {"value": "foods/carrot"},
-                {"value": "foods/cheese"},
-                {"value": "foods/cookie"},
-                {"value": "foods/rotten-flesh"},
-                {"value": "foods/cream-pie"},
-                {"value": "foods/cabbage"},
-                {"value": "foods/banana"},
-                {"value": "foods/pepper"},
-                {"value": "foods/meat"},
                 {"value": "consumibles/mana-potion"},
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/adrenaline-potion"},
@@ -80,21 +68,11 @@
             ] 
         }     
     ],
-    "min-food-spawn": 3,
-    "max-food-spawn": 6,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/ale"},
-        {"value": "foods/apple"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"},
-        {"value": "foods/cheese"},
-        {"value": "foods/cookie"},
-        {"value": "foods/rotten-flesh"},
-        {"value": "foods/cream-pie"},
-        {"value": "foods/cabbage"},
-        {"value": "foods/banana"},
-        {"value": "foods/pepper"}
+        
     ], 
     "screen-background": {"red": 0, "green": 0, "blue": 0, "alpha": 255}
 }
