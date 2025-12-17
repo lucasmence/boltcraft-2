@@ -15,9 +15,6 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"},
-                {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"}
             ] 
@@ -29,7 +26,6 @@
             "chance": 1, 
             "drops":
             [
-                {"value": "foods/apple"},
                 {"value": "keys/silver-key"}
             ] 
         }       
@@ -39,12 +35,9 @@
     "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255},
     "list-items-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"},
-        {"value": "foods/cheese"}
+        {"value": "consumibles/healing-potion"},
+        {"value": "consumibles/speed-potion"},
+        {"value": "consumibles/adrenaline-potion"}
     ],
     "musics": 
     [

@@ -211,7 +211,7 @@
                 {"action" : "set-game-context", "strings": [{"value" : "food"}]},
                 {"action" : "play-sound", "strings": [{"value" : "hud/tutorial-begin"}]},
                 {"action" : "set-food", "strings": [{"value" : "hero"}],  "integers": [{"value": 10}]},
-                {"action" : "spawn-item-region", "strings": [{"value" : "items/foods/bread-tutorial"}],  "integers": [{"value": 3}, {"value": 68}]},
+                {"action" : "spawn-item-region", "strings": [{"value" : "items/consumibles/healing-salve"}],  "integers": [{"value": 3}, {"value": 68}]},
                 {"action" : "add-environment-sfx-region", "strings": [{"value" : "environment/tutorial/blackboard-food"}], "floats": [{"value": 3.0}, {"value": 80.0}, {"value": 4.0}], "integers": [{"value": 69}, {"value": 255}, {"value": 255}, {"value": 255}, {"value": 150}, {"value": 30}]}
             ]        
         },
@@ -224,7 +224,7 @@
             "conditions":
             [
                 {"condition": "unit-check-target", "unitName": "hero"},
-                {"condition": "unit-check-picked-item", "strings": [{"value": "bread-tutorial"}]},
+                {"condition": "unit-check-picked-item", "strings": [{"value": "healing-salve"}]},
                 {"condition": "get-game-context", "strings": [{"value": "food"}]}
             ],
             "then": 

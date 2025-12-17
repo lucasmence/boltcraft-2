@@ -1,5 +1,5 @@
 {
-    "config":"campaign/trigger/config/caves-mid",
+    "config":"campaign/trigger/config/caves-late",
     "procedural": true,
     "procedural-list": "campaign/caves",
     "procedural-exit-door": "environment/trapdoor",

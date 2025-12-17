@@ -98,11 +98,6 @@
             "chance": 100,
             "drops":
             [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"},
-                {"value": "foods/ale"},
-                {"value": "foods/bread"},
-                {"value": "foods/carrot"},
                 {"value": "permanents/leather-helmet"},
                 {"value": "permanents/leather-boots"},
                 {"value": "permanents/leather-bracelet"},
@@ -121,11 +116,6 @@
             "chance": 100,
             "drops":
             [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"},
-                {"value": "foods/ale"},
-                {"value": "foods/bread"},
-                {"value": "foods/carrot"},
                 {"value": "permanents/leather-helmet"},
                 {"value": "permanents/leather-boots"},
                 {"value": "permanents/leather-bracelet"},
@@ -144,11 +134,6 @@
             "chance": 100,
             "drops":
             [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"},
-                {"value": "foods/ale"},
-                {"value": "foods/bread"},
-                {"value": "foods/carrot"},
                 {"value": "power-ups/gold-coin-level-1"},
                 {"value": "power-ups/gold-coin-level-0"}
             ]
@@ -198,15 +183,11 @@
             ]
         }    
     ],  
-    "min-food-spawn": 1,
-    "max-food-spawn": 2,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"}
+        
     ],
     "quest-defeat-enemies": 1,
     "screen-background": {"red": 56, "green": 101, "blue": 34, "alpha": 255},

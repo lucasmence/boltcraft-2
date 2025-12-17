@@ -1,10 +1,10 @@
 {
-    "config":"campaign/trigger/config/forest-mid",
-    "quest-defeat-enemies": 7,
+    "config":"campaign/trigger/config/forest-late",
+    "quest-defeat-enemies": 0,
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
-    "procedural-room-size": 5,
+    "procedural-room-size": 3,
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 9,
     "unit-spawn":

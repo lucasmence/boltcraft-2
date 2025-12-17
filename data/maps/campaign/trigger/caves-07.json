@@ -4,9 +4,9 @@
     "procedural-list": "campaign/caves",
     "procedural-exit-door": "environment/trapdoor",
     "procedural-room-size": 2,
-    "quest-guardian-data": "characters/enemies/geomancer-warden",
+    "quest-guardian-data": "characters/enemies/troll-zombie-warden",
     "quest-guardian-name": "boss",
-    "quest-guardian-caption": "GEOMANCER-WARDEN-CAPTION",
+    "quest-guardian-caption": "TROLL-ZOMBIE-WARDEN-CAPTION",
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 7,
     "unit-spawn":
@@ -19,5 +19,5 @@
         {"value": "enemies/geomancer"},
         {"value": "enemies/troll-zombie"}   
     ],
-    "exit": "campaign/caves-08"
+    "exit": "campaign/caves-boss"
 }

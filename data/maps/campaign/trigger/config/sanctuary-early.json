@@ -35,7 +35,6 @@
             [
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"},
-                {"value": "foods/ale"},
                 {"value": "power-ups/gold-coin-level-2"},
                 {"value": "keys/crystal-key"}
             ]
@@ -55,12 +54,10 @@
         {"value": "power-ups/gold-coin-level-1"}
     ],
     "min-food-spawn": 0,
-    "max-food-spawn": 1,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/rotten-flesh"},
-        {"value": "foods/pepper"},
-        {"value": "foods/meat"}
+        
     ],    
     "environments-drop": 
     [
@@ -75,9 +72,6 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/rotten-flesh"},
-                {"value": "foods/pepper"},
-                {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"},
                 {"value": "permanents/golden-ring"}
@@ -91,8 +85,8 @@
         {"value": "special/crystal-chest"}
     ],
     "shrine-chance": 75,
-    "min-shrines-spawn": 0,
-    "max-shrines-spawn": 2,
+    "min-shrines-spawn": 2,
+    "max-shrines-spawn": 4,
     "list-shrines-spawn":
     [
         {"value": "special/shrine-deluxe"}

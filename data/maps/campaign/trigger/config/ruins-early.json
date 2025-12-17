@@ -18,7 +18,6 @@
                 {"value": "permanents/golden-ring"},
                 {"value": "permanents/spiked-helmet"},
                 {"value": "permanents/violet-amulet"},
-                {"value": "foods/meat"},
                 {"value": "weapons/katana"},
                 {"value": "weapons/pistol"},
                 {"value": "weapons/boomerang"},
@@ -36,10 +35,6 @@
             "level-maximum": 30,
             "drops": 
             [
-                {"value": "foods/apple"},
-                {"value": "foods/rotten-flesh"},
-                {"value": "foods/ale"},
-                {"value": "foods/bread"},
                 {"value": "power-ups/gold-coin-level-1"},
                 {"value": "keys/ruined-key"}
             ]
@@ -58,13 +53,11 @@
         {"value": "power-ups/gold-coin-level-0"},
         {"value": "power-ups/gold-coin-level-0"}
     ],
-    "min-food-spawn": 2,
-    "max-food-spawn": 3,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/rotten-flesh"},
-        {"value": "foods/ale"}
+        
     ],    
     "environments-drop": 
     [
@@ -79,9 +72,6 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/rotten-flesh"},
-                {"value": "foods/bread"},
-                {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"},
                 {"value": "permanents/golden-ring"}
@@ -94,7 +84,6 @@
             "chance": 1, 
             "drops":
             [
-                {"value": "foods/apple"},
                 {"value": "keys/ruined-key"}
             ] 
         }    
@@ -106,8 +95,8 @@
         {"value": "special/ruined-chest"}
     ],
     "shrine-chance": 40,
-    "min-shrines-spawn": 0,
-    "max-shrines-spawn": 2,
+    "min-shrines-spawn": 2,
+    "max-shrines-spawn": 3,
     "list-shrines-spawn":
     [
         {"value": "special/shrine-deluxe"}

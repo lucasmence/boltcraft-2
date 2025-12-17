@@ -38,11 +38,6 @@
             "level-maximum": 30,
             "drops": 
             [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"},
-                {"value": "foods/ale"},
-                {"value": "foods/bread"},
-                {"value": "foods/carrot"},
                 {"value": "permanents/leather-helmet"},
                 {"value": "permanents/leather-boots"},
                 {"value": "permanents/leather-bracelet"},
@@ -65,15 +60,11 @@
         {"value": "power-ups/gold-coin-level-0"},
         {"value": "power-ups/gold-coin-level-0"}
     ],
-    "min-food-spawn": 1,
-    "max-food-spawn": 2,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/apple"},
-        {"value": "foods/cheese"},
-        {"value": "foods/ale"},
-        {"value": "foods/bread"},
-        {"value": "foods/carrot"}
+        
     ],    
     "environments-drop": 
     [
@@ -88,9 +79,6 @@
             "chance": 5, 
             "drops":
             [
-                {"value": "foods/apple"},
-                {"value": "foods/cheese"},
-                {"value": "foods/ale"},
                 {"value": "consumibles/healing-potion"},
                 {"value": "consumibles/mana-potion"}
             ] 
@@ -102,7 +90,6 @@
             "chance": 1, 
             "drops":
             [
-                {"value": "foods/apple"},
                 {"value": "keys/silver-key"}
             ] 
         }    
@@ -114,8 +101,8 @@
         {"value": "special/silver-chest"}
     ],
     "shrine-chance": 40,
-    "min-shrines-spawn": 0,
-    "max-shrines-spawn": 1,
+    "min-shrines-spawn": 2,
+    "max-shrines-spawn": 3,
     "list-shrines-spawn":
     [
         {"value": "special/shrine"}

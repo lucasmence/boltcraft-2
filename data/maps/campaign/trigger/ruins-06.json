@@ -1,5 +1,5 @@
 {
-    "config":"campaign/trigger/config/ruins-mid",
+    "config":"campaign/trigger/config/ruins-late",
     "quest-get-item": "iron-key",
     "quest-item-caption": "IRON-KEY-CAPTION",
     "quest-item-data": "keys/iron-key",

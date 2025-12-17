@@ -103,8 +103,6 @@
             "chance": 100,
             "drops":
             [
-                {"value": "foods/meat"},
-                {"value": "foods/cream-pie"},
                 {"value": "permanents/iron-chestplate"},
                 {"value": "permanents/wizard-robes"},
                 {"value": "permanents/thief-cloak"},
@@ -121,8 +119,6 @@
             "chance": 100,
             "drops":
             [
-                {"value": "foods/meat"},
-                {"value": "foods/cream-pie"},
                 {"value": "permanents/iron-chestplate"},
                 {"value": "permanents/wizard-robes"},
                 {"value": "permanents/thief-cloak"},

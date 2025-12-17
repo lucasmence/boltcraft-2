@@ -1,10 +1,10 @@
 {
     "config":"campaign/trigger/config/forest-late",
-    "quest-defeat-enemies": 7,
+    "quest-defeat-enemies": 0,
     "procedural": true,
     "procedural-list": "campaign/forest",
     "procedural-exit-door": "environment/portal",
-    "procedural-room-size": 5,
+    "procedural-room-size": 4,
     "unit-spawn-range": 500.00,
     "unit-spawn-limit": 9,
     "unit-spawn":
@@ -17,6 +17,6 @@
         {"value": "enemies/skeleton-knight"},
         {"value": "enemies/necromancer"}          
     ], 
-    "exit": "campaign/forest-08"
+    "exit": "campaign/forest-boss"
 
 }

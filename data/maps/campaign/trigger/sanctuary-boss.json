@@ -142,13 +142,11 @@
     [
           
     ],  
-    "min-food-spawn": 4,
-    "max-food-spawn": 5,
+    "min-food-spawn": 0,
+    "max-food-spawn": 0,
     "list-food-spawn":
     [
-        {"value": "foods/carrot"},
-        {"value": "foods/cheese"},
-        {"value": "foods/cookie"}
+        
     ],
     "procedural": false,
     "procedural-list": "",
