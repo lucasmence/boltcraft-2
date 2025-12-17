@@ -3,13 +3,13 @@
     "name": "skeledragon",
     "intelligence": "skeledragon",
     "icon": "",
-    "health": 2500,
+    "health": 1900,
     "health-regeneration": 2.00,
     "energy": 100,
     "energy-regeneration": 5.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 450,
+    "movement-speed": 300,
     "movement-type": "",
     "movement-circular-radius": 120.0,
     "movement-circular-speed": 1.00,
@@ -63,16 +63,16 @@
             {"value": "units/bosses/skeledragon/flame-grenade-faster"}  
         ]
     },
-    "level": 25,
+    "level": 30,
     "attributes":
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 100
+            "base": 70
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 100
+            "base": 70
         },
         {
             "name": "CHARGED-POWER",

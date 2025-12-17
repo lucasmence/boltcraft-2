@@ -3,13 +3,13 @@
     "name": "alchemist",
     "intelligence": "alchemist",
     "icon": "",
-    "health": 1700,
+    "health": 1200,
     "health-regeneration": 1.00,
     "energy": 100,
     "energy-regeneration": 5.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 300,
+    "movement-speed": 260,
     "sight-radius": 800.0,
     "tenacity": 0,
     "texture": "unit/alchemist",
@@ -45,7 +45,7 @@
             ]
         }
     ],
-    "level": 20,
+    "level": 25,
     "attributes":
     [
         {
@@ -54,7 +54,7 @@
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 100
+            "base": 70
         },
         {
             "name": "CHARGED-POWER",

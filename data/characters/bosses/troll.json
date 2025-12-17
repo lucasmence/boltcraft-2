@@ -3,13 +3,13 @@
     "name": "troll",
     "intelligence": "troll",
     "icon": "",
-    "health": 1200,
+    "health": 700,
     "health-regeneration": 4.00,
     "energy": 100,
     "energy-regeneration": 5.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 200,
+    "movement-speed": 170,
     "sight-radius": 800.0,
     "tenacity": 0,
     "texture": "unit/troll",
@@ -45,16 +45,16 @@
             ]
         }
     ],
-    "level": 15,
+    "level": 20,
     "attributes":
     [
         {
             "name": "PHYSICAL-POWER",
-            "base": 100
+            "base": 70
         },
         {
             "name": "MAGICAL-POWER",
-            "base": 100
+            "base": 70
         },
         {
             "name": "CHARGED-POWER",

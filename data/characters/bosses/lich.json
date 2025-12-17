@@ -3,13 +3,13 @@
     "name": "lich",
     "intelligence": "lich",
     "icon": "",
-    "health": 8000,
+    "health": 4000,
     "health-regeneration": 8.00,
     "energy": 100,
     "energy-regeneration": 5.00,
     "armor-physical": 0,
     "armor-magical": 0,
-    "movement-speed": 280,
+    "movement-speed": 220,
     "sight-radius": 800.0,
     "tenacity": 0,
     "texture": "unit/lich",
@@ -33,7 +33,7 @@
     [
         {"value": "units/lich-staff"}
     ],
-    "level": 25,
+    "level": 35,
     "attributes":
     [
         {

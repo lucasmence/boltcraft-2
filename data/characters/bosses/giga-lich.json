@@ -3,7 +3,7 @@
     "name": "giga-lich",
     "intelligence": "giga-lich",
     "icon": "",
-    "health": 11000,
+    "health": 7000,
     "health-regeneration": 9.00,
     "energy": 100,
     "energy-regeneration": 5.00,
@@ -29,7 +29,7 @@
             {"value": "units/lich/power-boost"}   
         ]
     },
-    "level": 25,
+    "level": 40,
     "attributes":
     [
         {
