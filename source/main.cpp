@@ -22,7 +22,7 @@ int main()
 {
     GlobalSettings settings;
     settings.caption = "Boltcraft II Redux Edition";
-    settings.version = "2.44";
+    settings.version = "2.44b";
     settings.author = "Mence, 2025";
     settings.steam = false;
     settings.multiplayer = false;
