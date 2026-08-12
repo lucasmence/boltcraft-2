@@ -52,12 +52,6 @@
         {"screen-edge-x": 150.0, "screen-edge-y": 0.0},
         {"author-x": 640.0, "author-y": 950.0, "red": 255, "green": 255, "blue": 255, "alpha": 255}
     ],
-    "STEAM-LANGUAGE-DEFAULT":
-    [
-        {"value": "english", "file": "English"},
-        {"value": "brazilian", "file": "Portugues"},
-        {"value": "portuguese", "file": "Portugues"}
-    ],
     "CONFIGURATION":
     {
         "npc-damage-overtime-lethal": false,

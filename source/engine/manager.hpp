@@ -38,7 +38,6 @@
 #include "passive/passive.hpp"
 #include "text/messageBox.hpp"
 #include "text/dialogBox.hpp"
-#include "external/steam/isteamuserstats.h"
 
 #pragma once
 
@@ -68,7 +67,6 @@ struct GlobalSettings
     std::string author;
     std::string gameMode;
     bool multiplayer;
-    bool steam;
     bool languageChanged;
     bool fog = false;
     bool useRest = true;
@@ -97,16 +95,6 @@ struct GlobalSettings
     float pathfindingCooldown = 0.2f;
 };
 
-struct AchievementData
-{
-    bool spellburst;
-    bool mesmer;
-    bool lavaDeath;
-    bool reflect;
-    bool madnessTotemKill;
-    bool madnessTotemSpawn;
-};
-
 class Manager
 {
 public:
@@ -125,8 +113,6 @@ public:
     Message message;
     MessageBoxObject* messageBox;
     DialogMessageBox* dialogBox;
-    ISteamUserStats* m_pSteamUserStats;
-    AchievementData achievementData;
 
     std::list <sf::Sound*> sounds;
     std::list <Portal*> portals;
@@ -236,7 +222,6 @@ public:
     std::string stageName;
     std::string currentMusic;
     std::string gameContext;
-    std::string temporaryContext;
     std::string currentMusicName;
     std::vector<StatsTransition*> transitionStats;
 

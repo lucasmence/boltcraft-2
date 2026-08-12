@@ -1,6 +1,5 @@
 #include "manager.hpp"
 #include "external/SimpleCollisionDetection/Collision.h"
-#include "external/steam/isteamutils.h"
 #include "library/mathLib.hpp"
 
 Manager::Manager(GlobalSettings globalSettings)
@@ -21,7 +20,6 @@ Manager::Manager(GlobalSettings globalSettings)
     this->globalSettings.itemsGravity = true;
     this->globalSettings.itemsBounce = true;
     this->globalSettings.passivesLimitEnabled = false;
-    this->m_pSteamUserStats = nullptr;
     this->goldCoinsValue.clear();
     this->goldCoinsItem.clear();
 
@@ -32,7 +30,6 @@ Manager::Manager(GlobalSettings globalSettings)
     this->currentMusicName = "";
     this->savefile = "";
     this->gameContext = "none";
-    this->temporaryContext = "";
 
     this->loadOptions();
 
@@ -209,23 +206,7 @@ bool Manager::loadOptions()
     }
 
     std::string languageFile = "";
-    
-    if (this->globalSettings.steam)
-        languageFile = SteamUtils()->GetSteamUILanguage();
 
-    bool languageSteamFound = false;
-    if (languageFile != "")
-        for (int fieldIndex = 0; fieldIndex < file["STEAM-LANGUAGE-DEFAULT"].size(); fieldIndex++)
-           if (file["STEAM-LANGUAGE-DEFAULT"][fieldIndex].value("value", "") == languageFile)
-            {
-                languageFile = file["STEAM-LANGUAGE-DEFAULT"][fieldIndex].value("file", "");
-                languageSteamFound = true;
-                break;
-            }
-    
-    if (!languageSteamFound)
-        languageFile = "";
-    
     file.clear();
 
     file = Json::loadFromFile("data/options/options.json");
