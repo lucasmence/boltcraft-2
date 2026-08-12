@@ -23,8 +23,8 @@ namespace mapLib
             std::ostringstream stringStreamFile;
             stringStreamFile << *iterator++;
             std::string filename = TextLib::getString(stringStreamFile.str());
-            if (boost::filesystem::extension(filename) == ".json")
-                listFiles.emplace_back(boost::filesystem::basename(filename)+boost::filesystem::extension(filename));
+            if (boost::filesystem::path(filename).extension().string() == ".json")
+                listFiles.emplace_back(boost::filesystem::path(filename).stem().string() + boost::filesystem::path(filename).extension().string());
         }
 
         int index = 0;
@@ -34,7 +34,7 @@ namespace mapLib
 
             MapData mapData;
             mapData.id = boost::lexical_cast<std::string>(index);
-            mapData.filename = boost::filesystem::basename(filename);
+            mapData.filename = boost::filesystem::path(filename).stem().string();
             mapData.version = Json::getString(file["map"].value("version", ""));
             mapData.caption = Json::getString(file["map"].value("name", ""));
             

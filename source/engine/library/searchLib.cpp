@@ -43,8 +43,8 @@ namespace SearchLib
                 if (subListFiles.size() > 0)
                     list.insert(list.end(), subListFiles.begin(), subListFiles.end());
             }
-            else if (boost::filesystem::extension(entry) == filter)
-                list.emplace_back(base + boost::filesystem::basename(entry));
+            else if (entry.path().extension().string() == filter)
+                list.emplace_back(base + entry.path().stem().string());
 
         return list;
     }

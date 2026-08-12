@@ -24,8 +24,8 @@ namespace save
             std::ostringstream stringStreamFile;
             stringStreamFile << *iterator++;
             std::string filename = TextLib::getString(stringStreamFile.str());
-            if (boost::filesystem::extension(filename) == ".json")
-                listFiles.emplace_back(boost::filesystem::basename(filename)+boost::filesystem::extension(filename));
+            if (boost::filesystem::path(filename).extension().string() == ".json")
+                listFiles.emplace_back(boost::filesystem::path(filename).stem().string() + boost::filesystem::path(filename).extension().string());
         }
 
         int index = 0;
