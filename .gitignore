@@ -32,7 +32,7 @@
 *.out
 *.app
 
-# Assets folder
+# Assets folder (large binary assets are shipped with the release package)
 
 crashlogs
 resources
@@ -44,14 +44,18 @@ enc_temp_folder
 
 # CMake content
 build
+build-msvc
 CMakeFiles
 cmake_install.cmake
 CMakeCache.txt
-CMakeLists.txt
 Makefile
 
-# Json Library
-nlohmann
+# In-source Visual Studio build artifacts (cache + .sln live in the root)
+.vs/
+*.dir/
+
+# Third-party libraries downloaded/built by scripts/setup-windows.bat
+libs/
 
 # Boltcraft Backups
 devbackups
@@ -71,5 +75,31 @@ steam_appid.txt
 # Visual Studio
 v17
 FileContentIndex
-.vscode/settings.json
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.aps
+*.rc
+*.resx
+*.suo
+*.user
+Win32/
+x64/
+out/
+
+# Code::Blocks
+*.cbp
+*.depend
+*.layout
+*.recipe
+
+# Other IDEs / editors
+.vscode/
+.idea/
+cmake-build-*/
+compile_commands.json
+
+# Local settings
 temp
