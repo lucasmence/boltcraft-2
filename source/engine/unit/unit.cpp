@@ -16,6 +16,15 @@ Unit::Unit(std::string filename, sf::Vector2f position, int const owner, Manager
 {
     this->manager = manager;
 
+    // The "segments" member (a head unit's tail) is only filled when the unit
+    // JSON has a "segments" field. Initialize it so units without segments
+    // never read garbage (previously an uninitialized segment.length could
+    // make createSegments() spawn an empty-named Unit and crash the game).
+    this->segment.length = 0;
+    this->segment.unit = "";
+    this->segment.damageReduction = 1.f;
+    this->segment.position = sf::Vector2f(0.f, 0.f);
+
     Stats::Stats *stats = new Stats::Stats;
     this->stats = stats;
 
