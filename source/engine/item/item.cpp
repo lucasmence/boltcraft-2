@@ -6,7 +6,6 @@
 #include "../library/playerLib.hpp"
 #include "../library/sfxLib.hpp"
 #include "../library/mathLib.hpp"
-#include "../library/achievements.hpp"
 #include "../skill/skillpack.hpp"
 #include "../passive/passivepack.hpp"
 
@@ -29,7 +28,6 @@ Item::Item(std::string filename, sf::Vector2f position, Manager *manager, ItemTy
     this->deathrattle = false;
     this->enabled = true;
     this->saveAllowed = true;
-    this->achievement = false;
     this->pickable = true;
     this->activeTooltip = true;
     this->inventoryAllowed = true;
@@ -136,7 +134,6 @@ bool Item::load(std::string filename, sf::Vector2f position)
     this->priority = jsonFile.value("priority", 0);
     this->bounceDistance = jsonFile.value("bounce-distance", 1.0);
     this->saveAllowed = jsonFile.value("save-allowed", true);
-    this->achievement = jsonFile.value("achievement", false); 
     this->activeTooltip = jsonFile.value("active-tooltip", true);
     this->inventoryAllowed = jsonFile.value("inventory-allowed", true);
     this->potion = jsonFile.value("potion", false);
@@ -536,12 +533,6 @@ bool Item::setPicked(bool value)
 
     if (this->picked)
     {
-        if (this->achievement)
-        {
-            this->manager->temporaryContext = this->getName();
-            achievements::checkAchievements(this->manager, achievements::achievementType::atItem);
-        }
-
         if (this->inventory)
         {
             this->inventory->updateCheckItemWeapon(this);

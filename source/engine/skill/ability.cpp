@@ -2,7 +2,6 @@
 #include "../library/textLib.hpp"
 #include "../library/sfxLib.hpp"
 #include "../library/mathLib.hpp"
-#include "../library/achievements.hpp"
 #include "../manager.hpp"
 #include "../unit/unit.hpp"
 #include "../passive/passive.hpp"
@@ -58,7 +57,6 @@ Ability::Ability()
     this->updateSubAbilities = false;
     this->castTimeShow = false;
     this->sfxCastBound = true;
-    this->achievement = false;
     this->weapon = false;
     this->ignoreWeaponAnimation = false;
     this->saveOnFile = true;
@@ -128,7 +126,6 @@ bool Ability::load(json& jsonFile)
     this->sfxCastBound = jsonFile.value("sfx-cast-bound", true);
     this->specialization = Json::getString(jsonFile.value("specialization", "none"));
     this->hudPassiveAfter = jsonFile.value("hud-passive-after", false);
-    this->achievement = jsonFile.value("achievement", false);
     this->weapon = jsonFile.value("weapon", false);
     this->weaponDamage = jsonFile.value("weapon-damage", false);
     this->silentCast = jsonFile.value("silent-cast", false);
@@ -462,12 +459,6 @@ bool Ability::cast(float &energyMax, sf::Vector2f positionBegin, sf::Vector2f po
     if (this->useUnit)
         enabled = ((this->subAbility || this->unit->pause <= 0.f) && this->unit->alive);
 
-    if (this->achievement)
-    {
-        this->manager->temporaryContext = this->getName();
-        achievements::checkAchievements(this->manager, achievements::achievementType::atAbility);
-    }
-        
     if ((this->cooldownTime >= this->cooldownMax + this->cooldownMaxBonus) &&
         (energyMax >= this->getEnergyCost() && this->getAvailableCastAI()) && (enabled) && (this->unit->alive))
     {

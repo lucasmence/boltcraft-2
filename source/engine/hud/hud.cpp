@@ -4,7 +4,6 @@
 #include "../library/textLib.hpp"
 #include "../library/MathLib.hpp"
 #include "../library/constant.hpp"
-#include "../library/achievements.hpp"
 #include "../skill/skillpack.hpp"
 #include "../passive/passivepack.hpp"
 #include <boost/lexical_cast.hpp>
@@ -1848,7 +1847,6 @@ bool Hud::load(Unit *owner, sf::Vector2f position, sf::Font *font, Language &lan
     this->loadStorage(position, font);
 
     this->firstTime = true;
-    achievements::checkAchievements(this->manager, achievements::achievementType::atStatistics);
     this->checkSkillTree();
     this->createSkillTreeBranch();
     this->createPassiveTreeBranch();
@@ -4852,7 +4850,6 @@ bool Hud::updateMerchantsClick(sf::Vector2f position, sf::Event::MouseButtonEven
                 itemFound = true;
                 this->setSellConfirmationPosition(nullptr);
                 this->merchant->buy(item->name);
-                achievements::checkAchievements(this->manager, achievements::achievementType::atMerchant);
                 break;
             }
 

@@ -129,9 +129,6 @@ namespace Damage
             target.player->statistics.addDamage(valueTextDamage, type, statisticsDamageCondition::sdcTaken, critical);
             target.player->statistics.shieldDamageAbsorbed += valueTextDamageShield;
 
-            if (owner.player->type == playerType::ptHuman && value >= 1000.0)
-                manager->achievementData.spellburst = true;
-
             valueTextDamage = std::trunc(valueTextDamage);
             valueTextDamageShield = std::trunc(valueTextDamageShield);
 
@@ -163,12 +160,6 @@ namespace Damage
                     else
                         owner.eventListener(UnitListenerEvent::uleKillUnit, &target, 0, value, source);
 
-                    if (owner.summoned && owner.player->type == playerType::ptHuman)
-                    {
-                        owner.manager->achievementData.mesmer = true;
-                        if (owner.summoned && owner.player->type == playerType::ptHuman && owner.getName() == "madness-totem")
-                            owner.manager->achievementData.madnessTotemKill = true;
-                    }
                 }
                 
                 target.eventListener(UnitListenerEvent::uleFatalDamage, &owner, 0, value, source);

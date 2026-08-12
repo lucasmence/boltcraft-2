@@ -5,7 +5,6 @@
 #include "../library/triggerLib.hpp"
 #include "../library/mathLib.hpp"
 #include "../skill/skillpack.hpp"
-#include "../library/achievements.hpp"
 
 Action::Action(Manager *manager, std::string actionType, bool condition)
 {
@@ -170,12 +169,6 @@ Action::Action(Manager *manager, std::string actionType, bool condition)
         this->actionType = ActionType::atUnitSetDialogValue;
     else if (actionType == "wall-remove")
         this->actionType = ActionType::atWallRemove;
-    else if (actionType == "check-official-custom-map")
-        this->actionType = ActionType::atCheckOfficialCustomMap;
-    else if (actionType == "check-campaign-endgame")
-        this->actionType = ActionType::atCheckCampaignEndgame;
-    else if (actionType == "check-campaign-final")
-        this->actionType = ActionType::atCheckCampaignFinal;
     else if (actionType == "change-map-particles")
         this->actionType = ActionType::atChangeMapParticles;
     else if (actionType == "change-mass-environment")
@@ -258,10 +251,6 @@ bool Action::execute(float timer)
                     case ActionType::atGameEventChange:
                     {
                         this->manager->currentGameEvent = CurrentGameEvent(this->integerValue);
-
-                        if (this->booleans.size() > 0)
-                            if (this->booleans.at(0))
-                                achievements::checkAchievements(this->manager);
 
                         value = true;
                         break;
@@ -1635,32 +1624,6 @@ bool Action::execute(float timer)
                         break;
                     }
 
-                    case ActionType::atCheckOfficialCustomMap:
-                    {
-                        value = true;
-
-                        achievements::checkAchievements(this->manager, achievements::achievementType::atCustomMaps);
-
-                        break;
-                    }
-
-                    case ActionType::atCheckCampaignEndgame:
-                    {
-                        value = true;
-
-                        achievements::checkAchievements(this->manager, achievements::achievementType::atEndgame);
-
-                        break;
-                    }
-
-                    case ActionType::atCheckCampaignFinal:
-                    {
-                        value = true;
-
-                        achievements::checkAchievements(this->manager, achievements::achievementType::atFinal);
-
-                        break;
-                    }
 
                     case ActionType::atChangeMapParticles:
                     {

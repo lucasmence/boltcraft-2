@@ -59,7 +59,6 @@ class Item: public Object
         bool deathrattle = false;
         bool enabled = true;
         bool saveAllowed = true;
-        bool achievement = false;    
         bool pickable = false;
         bool activeTooltip = true;
         bool inventoryAllowed = true;

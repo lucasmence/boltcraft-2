@@ -1064,8 +1064,6 @@ bool Missile::behaviorDeflect()
                 {
                     missile->target(missile->owner->model->getPosition(PositionRegion::prCenter), true);
                     missile->owner = this->owner;
-                    if (this->owner == this->owner->manager->hud->owner)
-                        this->owner->manager->achievementData.reflect = true;
                 }
                 else if (this->data.absorb)
                 {

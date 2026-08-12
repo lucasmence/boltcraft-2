@@ -3,7 +3,6 @@
 #include "../library/mathLib.hpp"
 #include "../library/searchLib.hpp"
 #include "../library/sfxLib.hpp"
-#include "../library/achievements.hpp"
 #include "../trigger/finder.hpp"
 #include <boost/geometry/geometries/geometries.hpp>
 #include <boost/geometry/geometries/point_xy.hpp>
@@ -120,9 +119,6 @@ bool Map::loadMap(Manager &manager, std::string filename, bool loadFile, MapLoad
 
     manager.log->append("Map load: Music...");
     this->loadMusic(jsonFile, manager);
-
-    manager.log->append("Map load: Checking Steam-Achievements...");
-    achievements::checkAchievements(&manager);
 
     /*** F O O T E R ***/
     manager.log->append("Map load: Finished.");
@@ -1474,7 +1470,7 @@ bool Map::generateMap(std::string filename)
         std::ostringstream stringStreamFile;
         stringStreamFile << *iterator++;
         std::string filename = TextLib::getString(stringStreamFile.str());
-        if (boost::filesystem::extension(filename) == ".json")
+        if (boost::filesystem::path(filename).extension().string() == ".json")
             listFiles.emplace_back(filename);
     }
      

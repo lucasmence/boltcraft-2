@@ -2,7 +2,6 @@
 #include "finder.hpp"
 #include "../manager.hpp"
 #include "../library/textLib.hpp"
-#include "../library/achievements.hpp"
 
 namespace script
 {
@@ -133,11 +132,6 @@ namespace script
 				return commandShow(parameters, manager);
 				break;
 			}
-			case (CommandType::ctResetAchievements):
-			{
-				return commandResetAchievements(parameters, manager);
-				break;
-			}
 			case (CommandType::ctSpawnItem):
 			{
 				return commandSpawnItem(parameters, manager);
@@ -187,10 +181,8 @@ namespace script
 		if (parameter == "show" || parameter == "s")
 			return CommandType::ctShow;
 
-		if (parameter == "resetAchievements")
-			return CommandType::ctResetAchievements;
-
 		if (parameter == "!")
+
 			return CommandType::ctExecuteCopyboardCommand;
 
 		return CommandType::ctNone;
@@ -542,9 +534,4 @@ namespace script
 		return true;
 	}
 
-	bool commandResetAchievements(std::list<std::string> parameters, Manager* manager)
-	{
-		achievements::resetAllAchievements(manager);
-		return true;
-	}
 }

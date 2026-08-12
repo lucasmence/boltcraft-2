@@ -26,7 +26,6 @@ namespace script
 		ctExecuteCopyboardCommand,
 		ctChangeMap,
 		ctShow,
-		ctResetAchievements,
 		ctHostGame,
 		ctJoinGame,
 		ctMessage,
@@ -52,7 +51,6 @@ namespace script
 	bool commandExecuteCopyboardCommand(std::list<std::string> parameters, Manager* manager);
 	bool commandChangeMap(std::list<std::string> parameters, Manager* manager);
 	bool commandShow(std::list<std::string> parameters, Manager* manager);
-	bool commandResetAchievements(std::list<std::string> parameters, Manager* manager);
 }
 
 #endif

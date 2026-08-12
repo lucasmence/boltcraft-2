@@ -100,7 +100,6 @@ class Ability: public Object
         bool castTimeShow = false;
         bool sfxCastBound = true;
         bool hudPassiveAfter = false;
-        bool achievement = false;
         bool weapon = false;
         bool weaponDamage = false;
         bool ignoreWeaponAnimation = false;
