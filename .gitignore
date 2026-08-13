@@ -35,7 +35,6 @@
 # Assets folder (large binary assets are shipped with the release package)
 
 crashlogs
-resources
 saves
 v16
 Debug
@@ -62,15 +61,7 @@ devbackups
 
 # Log
 *.log
-*.png
 crashlog.json
-realm-editor.ico
-data/options/realm-editor.json
-scripts/openfile.bat
-scripts/savefile.bat
-scripts/windowmode.bat
-templates/trigger.json
-steam_appid.txt
 
 # Visual Studio
 v17
