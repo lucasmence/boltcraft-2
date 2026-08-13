@@ -6,7 +6,10 @@ Top-down action roguelike in **C++17** with **SFML 2.5.1** and **Boost 1.7.4**.
 
 ## Building (Windows 11)
 
-Coming soon...
+```CMAKE
+cmake -B build -DSFML_DIR="<SFML_2.5.1_PATH>" -DBOOST_ROOT="BOOST_1.7.4_PATH"
+cmake --build build --config Release
+```
 
 ---
 
