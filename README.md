@@ -1,4 +1,4 @@
-# Boltcraft II
+# Boltcraft 2
 
 Top-down action roguelike in **C++17** with **SFML 2.5.1** and **Boost 1.7.4**.
 
