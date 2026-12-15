@@ -1093,6 +1093,8 @@ Model *Map::addObject(MapObjectType type, std::string dataname, sf::Vector2f pos
             break;
         }
     }
+
+    return nullptr;
 }
 
 bool Map::unloadMap(Manager &manager)

@@ -1,7 +1,7 @@
 #include "passive.hpp"
 #include "../manager.hpp"
 #include "../skill/skillpack.hpp"
-#include "../library/sfxlib.hpp"
+#include "../library/sfxLib.hpp"
 #include "../library/mathLib.hpp"
 #include "../unit/unit.hpp"
 #include "passivepack.hpp"

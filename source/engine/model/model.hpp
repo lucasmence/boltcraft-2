@@ -1,7 +1,7 @@
 #include "../object/object.hpp"
 #include "texturepack.hpp"
 #include <memory>
-#include <Candle/RadialLight.hpp>
+#include <../external/Candle/include/Candle/RadialLight.hpp>
 
 #pragma once
 

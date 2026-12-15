@@ -1,5 +1,5 @@
 #include "constant.hpp"
-#include "../library/textLib.hpp"
+#include "textLib.hpp"
 #include <fstream>
 #include <boost/algorithm/string.hpp>
 

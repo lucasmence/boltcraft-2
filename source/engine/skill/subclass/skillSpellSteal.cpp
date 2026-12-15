@@ -1,7 +1,7 @@
 #include "skillSpellSteal.hpp"
 #include "../../manager.hpp"
 #include "../../library/json.hpp"
-#include "../../library/MathLib.hpp"
+#include "../../library/mathLib.hpp"
 #include "../../library/missileLib.hpp"
 #include "../skillpack.hpp"
 

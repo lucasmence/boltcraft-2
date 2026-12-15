@@ -1,5 +1,5 @@
 #include "minimap.hpp"
-#include "../library/MathLib.hpp"
+#include "../library/mathLib.hpp"
 #include "../manager.hpp"
 
 Minimap::Minimap(Manager* manager)

@@ -1,4 +1,4 @@
-#include "SkillBidirecional.hpp"
+#include "skillBidirecional.hpp"
 #include "../../manager.hpp"
 #include "../../unit/unit.hpp"
 #include "../../movement/movement.hpp"

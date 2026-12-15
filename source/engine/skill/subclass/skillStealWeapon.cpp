@@ -1,7 +1,7 @@
-#include "SkillStealWeapon.hpp"
+#include "skillStealWeapon.hpp"
 #include "../../manager.hpp"
 #include "../../library/json.hpp"
-#include "../../library/MathLib.hpp"
+#include "../../library/mathLib.hpp"
 #include "../../library/missileLib.hpp"
 #include "../../trigger/finder.hpp"
 
