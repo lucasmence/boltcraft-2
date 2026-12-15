@@ -1,5 +1,5 @@
-#include "Candle/LightingArea.hpp"
-#include "Candle/graphics/VertexArray.hpp"
+#include "include/Candle/LightingArea.hpp"
+#include "include/Candle/graphics/VertexArray.hpp"
 
 
 namespace candle{

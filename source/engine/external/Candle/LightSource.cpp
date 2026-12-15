@@ -1,11 +1,11 @@
-#include "Candle/LightSource.hpp"
+#include "include/Candle/LightSource.hpp"
 
 #include <algorithm>
 
-#include "Candle/Constants.hpp"
-#include "Candle/geometry/Line.hpp"
-#include "Candle/geometry/Vector2.hpp"
-#include "Candle/graphics/VertexArray.hpp"
+#include "include/Candle/Constants.hpp"
+#include "include/Candle/geometry/Line.hpp"
+#include "include/Candle/geometry/Vector2.hpp"
+#include "include/Candle/graphics/VertexArray.hpp"
 
 namespace candle{
     LightSource::LightSource()

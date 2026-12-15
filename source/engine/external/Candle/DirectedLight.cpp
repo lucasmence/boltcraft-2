@@ -1,10 +1,10 @@
-#include "Candle/DirectedLight.hpp"
+#include "include/Candle/DirectedLight.hpp"
 
 #include <queue>
 
-#include "Candle/geometry/Vector2.hpp"
-#include "Candle/geometry/Line.hpp"
-#include "Candle/graphics/VertexArray.hpp"
+#include "include/Candle/geometry/Vector2.hpp"
+#include "include/Candle/geometry/Line.hpp"
+#include "include/Candle/graphics/VertexArray.hpp"
 
 namespace candle{
     void DirectedLight::draw(sf::RenderTarget& t, sf::RenderStates st) const{
