@@ -11,7 +11,7 @@
 #include "../library/json.hpp"
 #include "../hud/sourceBar.hpp"
 #include "../sfx/sight.hpp"
-#include <Candle/RadialLight.hpp>
+#include <../external/Candle/include/Candle/RadialLight.hpp>
 
 #pragma once 
 
