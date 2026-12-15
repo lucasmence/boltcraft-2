@@ -151,6 +151,8 @@ public:
     sf::Font *font;
     std::vector <FrameText> labels;
     std::vector <FrameModel> models;
+    FrameModel modelNone{};
+    FrameText labelNone{};
     std::vector <MenuOption*> options;
     std::vector <MenuOption*> subOptions;
     std::vector <std::string> heroLabelList, heroModelList, heroList, heroFilenameList, heroDescriptionList, musicList, creditsFrameList;

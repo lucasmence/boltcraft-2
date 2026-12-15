@@ -411,6 +411,7 @@ class Hud
         bool updateMapCaption(sf::Vector2f position);
         bool clearInventoryList(std::list<ItemIcon*> listItemIcon);
         bool clearInventory();
+        bool removeItemReferences(Item* item);
         bool dropItemInventory(sf::Vector2f position);
         bool dropItemInventorySelected();
         bool generateItemsHud(sf::Vector2f position);

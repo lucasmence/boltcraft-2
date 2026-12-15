@@ -105,7 +105,14 @@ bool PassiveAbilityChange::activateAbility()
         }
         else
         {
-            this->manager->delAbility(*this->unit->weaponAbilityPrimary);
+            Ability* abilityOld = this->unit->weaponAbilityPrimary;
+
+            if (abilityOld != nullptr)
+            {
+                this->unit->removeAbilityFromList(abilityOld);
+                this->manager->delAbility(*abilityOld);
+            }
+
             this->unit->weaponAbilityPrimary = nullptr;
 
             Ability* abilityNew = SkillPack::load(this->abilityName);
@@ -121,7 +128,14 @@ bool PassiveAbilityChange::activateAbility()
 
             this->unit->weaponAbilityPrimary = abilityNew;
             this->unit->weaponAbilityPrimary->weapon = true;
+            this->unit->abilities.push_back(abilityNew);
             this->manager->addAbility(*this->unit->weaponAbilityPrimary);
+
+            if (this->unit == this->manager->hud->owner)
+            {
+                this->manager->hud->unloadSkills();
+                this->manager->hud->loadSkills(sf::Vector2f(this->manager->viewPosition.x, this->manager->view->getSize().y + this->manager->viewPosition.y));
+            }
         }  
     }
 

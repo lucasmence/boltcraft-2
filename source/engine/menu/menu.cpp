@@ -120,6 +120,8 @@ bool Menu::mousePress(sf::Event::MouseButtonEvent key, Manager& manager)
     {
         this->changeOptionValueMouse(this->frameId, this->selectedOption, key);
     }
+
+    return false;
 }
 
 bool Menu::keyPress(sf::Keyboard::Key key, Manager &manager)
@@ -2199,8 +2201,7 @@ FrameModel& Menu::findModel(std::string name)
         if (model.name == name)
             return model;
 
-    FrameModel modelNone;
-    return modelNone;
+    return this->modelNone;
 }
 
 FrameText& Menu::findLabel(std::string name)
@@ -2209,8 +2210,7 @@ FrameText& Menu::findLabel(std::string name)
         if (label.name == name)
             return label;
 
-    FrameText labelNone;
-    return labelNone;
+    return this->labelNone;
 }
 
 FrameModel Menu::addModel(sf::FloatRect dimensions,

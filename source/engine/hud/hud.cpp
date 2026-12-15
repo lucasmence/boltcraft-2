@@ -2,7 +2,7 @@
 #include "../manager.hpp"
 #include "../text/language.hpp"
 #include "../library/textLib.hpp"
-#include "../library/MathLib.hpp"
+#include "../library/mathLib.hpp"
 #include "../library/constant.hpp"
 #include "../skill/skillpack.hpp"
 #include "../passive/passivepack.hpp"
@@ -273,6 +273,7 @@ Hud::Hud(Manager *manager)
     this->passiveTreeIcon = nullptr;
     this->helpIcon = nullptr;
     this->sellConfirmationIcon = nullptr;
+    this->sellConfirmationPoint = nullptr;
     this->itemIconSelected = nullptr;
     this->abilityChargeBarBackground = nullptr;
     this->abilityChargeBarPower = nullptr;
@@ -524,7 +525,11 @@ Hud::~Hud()
     if (this->weaponSwapArrow != nullptr)
         delete this->weaponSwapArrow;
     if (this->itemIconCurrentFood != nullptr)
+    {
+        if (this->itemIconCurrentFood->icon != nullptr)
+            delete this->itemIconCurrentFood->icon;
         delete this->itemIconCurrentFood;
+    }
     if (this->foodIcon != nullptr)
         delete this->foodIcon;
     if (this->keyIcon != nullptr)
@@ -1178,13 +1183,19 @@ bool Hud::unload()
 
     this->unloadPassives();
 
-    for (auto& itemIcon : this->itemIcons)
-        delete itemIcon;
-    this->itemIcons.clear();
+    this->clearInventory();
 
-    for (auto& itemIcon : this->itemIconsWeaponSwapHint)
-        delete itemIcon;
-    this->itemIconsWeaponSwapHint.clear();
+    this->itemIconSelected = nullptr;
+    this->sellConfirmationPoint = nullptr;
+    this->storageEnabled = false;
+
+    if (this->itemIconCurrentFood != nullptr)
+    {
+        if (this->itemIconCurrentFood->icon != nullptr)
+            delete this->itemIconCurrentFood->icon;
+        delete this->itemIconCurrentFood;
+        this->itemIconCurrentFood = nullptr;
+    }
 
     for (auto& statusIcon : this->statusIcons)
         delete statusIcon;
@@ -2149,7 +2160,11 @@ bool Hud::checkWeaponSwapHint()
         }
 
     for (auto& itemIndex : this->itemIconsWeaponSwapHint)
+    {
+        if (itemIndex->icon != nullptr)
+            delete itemIndex->icon;
         delete itemIndex;
+    }
     this->itemIconsWeaponSwapHint.clear();
 
     if (items.size() < 2)
@@ -2223,7 +2238,12 @@ bool Hud::checkCurrentFood()
                 break;
             }
 
-    delete this->itemIconCurrentFood;
+    if (this->itemIconCurrentFood != nullptr)
+    {
+        if (this->itemIconCurrentFood->icon != nullptr)
+            delete this->itemIconCurrentFood->icon;
+        delete this->itemIconCurrentFood;
+    }
     this->itemIconCurrentFood = nullptr;
 
     if (!itemSelected)
@@ -2452,6 +2472,12 @@ bool Hud::clearInventoryList(std::list<ItemIcon*> listItemIcon)
 {
     for (auto& itemIcon : listItemIcon)
     {
+        if (this->itemIconSelected == itemIcon)
+            this->itemIconSelected = nullptr;
+
+        if (this->sellConfirmationPoint == itemIcon->icon)
+            this->sellConfirmationPoint = nullptr;
+
         this->manager->delModel(itemIcon->icon);
         if (itemIcon->item->useAbility)
         {
@@ -2487,10 +2513,44 @@ bool Hud::clearInventory()
     }
 
     for (auto& itemIcon : this->itemIconsWeaponSwapHint)
+    {
+        if (itemIcon->icon != nullptr)
+            delete itemIcon->icon;
         delete itemIcon;
+    }
     this->itemIconsWeaponSwapHint.clear();
 
+    this->itemIconSelected = nullptr;
+    this->sellConfirmationPoint = nullptr;
+
     listItemIcon.clear();
+
+    return true;
+}
+
+bool Hud::removeItemReferences(Item* item)
+{
+    if (item == nullptr)
+        return false;
+
+    std::list<ItemIcon*> listItemIcon;
+    for (auto& itemIcon : this->itemIcons)
+        if (itemIcon->item == item)
+            listItemIcon.emplace_back(itemIcon);
+
+    if (!listItemIcon.empty())
+        this->clearInventoryList(listItemIcon);
+
+    for (auto iterator = this->itemIconsWeaponSwapHint.begin(); iterator != this->itemIconsWeaponSwapHint.end();)
+        if ((*iterator)->item == item)
+        {
+            if ((*iterator)->icon != nullptr)
+                delete (*iterator)->icon;
+            delete *iterator;
+            iterator = this->itemIconsWeaponSwapHint.erase(iterator);
+        }
+        else
+            ++iterator;
 
     return true;
 }
@@ -4446,6 +4506,8 @@ bool Hud::updateStorageList()
     if (!this->storageEnabled)
         return false;
 
+    this->sellConfirmationPoint = nullptr;
+
     for (auto& item : this->storageItems)
         delete item;
 
@@ -6011,13 +6073,16 @@ bool Hud::weaponSwap()
     if (this->owner->inventory->items.size() <= 1)
         return false;
 
-    if (this->owner->inventory->items.front()->weapons.size() <= 0)
+    if (this->owner->inventory->items.front()->weapons.size() <= 0 || this->owner->inventory->items.front()->ability == nullptr)
+        return false;
+
+    if (this->owner->abilities.empty())
         return false;
 
     ItemIcon* itemIconWeapon = nullptr;
 
     for (auto& itemIconIndex : this->itemIcons)
-        if (itemIconIndex != this->itemIcons.front() && itemIconIndex->item->weapons.size() > 0)
+        if (itemIconIndex != this->itemIcons.front() && itemIconIndex->item->weapons.size() > 0 && itemIconIndex->item->ability != nullptr)
         {
             itemIconWeapon = itemIconIndex;
             break;
@@ -6029,8 +6094,10 @@ bool Hud::weaponSwap()
     if (this->owner->abilities.front()->cooldownTime < this->owner->abilities.front()->cooldownMax || (itemIconWeapon->item->ability->cooldownTime < itemIconWeapon->item->ability->cooldownMax && this->itemIcons.front()->item->ability->cooldownTime < this->itemIcons.front()->item->ability->cooldownMax))
         return false;
 
-    itemIconWeapon->item->ability->cooldownTime -= 0.5f;
-    itemIconWeapon->item->adrenalineValue = 0.f;
+    Item* itemSwap = itemIconWeapon->item;
+
+    itemSwap->ability->cooldownTime -= 0.5f;
+    itemSwap->adrenalineValue = 0.f;
 
     this->clearInventory(); 
 
@@ -6041,8 +6108,8 @@ bool Hud::weaponSwap()
     this->owner->inventory->items.remove(itemFront);
     this->owner->inventory->items.emplace_back(itemFront);
 
-    this->owner->inventory->items.remove(itemIconWeapon->item);
-    this->owner->inventory->items.emplace_front(itemIconWeapon->item);
+    this->owner->inventory->items.remove(itemSwap);
+    this->owner->inventory->items.emplace_front(itemSwap);
 
     this->owner->inventory->autoSortActivateItems();
     this->owner->inventory->items.front()->ability->cooldownTime -= 0.5f;

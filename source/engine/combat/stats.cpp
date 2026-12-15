@@ -123,6 +123,8 @@ namespace Stats
             return "9";
         else if (percentualValue >= 0.95f)
            return "10";
+
+        return "0";
     }
 
     void resetBonus(Stats *stats)
@@ -610,6 +612,8 @@ namespace Stats
                 break;
             }
         }
+
+        return 0.f;
     }
 
     float getAttributeDirect(Attribute attribute, Stats *stats, bool onlyPositive)

@@ -1,6 +1,7 @@
 #include "manager.hpp"
 #include "external/SimpleCollisionDetection/Collision.h"
 #include "library/mathLib.hpp"
+#include <cmath>
 
 Manager::Manager(GlobalSettings globalSettings)
 {
@@ -1906,8 +1907,9 @@ void Manager::updateHud(float timer, sf::Vector2f position)
             }
         }
 
-        this->hud->sellConfirmationIcon->sprite->setPosition(this->hud->sellConfirmationPoint ? this->hud->sellConfirmationPoint->sprite->getPosition() : sf::Vector2f(-1.f, 1.f));
-        if (this->hud->sellConfirmationPoint && this->hud->checkActiveMerchant())
+        Model* sellConfirmationPoint = this->hud->checkActiveMerchant() ? this->hud->sellConfirmationPoint : nullptr;
+        this->hud->sellConfirmationIcon->sprite->setPosition(sellConfirmationPoint ? sellConfirmationPoint->sprite->getPosition() : sf::Vector2f(-1.f, 1.f));
+        if (sellConfirmationPoint)
             this->draw(*this->hud->sellConfirmationIcon);
 
         if (this->hud->unitTooltip)
@@ -2164,20 +2166,17 @@ void Manager::playSound(std::string soundname, sf::Vector2f position)
         
         if (enabled)
         {
-            bool soundFound = false;
-
             sf::Sound* soundObject = nullptr;
+            sf::SoundBuffer* oldBuffer = nullptr;
             for (auto& sound : this->sounds)
                 if (sound->getStatus() != sf::Sound::Playing)
                 {
-                    soundFound = true;
                     soundObject = sound;
-                    const sf::SoundBuffer* buffer = sound->getBuffer();
-                    if (buffer != nullptr)
-                        delete buffer;
+                    oldBuffer = const_cast<sf::SoundBuffer*>(sound->getBuffer());
+                    break;
                 }
 
-            if (!soundFound)
+            if (soundObject == nullptr)
             {
                 soundObject = new sf::Sound;
                 this->sounds.emplace_back(soundObject);
@@ -2186,8 +2185,13 @@ void Manager::playSound(std::string soundname, sf::Vector2f position)
             if (soundObject != nullptr)
             {
                 sf::SoundBuffer* buffer = new sf::SoundBuffer;
-                buffer->loadFromFile("resources/sounds/" + soundname + ".wav");
+                if (!buffer->loadFromFile("resources/sounds/" + soundname + ".wav"))
+                {
+                    delete buffer;
+                    return;
+                }
                 soundObject->setBuffer(*buffer);
+                delete oldBuffer;
                 soundObject->setVolume(this->volumeGeneral * this->globalSettings.volumeGeneral);
                 soundObject->play();
             }
@@ -2329,9 +2333,9 @@ void Manager::unloadAllLists()
     for (auto& sound : this->sounds)
     {
         const sf::SoundBuffer* buffer = sound->getBuffer();
+        delete sound;
         if (buffer != nullptr)
             delete buffer;
-        delete sound;
     } 
     this->sounds.clear();
     
@@ -2568,25 +2572,57 @@ bool Manager::generatePathNodes()
 
 sf::Vector2f Manager::findNearestSafePosition(Unit *unit)
 {
-    sf::Vector2f nearestPosition(unit->model->getPosition(PositionRegion::prDefault));
-    float nearestDistance = 0.f;
+    if (!unit || !unit->model || !unit->model->sprite)
+        return sf::Vector2f(0.f, 0.f);
 
-    for (auto& node : this->pathNodes)
+    sf::Vector2f origin(unit->model->getPosition(PositionRegion::prDefault));
+    sf::Vector2f size(unit->model->sprite->getGlobalBounds().width, unit->model->sprite->getGlobalBounds().height);
+    sf::Vector2f nearestPosition(origin);
+    float nearestDistance = -1.f;
+
+    /* Procura primeiro o ponto livre mais proximo do centro da unidade. */
+    const float step = 16.f;
+    const float maxRadius = 256.f;
+    for (float radius = step; radius <= maxRadius && nearestDistance < 0.f; radius += step)
     {
-        sf::Vector2f position(sf::Vector2f(node->area.left + (node->area.width / 2.f), node->area.top + (node->area.height / 2.f)));
-
-        if (!this->worldMap->checkAreaWalkable(sf::FloatRect(position.x, position.y, unit->model->sprite->getGlobalBounds().width, unit->model->sprite->getGlobalBounds().height)) ||
-            unit->model->sprite->getGlobalBounds().intersects(node->area))
-            continue;
-               
-        float terrainDistance = unit->movement->getDistance(position, unit->model->getPosition(PositionRegion::prDefault));
-
-        if (nearestDistance > terrainDistance || nearestDistance == 0.f)
+        int samples = static_cast<int>(std::max(8.f, (2.f * 3.14159265f * radius) / step));
+        for (int sample = 0; sample < samples; sample++)
         {
-            nearestDistance = terrainDistance;
-            nearestPosition = position;
+            float angle = (2.f * 3.14159265f * sample) / samples;
+            sf::Vector2f center(origin.x + size.x * 0.5f + std::cos(angle) * radius,
+                                origin.y + size.y * 0.5f + std::sin(angle) * radius);
+            sf::Vector2f candidate(center.x - size.x * 0.5f, center.y - size.y * 0.5f);
+
+            if (!this->worldMap->checkAreaWalkable(sf::FloatRect(candidate.x, candidate.y, size.x, size.y), false, true))
+                continue;
+
+            nearestPosition = candidate;
+            nearestDistance = radius;
+            break;
         }
     }
+
+    /* Se nao houver terreno por perto, usa o no de caminho livre mais proximo. */
+    if (nearestDistance < 0.f)
+        for (auto& node : this->pathNodes)
+        {
+            if (!node->available)
+                continue;
+
+            sf::Vector2f position(node->area.left + (node->area.width / 2.f), node->area.top + (node->area.height / 2.f));
+
+            if (!this->worldMap->checkAreaWalkable(sf::FloatRect(position.x, position.y, size.x, size.y), false, true) ||
+                unit->model->sprite->getGlobalBounds().intersects(node->area))
+                continue;
+
+            float terrainDistance = unit->movement->getDistance(position, origin);
+
+            if (nearestDistance < 0.f || terrainDistance < nearestDistance)
+            {
+                nearestDistance = terrainDistance;
+                nearestPosition = position;
+            }
+        }
 
     unit->movement->stuckTime = 0.f;
     return nearestPosition;
@@ -2883,6 +2919,13 @@ void Manager::delUnit(Unit &unit)
 {
     bool gameOver = (unit.hero && !this->stageLoading && this->currentGameEvent == CurrentGameEvent::cgeStage);
 
+    for (auto& merchant : this->merchants)
+        if (merchant->customer == &unit)
+            merchant->close(false);
+
+    if (this->hud && this->hud->owner == &unit)
+        this->hud->owner = nullptr;
+
     unit.alive = false;
     unit.removable = true;
     unit.kill();
@@ -2909,6 +2952,9 @@ void Manager::addItem(Item &item)
 
 void Manager::delItem(Item &item)
 {
+    if (this->hud != nullptr)
+        this->hud->removeItemReferences(&item);
+
     this->items.remove(&item);
     delObject(item);
     delete& item;
@@ -3309,15 +3355,17 @@ void Manager::addProp(Prop &prop, int priority)
 
 void Manager::delProp(Prop &prop)
 {
-    for (auto &propIndex : this->props )
+    for (auto iterator = this->props.begin(); iterator != this->props.end(); ++iterator)
     {
+        Prop* propIndex = *iterator;
+
         if(propIndex->getId() == prop.getId())
         {
-            this->props.remove(propIndex);
+            this->props.erase(iterator);
             this->deletePropChunk(propIndex);
-            this->delObject(prop);
+            this->delObject(*propIndex);
 
-            delete &prop;
+            delete propIndex;
             break;
         }
     }
@@ -3491,11 +3539,15 @@ void Manager::prepareTransition()
 
     for (auto &unit : this->units)
         if (unit->index > 0 && unit->alive && !unit->general)
-            for (auto &item : unit->inventory->items)
+        {
+            std::list<Item*> inventoryItems = unit->inventory->items;
+
+            for (auto &item : inventoryItems)
             {
                 item->drop();
                 this->delItem(*item);
             }
+        }
 }
 
 void Manager::applyTransition()

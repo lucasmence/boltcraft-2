@@ -177,6 +177,8 @@ bool Merchant::open(Unit *customerUnit)
 bool Merchant::close(bool playSound)
 {
     this->active = false;
+    if (this->manager->hud != nullptr)
+        this->manager->hud->setSellConfirmationPosition(nullptr);
     this->unloadHud();
     this->customer = nullptr;
     this->manager->hud->checkWeaponSwapHint();

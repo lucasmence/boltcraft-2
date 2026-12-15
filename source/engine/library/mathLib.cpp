@@ -327,6 +327,8 @@ namespace MathLib
             return 90.f;
         if (direction.x == 0.f && direction.y == 0.f)
             return 0.f;
+
+        return 0.f;
     }
 
     float getAngleAnchorNearest(float angle)

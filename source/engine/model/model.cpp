@@ -23,6 +23,7 @@ Model::Model(Manager* manager)
     this->priority = 0;
     this->variationValue = -1;
     this->directions = DirectionType::dtDual;
+    this->sprite = nullptr;
     this->texture = nullptr;
     this->textureRectOriginal = sf::IntRect(0, 0, 0, 0);
     this->body.clear();
@@ -33,6 +34,7 @@ Model::Model(Manager* manager)
     this->colorDamage = sf::Color(255, 0, 0, 255);
     this->colorCurrent = this->colorOriginal;
     this->colorChange = ModelColorChange::mccNone;
+    this->originalColorChange = false;
     this->colorChangeSpeed = 2000;
     this->speedValue = 1.f;
     this->deathShatteringExpiration = 0.6f;
@@ -84,6 +86,7 @@ bool Model::unloadAsset()
     this->enabled = false;
 
     delete this->sprite;
+    this->sprite = nullptr;
 
     for (auto& animation : this->animations)
         delete animation;

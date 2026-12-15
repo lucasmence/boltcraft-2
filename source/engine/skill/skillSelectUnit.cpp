@@ -21,6 +21,7 @@ SkillSelectUnitSession::SkillSelectUnitSession(SkillSelectUnit *parent)
     this->particlesFrequency = 0.f;
     this->bleedingLoopCycle = 0.f;
     this->criticalChanceBonusValue = 0.f;
+    this->movementSpeedValue = 0.f;
     this->delay = 0.f;
     this->active = false;
     this->initialized = false;

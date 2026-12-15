@@ -215,7 +215,7 @@ Unit::~Unit()
 
     this->alive = false;
 
-    if (this->manager->worldMap->quest.active && !this->summoned && this->owner != this->manager->hud->owner->owner)
+    if (this->manager->worldMap->quest.active && !this->summoned && this->manager->hud->owner && this->owner != this->manager->hud->owner->owner)
     {
         this->manager->worldMap->quest.enemiesDefeated++;
         this->manager->worldMap->updateQuest(this->getName());
@@ -287,16 +287,22 @@ bool Unit::deleteAbilities()
         {
             Ability* ability = this->getAbilityByHotkey(0);
 
-            this->removeAbilityFromList(ability);
+            if (ability != nullptr)
+            {
+                this->removeAbilityFromList(ability);
 
-            if (ability != this->weaponAbilityPrimary)
-                this->manager->delAbility(*ability);
+                if (ability != this->weaponAbilityPrimary)
+                    this->manager->delAbility(*ability);
+            }
 
             ability = nullptr;
         }
 
-        this->removeAbilityFromList(this->weaponAbilityPrimary);
-        this->manager->delAbility(*this->weaponAbilityPrimary);
+        if (this->weaponAbilityPrimary != nullptr)
+        {
+            this->removeAbilityFromList(this->weaponAbilityPrimary);
+            this->manager->delAbility(*this->weaponAbilityPrimary);
+        }
    
         this->weaponAbilityPrimary = nullptr; 
 
@@ -901,11 +907,16 @@ bool Unit::removeWeapon()
 
     Ability* ability = this->getAbilityByHotkey(0);
 
-    this->clearMissilesAbilityAll(ability);
-    this->removeAbilityFromList(ability);
+    if (ability != nullptr)
+    {
+        this->clearMissilesAbilityAll(ability);
+        this->removeAbilityFromList(ability);
+    }
 
-    this->abilities.push_back(this->weaponAbilityPrimary);    
-    if (ability != this->weaponAbilityPrimary)
+    if (this->weaponAbilityPrimary != nullptr)
+        this->abilities.push_back(this->weaponAbilityPrimary);
+
+    if (ability != nullptr && ability != this->weaponAbilityPrimary)
         this->manager->delAbility(*ability);
 
     this->weaponNameCurrent = "";

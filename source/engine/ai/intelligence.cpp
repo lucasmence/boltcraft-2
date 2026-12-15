@@ -1,7 +1,7 @@
 #include "intelligence.hpp"
 #include "../unit/unit.hpp"
 #include "../library/json.hpp"
-#include "../library/mathlib.hpp"
+#include "../library/mathLib.hpp"
 #include "../manager.hpp"
 #include <cmath>
 
@@ -178,9 +178,17 @@ bool Intelligence::update(Manager &manager, float timer)
                 this->resetTimeTeleport += timer;
                 if (this->resetTimeTeleport >= this->resetTimeMax)
                 {
+                    sf::FloatRect unitBounds = this->unit->model->sprite->getGlobalBounds();
+                    sf::Vector2f position = this->originalPosition;
+
+                    if (!this->unit->manager->worldMap->checkAreaWalkable(sf::FloatRect(position.x, position.y, unitBounds.width, unitBounds.height), false, true))
+                        position = this->unit->manager->findNearestSafePosition(this->unit);
+
                     this->unit->movement->pathTerrain.clear();
                     this->unit->movement->setMoving(false);
-                    this->unit->model->sprite->setPosition(this->unit->manager->findNearestSafePosition(this->unit));
+                    this->unit->model->sprite->setPosition(position);
+                    this->resetTimeTeleport = 0.f;
+                    this->isReseting = false;
                 }
                 else if (!this->unit->movement->getMoving())
                 {
