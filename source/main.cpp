@@ -6,9 +6,9 @@
 int main()
 {
     GlobalSettings settings;
-    settings.caption = "Boltcraft II Redux Edition";
-    settings.version = "2.44b";
-    settings.author = "Mence, 2025";
+    settings.caption = "Boltcraft II";
+    settings.version = "2.45";
+    settings.author = "Mence, 2026";
     settings.multiplayer = false;
     settings.fog = true;
     settings.useRest = false;
